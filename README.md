@@ -15,9 +15,11 @@ This repository root contains the complete static website. For GitHub Pages, pub
 - 60 presidential election allocation maps, 1789–2024
 - All 50 states and Washington, DC; Alaska and Hawaii statehood in 1959
 - 32 narrative checkpoints and 51 midterm entries
-- 735 manuscript, companion, institutional, and election-reporting source records
+- 984 manuscript, companion, institutional, and election-reporting source records
 - Party comparisons, demographic readings and tables, and nine regional case studies
 - Per-state electoral histories, split-elector details, and CSV export
+
+Each of the 117 party profiles includes a historical episode with linked references. `profile-research.js` adds those episodes and 249 distinct new records to the shared register. The library shows ten results per page and exports the full register. The map and timeline share playback controls for stepping by year or election. Play advances through presidential elections and ends at the 2026 midterm overview.
 
 The timeline covers 1789–2026. The November 18, 2026 update includes the Alaska Senate call for Mary Peltola, the Alaska House call for Nick Begich, and the state’s unofficial returns. AP has called all 35 Senate contests (22 Democratic and 13 Republican). The timeline separately reports AP’s 56–44 incoming Senate balance.
 

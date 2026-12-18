@@ -11,3 +11,38 @@
 @media(max-width:480px){.ask-close{top:22px;right:27px}}
 @media(prefers-reduced-motion:reduce){.ask-launcher{transition:none}.ask-launcher:hover{transform:none}.ask-dialog::backdrop{backdrop-filter:none}}
 @media print{.ask-launcher,.ask-dialog,.ask-nav-button{display:none!important}}
+
+/* Keep the shortcut clear of the directory and source text. */
+@media screen {
+  body:is([data-view="parties"],[data-view="library"]) .ask-launcher {
+    --compact-display: none;
+    --compact-label: "?";
+    padding: 0;
+    --compact-size: 44px;
+    --compact-edge: 7px;
+  }
+}
+@media screen and (max-width: 760px) {
+  .ask-launcher {
+    --compact-display: none;
+    --compact-label: "?";
+    padding: 0;
+    --compact-size: 44px;
+    --compact-edge: 7px;
+  }
+}
+@media screen {
+  .ask-launcher {
+    width: var(--compact-size, auto);
+    height: var(--compact-size, auto);
+    justify-content: center;
+    right: max(var(--compact-edge, 24px), env(safe-area-inset-right));
+  }
+  .ask-launcher > span:last-child { display: var(--compact-display, block); }
+  .ask-launcher .ask-launcher-emblem { display: var(--compact-display, grid); }
+  .ask-launcher::after {
+    content: var(--compact-label, none);
+    font: bold 24px/1 Georgia, serif;
+    color: #ffe4a5;
+  }
+}

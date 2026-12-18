@@ -3,6 +3,60 @@
 'use strict';
 const C=window.ATLAS_COMPANION,A=window.ATLAS_DATA;if(!C||!A)return;
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const themeArt = {
+  'aph-section-the-early-parties-and-the-civil-war': {
+    name: 'founding', title: 'The early parties and the Civil War',
+    caption: 'The Capitol dome under construction, Washington, D.C., July 1860',
+    credit: 'John Wood', catalog: '2009631499'
+  },
+  'aph-section-farm-labor-and-reform-parties': {
+    name: 'farm', title: 'Farm, labor and reform parties',
+    caption: 'Harvesting grain near Beach, North Dakota, circa 1900–1930',
+    credit: 'Chas. Welch', catalog: '2012646393'
+  },
+  'aph-section-state-and-regional-parties': {
+    name: 'state', title: 'State and regional parties',
+    caption: 'Minnesota State Capitol, St. Paul, 1907',
+    credit: 'F. L. Wright', catalog: '2013647321'
+  },
+  'aph-section-socialist-labor-and-liberation-parties': {
+    name: 'march', title: 'Socialist, labor and liberation parties',
+    caption: 'The March on Washington for Jobs and Freedom, August 28, 1963',
+    credit: 'Warren K. Leffler', catalog: '2003654394'
+  },
+  'aph-section-modern-national-parties-and-electoral-projects': {
+    name: 'polls', title: 'Modern national parties and electoral projects',
+    caption: 'Voting at Wilson High School, Arlington, Virginia, November 7, 1944',
+    credit: 'Maria Ealand', catalog: '2017868143'
+  },
+  'aph-section-additional-state-and-national-parties': {
+    name: 'oregon', title: 'Additional state and national parties',
+    caption: 'Mount Hood, Oregon, 1898',
+    credit: 'Photochrom Co.', catalog: '2008678211'
+  },
+  'aph-section-hawaiian-and-territorial-party-systems': {
+    name: 'islands', title: 'Hawaiian and territorial party systems',
+    caption: 'The port city of Honolulu, 1913',
+    credit: 'R. W. Perkins', catalog: '2007662085'
+  }
+};
+
+function catalogLink(art) {
+  return `<a href="https://www.loc.gov/item/${art.catalog}/" target="_blank" rel="noopener">${esc(art.caption)} ↗</a>`;
+}
+
+function themeIllustration(sectionId) {
+  const art = themeArt[sectionId];
+  return `<figure class="profile-illustration" data-art="${art.name}">
+    <img src="assets/theme-${art.name}.jpg" alt="">
+    <figcaption>${catalogLink(art)} · ${esc(art.credit)}, Library of Congress</figcaption>
+  </figure>`;
+}
+
+$('#theme-credits').innerHTML = `<h2>Party directory photographs and prints</h2>
+  <p>Library of Congress, Prints and Photographs Division. Each image illustrates a theme in the directory.</p>
+  <ul>${Object.values(themeArt).map(art =>
+    `<li>${catalogLink(art)} · ${esc(art.credit)}</li>`).join('')}</ul>`;
 const sources=new Map(A.content.sources.map(s=>[s.id,s])),profiles=C.profiles,byId=new Map(profiles.map(p=>[p.id,p])),themes=new Map(C.sections.map(s=>[s.id,s]));
 const normal=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const textOf=p=>[p.title,p.dateLabel,p.scopeLabel,p.summary,...(p.aliases||[]),...(p.sections||[]).flatMap(s=>[s.heading,...s.paragraphs])].join(' ');
@@ -19,10 +73,35 @@ function restore(params){state.profile=byId.has(params.get('party'))?params.get(
 function selectProfile(id){state.profile=byId.has(id)?id:null}
 function reset(){Object.assign(state,{profile:null,q:'',section:'all',scope:'all',period:'all',limit:18})}
 function sourceCard(id){const s=sources.get(id);if(!s)return '';return `<article id="directory-source-${esc(id)}" class="directory-source" tabindex="-1"><span>${esc(id)} · ${esc(s.kind||'Source')}</span><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>${s.description?`<p>${esc(s.description)}</p>`:''}<button class="text-button" data-source="${esc(id)}">Source library record →</button></article>`}
-function profileHTML(p){const related=(p.relatedIds||[]).map(id=>byId.get(id)).filter(Boolean);const year=Number(p.timelineYear??p.indexedPeriod?.from??p.startYear),canMap=Number.isFinite(year)&&year>=1789&&year<=2026;return `<div class="directory-profile-top"><button class="text-button" data-party-back>← Back to the directory</button><button class="quiet-button" data-party-copy>Copy profile link ↗</button><span id="party-copy-status" role="status"></span></div><div class="directory-profile-layout"><article class="directory-reading"><p class="eyebrow">${esc(themes.get(p.sectionId)?.title||'PARTY HISTORY')}</p><h1 id="party-profile-title" tabindex="-1">${esc(p.title)}</h1><div class="party-labels"><span>${esc(p.dateLabel)}</span><span>${esc(p.scopeLabel)}</span></div><p class="directory-lead">${esc(p.summary)}</p>${paragraphs((p.overviewParagraphs||[]).slice(1))}<p class="directory-provenance">Adapted from the November 11, 2026 companion research. Dates describe the documented organization or episode; they do not establish continuous ballot recognition.</p>${(p.sections||[]).map(s=>`<section><h2>${esc(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join('')}${canMap?`<div class="directory-map-link"><p class="eyebrow">RETURN TO THE MAP</p><p>Compare this history with the ${Math.max(1789,year)} timeline checkpoint. The map displays presidential electoral allocations, rather than the geographic membership of this organization.</p><button class="quiet-button" data-party-year="${year}">Explore ${year} on the timeline →</button></div>`:''}${related.length?`<section class="directory-related"><h2>Connected histories</h2>${related.map(r=>`<button data-party-open="${esc(r.id)}">${esc(r.title)} <span aria-hidden="true">→</span></button>`).join('')}</section>`:''}<p><button class="text-button" data-view="guide">Read about parties and repeated names →</button></p></article><aside class="directory-evidence" aria-label="Sources for this profile"><h2>Follow the evidence</h2><p>Read each source in its original context. Source descriptions retain the companion’s access and evidence limits.</p>${(p.sourceIds||[]).map(sourceCard).join('')}<p class="directory-source-note">This is an expanding research atlas. The companion’s references are preserved; targeted checks do not amount to independent verification of every claim or link.</p></aside></div>`}
-function card(p){return `<article class="party-card"><p class="eyebrow">${esc(themes.get(p.sectionId)?.shortTitle||themes.get(p.sectionId)?.title||'PARTY PROFILE')}</p><h2><button data-party-open="${esc(p.id)}">${esc(p.title)}</button></h2><p class="party-card-date">${esc(p.dateLabel)}</p><span class="party-scope">${esc(p.scopeLabel)}</span><p class="party-card-summary">${esc(p.summary)}</p><button class="party-read" data-party-open="${esc(p.id)}">Read the history <span aria-hidden="true">→</span></button></article>`}
+function profileHTML(p){const related=(p.relatedIds||[]).map(id=>byId.get(id)).filter(Boolean);const year=Number(p.timelineYear??p.indexedPeriod?.from??p.startYear),canMap=Number.isFinite(year)&&year>=1789&&year<=2026;return `<div class="directory-profile-top"><button class="text-button" data-party-back>← Back to the directory</button><button class="quiet-button" data-party-copy>Copy profile link ↗</button><span id="party-copy-status" role="status"></span></div><div class="directory-profile-layout"><article class="directory-reading">
+ ${themeIllustration(p.sectionId)}
+ <p class="eyebrow">${esc(themes.get(p.sectionId)?.title||'PARTY HISTORY')}</p><h1 id="party-profile-title" tabindex="-1">${esc(p.title)}</h1><div class="party-labels"><span>${esc(p.dateLabel)}</span><span>${esc(p.scopeLabel)}</span></div><p class="directory-lead">${esc(p.summary)}</p>${paragraphs((p.overviewParagraphs||[]).slice(1))}${(p.sections||[]).map(s=>`<section${s.isEpisode?' class="profile-episode"':''}><h2>${esc(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join('')}${canMap?`<div class="directory-map-link"><p class="eyebrow">RETURN TO THE MAP</p><p>Compare this history with the ${Math.max(1789,year)} timeline checkpoint. The map displays presidential electoral allocations, rather than the geographic membership of this organization.</p><button class="quiet-button" data-party-year="${year}">Explore ${year} on the timeline →</button></div>`:''}${related.length?`<section class="directory-related"><h2>Connected histories</h2>${related.map(r=>`<button data-party-open="${esc(r.id)}">${esc(r.title)} <span aria-hidden="true">→</span></button>`).join('')}</section>`:''}<p><button class="text-button" data-view="guide">Read about parties and repeated names →</button></p></article><aside class="directory-evidence" aria-label="Sources for this profile"><h2>Follow the evidence</h2><p>Read each source in its original context. Source descriptions retain the companion’s access and evidence limits.</p>${(p.sourceIds||[]).map(sourceCard).join('')}<p class="directory-source-note">This is an expanding research atlas. The companion’s references are preserved; targeted checks do not amount to independent verification of every claim or link.</p></aside></div>`}
+function card(p){return `<article class="party-card" data-art="${themeArt[p.sectionId].name}"><p class="eyebrow">${esc(themes.get(p.sectionId)?.shortTitle||themes.get(p.sectionId)?.title||'PARTY PROFILE')}</p><h2><button data-party-open="${esc(p.id)}">${esc(p.title)}</button></h2><p class="party-card-date">${esc(p.dateLabel)}</p><span class="party-scope">${esc(p.scopeLabel)}</span><p class="party-card-summary">${esc(p.summary)}</p><button class="party-read" data-party-open="${esc(p.id)}">Read the history <span aria-hidden="true">→</span></button></article>`}
 function renderResults(){const all=profiles.filter(matches);if(state.q){const tokens=normal(state.q).split(' ').filter(Boolean),score=p=>tokens.filter(t=>index.find(x=>x.p.id===p.id).title.includes(t)).length;all.sort((a,b)=>score(b)-score(a)||a.order-b.order)}const shown=all.slice(0,state.limit);$('#party-result-count').textContent=`${all.length} of ${profiles.length} profiles${state.q?' matching your search':''}`;$('#party-results').innerHTML=shown.length?shown.map(card).join(''):'<div class="party-empty"><h2>No matching profiles</h2><p>Try a broader name, remove a filter, or search a place such as Puerto Rico or Virginia.</p><button class="quiet-button" data-party-clear>Clear filters</button></div>';$('#party-more').hidden=shown.length>=all.length;$('#party-more').textContent=`Show more profiles (${all.length-shown.length} remaining)`;document.querySelectorAll('[data-party-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.partyTheme===state.section)))}
-function render(){const p=byId.get(state.profile);$('#party-directory-index').hidden=!!p;$('#party-profile').hidden=!p;if(p){$('#party-profile').innerHTML=profileHTML(p);return}$('#party-search').value=state.q;$('#party-section').value=state.section;$('#party-scope').value=state.scope;$('#party-period').value=state.period;$('#party-themes').innerHTML=C.sections.map(s=>`<button data-party-theme="${esc(s.id)}" aria-pressed="${state.section===s.id}"><b>${esc(s.title)}</b><span>${profiles.filter(p=>p.sectionId===s.id).length} profiles →</span></button>`).join('');renderResults()}
+function render() {
+  const profile = byId.get(state.profile);
+  $('#party-directory-index').hidden = !!profile;
+  $('#party-profile').hidden = !profile;
+  if (profile) {
+    $('#party-profile').innerHTML = profileHTML(profile);
+    return;
+  }
+  $('#party-profile').replaceChildren();
+  $('#party-search').value = state.q;
+  $('#party-section').value = state.section;
+  $('#party-scope').value = state.scope;
+  $('#party-period').value = state.period;
+  $('#party-themes').innerHTML = C.sections.map(section => {
+    const art = themeArt[section.id];
+    const count = profiles.filter(p => p.sectionId === section.id).length;
+    return `<button data-party-theme="${esc(section.id)}" data-art="${art.name}" aria-pressed="${state.section === section.id}">
+      <img src="assets/theme-${art.name}.jpg" alt="">
+      <b>${esc(art.title)}</b>
+      <span>${count} profiles <i aria-hidden="true">→</i></span>
+    </button>`;
+  }).join('');
+  renderResults();
+}
 function guideHTML(){const gp=a=>paragraphs(a).replaceAll('data-party-cite=','data-source='),topics=a=>a.map(t=>`<details class="read-more"><summary>${esc(t.title||t.heading)}</summary><div class="longread">${gp(t.paragraphs||t.body||[])}${(t.sections||[]).map(s=>`<h3>${esc(s.heading)}</h3>${gp(s.paragraphs)}`).join('')}</div></details>`).join('');return `<article id="guide-companion"><h2>Parties, organizations and repeated names</h2>${gp(C.guide?.introParagraphs||[])}${topics(C.guide?.topics||[])}<h3>Historical party names</h3>${gp(C.historicalNames?.introParagraphs||[])}${topics(C.historicalNames?.topics||[])}<p>Scope: 117 profiles, including entries that cover more than one organization. Coverage is substantial and still growing; it is not a census of every local ticket or party label in American history. Period filters use years and decades mentioned in each profile's date label; they do not establish continuous activity.</p></article>`}
 function periodLinks(year){const matches=profiles.filter(p=>p.indexedPeriod&&p.indexedPeriod.from<=year&&p.indexedPeriod.to>=year).sort((a,b)=>Math.abs((a.timelineYear||a.indexedPeriod.from)-year)-Math.abs((b.timelineYear||b.indexedPeriod.from)-year)).slice(0,4);return matches.length?`<div class="period-party-links"><div class="section-label">PARTIES AND COALITIONS IN CONTEXT</div><p>Related companion profiles use different organizational histories and geographies. These links do not add party-membership data to the map.</p>${matches.map(p=>`<button data-party-open="${esc(p.id)}"><b>${esc(p.title)}</b><small>${esc(p.scopeLabel)}</small></button>`).join('')}<button class="text-button" data-view="parties" data-directory-reset>Explore all 117 profiles →</button></div>`:''}
 function matchQuery(query,limit=4){
@@ -44,7 +123,12 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.partyOpen)window.ATLAS_NAV?.openParty(b.dataset.partyOpen);
  if(b.hasAttribute('data-party-back'))window.ATLAS_NAV?.openParty(null);
- if(b.dataset.partyTheme){state.section=b.dataset.partyTheme;state.profile=null;state.limit=18;render();window.ATLAS_NAV?.directoryChanged();$('#party-filters').scrollIntoView({block:'start',behavior:'instant'})}
+  if(b.dataset.partyTheme){
+  const selected = b.dataset.partyTheme;
+  $('#party-section').value = state.section === selected ? 'all' : selected;
+  filterChanged();
+  $('.directory-results-bar').scrollIntoView({block:'nearest',behavior:'instant'});
+ }
  if(b.hasAttribute('data-party-clear')){Object.assign(state,{q:'',section:'all',scope:'all',period:'all',limit:18});render();window.ATLAS_NAV?.directoryChanged()}
  if(b.hasAttribute('data-party-more')){state.limit+=18;renderResults()}
  if(b.dataset.partyYear)window.ATLAS_NAV?.jumpToYear(Number(b.dataset.partyYear));

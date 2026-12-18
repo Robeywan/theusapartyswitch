@@ -51,7 +51,17 @@ function inactiveReason(id,e=election()){
 function allocationText(s){return (s?.allocations||[]).map(a=>`${a.candidate}: ${a.votes} (${party(a.party).name})`).join('; ')}
 function stateDescription(g,e=election()){const s=e.states[g.id];return `${g.name}. ${e.year}. ${s?allocationText(s):inactiveReason(g.id,e)}${s?.note?' '+s.note:''}`}
 function svgEl(tag,attrs={},text=''){let n=document.createElementNS('http://www.w3.org/2000/svg',tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;return n}
+$('#view-state').onclick = () => {
+  setPanel('state');
+  $('[data-panel="state"]').focus({preventScroll: true});
+  $('.story-panel').scrollIntoView({block: 'start', behavior: 'instant'});
+};
+
 function renderMap(){
+ const selected = stateMap.get(model.state);
+ $('#view-state').hidden = !selected;
+ if (selected) $('#view-state').textContent = 'View ' + selected.name + ' details ↓';
+ $('#map-tooltip').hidden=true;
  if(model.mode==='midterms'&&window.ATLAS_UPDATE){window.ATLAS_UPDATE.renderMap({selectedState:model.state,onSelectState:selectState});return}
  $('#download-csv').textContent='Download map data ↓';$('#us-map').setAttribute('aria-label','Interactive United States state presidential electoral map');
  let e=election(),base=E.find(x=>x.year===model.baseline)||E[0],svg=$('#us-map');svg.innerHTML='';svg.setAttribute('viewBox',A.geometry.viewBox);
@@ -83,7 +93,7 @@ function renderFlag(){
  $('#flag-info-toggle').title=`${v.label}. Select for historical dates and sources.`;
  $('#flag-details').innerHTML=`<p><b>The U.S. flag on July 4, ${model.year}</b> · ${esc(v.label)}. This version took effect ${esc(formatDate(v.effectiveFrom))}${until?' and remained in use through '+esc(until):' and remains the current design'}.</p><p>${esc(v.description)} The timeline uses July 4 as its annual reference date, so a flag change during a year is shown consistently.</p>${v.representativeArrangement?'<p>Before 1912, star arrangements and proportions varied. This is a representative period design; the star and stripe counts follow the official chronology.</p>':''}<p>${F.sources.map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>`).join(' · ')}</p>`;
 }
-function render(){renderFlag();let c=chapter();$('#year-label').textContent=model.year;$('#year-range').value=model.year;$('#year-range').setAttribute('aria-valuetext',`${model.year}. ${c.title}`);$('#period-title').textContent=c.shortTitle||c.title;$('#era-label').textContent=c.era||era(model.year);$('#previous-year').disabled=model.year===1789;$('#next-year').disabled=model.year===2026;$('#checkpoint-select').value=checkpointYears.includes(model.year)?model.year:'';$$('[data-year]').forEach(b=>b.classList.toggle('active',Number(b.dataset.year)===model.year));$('#doc-count').textContent=chapterSources().length;renderMap();renderPanel();if(model.view==='evolution')renderEvolution()}
+function render(){renderFlag();let c=chapter();$('#year-label').textContent=model.year;$('#year-range').value=model.year;$('#year-range').setAttribute('aria-valuetext',`${model.year}. ${c.title}`);$('#period-title').textContent=c.shortTitle||c.title;$('#era-label').textContent=c.era||era(model.year);$('#previous-year').disabled=model.year===1789;$('#next-year').disabled=model.year===2026;$('#previous-election').disabled=model.year===1789;$('#next-election').disabled=model.year===2026;$('#checkpoint-select').value=checkpointYears.includes(model.year)?model.year:'';$$('[data-year]').forEach(b=>b.classList.toggle('active',Number(b.dataset.year)===model.year));$('#doc-count').textContent=chapterSources().length;renderMap();renderPanel();if(model.view==='evolution')renderEvolution()}
 function renderPanel(){renderPanelContent();if(model.panel==='story'&&model.year<=2024&&window.ATLAS_PARTY_DIRECTORY)$('#story-content').insertAdjacentHTML('beforeend',window.ATLAS_PARTY_DIRECTORY.periodLinks(model.year))}
 function renderPanelContent(){const out=$('#story-content'),c=chapter(),e=election();if(model.panel==='evidence'&&model.year===2026){let docs=chapterSources(c);out.innerHTML=`<p class="eyebrow">2026 MIDTERM SOURCE PACKET</p><h2>Read the update evidence</h2><p>Reporting reviewed ${esc(updateLabel)}. Race calls are media projections, and unresolved contests remain labeled. Select a state on the Senate map for its dated race reporting.</p>${docs.map(s=>sourceCard(s,true)).join('')}<div class="section-label">A dated supplement</div><p>The original manuscript was completed October 29. The new reporting is recorded separately, with the publication date and source preserved. No final 2026 presidential electoral count exists because this was a midterm election.</p>`;return}if(model.panel==='story'&&model.year===2026&&window.ATLAS_UPDATE){const docs=chapterSources(c);out.innerHTML=`<p class="eyebrow">2026 MIDTERMS · ${esc(updateLabel.toUpperCase())} SNAPSHOT</p><h2>${esc(c.title)}</h2><p class="report-dateline">Election held November 3, 2026 · Calls precede certification</p><div class="lead">${paragraphs(c.summary)}</div>${window.ATLAS_UPDATE.summaryCards()}${paragraphs(c.body.slice(0,3))}<details class="read-more"><summary>What this means for realignment</summary><div class="longread">${paragraphs(c.body.slice(3))}</div></details><div class="section-label">Read the election reporting</div>${docs.slice(0,4).map(s=>sourceCard(s,true)).join('')}<button class="text-button" data-show-evidence>View the update source packet →</button><div class="question"><div class="section-label">A question to investigate</div><p>${esc(c.question)}</p></div>`;return}if(model.panel==='story'){
  const en=(A.content.elections||[]).find(x=>x.year===e.year),mt=(A.content.midterms||[]).find(x=>x.year===model.year);let docs=chapterSources(c),primary=(c.primarySourceIds||[]).map(id=>sourceMap.get(id)).filter(Boolean);if(!primary.length)primary=docs.filter(s=>/primary|platform|law|election|government|speech|order|amendment/i.test(s.kind+' '+s.title));if(!primary.length)primary=docs;
@@ -92,14 +102,66 @@ function renderPanelContent(){const out=$('#story-content'),c=chapter(),e=electi
  let docs=chapterSources(c);out.innerHTML=`<p class="eyebrow">SOURCE PACKET · ${esc(c.year)}${c.endYear?'—'+esc(c.endYear):''}</p><h2>Read the evidence</h2><p>Sources cited in this chapter and the ${e.year} election discussion. Links open the original institutional record or publication; they are not full-text copies stored in the atlas.</p><a class="source-link" target="_blank" rel="noopener" href="${esc(safeUrl(e.sourceUrl))}"><small>OFFICIAL ELECTION RECORD · ${e.year}</small>National Archives electoral vote table ↗</a>${docs.map(s=>sourceCard(s,true)).join('')}<div class="section-label">How to use a source</div><p>Identify its author, date, audience, and purpose. A party platform records an official position, but it does not establish that every member agreed or that the policy was carried out.</p>`;
  }else renderState(out,e);
 }
-function selectState(id){model.state=id;model.panel='state';$$('[data-panel]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.panel==='state')));$('#map-tooltip').hidden=true;renderMap();renderPanel();updateHash()}
+function selectState(id){stop();model.state=id;model.panel='state';$$('[data-panel]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.panel==='state')));$('#map-tooltip').hidden=true;renderMap();renderPanel();updateHash()}
 function renderState(out,e){if(model.mode==='midterms'&&window.ATLAS_UPDATE){window.ATLAS_UPDATE.renderState(out,model.state);return}let id=model.state,g=stateMap.get(id),s=e.states[id];let options=G.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(x=>`<option value="${x.id}" ${id===x.id?'selected':''}>${esc(x.name)}</option>`).join('');out.innerHTML=`<p class="eyebrow">FOLLOW A STATE THROUGH TIME</p><label class="sr-only" for="state-select">Choose a state or Washington DC</label><select id="state-select" class="state-selector"><option value="">Select a state…</option>${options}</select>`;
  if(!g){out.innerHTML+='<h2>A closer look</h2><p>Select a state on the map or from the list above to see its recorded electoral votes, regional context, and election history.</p>';return}
  let regional=(A.content.regionalStudies||[]).filter(x=>x.state===id||x.state===g.name),info=A.states?.states?.[id]||A.states?.[id],admission=info?.date||info?.admissionDate||info?.year||info?.admissionYear;
  out.innerHTML+=`<h2>${esc(g.name)}</h2><p class="muted">${id==='DC'?'Federal district · electoral participation since 1964':admission?'Statehood: '+esc(admission):'Modern boundary shown for geographic reference'}</p><div class="section-label">${e.year} recorded presidential electoral votes</div>${s?(s.allocations||[]).map(a=>`<div class="allocation-row"><span class="candidate"><i class="legend-swatch" style="background:${esc(party(a.party).color)}"></i><span>${esc(a.candidate)}<br><span class="muted">${esc(party(a.party).name)}</span></span></span><b>${esc(a.votes)}</b></div>`).join(''):`<p>${esc(inactiveReason(id,e))}</p>`}${s?.note?`<p style="margin-top:12px">${esc(s.note)}</p>`:''}${e.year<1804?'<p class="muted">Electors cast two undifferentiated votes under the original constitutional rules.</p>':''}${regional.map(r=>`<details class="read-more"><summary>${esc(r.title||'Regional case study')}</summary><div class="longread">${paragraphs(r.body)}</div></details>`).join('')}<div class="section-label">Electoral history · ${s?'select a year to compare':'available allocations'}</div><p class="muted">These rows describe electoral votes, including split or faithless votes. They do not measure each resident’s views.</p><div class="state-history">${E.filter(x=>x.states[id]).map(x=>`<button class="history-row ${x.year===e.year?'active':''}" data-history-year="${x.year}"><span>${x.year}</span><i class="legend-swatch" style="background:${esc(party(x.states[id].party).color)}"></i><span>${esc(x.states[id].candidate||party(x.states[id].party).name)}${(x.states[id].allocations||[]).length>1?' · multiple recipients':''}</span></button>`).join('')}</div>`;
 }
 function renderEvolution(){let sel=$('#evolution-select'),c=C.find(x=>x.id===sel.value);if(!c||model.view!=='evolution')c=chapter();if(!sel.dataset.userSelected)c=chapter();sel.value=c.id;let d=c.democrats||'',r=c.republicans||'';$('#evolution-content').innerHTML=`<div class="evolution-period-intro"><p class="eyebrow">${esc(c.year)}${c.endYear?'—'+esc(c.endYear):''} · ${esc(c.era||era(c.year))}</p><h2>${esc(c.title)}</h2><p class="lead">${citationText(c.summary)}</p></div><div class="evolution-grid"><article class="evolution-card"><p class="eyebrow">${c.year<1828?'ORIGINS AND PREDECESSORS':'DEMOCRATIC COALITION'}</p><h2>${c.year<1828?'Before the modern Democrats':'Democratic Party'}</h2>${paragraphs(d||'Read the period narrative below for the organizations and factions operating at this date.')}</article><article class="evolution-card"><p class="eyebrow">${c.year<1854?'EARLIER RIVALS':'REPUBLICAN COALITION'}</p><h2>${c.year<1854?'Before the modern Republicans':'Republican Party'}</h2>${paragraphs(r||'The modern Republican Party formed in the 1850s. Earlier organizations used different party identities.')}</article></div><article class="full-narrative"><p class="eyebrow">HOW CHANGE HAPPENED</p><h2>Coalitions in context</h2>${paragraphs(c.coalition||c.summary)}${paragraphs(c.body)}<h3>Explore the evidence</h3>${chapterSources(c).map(s=>sourceCard(s,true)).join('')}<button class="quiet-button" data-return-year="${c.year}">Explore ${c.year} on the map →</button></article>`;}
-function renderLibrary(){let q=$('#source-search').value.trim().toLowerCase(),kind=$('#source-kind').value;let sources=A.content.sources.filter(s=>(kind==='all'||s.kind===kind)&&[s.id,s.title,s.description,s.url].join(' ').toLowerCase().includes(q));$('#source-result-count').textContent=`${sources.length} of ${A.content.sources.length} sources · Realignment study, party-history companion and supplementary records`;$('#source-results').innerHTML=sources.length?sources.map(s=>sourceCard(s)).join(''):'<p class="no-results">No matching sources. Try a name, year, source key, or broader subject.</p>'}
+const sourcesPerPage = 10;
+
+function renderLibrary(requestedPage = 1) {
+  const query = $('#source-search').value.trim().toLowerCase();
+  const kind = $('#source-kind').value;
+  const sources = A.content.sources.filter(source => {
+    if (kind !== 'all' && source.kind !== kind) return false;
+    return [source.id, source.title, source.publisher, source.description, source.url]
+      .join(' ').toLowerCase().includes(query);
+  });
+  const pages = Math.ceil(sources.length / sourcesPerPage);
+  const page = Math.max(1, Math.min(requestedPage, pages));
+  const start = (page - 1) * sourcesPerPage;
+  const visible = sources.slice(start, start + sourcesPerPage);
+  $('#source-result-count').textContent = sources.length
+    ? `Showing ${start + 1}–${start + visible.length} of ${sources.length} ${sources.length === 1 ? 'source' : 'sources'}`
+    : 'No matching sources';
+  $('#source-results').innerHTML = visible.length
+    ? visible.map(source => sourceCard(source)).join('')
+    : '<p class="no-results">Try a different name, year, source key or type.</p>';
+
+  for (const pager of $$('.source-pagination')) {
+    pager.hidden = pages < 2;
+    if (pager.hidden) {
+      pager.replaceChildren();
+      continue;
+    }
+    const options = Array.from({length: pages}, (_, index) => {
+      const number = index + 1;
+      return `<option value="${number}" ${number === page ? 'selected' : ''}>${number}</option>`;
+    });
+    pager.innerHTML = `
+      <button type="button" data-page="${page - 1}" ${page === 1 ? 'disabled' : ''}>← Previous</button>
+      <label>Page <select aria-label="Go to source page">${options.join('')}</select> of ${pages}</label>
+      <button type="button" data-page="${page + 1}" ${page === pages ? 'disabled' : ''}>Next →</button>`;
+  }
+}
+
+function changeSourcePage(number, focusSelector) {
+  renderLibrary(number);
+  const status = $('.library-status');
+  const target = status.querySelector(focusSelector);
+  (target?.disabled ? status.querySelector('select') : target)?.focus({preventScroll: true});
+  status.scrollIntoView({block: 'start', behavior: 'instant'});
+}
+
+for (const pager of $$('.source-pagination')) {
+  pager.addEventListener('click', event => {
+    const button = event.target.closest('[data-page]');
+    if (button) changeSourcePage(Number(button.dataset.page), button === pager.firstElementChild ? 'button:first-child' : 'button:last-child');
+  });
+  pager.addEventListener('change', event => changeSourcePage(Number(event.target.value), 'select'));
+}
 function renderGuide(){let sections=[
  {title:'What this atlas shows',body:[`The presidential map uses the National Archives’ recorded electoral votes for all 60 elections from 1789 through 2024. A separate 2026 Senate layer shows dated AP race projections, uncalled contests, and jurisdictions without a Senate election. From 1804 onward, state color identifies the party with the largest recorded allocation. Before 1804, color follows the leading candidate’s affiliation; the 1789 and 1792 fills identify nonpartisan Washington. Select a state for every candidate’s allocation. This metric is different from a statewide popular-vote winner and includes faithless votes, district allocations, and historical exceptions.`,`The year slider moves one year at a time. Between presidential elections, the presidential layer retains the most recent completed contest. Moving to the 2026 checkpoint opens the Senate snapshot within the timeline. At 2026, Changes shows that snapshot and Presidential shows the 2024 presidential allocation. A checkpoint dropdown also reaches presidential elections, midterms, and narrative turning points.`, `For historical years, Changes compares the parties leading in electoral allocations in two presidential elections. At the 2026 checkpoint, Changes instead displays the separately labeled Senate snapshot. A change in this display does not establish that the same individuals changed their votes. It can also reflect changing participation, migration, generation replacement, or different parties entering a contest.`]},
  {title:'Statehood and historical geography',body:[`All 50 modern state outlines remain visible as geographic references, with Alaska and Hawaii in separate insets. Both became states in 1959 (Alaska on January 3; Hawaii on August 21) and first voted for president as states in 1960. Before then they remain muted and carry statehood labels. Other nonparticipating areas are also muted. Washington, DC is a federal district, shown because it has cast electoral votes since 1964.`,`These are current state boundaries, not reconstructions of early territories or borders. Alaska and Hawaii are resized and relocated insets. A gray outline means no accepted allocation is recorded in that election, not that a territory was politically uninhabited or historically unimportant. Michigan’s conditional 1836 votes are included in the official table before its 1837 admission.`]},
@@ -113,16 +175,58 @@ function renderGuide(){let sections=[
 }
 function download(name,text,type){let u=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function csv(){if(model.mode==='midterms'&&window.ATLAS_UPDATE){download(`2026-senate-snapshot-${updateDate}.csv`,window.ATLAS_UPDATE.csv(),'text/csv;charset=utf-8');return}let e=election(),rows=[['election_year','state','state_name','candidate','party','electoral_votes','source_url','notes']];G.forEach(g=>{let s=e.states[g.id];if(!s)rows.push([e.year,g.id,g.name,'','','',e.sourceUrl,inactiveReason(g.id,e)]);else(s.allocations||[]).forEach(a=>rows.push([e.year,g.id,g.name,a.candidate,party(a.party).name,a.votes,e.sourceUrl,s.note||'']))});download(`electoral-allocations-${e.year}.csv`,'\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8')}
-function stop(){if(model.timer)clearInterval(model.timer);model.timer=null;$('#play').textContent='▶';$('#play').setAttribute('aria-label','Play timeline')}
-$('#play').onclick=()=>{if(model.timer){stop();return}if(model.year>=2026)setYear(1789);$('#play').textContent='Ⅱ';$('#play').setAttribute('aria-label','Pause timeline');model.timer=setInterval(()=>{let next=checkpointYears.find(y=>y>model.year);if(!next){stop();return}setYear(next)},3500)};
+const electionStops = [...E.map(election => election.year), 2026];
+function scrollToMap() {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('.map-panel').scrollIntoView({behavior: reducedMotion ? 'instant' : 'smooth', block: 'start'});
+}
+
+function setPlaybackLabel(playing) {
+  const label = playing ? 'Pause' : 'Play';
+  $('#play').innerHTML = `<span aria-hidden="true">${playing ? 'Ⅱ' : '▶'}</span> ${label}`;
+  $('#play').setAttribute('aria-label', label + ' timeline');
+}
+
+function stop() {
+  clearInterval(model.timer);
+  model.timer = null;
+  setPlaybackLabel(false);
+}
+
+function advanceElection() {
+  const next = electionStops.find(year => year > model.year);
+  if (next !== undefined) setYear(next);
+  if (model.year === 2026) stop();
+}
+
+$('#previous-election').onclick = () => {
+  stop();
+  const previous = electionStops.findLast(year => year < model.year);
+  if (previous !== undefined) setYear(previous);
+};
+$('#next-election').onclick = () => {
+  stop();
+  advanceElection();
+};
+$('#play').onclick = () => {
+  if (model.timer) {
+    stop();
+    return;
+  }
+  if (model.year === 2026) setYear(1789);
+  const map = $('.map-canvas').getBoundingClientRect();
+  if (map.bottom > window.innerHeight) scrollToMap();
+  setPlaybackLabel(true);
+  model.timer = setInterval(advanceElection, 3500);
+};
 $('#previous-year').onclick=()=>{stop();setYear(model.year-1)};$('#next-year').onclick=()=>{stop();setYear(model.year+1)};$('#year-range').oninput=ev=>{stop();setYear(ev.target.value)};$('#checkpoint-select').onchange=ev=>{stop();setYear(ev.target.value)};$('#compare-year').onchange=ev=>{model.baseline=Number(ev.target.value);renderMap();updateHash()};
-$('#explore-atlas').onclick=()=>$('.timeline-panel').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
-$('#start-tour').onclick=()=>{stop();model.state=null;model.panel='story';model.mode='election';setPanel('story');setYear(1789)};
-$('#reset-state').onclick=()=>{model.state=null;setPanel('story');renderMap();updateHash()};$('#download-csv').onclick=csv;$('#download-sources').onclick=()=>download('realignment-atlas-sources.json',JSON.stringify(A.content.sources,null,2),'application/json');$('#source-search').oninput=renderLibrary;$('#source-kind').onchange=renderLibrary;
+$('#explore-atlas').onclick=scrollToMap;
+$('#start-tour').onclick=()=>{stop();model.state=null;model.panel='story';model.mode='election';setPanel('story');setYear(1789);scrollToMap()};
+$('#reset-state').onclick=()=>{model.state=null;setPanel('story');renderMap();updateHash()};$('#download-csv').onclick=csv;$('#download-sources').onclick=()=>download('realignment-atlas-sources.json',JSON.stringify(A.content.sources,null,2),'application/json');$('#source-search').oninput=()=>renderLibrary();$('#source-kind').onchange=()=>renderLibrary();
 $('#evolution-select').onchange=()=>{$('#evolution-select').dataset.userSelected='true';renderEvolution()};$('#share-link').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#share-status').textContent='Link copied.'}catch{$('#share-status').textContent='Copy the URL from your address bar.'}};
 $('#flag-info-toggle').onclick=()=>{let open=$('#flag-details').hidden;$('#flag-details').hidden=!open;$('#flag-info-toggle').setAttribute('aria-expanded',String(open))};$('#photo-credits-toggle').onclick=()=>{let open=$('#visual-credits').hidden;$('#visual-credits').hidden=!open;$('#photo-credits-toggle').setAttribute('aria-expanded',String(open))};
 $('#print-view').onclick=()=>window.print();document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
-document.addEventListener('click',ev=>{const anchor=ev.target.closest('a[href^="#guide-"]');if(anchor){ev.preventDefault();document.getElementById(anchor.getAttribute('href').slice(1))?.scrollIntoView({behavior:'instant'});return}const b=ev.target.closest('button');if(!b)return;if(b.hasAttribute('data-home')){goHome();return}if(b.dataset.view){if(b.dataset.view==='parties'){if(b.hasAttribute('data-directory-reset'))window.ATLAS_PARTY_DIRECTORY?.reset();else window.ATLAS_PARTY_DIRECTORY?.selectProfile(null)}showView(b.dataset.view);}if(b.dataset.lens)showView(b.dataset.lens);if(b.dataset.year){stop();setYear(b.dataset.year)}if(b.dataset.mapmode){model.mode=b.dataset.mapmode==='changes'&&model.year===2026?'midterms':b.dataset.mapmode;if(model.mode==='midterms'){stop();model.year=2026;render()}else{renderMap();renderPanel()}updateHash()}if(b.dataset.panel)setPanel(b.dataset.panel);if(b.hasAttribute('data-show-evidence'))setPanel('evidence');if(b.dataset.source){$('#source-search').value=b.dataset.source;$('#source-kind').value='all';showView('library')}if(b.hasAttribute('data-latest')){stop();model.mode='midterms';model.year=2026;model.state=null;setPanel('story');render();updateHash();$('.timeline-panel').scrollIntoView({behavior:'instant',block:'start'})}if(b.dataset.historyYear){stop();setYear(b.dataset.historyYear)}if(b.dataset.returnYear){delete $('#evolution-select').dataset.userSelected;setYear(b.dataset.returnYear);showView('atlas')}});
+document.addEventListener('click',ev=>{const anchor=ev.target.closest('a[href^="#guide-"]');if(anchor){ev.preventDefault();document.getElementById(anchor.getAttribute('href').slice(1))?.scrollIntoView({behavior:'instant'});return}const b=ev.target.closest('button');if(!b)return;if(b.hasAttribute('data-home')){goHome();return}if(b.dataset.view){if(b.dataset.view==='parties'){if(b.hasAttribute('data-directory-reset'))window.ATLAS_PARTY_DIRECTORY?.reset();else window.ATLAS_PARTY_DIRECTORY?.selectProfile(null)}showView(b.dataset.view);if(b.dataset.view==='atlas')scrollToMap();}if(b.dataset.lens)showView(b.dataset.lens);if(b.dataset.year){stop();setYear(b.dataset.year)}if(b.dataset.mapmode){model.mode=b.dataset.mapmode==='changes'&&model.year===2026?'midterms':b.dataset.mapmode;if(model.mode==='midterms'){stop();model.year=2026;render()}else{renderMap();renderPanel()}updateHash()}if(b.dataset.panel)setPanel(b.dataset.panel);if(b.hasAttribute('data-show-evidence'))setPanel('evidence');if(b.dataset.source){$('#source-search').value=b.dataset.source;$('#source-kind').value='all';showView('library')}if(b.dataset.historyYear){stop();setYear(b.dataset.historyYear)}if(b.dataset.returnYear){delete $('#evolution-select').dataset.userSelected;setYear(b.dataset.returnYear);showView('atlas')}});
 document.addEventListener('change',ev=>{if(ev.target.id==='state-select'){if(ev.target.value)selectState(ev.target.value)}});
 $('.brand').onclick=ev=>{ev.preventDefault();goHome()};
 function restoreRoute(){if(location.hash.startsWith('#guide-'))return;const p=new URLSearchParams(location.hash.slice(1));model.view=['atlas','parties','evolution','library','guide'].includes(p.get('view'))?p.get('view'):'atlas';model.year=clamp(Number(p.get('y'))||1964);model.state=stateMap.has(p.get('s'))?p.get('s'):null;model.mode=['changes','midterms'].includes(p.get('mode'))?p.get('mode'):(model.year===2026&&!p.has('mode')?'midterms':'election');if(model.year===2026&&model.mode==='changes')model.mode='midterms';if(model.mode==='midterms')model.year=2026;model.baseline=Number(p.get('b'))||1960;model.panel=model.state?'state':'story';window.ATLAS_PARTY_DIRECTORY?.restore(p);setPanel(model.panel);render();showView(model.view,false)}
