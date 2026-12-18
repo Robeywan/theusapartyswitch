@@ -18,7 +18,7 @@ function citationText(text){return esc(text).replace(/\[([^\]]+)\]/g,(whole,keys
 function paragraphs(x,limit){let a=bodyArray(x);return(limit?a.slice(0,limit):a).map(p=>`<p>${citationText(p)}</p>`).join('')}
 function safeUrl(u){try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:'#'}catch{return '#'}}
 function sourceDateText(s){if(s.sourceDateLabel)return s.sourceDateLabel;const value=s.publishedAt||s.updatedAt||s.date;return value?'Source date: '+value:s.year?'Document year: '+s.year:''}
-function sourceCard(s,compact=false){let url=safeUrl(s.url||''),kind=s.kind||'Source';if(compact)return `<a class="source-link" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s.id)} · ${esc(kind)}</small>${esc(s.title)} <span aria-hidden="true">↗</span></a>`;return `<article class="source-card" id="source-${esc(s.id)}"><p class="eyebrow">${esc(s.id)} <span class="document-kind">${esc(kind)}</span></p><h3>${esc(s.title)}</h3>${sourceDateText(s)?`<p class="source-record-date">${esc(sourceDateText(s))}</p>`:""}${s.description?`<p>${esc(s.description)}</p>`:''}${url!=='#'?`<a href="${esc(url)}" target="_blank" rel="noopener">Open original source ↗</a>`:'<span class="muted">See manuscript source register for access details.</span>'}</article>`}
+function sourceCard(s,compact=false){let url=safeUrl(s.url||''),kind=s.kind||'Source';if(compact)return `<a class="source-link" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s.id)} · ${esc(kind)}</small>${esc(s.title)} <span aria-hidden="true">↗</span></a>`;return `<article class="source-card" id="source-${esc(s.id)}"><p class="eyebrow">${esc(s.id)} <span class="document-kind">${esc(kind)}</span></p><h3>${esc(s.title)}</h3>${sourceDateText(s)?`<p class="source-record-date">${esc(sourceDateText(s))}</p>`:""}${s.profiles?`<p class="source-byline">${esc(s.publisher)} · ${esc(s.profiles.join(" / "))}</p>`:""}${s.description?`<p>${esc(s.description)}</p>`:''}${url!=='#'?`<a href="${esc(url)}" target="_blank" rel="noopener">Open original source ↗</a>`:'<span class="muted">See manuscript source register for access details.</span>'}</article>`}
 function chapterSources(c=chapter()){let ids=new Set(c.sourceIds||[]);let en=(A.content.elections||[]).find(x=>x.year===election(c===chapter()?model.year:c.year).year);(en?.sourceIds||[]).forEach(id=>ids.add(id));(c.primarySourceIds||[]).forEach(id=>ids.add(id));if(c===chapter()){let mt=(A.content.midterms||[]).find(x=>x.year===model.year);(mt?.sourceIds||[]).forEach(id=>ids.add(id))}return [...ids].map(id=>sourceMap.get(id)).filter(Boolean)}
 const era=(y)=>y<1824?'The first party system':y<1854?'Democrats and Whigs':y<1877?'Slavery, Civil War & Reconstruction':y<1929?'Industry, reform & the Solid South':y<1964?'The New Deal coalition':y<1994?'Civil rights & conservative mobilization':'Regional and ideological sorting';
 const quick=[1789,1828,1860,1877,1896,1932,1948,1964,1968,1980,1994,2008,2016,2024,2025,2026];
@@ -116,7 +116,7 @@ function renderLibrary(requestedPage = 1) {
   const kind = $('#source-kind').value;
   const sources = A.content.sources.filter(source => {
     if (kind !== 'all' && source.kind !== kind) return false;
-    return [source.id, source.title, source.publisher, source.description, source.url]
+    return [source.id, source.title, source.publisher, source.description, source.url, ...(source.profiles || [])]
       .join(' ').toLowerCase().includes(query);
   });
   const pages = Math.ceil(sources.length / sourcesPerPage);

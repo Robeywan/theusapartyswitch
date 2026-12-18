@@ -10,16 +10,20 @@ This repository root contains the complete static website. For GitHub Pages, pub
 
 ## Contents
 
-- 117 research profiles across seven themes, with full cited histories and related profiles
+- 141 research profiles across seven themes, with cited histories and related profiles
 - National, state, regional and territorial organizations, including factions and electoral projects
 - 60 presidential election allocation maps, 1789–2024
 - All 50 states and Washington, DC; Alaska and Hawaii statehood in 1959
 - 32 narrative checkpoints and 51 midterm entries
-- 984 manuscript, companion, institutional, and election-reporting source records
+- 1,430 manuscript, companion, institutional, and election-reporting source records
 - Party comparisons, demographic readings and tables, and nine regional case studies
 - Per-state electoral histories, split-elector details, and CSV export
 
-Each of the 117 party profiles includes a historical episode with linked references. `profile-research.js` adds those episodes and 249 distinct new records to the shared register. The library shows ten results per page and exports the full register. The map and timeline share playback controls for stepping by year or election. Play advances through presidential elections and ends at the 2026 midterm overview.
+`profile-research.js` adds a historical episode to each of the original 117 profiles and 249 records to the shared register. `directory-additions.js` provides 353 further reading links for those profiles and 24 new profiles with 103 references. The two groups share some sources and add 446 distinct records to the library. The library shows ten results per page and exports the full register.
+
+Use `#view=parties&added=1` to browse the additions. The directory includes groups that won office, fielded tickets, contested ballot access or shaped how candidates and voters took part in elections. Each profile identifies the organization’s scope and the period covered. Some describe factions or coalitions. A shared name alone does not establish continuity.
+
+The map and timeline share playback controls for stepping by year or election. Play advances through presidential elections and ends at the 2026 midterm overview.
 
 The timeline covers 1789–2026. The November 18, 2026 update includes the Alaska Senate call for Mary Peltola, the Alaska House call for Nick Begich, and the state’s unofficial returns. AP has called all 35 Senate contests (22 Democratic and 13 Republican). The timeline separately reports AP’s 56–44 incoming Senate balance.
 
