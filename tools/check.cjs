@@ -1,0 +1,95 @@
+'use strict';
+// Run against the same reviewed data as the generator and the files actually on disk.
+const assert = require('node:assert/strict');
+const fs = require('node:fs'), path = require('node:path');
+const {root,files,pages,origin,A,C,Q,sources,build} = require('./build.cjs');
+build(true);
+const read = p=>fs.readFileSync(path.join(root,p),'utf8');
+const home = read('index.html');
+const docs = new Map([['/',home],...[...pages.keys()].map(f=>[f,files.get(f)])]);
+const seen = new Set(['/']), queue = ['/'], fragments = new Map();
+const repeated = (str,re)=>[...str.matchAll(re)].map(m=>m[1]);
+const expected = [...docs.keys()].map(p=>origin+p).sort();
+const listed = repeated(files.get('/sitemap.xml'),/<loc>([^<]+)<\/loc>/g).sort();
+assert(listed.length===expected.length && listed.every((s,i)=>s===expected[i]),'Sitemap must list each public page once');
+assert(files.get('/robots.txt').includes('Sitemap: '+origin+'/sitemap.xml'));
+const paths = fs.readdirSync(path.join(root,'atlas'),{recursive:true,withFileTypes:true});
+for (const entry of paths) if (entry.isFile()) {
+  const p = '/'+path.relative(root,path.join(entry.parentPath,entry.name)).replaceAll('\\','/');
+  assert(files.has(p),'Unexpected file in the public atlas. Check privacy and preserve old URLs. '+p);
+}
+function inspect(data,p) {
+  if (!data || typeof data!=='object') return;
+  for (const [k,v] of Object.entries(data)) {
+    assert(!/^(?:provenance|verification|verificationStatus|sourceBlock.*|raw|internal.*|latitude|longitude|coordinates|geometry|lat|lng|long|lon|token|password|private.*|restricted.*|historyQueries|userQuery)$/i.test(k),'Unapproved field '+p+' '+k);
+    inspect(v,p);
+  }
+}
+for (const [p,txt] of files) {
+  assert(!/[\u0000\ufffd]|(?:["'\s])file:\/\/|[a-z]:[\\/]+Users[\\/]|[?&](?:access_token|api_key|auth_token|password)=|\[object Object\]/i.test(txt),'Unsafe or incomplete output '+p);
+  if(p.endsWith('.json')) inspect(JSON.parse(txt),p);
+}
+let tables=0;
+for (const [file,html] of docs) {
+  const ids = repeated(html,/\sid="([^"]+)"/g);
+  assert.equal(ids.length,new Set(ids).size,'Duplicate id on '+file);
+  fragments.set(file,new Set(ids));
+  for (const required of ['<html lang="en">','<title>','<main id="main">','href="#main"','<nav aria-label=','<h1','<link rel="canonical" href="'+origin+file+'"']) {
+    assert(html.includes(required),file+' missing '+required);
+  }
+  const ld = repeated(html,/<script type="application\/ld\+json">(.+?)<\/script>/gs);
+  assert.equal(ld.length,1,file);
+  const meta = JSON.parse(ld[0]);
+  assert(meta['@context']==='https://schema.org' && meta.url===origin+file && meta['@type'] && meta.name, file);
+  inspect(meta,file);
+  for (const tag of html.match(/<img\b[^>]*>/gi)||[]) assert(/\salt="[^"]*"/.test(tag),'Missing alt '+file);
+  for (const tag of html.match(/<nav\b[^>]*>/gi)||[]) assert(/\saria-label(?:ledby)?="/.test(tag),'Unnamed navigation '+file);
+  if(file==='/') continue;
+  assert(!/<script(?! type="application\/ld\+json")|<button|<details|<iframe|<[^>]*\s(?:hidden\b|on\w+=)/i.test(html),'Reading page must stand alone '+file);
+  const headings = repeated(html,/<h([1-6])(?:\s|>)/g).map(Number);
+  assert(headings[0]===1 && headings.filter(x=>x===1).length===1 && headings.every((x,i)=>!i||x<=headings[i-1]+1),'Heading levels '+file);
+  assert(!/\[[A-Z][A-Z0-9_]+\](?!<\/a>)/.test(html),'Unlinked reference '+file);
+  for(const t of html.match(/<table\b.*?<\/table>/gs)||[]) {
+    tables++;
+    assert(t.includes('<caption>') && t.includes('<th scope="col">') && t.includes('<th scope="row">'),file);
+  }
+  for (const id of pages.get(file).ids) if(!file.startsWith('/atlas/sources/')) {
+    assert(meta.citation?.includes(origin+'/atlas/sources/'+id+'.html'),'Missing structured citation '+file+' '+id);
+    assert(files.get('/atlas/sources/'+id+'.html').includes('href="'+file+'"'),'Missing citation backlink '+file+' '+id);
+  }
+}
+// Follow regular links only. Neither scripts nor the sitemap can rescue an orphan page.
+let edges=0;
+while(queue.length) {
+  const file = queue.shift();
+  for(const [tag,href,body] of docs.get(file).matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>(.*?)<\/a>/gs)) {
+    assert(body.replace(/<[^>]*>/g,'').trim()||tag.includes('aria-label='),'Unnamed link '+file);
+    const u = new URL(href.replaceAll('&amp;','&'),origin+file);
+    assert(/^https?:$/.test(u.protocol) && !u.username && !u.password, file+' '+href);
+    if(u.origin!==origin) continue;
+    const target = u.pathname;
+    edges++;
+    assert(docs.has(target)||files.has(target)||fs.existsSync(path.join(root,target)),'Broken link from '+file+' to '+href);
+    if(u.hash && !(target==='/'&&u.hash.includes('='))) {
+      assert(fragments.get(target)?.has(decodeURIComponent(u.hash.slice(1))), 'Broken fragment '+file+' '+href);
+    }
+    if(!seen.has(target)) {seen.add(target); if(docs.has(target)) queue.push(target);}
+  }
+}
+for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
+for (const p of C.profiles) {
+  const f = '/atlas/parties/'+p.id+'.html', ids = pages.get(f).ids;
+  assert(p.sourceIds.length && p.sourceIds.every(id=>ids.includes(id)),'Evidence '+f);
+  if (p.isLocalAddition) {
+    assert(new Set(p.sourceIds).size>=4 && p.sections.length>=3 && p.coverage.stateCodes.length,'Local record '+f);
+    assert(p.sourceIds.every(id=>p.sections.some(s=>s.paragraphs.some(v=>v.includes(id)))),'Unused local reference '+f);
+  }
+}
+for(const id of sources.keys()) assert(pages.has('/atlas/sources/'+id+'.html'),id);
+for (const q of Q) assert(pages.has('/atlas/questions/'+q.id+'.html'),q.id);
+for (const code of Object.keys(A.states.states)) assert(pages.has('/atlas/states/'+code+'.html'),code);
+for (let y=1789;y<=2026;y++) assert(pages.has('/atlas/years/'+y+'.html'),String(y));
+assert(home.includes('>'+C.profiles.length+'</b> party') && home.includes('>'+sources.size+'</b> linked'),'Refresh homepage counts');
+assert(home.includes('<section class="reading-start"') && home.includes('href="/atlas/index.html"') && home.includes('href="/atlas/years/index.html"'));
+console.log('Crawled',edges,'internal links and',tables,'tables. Checked accessibility, JSON-LD, data, evidence and sitemap.');
+require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'keyboard.cjs')],{stdio:'inherit'});

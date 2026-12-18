@@ -1,0 +1,130 @@
+'use strict';
+// Only reviewed browser data modules belong on this list. Never copy raw objects into public files.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const root = path.resolve(__dirname, '..');
+const origin = 'https://americanpoliticalhistory.org';
+const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
+global.window = {};
+for (const name of ['data','updates-data','companion-data','profile-research','directory-additions',
+                    'local-parties','flags','questions-data','updates-questions']) require('../'+name+'.js');
+const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q } = window;
+const sources = new Map(A.content.sources.map(s => [s.id, s]));
+assert.equal(sources.size, A.content.sources.length, 'Duplicate source');
+for (const s of U.senate.sources) assert(sources.has(s.id), s.id);
+const h = s => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+  .replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f’'ʻ]/g,'').toLowerCase()
+  .replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const json = x => JSON.stringify(x).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
+function link(href, label) {
+  const u = new URL(href, origin);
+  assert(/^https?:$/.test(u.protocol) && !u.username && !u.password && !/^\/\//.test(href), href);
+  return `<a href="${h(href)}">${h(label)}</a>`;
+}
+const sourcePath = id => '/atlas/sources/'+id+'.html';
+function source(id) {
+  const s = sources.get(id);
+  assert(s, 'Unknown source '+id);
+  return link(sourcePath(id), id+' · '+s.title);
+}
+function refs(ids) {
+  return ids?.length ? '<ul>'+[...new Set(ids)].map(id => '<li>'+source(id)+'</li>').join('')+'</ul>' : '';
+}
+function paras(text) {
+  return (Array.isArray(text) ? text : [text]).filter(Boolean).map(p => {
+    assert(typeof p === 'string','Use only plain educational text');
+    const content = h(p).replace(/\[([^\]]+)\]/g, (original, raw) => {
+      const ids = raw.split(/[;,]/).map(x => x.trim());
+      if (!ids.some(id => sources.has(id))) return original;
+      return ids.map(id => sources.has(id) ? link(sourcePath(id),'['+id+']') : '['+id+']').join(' ');
+    });
+    return '<p>'+content+'</p>';
+  }).join('\n');
+}
+function table(caption, headings, rows) {
+  const cells = headings.map(title => '<th scope="col">'+h(title)+'</th>').join('');
+  const body = rows.map(row => {
+    assert.equal(row.length,headings.length,caption);
+    return '<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(cell => '<td>'+cell+'</td>').join('')+'</tr>';
+  }).join('\n');
+  return `<div class="scroll" role="region" aria-label="${h(caption)}" tabindex="0"><table><caption>${h(caption)}</caption><thead><tr>${cells}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function put(file, text) {
+  assert(/^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(file),file);
+  assert(!files.has(file),'Duplicate output '+file);
+  files.set(file, text.replace(/\r\n/g,'\n').replace(/[ \t]+$/gm,'').trim()+'\n');
+}
+function data(key, records, title, description) {
+  const file = '/atlas/data/'+key+'.json';
+  put(file, json(records));
+  catalog.push({title,description,url:origin+file});
+  return file;
+}
+const nav = [['/atlas/index.html','All collections'],['/atlas/years/index.html','Timeline'],
+  ['/atlas/states/index.html','States & D.C.'],['/atlas/parties/index.html','Party directory'],
+  ['/atlas/sources/index.html','Sources'],['/atlas/guide/index.html','Guide'],['/atlas/data/index.html','Public data']];
+function page({path:file, title, section, body, description, type, about, mainEntity, citation = []}) {
+  assert(file && title && section && body, 'Incomplete '+file);
+  const url = origin+file;
+  const ids = [...new Set([...body.matchAll(/href="\/atlas\/sources\/([\w-]+)\.html"/g)].map(m=>m[1]).filter(id=>sources.has(id)))];
+  if (!file.startsWith('/atlas/sources/')) for (const id of ids) {
+    if (!backlinks.has(id)) backlinks.set(id, []);
+    backlinks.get(id).push({file,title});
+  }
+  const citations = file.startsWith('/atlas/sources/') ? citation : ids.map(id=>origin+sourcePath(id));
+  const ld = {'@context':'https://schema.org','@type':type || (file.endsWith('index.html')?'CollectionPage':'WebPage'),
+    '@id':url, url, name:title, inLanguage:'en', description, about, mainEntity,
+    isPartOf:{'@type':'WebSite','@id':origin+'/#site',url:origin+'/',name:'American Political History'},
+    citation:citations.length ? citations : undefined};
+  pages.set(file,{title,ids});
+  put(file,`<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${h(title)} · American Political History</title>
+${description?'<meta name="description" content="'+h(description)+'">':''}
+<link rel="canonical" href="${h(url)}">
+<link rel="stylesheet" href="/reading.css?v=1">
+<link rel="icon" href="/flags/us-50.svg">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">${json(ld)}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div><a class="brand" href="/">American Political History</a>
+<nav aria-label="Atlas collections">${nav.map(([target,label])=>link(target,label)).join(' ')}</nav></div></header>
+<main id="main"><article>
+<p class="kicker">${h(section)}</p>
+<h1>${h(title)}</h1>
+${body}
+</article></main>
+<footer><p><b>Permanent link</b> ${link(url,url)}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
+</body></html>`);
+}
+const api = {A,C,U,F,Q,page,data,h,link,paras,refs,table,source,slug,origin};
+require('./directory.cjs')(api);
+require('./maps.cjs')(api);
+require('./studies.cjs')(api);
+require('./library.cjs')({...api,sources,backlinks,sourcePath,catalog});
+put('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
+  ['/', ...Array.from(pages.keys()).sort()].map(file=>'  <url><loc>'+h(origin+file)+'</loc></url>').join('\n')+'\n</urlset>');
+put('/robots.txt','User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml');
+function build(check) {
+  const stale = [];
+  for (const [file, content] of files) {
+    const dest = path.join(root,file);
+    if (fs.existsSync(dest) && fs.readFileSync(dest,'utf8').replace(/\r\n/g,'\n')===content) continue;
+    if (check) stale.push(file);
+    else {
+      fs.mkdirSync(path.dirname(dest),{recursive:true});
+      fs.writeFileSync(dest,content);
+    }
+  }
+  assert(!stale.length, 'Run node tools/build.cjs to refresh '+stale.length+' files including '+stale.slice(0,4));
+  console.log(check?'Verified':'Generated',pages.size,'HTML pages,',catalog.length,'datasets,',sources.size,'sources,',C.profiles.length,'profiles.');
+}
+if (require.main===module) build(process.argv.includes('--check'));
+module.exports = {...api,root,files,pages,build,sources,catalog,backlinks};

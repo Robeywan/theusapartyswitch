@@ -1,0 +1,22 @@
+# American Political History development standards
+
+These instructions apply to every file, feature, data import and release in this repository. Follow them for current and future work unless the owner explicitly directs otherwise. Preserve the Atlas visual design, historical accuracy, security protections, existing links and interactive functionality.
+
+## Public access and permanent citations
+
+1. Use semantic HTML with a descriptive document title, language, skip link, named navigation, one main landmark, a clear page heading and a logical heading hierarchy. Follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/) when designing and testing.
+2. Give all public educational material stable URLs and ordinary descriptive HTML links with real href values. Link every record from a public index. Keep durable IDs independent of sort order, titles, filters and presentation. Retain published URLs when renaming or reorganizing content. Preserve existing interactive deep links.
+3. Publish the essential content, evidence and navigation in the initial HTML. It must be readable with scripts disabled, without a click, search, hover, login, map selection or stored state. Provide the same information to readers and automated clients. Enhance it with JavaScript only after the reading path works.
+4. Add accurate [Schema.org](https://schema.org/) JSON-LD to public pages. Match visible titles, permanent URLs, subject entities, citations and public datasets. Use types appropriate to the evidence. Do not invent publication dates, creators, legal status or organizational continuity.
+5. Generate the [XML sitemap](https://www.sitemaps.org/protocol.html), public data catalog and comprehensive linked indexes from the same public records as the pages. Include new sections in the navigation, generator and coverage tests. Regenerate these files on every content change.
+6. Give every map, timeline, comparison and chart an equivalent readable account, a semantic table with caption and scoped headers where applicable, and structured public data. Identify units, dates, denominators, missing observations, split results and source limitations. Distinguish projections from certified returns.
+7. Connect people, places, elections, organizations, studies, questions and sources with stable identifiers and meaningful links. Document what a relationship means. Keep aliases, coalitions and separate organizations distinct. A mention or shared name alone cannot establish affiliation.
+8. Make all navigation and controls operable by keyboard and automated browsers. Use native links for navigation and buttons for actions. Provide meaningful accessible names, visible focus, state announcements, logical focus order and a way back. Support keyboard equivalents for pointer interactions and respect reduced motion. Avoid selectors that require screen coordinates or color recognition.
+9. Every historical record must stand alone with a clear subject, time, jurisdiction where known, context and traceable evidence. Retain source identifiers, links to originals and relevant limitations. Cite the specific record or passage whenever possible. Preserve interpretation and uncertainty when presenting primary material.
+10. Maintain automated accessibility and machine-readability tests with all future development. Add regression checks for new page types and interactions. Test keyboard use and verify the reading path with JavaScript disabled on desktop and narrow screens. Automated checks supplement human inspection.
+
+## Privacy, security and release
+
+Publish only educational fields expressly intended for public use. Never expose private information, credentials, restricted research, internal notes, unpublished material, sensitive geographic details or queries from visitors. Apply this rule to every artifact, including metadata, structured data, sitemaps, downloads and test fixtures. Keep local question searches private. Escape text, attributes and inline JSON separately, validate link protocols and keep external content untrusted. Review new data sources before adding them to the public allowlist.
+
+Run `node tools/build.cjs` and `node tools/check.cjs` from the root before publishing. Include regenerated pages, data, indexes and sitemap in the same change as the source edits. Fix stale outputs, broken links, missing citations or privacy problems before release. Check the deployed pages against the tested files.

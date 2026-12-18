@@ -6,20 +6,30 @@ An expanding atlas of American political party history, with party change and De
 
 ## Run or publish
 
-This repository root contains the complete static website. For GitHub Pages, publish from the selected branch’s root directory (`/`); no generated build folder is needed. Open `index.html` in a current browser, or publish the repository root through GitHub Pages or another static host. No build step, account database, analytics, or runtime dependencies are required. Fonts, map paths, and educational data are included locally. Original source links require internet access.
+The repository root contains the static website published through GitHub Pages. Serve this directory at the web root for local previews. The public pages require no server runtime, database or analytics. Fonts, map paths and educational data are included locally. Original publications require internet access.
+
+## Reading pages and development checks
+
+Follow [AGENTS.md](AGENTS.md) for accessibility, evidence, privacy, historical accuracy and testing. The [Atlas index](https://americanpoliticalhistory.org/atlas/index.html) connects the public HTML collections and [data catalog](https://americanpoliticalhistory.org/atlas/data/index.html). Links use permanent record IDs. The interactive view still supports the original hash routes.
+
+Use Node.js 24 from the project root. Run `node tools/build.cjs` to regenerate the reading pages, structured data, indexes, sitemap and robots file. Run `node tools/check.cjs` before publishing. It checks freshness, crawls links without executing client scripts, tests the data and runs the keyboard regression suite with a simulated DOM. Verify screen sizes, keyboard interactions and script blocking in a browser as well.
+
+To enable automatic local regeneration on a new checkout with no other hooks configured, use `git config --local core.hooksPath tools/hooks`. The pre-commit hook checks for unstaged inputs before rebuilding. It stages generated files only after tests pass. Keep handwritten source files outside `atlas/` and review any newly published fields. Preserve permanent links even when reorganizing records.
 
 ## Contents
 
-- 141 research profiles across seven themes, with cited histories and related profiles
+- 169 research profiles across seven themes, with cited histories and related profiles
 - National, state, regional and territorial organizations, including factions and electoral projects
 - 60 presidential election allocation maps, 1789–2024
 - All 50 states and Washington, DC; Alaska and Hawaii statehood in 1959
 - 32 narrative checkpoints and 51 midterm entries
-- 1,430 manuscript, companion, institutional, and election-reporting source records
+- 1,577 manuscript, companion, institutional, and election-reporting source records
 - Party comparisons, demographic readings and tables, and nine regional case studies
 - Per-state electoral histories, split-elector details, and CSV export
 
 `profile-research.js` adds a historical episode to each of the original 117 profiles and 249 records to the shared register. `directory-additions.js` provides 353 further reading links for those profiles and 24 new profiles with 103 references. The two groups share some sources and add 446 distinct records to the library. The library shows ten results per page and exports the full register.
+
+`local-parties.js` contributes 28 state and local histories with 154 references. Seven references use existing records, bringing the number of new source records to 147. Each profile connects to its evidence, related histories and geographic context.
 
 Use `#view=parties&added=1` to browse the additions. The directory includes groups that won office, fielded tickets, contested ballot access or shaped how candidates and voters took part in elections. Each profile identifies the organization’s scope and the period covered. Some describe factions or coalitions. A shared name alone does not establish continuity.
 

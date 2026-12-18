@@ -1,0 +1,309 @@
+'use strict';
+
+// Build a text-first atlas. Election and chapter records are shared by year
+// through keys so off-year pages never imply a fresh presidential vote.
+module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, refs, table, source, slug }) {
+  const C = A.content;
+  const E = A.elections;
+  const pick = (o, fields) => Object.fromEntries(fields.split(' ').filter(k => o[k] !== undefined).map(k => [k, o[k]]));
+  const distinct = list => [...new Set(list.filter(Boolean))];
+  const ids = (...items) => distinct(items.flatMap(x => [...(x?.sourceIds || []), ...(x?.primarySourceIds || [])]));
+  const byYear = list => new Map(list.map(item => [item.year, item]));
+  const at = (list, year) => list.filter(o => o.year <= year).at(-1);
+  const yearPath = year => '/atlas/years/' + year + '.html';
+  const statePath = code => '/atlas/states/' + code + '.html';
+  const yearsPath = '/atlas/years/index.html';
+  const evolutionPath = '/atlas/years/evolution.html';
+  const statesPath = '/atlas/states/index.html';
+  const peoplePath = '/atlas/people/index.html';
+  const flagsPath = '/atlas/flags/index.html';
+  const names = name => name === 'Donald Trump' ? 'Donald J. Trump' : name;
+  const personId = name => 'person-' + slug(names(name));
+  const person = name => link(peoplePath + '#' + personId(name), name);
+  const join = items => items.filter(Boolean).join(' · ');
+  const nav = (...items) => '<p>' + join(items) + '</p>';
+  const heading = (id, text) => '<h2 id="' + h(id) + '">' + h(text) + '</h2>';
+  const tag = (id, html) => '<span id="' + h(id) + '">' + html + '</span>';
+  const citations = numbers => numbers.length ? '<h3>Sources</h3>' + refs(numbers) : '';
+  const pretty = n => n.toLocaleString('en-US');
+  const party = code => E.parties[code]?.name || code || '—';
+  const statehood = A.states.sourceUrl;
+  const snapshot = U.research.snapshot.asOfDate;
+  const date = new Date(snapshot + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone:'UTC', month:'long', day:'numeric', year:'numeric' });
+  const warning = 'Associated Press race calls as of ' + date + ' are projections. Official certification is a separate step.';
+  const candidates = new Map();
+  function indexCandidate(name, entry) {
+    const key = names(name);
+    if (!candidates.has(key)) candidates.set(key, { name:key, path:peoplePath + '#' + personId(key), appearances:[] });
+    candidates.get(key).appearances.push(entry);
+  }
+
+  // Do not copy build metadata, historical review logs or geometry to public files.
+  const narratives = byYear(C.elections);
+  const elections = E.elections.map(e => {
+    const article = narratives.get(e.year);
+    const path = yearPath(e.year);
+    const totals = Object.entries(e.candidateTotals).sort((a,b) => b[1] - a[1]).map(([candidate,votes]) => {
+      indexCandidate(candidate,{ year:e.year, office:'President', votes, metric:e.metric, path:path + '#' + personId(candidate), sourceIds:article.sourceIds });
+      return { candidate, votes, path:peoplePath + '#' + personId(candidate) };
+    });
+    const states = Object.fromEntries(Object.entries(e.states).map(([code,s]) => [code, {
+      ...pick(s,'party electoralVotes split note'),
+      allocations:s.allocations.map(a => pick(a,'candidate party votes')),
+      path:statePath(code) + '#year-' + e.year
+    }]));
+    const excludedStates = Object.fromEntries(Object.entries(e.excludedStates || {}).map(([code,s]) => [code, pick(s,'note')]));
+    return {
+      ...pick(e,'year winner winnerParty metric fillRule notes sourceUrl additionalSourceUrls'),
+      ...pick(article,'title body sourceIds'),
+      mapSources: (article.mapSources || []).map(m => pick(m,'attribution url')),
+      path, totals, states, excludedStates
+    };
+  });
+  const parties = Object.fromEntries(Object.entries(E.parties).map(([code,p]) => [code, p.name]));
+  // Bound download sizes without duplicating an allocation in the year or state exports.
+  function electoralData(list, key) {
+    const payload = { parties, elections:list };
+    if (Buffer.byteLength(JSON.stringify(payload,null,2)) > 830000 && list.length > 1) {
+      const middle = Math.floor(list.length / 2);
+      const chunks = [list.slice(0,middle), list.slice(middle)];
+      return data(key, chunks.map(chunk => {
+        const from = chunk[0].year, to = chunk.at(-1).year;
+        return { from, to, path:electoralData(chunk, 'elections-' + from + '-' + to) };
+      }), 'Electoral allocations, ' + list[0].year + '–' + list.at(-1).year, 'Find national totals and state allocations by election year.');
+    }
+    return data(key, payload, 'Electoral allocations, ' + list[0].year + '–' + list.at(-1).year, 'Presidential election narratives, national totals, party codes and electoral votes by state.');
+  }
+  const electionJSON = electoralData(elections,'elections');
+  const studies = C.regionalStudies.map(s => pick(s,'state stateName title body sourceIds'));
+  const states = Object.values(A.states.states).sort((a,b) => a.name.localeCompare(b.name,'en')).map(s => {
+    const code = s.abbr;
+    const regionalStudies = studies.filter(r => r.state === code);
+    const parties = (companion?.profiles || []).filter(p => p.coverage?.stateCodes?.includes(code))
+      .map(p => ({ title:p.title, path:'/atlas/parties/' + p.id + '.html' }));
+    const results = elections.filter(e => e.states[code] || e.excludedStates[code]).map(e => ({
+      year:e.year, party:e.states[code]?.party ?? null, split:e.states[code]?.split ?? false,
+      path:e.path + '#state-' + code, sourceIds:['E' + e.year]
+    }));
+    return {
+      ...pick(s,'abbr name admissionYear admissionDate electorYear note'),
+      path:statePath(code), regionalStudies, parties, results, sourceIds:ids(...regionalStudies, U.senate.states[code])
+    };
+  });
+  const stateJSON = data('states',{ statehoodSource:statehood, elections:electionJSON, states },'States and the District of Columbia','Statehood, regional studies and links to the presidential allocations in each jurisdiction.');
+
+  // Preserve the snapshot date, race status and unofficial counts independently.
+  const senate = U.senate;
+  const contests = states.map(({abbr}) => {
+    const r = senate.states[abbr];
+    const path = yearPath(2026) + '#senate-' + abbr;
+    const race = { ...pick(r,'stateCode state electionHeld electionDate electionType seatClass status candidate party sourceIds sourceUrl certified'), path };
+    if (r.electionHeld) {
+      race.note = r.note;
+      if (r.candidates) {
+        race.candidates = r.candidates.map(c => pick(c,'candidate party'));
+        race.candidatesComplete = r.candidatesComplete;
+      }
+      for (const c of r.candidates || (r.candidate ? [r] : [])) {
+        indexCandidate(c.candidate,{ year:2026, office:'U.S. Senate', state:r.state, party:c.party, projected:r.status === 'projected' && r.candidate === c.candidate, path, sourceIds:r.sourceIds });
+      }
+      if (r.voteTotals) {
+        race.voteTotals = { ...pick(r.voteTotals,'status round certified totalVotes sourceIds'),
+          candidates:r.voteTotals.candidates.map(c => pick(c,'candidate party votes percent')) };
+      }
+    }
+    return race;
+  });
+  const coverage = pick(senate.coverage,'regularElections specialElections projectedRaces unresolvedRaces noElectionStates calledDemocratic calledRepublican');
+  const senateJSON = data('senate-2026',{ asOfDate:snapshot, electionDate:senate.electionDate, warning, coverage, contests },'2026 U.S. Senate projections','Race calls and state coverage as of ' + date + '.');
+  const people = [...candidates.values()].sort((a,b) => a.name.localeCompare(b.name,'en'));
+  const candidateJSON = data('candidates',people,'Candidate index','Names in electoral allocations and the 2026 Senate snapshot, with links to the relevant contests and their sources.');
+
+  const chapters = C.chapters.map(c => ({
+    ...pick(c,'year endYear title summary democrats republicans coalition question sourceIds primarySourceIds'),
+    body:c.body.filter(t => !/starting manuscript|archive’s previous review|The review also verifies|November 16 snapshot|November 13 review|November 13 archive|not a new November 16 result|previous archive|should remain visually distinct/i.test(t)),
+    path:yearPath(c.year) + '#chapter'
+  }));
+  const midterms = C.midterms.map(m => ({...pick(m,'year title summary body sourceIds'),path:yearPath(m.year) + '#midterm'}));
+  const midterm = byYear(midterms);
+  const annual = Array.from({length:2026-1789+1}, (_,i) => {
+    const year = 1789+i;
+    const chapter = at(chapters.filter(c => c.year !== 1959 || year === 1959),year);
+    const election = at(elections,year);
+    const flag = F.versions.filter(f => f.fromYear <= year).at(-1);
+    return {
+      year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year,
+      midterm:midterm.has(year), flag:{...pick(flag,'label stars stripes fromYear effectiveFrom'),path:flagsPath},
+      sourceIds:ids(chapter,midterm.get(year),election)
+    };
+  });
+  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag and most recent presidential election. Midterm entries cover congressional elections.');
+  const chapterByYear = byYear(chapters);
+  const electionByYear = byYear(elections);
+  const partyResult = s => !s ? '—' : h(party(s.party)) + (s.split && s.party !== 'TIE' ? ' (split)' : '');
+  const allocation = s => s.allocations.map(a => person(a.candidate) + ' (' + h(party(a.party)) + ') ' + h(pretty(a.votes))).join('<br>') + (s.note ? '<br>' + h(s.note) : '');
+  const noContest = row => row.stateCode === 'DC' ? 'No U.S. Senate seats' : 'No Senate election in 2026';
+  const call = row => !row.electionHeld ? noContest(row) : row.status === 'projected' ? person(row.candidate) + ' (' + h(party(row.party)) + '), projected' : 'Uncalled';
+  function senateTable() {
+    const totals = contests.find(c => c.voteTotals);
+    const o = coverage;
+    let html = heading('senate','U.S. Senate elections on November 3, 2026') + paras(warning)
+      + '<p>' + o.regularElections + ' regular elections and ' + o.specialElections + ' special elections. AP projected ' + o.calledDemocratic + ' Democratic and ' + o.calledRepublican + ' Republican victories in the contests on the ballot. ' + source('N26_NOV18_SENATE_BALANCE') + '</p>'
+      + table('U.S. Senate projections as of ' + date,['Jurisdiction','Contest','AP race call','Source'],contests.map(r => [
+        tag('senate-' + r.stateCode,link(statePath(r.stateCode) + '#senate',r.state)),
+        r.electionHeld ? h(r.electionType + ', Class ' + r.seatClass) : '—', call(r),source(r.sourceIds[0])
+      ]));
+    if (totals) {
+      const vote = totals.voteTotals;
+      html += '<h3>' + h(totals.state) + ' · unofficial first-choice count</h3>'
+        + table(pretty(vote.totalVotes) + ' first-choice votes, including write-ins',['Candidate','Party','Votes','Share'],vote.candidates.map(c => [
+          candidates.has(names(c.candidate)) ? person(c.candidate) : h(c.candidate),h(party(c.party)),pretty(c.votes),h(c.percent + '%')
+        ])) + refs(vote.sourceIds);
+    }
+    return html + nav(link(senateJSON,'Download the Senate snapshot (JSON)'));
+  }
+
+  function chapterText(c,m) {
+    const body = c.body.filter(t => t !== c.summary && !m?.body.includes(t));
+    const headingD = c.year < 1828 ? 'Before the modern Democrats' : 'Democratic Party';
+    const headingR = c.year < 1854 ? 'Before the modern Republicans' : 'Republican Party';
+    return heading('chapter',c.title) + paras(c.summary) + (body.length ? paras(body) : '')
+      + '<h3>' + headingD + '</h3>' + paras(c.democrats)
+      + '<h3>' + headingR + '</h3>' + paras(c.republicans)
+      + '<h3>Coalitions</h3>' + paras(c.coalition)
+      + (c.question ? '<h3>Question for study</h3>' + paras(c.question) : '') + citations(ids(c));
+  }
+
+  // A schematic tile map keeps postal codes legible and links directly to the
+  // state-by-state transcript. The adjacent table carries the full allocations.
+  const grid = [
+    'AK .. .. .. .. .. .. .. .. .. .. ME',
+    '.. .. .. .. .. .. .. .. .. VT NH ..',
+    'WA ID MT ND MN WI .. MI .. NY MA ..',
+    'OR NV WY SD IA IL IN OH PA NJ CT RI',
+    'CA UT CO NE MO KY WV VA MD DE .. ..',
+    '.. AZ NM KS AR TN NC SC DC .. .. ..',
+    '.. .. .. OK LA MS AL GA .. .. .. ..',
+    'HI .. .. TX .. .. .. .. FL .. .. ..'
+  ];
+  function tileMap(e) {
+    const codes = new Set();
+    const layout = grid.map(line => line.split(' ').map(code => {
+      if (code === '..') return '        ';
+      const s = e.states[code];
+      if (s) codes.add(s.party);
+      const marker = code + ':' + (s?.party || '–') + (s?.split ? '*' : '');
+      return link('#state-' + code, marker) + ' '.repeat(8-marker.length);
+    }).join('').trimEnd()).join('\n');
+    const key = [...codes].map(c => h(c + ' = ' + party(c))).join(' · ');
+    return '<figure><figcaption>' + h(e.year) + ' electoral map by party or faction. States are shown schematically.</figcaption>'
+      + '<div class="scroll" role="region" aria-label="Electoral map" tabindex="0"><pre>' + layout + '</pre></div><p>' + key + ' · * split allocation · – no recorded allocation</p></figure>';
+  }
+
+  function presidentialText(e,year) {
+    const index = elections.indexOf(e);
+    const prev = elections[index-1], next = elections[index+1];
+    const caption = e.year === year ? 'Presidential election of ' + e.year : 'Most recent presidential election, ' + e.year;
+    const context = e.year === year ? '' : '<p>The ' + link(e.path,e.year + ' election') + ' supplies the presidential map for ' + year + '.</p>';
+    let html = heading('president',caption) + context
+      + '<h3>' + h(e.title) + '</h3>' + paras(e.body)
+      + '<p>President elected · ' + person(e.winner) + ' (' + h(party(e.winnerParty)) + ')</p>'
+      + table(e.metric,['Candidate','Total'],e.totals.map(t => [tag(personId(t.candidate),person(t.candidate)),pretty(t.votes)]))
+      + (e.notes?.length ? '<h3>How to read this result</h3>' + paras(e.notes) : '')
+      + heading('map', e.year + ' electoral allocations') + paras(e.fillRule) + tileMap(e)
+      + nav(prev && link(prev.path + '#map','Compare ' + prev.year), next && link(next.path + '#map','Compare ' + next.year),link(statesPath,'All state histories'));
+    const columns = ['Jurisdiction','Electoral votes','Party or faction','Allocation by candidate'];
+    if (prev) columns.push(prev.year + ' party or faction');
+    html += table(e.year + ' · ' + e.metric, columns,states.map(s => {
+      const code = s.abbr;
+      const r = e.states[code];
+      const cells = [tag('state-' + code,link(s.path + (r || e.excludedStates[code] ? '#year-' + e.year : ''),s.name)),
+        r ? pretty(r.electoralVotes) : '—',partyResult(r),r ? allocation(r) : h(e.excludedStates[code]?.note || 'No recorded allocation')];
+      if (prev) cells.push(partyResult(prev.states[code]));
+      return cells;
+    }));
+    html += nav(...e.mapSources.map(m => link(m.url,m.attribution)),...(e.additionalSourceUrls || []).map(url => link(url,'Further reading on ' + e.year)))
+      + citations(distinct([...e.sourceIds,...(prev ? ['E' + prev.year] : [])]))
+      + nav(link(electionJSON,'Electoral allocations (JSON)'),link(peoplePath,'Candidate index'));
+    return html;
+  }
+
+  const decades = distinct(annual.map(a => Math.floor(a.year / 10)*10));
+  const yearNav = nav(...decades.map(d => link('#decade-' + d,d + 's')));
+  page({path:evolutionPath,title:'Party evolution, 1789–2026',section:'Elections',
+    description:'Compare how the Democratic and Republican coalitions changed over time, beginning with the political factions that preceded them.',
+    body:'<p>Compare party coalitions at each turning point. Follow a chapter title for the full account, electoral map and sources.</p>'
+      + nav(link(yearsPath,'Year index'),link('/atlas/parties/index.html','Party directory'),link(yearJSON,'Chapters and years (JSON)'))
+      + nav(...chapters.map(c => link('#year-' + c.year,String(c.year))))
+      + chapters.map(c => heading('year-' + c.year,String(c.year)) + '<p>' + link(c.path,c.title) + '</p>'
+        + (c.year === 2026 ? paras(warning) : '')
+        + table('Parties and coalitions in ' + c.year,['Perspective','Historical context'],[
+          [c.year < 1828 ? 'Before the modern Democrats' : 'Democratic Party',paras(c.democrats)],
+          [c.year < 1854 ? 'Before the modern Republicans' : 'Republican Party',paras(c.republicans)],
+          ['Coalitions',paras(c.coalition)]
+        ]) + paras(c.question) + citations(ids(c))).join('')});
+  page({ path:yearsPath, title:'Year by year, 1789–2026', section:'Elections',
+    description:'Browse every year from 1789 through 2026 by chapter, presidential election and midterm.',
+    body:'<p>Each year includes the most recent presidential map. Congressional midterms and the applicable historical flag appear separately.</p>'
+      + nav(link(evolutionPath,'Party evolution'),link(statesPath,'State histories'),link(peoplePath,'Candidates'),link(flagsPath,'U.S. flags'),link(yearJSON,'Year guide (JSON)'))
+      + yearNav + decades.map(d => heading('decade-' + d,d + 's')
+        + table('Years in the ' + d + 's',['Year','Chapter','Election covered'],annual.filter(a => a.year>=d && a.year<d+10).map(a => [
+          tag('year-' + a.year,link(a.path,String(a.year))),h(chapterByYear.get(a.chapterYear).title),
+          a.midterm ? link(a.path + '#midterm','Midterm') : a.presidentialYear === a.year ? link(a.path + '#president','Presidential') : link(a.path + '#map',a.presidentialYear + ' map')
+        ]))).join('') });
+
+  for (const a of annual) {
+    const y = a.year, c = chapterByYear.get(a.chapterYear), e = electionByYear.get(a.presidentialYear), m = midterm.get(y);
+    const title = y + ' · ' + (m?.title || (y === e.year ? e.title : c.title));
+    const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
+    const body = '<p id="year-' + y + '">' + join([
+        link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
+        link('#president',e.year + ' presidential election'),link('#map','State allocations'),link(flagsPath,'U.S. flag · ' + a.flag.label)
+      ]) + '</p>' + navigation
+      + (y === 2026 ? paras(warning) : '')
+      + (m ? heading('midterm',m.title) + paras(m.body) + citations(m.sourceIds) : '')
+      + (y === 2026 ? senateTable() : '')
+      + chapterText(c,m) + presidentialText(e,y) + navigation;
+    page({path:a.path,title,section:'Elections',description:'Political history in ' + y + ' with ' + (m ? 'midterm coverage, ' : '') + 'party coalitions and the ' + e.year + ' presidential electoral map.',body});
+  }
+
+  const admission = s => s.abbr === 'DC' ? h(s.note) : h(s.admissionDate || s.admissionYear);
+  page({path:statesPath,title:'States and the District of Columbia',section:'Elections',
+    description:'Follow electoral allocations over time in the 50 states and the District of Columbia.',
+    body:nav(link(yearsPath,'Year index'),link(peoplePath,'Candidates'),link(stateJSON,'State guide (JSON)'),link(statehood,'Statehood dates from the U.S. Census Bureau'))
+      + table('Presidential election histories',['Jurisdiction','Statehood or district status','Regional study'],states.map(s => [
+        link(s.path,s.name),admission(s),s.regionalStudies.map(r => link(s.path + '#regional',r.title)).join('<br>') || '—'
+      ]))});
+  for (const s of states) {
+    const code = s.abbr;
+    const race = contests.find(r => r.stateCode === code);
+    const studiesHTML = s.regionalStudies.length ? heading('regional','Regional history') + s.regionalStudies.map(r => '<h3>' + h(r.title) + '</h3>' + paras(r.body) + citations(r.sourceIds)).join('') : '';
+    const intro = code === 'DC' ? paras(s.note) : '<p>' + link(statehood,'Statehood') + ' · ' + admission(s) + '</p>';
+    const body = intro + nav(link(statesPath,'All jurisdictions'),link(yearsPath,'Year index'),s.regionalStudies.length && link('#regional','Regional history'),link('#president','Presidential history'),link('#senate','2026 Senate snapshot'))
+      + (s.parties.length ? heading('parties','State and local parties') + nav(...s.parties.map(p => link(p.path,p.title))) : '')
+      + studiesHTML + heading('president','Presidential election history')
+      + '<p>Open a year to see its national totals and election notes. Through 1800, the totals include two undifferentiated choices per elector.</p>'
+      + table(s.name + ' · Electoral allocations',['Year','Electoral votes','Party or faction','Candidate totals','Source'],s.results.map(result => {
+        const e = electionByYear.get(result.year);
+        const r = e.states[code];
+        return [tag('year-' + e.year,link(result.path,String(e.year))),r ? pretty(r.electoralVotes) : '—',partyResult(r),
+          r ? allocation(r) : h(e.excludedStates[code].note),source(result.sourceIds[0])];
+      }))
+      + heading('senate','U.S. Senate · ' + date) + '<p>' + call(race) + '</p>'
+      + (race.electionHeld ? paras(warning) + (race.note ? paras(race.note) : '') : '')
+      + (race.candidates ? '<h3>' + (race.candidatesComplete ? 'Candidates' : 'Selected candidates') + '</h3>' + nav(...race.candidates.map(c => person(c.candidate))) : '')
+      + nav(link(race.path,'Compare the 2026 Senate contests')) + citations(race.sourceIds)
+      + nav(link(stateJSON,'State guide (JSON)'),link(electionJSON,'Electoral allocations (JSON)'));
+    page({path:s.path,title:s.name + ' · Electoral history',section:'States',description:'Presidential electoral allocations and the 2026 Senate snapshot for ' + s.name + '.',body});
+  }
+
+  const letters = distinct(people.map(p => p.name[0].toUpperCase()));
+  page({path:peoplePath,title:'Candidate index',section:'Elections',
+    description:'Find names in presidential electoral votes and the 2026 Senate snapshot, with links to each election.',
+    body:'<p>Names appear alphabetically by first name. This index covers recipients of electoral votes and candidates named in the 2026 Senate snapshot. It is a partial list of candidates who ran for office.</p>'
+      + paras(warning) + nav(link(yearsPath,'Year index'),link(statesPath,'State histories'),link(candidateJSON,'Candidate index (JSON)'))
+      + nav(...letters.map(l => link('#letter-' + l,l)))
+      + letters.map(l => heading('letter-' + l,l) + table('Names beginning with ' + l,['Name','Election and office'],people.filter(p => p.name[0].toUpperCase() === l).map(p => [
+        tag(personId(p.name),h(p.name)),p.appearances.map(a => link(a.path,a.year + ' · ' + (a.state ? a.state + ' U.S. Senate' : 'Presidential election'))).join('<br>')
+      ]))).join('')});
+};

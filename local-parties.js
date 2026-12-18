@@ -1,0 +1,3328 @@
+/* Directory supplements. Keep source IDs stable when adding references. */
+(() => {
+  'use strict';
+  const sources = [
+    {
+      "id": "LOCAL_001",
+      "title": "George Troup",
+      "publisher": "New Georgia Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://www.georgiaencyclopedia.org/articles/government-politics/george-troup-1780-1856/",
+      "description": "Covers the gubernatorial rivalry, the treaty controversy and Troup’s family connections.",
+      "profiles": [
+        "Troup and Clark Parties of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_002",
+      "title": "John Clark",
+      "publisher": "New Georgia Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://www.georgiaencyclopedia.org/articles/government-politics/john-clark-1766-1832",
+      "description": "Follows Clark’s political base and the close contests in the legislature.",
+      "profiles": [
+        "Troup and Clark Parties of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_003",
+      "title": "Nineteenth-Century Georgia Newspapers",
+      "publisher": "New Georgia Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/nineteenth-century-georgia-newspapers/",
+      "description": "Identifies the partisan press that sustained each camp.",
+      "profiles": [
+        "Troup and Clark Parties of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_004",
+      "title": "Apprentice Days, T. Butler King of Georgia",
+      "publisher": "University of Georgia Press",
+      "kind": "Party history research",
+      "url": "https://ugapress.manifoldapp.org/read/t-butler-king-of-georgia/section/e7043846-fa3d-4816-8d70-135764910852",
+      "description": "A study of King’s early career traces the factions into a new party system.",
+      "profiles": [
+        "Troup and Clark Parties of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_005",
+      "title": "Troup-Clark Political Feud",
+      "publisher": "Georgia Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.georgiahistory.com/ghmi_marker_updated/troup-clark-political-feud/",
+      "description": "The historical marker recalls the change from legislative to popular election.",
+      "profiles": [
+        "Troup and Clark Parties of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_006",
+      "title": "Introduction to Kentucky Court History, Old Court and New Court",
+      "publisher": "Kentucky Department for Libraries and Archives",
+      "kind": "Party history research",
+      "url": "https://kdla.ky.gov/Library-Support/Library-Staff-Development/Documents/Webinar-Attachments/Introduction%20to%20Kentucky%20Court%20History.pdf#page=30",
+      "description": "The judicial history provides a chronology of the competing courts.",
+      "profiles": [
+        "Relief and Anti-Relief Parties of Kentucky"
+      ]
+    },
+    {
+      "id": "LOCAL_007",
+      "title": "Old Court–New Court Struggle",
+      "publisher": "Kentucky Historical Society via Kentucky General Assembly",
+      "kind": "Party history research",
+      "url": "https://apps.legislature.ky.gov/LegislativeMoments/moments04RS/11_web_leg_history.html",
+      "description": "Pairs the legislative history with the 1825 Judge Breaking cartoon.",
+      "profiles": [
+        "Relief and Anti-Relief Parties of Kentucky"
+      ]
+    },
+    {
+      "id": "LOCAL_008",
+      "title": "When Kentucky Had Two Courts of Appeals",
+      "publisher": "Filson Club History Quarterly",
+      "kind": "Party history research",
+      "url": "https://filsonhistorical.org/wp-content/uploads/publicationpdfs/34-3-3_When-Kentucky-Had-Two-Courts-of-Appeals_Hilliard-Edward-H..pdf#page=8",
+      "description": "Edward H. Hilliard reconstructs the reorganization and the dispute over court records.",
+      "profiles": [
+        "Relief and Anti-Relief Parties of Kentucky"
+      ]
+    },
+    {
+      "id": "LOCAL_009",
+      "title": "The Kentucky Tragedy, Romance or Politics?",
+      "publisher": "Filson Club History Quarterly",
+      "kind": "Party history research",
+      "url": "https://filsonhistorical.org/wp-content/uploads/publicationpdfs/48-1-3_The-Kentucky-Tragedy-Romance-of-Politics_Kimball-William-J..pdf#page=8",
+      "description": "William J. Kimball places the court dispute in the political conflicts of the 1820s.",
+      "profiles": [
+        "Relief and Anti-Relief Parties of Kentucky"
+      ]
+    },
+    {
+      "id": "LOCAL_010",
+      "title": "Pennsylvania Constitution of 1776",
+      "publisher": "National Constitution Center",
+      "kind": "Party history research",
+      "url": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/pennsylvania-constitution",
+      "description": "Sections 1–3 and 19 describe the legislature and the distribution of executive power.",
+      "profiles": [
+        "Constitutionalists of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_011",
+      "title": "Factional Relationships Between the Continental Congress and the State Legislatures",
+      "publisher": "Proceedings of the Oklahoma Academy of Science",
+      "kind": "Party history research",
+      "url": "https://ojs.library.okstate.edu/osu/index.php/OAS/article/download/4534/4206#page=4",
+      "description": "The author compares the constituencies of the rival parties with their choices for Congress.",
+      "profiles": [
+        "Constitutionalists of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_012",
+      "title": "Introduction to the Ratification of the Constitution in Pennsylvania",
+      "publisher": "Center for the Study of the American Constitution, University of Wisconsin–Madison",
+      "kind": "Party history research",
+      "url": "https://archive.csac.history.wisc.edu/Pennsylvania.pdf#page=2",
+      "description": "The opening pages reconstruct the votes in the Council of Censors and the legislative struggle over the bank.",
+      "profiles": [
+        "Constitutionalists of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_013",
+      "title": "General Assembly and Governor’s Office records",
+      "publisher": "Pennsylvania State Archives",
+      "kind": "Party history research",
+      "url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/environmental-resources-record-groups-7-13",
+      "description": "The institutional histories explain the changes to both branches under the constitution of 1790.",
+      "profiles": [
+        "Constitutionalists of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_014",
+      "title": "New York and the Politics of Central Banks, 1781 to the Federal Reserve Act",
+      "publisher": "Federal Reserve Bank of Atlanta, via FRASER",
+      "kind": "Party history research",
+      "url": "https://fraser.stlouisfed.org/files/docs/historical/frbatl/wp/frbatl_wp_2003-42.pdf#page=4",
+      "description": "The study describes the Pennsylvania bank charter fight and the fourteen-year renewal in 1787.",
+      "profiles": [
+        "Constitutionalists of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_015",
+      "title": "The Revolution of 1817",
+      "publisher": "Connecticut History, Connecticut Humanities",
+      "kind": "Party history research",
+      "url": "https://connecticuthistory.org/the-revolution-of-1817/",
+      "description": "Nancy Finlay describes the New Haven convention and reproduces a Toleration ticket naming both candidates.",
+      "profiles": [
+        "Toleration Party of Connecticut"
+      ]
+    },
+    {
+      "id": "LOCAL_016",
+      "title": "Connecticut Constitutional History, 1818 Constitution",
+      "publisher": "Connecticut State Library",
+      "kind": "Party history research",
+      "url": "https://libguides.ctstatelibrary.org/law/connecticut-constitutional-history/1818",
+      "description": "The library explains the colonial charter and the connection between church taxes and the constitutional convention.",
+      "profiles": [
+        "Toleration Party of Connecticut"
+      ]
+    },
+    {
+      "id": "LOCAL_017",
+      "title": "Connecticut State Register and Manual, 2018",
+      "publisher": "Connecticut Secretary of the State",
+      "kind": "Party history research",
+      "url": "https://portal.ct.gov/-/media/sots/register-manual-_-bluebook/rm_archive/ct-state-register-and-manual-2018.pdf#page=6",
+      "description": "The bicentennial account identifies the two successful candidates and describes disestablishment.",
+      "profiles": [
+        "Toleration Party of Connecticut"
+      ]
+    },
+    {
+      "id": "LOCAL_018",
+      "title": "1818 Constitution of the State of Connecticut",
+      "publisher": "Connecticut Secretary of the State",
+      "kind": "Party history research",
+      "url": "https://portal.ct.gov/sots/register-manual/section-i/1818-constitution-of-the-state-of-connecticut",
+      "description": "The official introduction records the referendum tally and proclamation before the text of the declaration of rights.",
+      "profiles": [
+        "Toleration Party of Connecticut"
+      ]
+    },
+    {
+      "id": "LOCAL_019",
+      "title": "When Could You Vote in Suffield?",
+      "publisher": "Suffield Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.suffieldhistoricalsociety.org/blog/when-could-you-vote-in-suffield",
+      "description": "The local history traces the racial restriction on voting introduced in the 1818 constitution.",
+      "profiles": [
+        "Toleration Party of Connecticut"
+      ]
+    },
+    {
+      "id": "LOCAL_020",
+      "title": "The Tide Taken at the Flood",
+      "publisher": "Providence College Digital Commons",
+      "kind": "Party history research",
+      "url": "https://digitalcommons.providence.edu/dorr_scholarship/14/",
+      "description": "Caleb Troy Horton reconstructs the role of Providence’s Black community in winning suffrage.",
+      "profiles": [
+        "Law and Order Party of Rhode Island"
+      ]
+    },
+    {
+      "id": "LOCAL_021",
+      "title": "Re-enfranchisement of Rhode Island Negroes",
+      "publisher": "Rhode Island Historical Society, Rhode Island History, January 1971",
+      "kind": "Party history research",
+      "url": "https://www.rihs.org/assetts/files/publications/1971_Jan.pdf#page=14",
+      "description": "The article follows Black political organizing and the vote on suffrage during the constitutional crisis.",
+      "profiles": [
+        "Law and Order Party of Rhode Island"
+      ]
+    },
+    {
+      "id": "LOCAL_022",
+      "title": "Governor James Fenner",
+      "publisher": "National Governors Association",
+      "kind": "Party history research",
+      "url": "https://www.nga.org/governor/james-fenner/",
+      "description": "The biography traces Fenner’s changing political alliances and his final two terms.",
+      "profiles": [
+        "Law and Order Party of Rhode Island"
+      ]
+    },
+    {
+      "id": "LOCAL_023",
+      "title": "The Disenchantment of Thomas W. Dorr",
+      "publisher": "Rhode Island Historical Society, Rhode Island History, October 1958",
+      "kind": "Party history research",
+      "url": "https://www.rihs.org/assetts/files/publications/1958_Oct.pdf#page=7",
+      "description": "The article describes the effect of the 1843 Law and Order victory on Dorr and his followers.",
+      "profiles": [
+        "Law and Order Party of Rhode Island"
+      ]
+    },
+    {
+      "id": "LOCAL_024",
+      "title": "Governor Charles Jackson",
+      "publisher": "National Governors Association",
+      "kind": "Party history research",
+      "url": "https://www.nga.org/governor/charles-jackson/",
+      "description": "Jackson’s biography identifies the rival gubernatorial tickets and the legislation he signed in 1845.",
+      "profiles": [
+        "Law and Order Party of Rhode Island"
+      ]
+    },
+    {
+      "id": "LOCAL_025",
+      "title": "Kansas Territory and the rival governments",
+      "publisher": "Kansas Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.kansashistory.gov/kansapedia/kansas-territory/12075",
+      "description": "The account follows the disputed March election through the change of legislative control in 1857.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_026",
+      "title": "Call for district elections to the Free State Convention",
+      "publisher": "Kansas Memory · Kansas Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.kansasmemory.gov/item/90318",
+      "description": "The surviving notice gives the dates and purpose of the elections for convention delegates.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_027",
+      "title": "Judge Lecompte and the Sack of Lawrence",
+      "publisher": "Kansas Historical Quarterly",
+      "kind": "Party history research",
+      "url": "https://www.kansashistory.gov/p/judge-lecompte-and-the-sack-of-lawrence-1/13099",
+      "description": "The article distinguishes the party convention at Big Springs from the statehood meeting at Topeka.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_028",
+      "title": "The diary of James R. Stewart, 1855",
+      "publisher": "Kansas Historical Quarterly",
+      "kind": "Party history research",
+      "url": "https://www.kansashistory.gov/index.php?url=p%2Fkansas-historical-quarterly-the-diary-of-james-r-stewart-1%2F13090",
+      "description": "Stewart recorded his own vote for Reeder, and the editors trace the two congressional elections in notes 38 and 40.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_029",
+      "title": "State elections before admission to the Union",
+      "publisher": "Legislative Reference Bureau of Hawaii",
+      "kind": "Party history research",
+      "url": "https://lrb.hawaii.gov/wp-content/uploads/1951_StateElectionsPriorToAdmittanceIntoTheUnion.pdf",
+      "description": "The Kansas case study recounts the rival delegate claims and the election of a governor under the Topeka constitution.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_030",
+      "title": "Kansas constitutions and the Topeka movement",
+      "publisher": "Kansas Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.kansashistory.gov/kansapedia/kansas-constitutions/16532",
+      "description": "The constitutional history gives the ratification tally, restrictions on suffrage and outcome in Congress.",
+      "profiles": [
+        "Free-State Party of Kansas Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_031",
+      "title": "Jon Jeffrey Walker, The Intellectual Grounding of the San Francisco Committee of Vigilance",
+      "publisher": "Portland State University",
+      "kind": "Party history research",
+      "url": "https://pdxscholar.library.pdx.edu/open_access_etds/1277/",
+      "description": "Walker compares the two vigilance committees and explains why their different political legacies matter.",
+      "profiles": [
+        "People’s Party of San Francisco"
+      ]
+    },
+    {
+      "id": "LOCAL_032",
+      "title": "The 1856 Committee of Vigilance and the People’s Party",
+      "publisher": "California Supreme Court Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.cschs.org/wp-content/uploads/2022/01/Legal-Hist-v.-6-Articles-Anti-Corruption-full-text.pdf#page=16",
+      "description": "This legal history identifies the committee members and supporters who formed the municipal party.",
+      "profiles": [
+        "People’s Party of San Francisco"
+      ]
+    },
+    {
+      "id": "LOCAL_033",
+      "title": "Lell Hawley Woolley, California, 1849–1913",
+      "publisher": "Library of Congress",
+      "kind": "Party history research",
+      "url": "https://tile.loc.gov/storage-services/service/gdc/calbk/064.pdf#page=19",
+      "description": "Woolley recalls the demand for resignations and the municipal election that followed.",
+      "profiles": [
+        "People’s Party of San Francisco"
+      ]
+    },
+    {
+      "id": "LOCAL_034",
+      "title": "Charles A. Murdock, A Backward Glance at Eighty",
+      "publisher": "Library of Congress",
+      "kind": "Party history research",
+      "url": "https://tile.loc.gov/storage-services/service/gdc/calbk/137.pdf#page=75",
+      "description": "Murdock gives a reporter’s assessment of the supervisors and revisits spending under the consolidated government.",
+      "profiles": [
+        "People’s Party of San Francisco"
+      ]
+    },
+    {
+      "id": "LOCAL_035",
+      "title": "Frank McCoppin in Outside Lands, October–December 2016",
+      "publisher": "Western Neighborhoods Project",
+      "kind": "Party history research",
+      "url": "https://outsidelands.org/publications/sfwesthistory12.4.pdf#page=7",
+      "description": "The neighborhood history places McCoppin’s election at the end of a string of People’s Party victories.",
+      "profiles": [
+        "People’s Party of San Francisco"
+      ]
+    },
+    {
+      "id": "LOCAL_036",
+      "title": "Governor’s Gallery, Newton Booth",
+      "publisher": "California State Library",
+      "kind": "Party history research",
+      "url": "https://governors.library.ca.gov/governor/newton-booth/",
+      "description": "The state library explains the calico nickname and the constitutional controversy over Booth’s Senate election.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_037",
+      "title": "The Seeds of Radicalism, in Workers and Dissent in the Redwood Empire",
+      "publisher": "Temple University Press",
+      "kind": "Party history research",
+      "url": "https://temple.manifoldapp.org/read/workers-and-dissent-in-the-redwood-empire/section/e23feb8f-6855-4201-a9de-b80aebb2c869",
+      "description": "The chapter distinguishes Booth’s statewide effort from a parallel taxpayers’ ticket in Humboldt County.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_038",
+      "title": "The Life of Daniel Coit Gilman, California politics in 1873",
+      "publisher": "University of California, Berkeley",
+      "kind": "Party history research",
+      "url": "https://digicoll.lib.berkeley.edu/record/81315/files/gilmanlife.pdf#page=16",
+      "description": "The account describes the alliance that took the People’s Independent name during the railroad subsidy dispute.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_039",
+      "title": "Governor Newton Booth",
+      "publisher": "National Governors Association",
+      "kind": "Party history research",
+      "url": "https://www.nga.org/governor/newton-booth/",
+      "description": "The biography records the dates of Booth’s resignation and transfer to the Senate.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_040",
+      "title": "California senators",
+      "publisher": "U.S. Senate",
+      "kind": "Party history research",
+      "url": "https://www.senate.gov/states/CA/senators.htm?os=app",
+      "description": "The Senate roster identifies Booth’s affiliation and the six-year term that began in March 1875.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_041",
+      "title": "Patrick C. Tonner and Los Angeles County politics",
+      "publisher": "Workman and Temple Family Homestead Museum",
+      "kind": "Party history research",
+      "url": "https://homesteadmuseum.blog/2026/04/23/tres-hermanos-hike-postview-some-history-of-tonner-canyon-namesake-patrick-c-tonner-1844-1900-part-one/",
+      "description": "The museum reconstructs the convention at which Tonner backed Temple for county treasurer.",
+      "profiles": [
+        "People’s Independent Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_042",
+      "title": "The Citizens’ League Mayor, History of New Orleans, chapter 33",
+      "publisher": "John Smith Kendall via University of Chicago",
+      "kind": "Party history research",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Louisiana/New_Orleans/_Texts/KENHNO/33%2A.html",
+      "description": "Kendall supplies the ward organizing story and the vote totals.",
+      "profiles": [
+        "Citizens’ League of New Orleans"
+      ]
+    },
+    {
+      "id": "LOCAL_043",
+      "title": "Paul Capdevielle, Mayor, History of New Orleans, chapter 34",
+      "publisher": "John Smith Kendall via University of Chicago",
+      "kind": "Party history research",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Louisiana/New_Orleans/_Texts/KENHNO/34%2A.html",
+      "description": "Follows the return of the regular Democrats in 1900.",
+      "profiles": [
+        "Citizens’ League of New Orleans"
+      ]
+    },
+    {
+      "id": "LOCAL_044",
+      "title": "New Orleans Incorporated",
+      "publisher": "New Orleans City Archives and Special Collections",
+      "kind": "Party history research",
+      "url": "https://nolacityarchives.org/2024/02/28/new-orleans-incorporated/",
+      "description": "Compares city charters and the council established in 1896.",
+      "profiles": [
+        "Citizens’ League of New Orleans"
+      ]
+    },
+    {
+      "id": "LOCAL_045",
+      "title": "Mayor Walter C. Flower records",
+      "publisher": "New Orleans City Archives and Special Collections",
+      "kind": "Party history research",
+      "url": "https://archivesnolalibrary.as.atlas-sys.com/repositories/2/resources/537",
+      "description": "The collection guide describes records of Flower’s administration.",
+      "profiles": [
+        "Citizens’ League of New Orleans"
+      ]
+    },
+    {
+      "id": "LOCAL_046",
+      "title": "Progressive Civic Development and Political Conflict in New Orleans, 1896–1912",
+      "publisher": "Louisiana State University",
+      "kind": "Party history research",
+      "url": "https://repository.lsu.edu/gradschool_disstheses/6939/",
+      "description": "Robert Louis Dupont examines competition between the regular organization and civic reformers.",
+      "profiles": [
+        "Citizens’ League of New Orleans"
+      ]
+    },
+    {
+      "id": "LOCAL_047",
+      "title": "Our History",
+      "publisher": "Citizens Union",
+      "kind": "Party history research",
+      "url": "https://citizensunion.org/history/",
+      "description": "The organization dates its two Low campaigns, decision to leave party politics and first voter guide.",
+      "profiles": [
+        "Citizens Union of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_048",
+      "title": "Citizens’ Union names Low for mayor, September 15, 1897",
+      "publisher": "University of South Carolina, Historical Newspapers",
+      "kind": "Party history research",
+      "url": "https://historicnewspapers.sc.edu/lccn/sn84026853/1897-09-15/ed-1/seq-6/ocr/",
+      "description": "A contemporary report describes the nomination committee and the Brooklyn request to wait.",
+      "profiles": [
+        "Citizens Union of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_049",
+      "title": "Guide to the records of Mayor Seth Low, 1902–1903",
+      "publisher": "New York City Municipal Archives",
+      "kind": "Party history research",
+      "url": "https://www.nyc.gov/assets/records/pdf/OM-SL_REC0009_Finding%20Aid-MASTER.pdf#page=3",
+      "description": "The guide lists the two parties behind Low and the municipal departments represented in his papers.",
+      "profiles": [
+        "Citizens Union of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_050",
+      "title": "Raymond V. Ingersoll Collection",
+      "publisher": "Center for Brooklyn History, via NYU",
+      "kind": "Party history research",
+      "url": "https://findingaids.library.nyu.edu/cbh/bcms_0061/",
+      "description": "The biographical note follows a down-ballot candidate from settlement work to his brief judicial career.",
+      "profiles": [
+        "Citizens Union of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_051",
+      "title": "Citizens Union, Republican, and City Club of New York ephemera collection",
+      "publisher": "New York Public Library",
+      "kind": "Party history research",
+      "url": "https://archives.nypl.org/lhg/188388",
+      "description": "The finding aid describes campaign material and the joint anti-Tammany ticket of 1901.",
+      "profiles": [
+        "Citizens Union of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_052",
+      "title": "Seventy’s City Party",
+      "publisher": "Committee of Seventy",
+      "kind": "Party history research",
+      "url": "https://seventy.org/about-us/our-history/seventys-city-party/",
+      "description": "The sponsoring organization recounts the gas controversy, six election campaigns and the decision to disband.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_053",
+      "title": "Republican Bosses and Machines",
+      "publisher": "Committee of Seventy",
+      "kind": "Party history research",
+      "url": "https://seventy.org/about-us/our-history/republican-bosses-and-machines/",
+      "description": "The history details street-cleaning contracts and campaign finance in the Vare organization.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_054",
+      "title": "Philadelphia reform convention, September 21, 1905, page 3",
+      "publisher": "Morning Oregonian, University of Oregon Libraries",
+      "kind": "Party history research",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1905-09-21/ed-1/seq-3/",
+      "description": "A Philadelphia dispatch names the nominees, describes the march and reports the Democratic endorsement.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_055",
+      "title": "Edwin Owen Lewis Papers",
+      "publisher": "National Park Service, Independence National Historical Park",
+      "kind": "Party history research",
+      "url": "https://www.nps.gov/inde/learn/historyculture/archives-findingaids-lewis.htm",
+      "description": "The biographical note records Lewis’s change of party, campaign duties and election in the 27th Ward.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_056",
+      "title": "Philadelphia gas lease proposal withdrawn, May 28, 1905",
+      "publisher": "Sunday Oregonian, University of Oregon Libraries",
+      "kind": "Party history research",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83045782/1905-05-28/ed-1/seq-1/",
+      "description": "The front-page report recounts the utility’s withdrawal after public opposition and the mayor’s veto.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_057",
+      "title": "Contractor Bosses, 1880s to 1930s",
+      "publisher": "Encyclopedia of Greater Philadelphia, Rutgers University–Camden",
+      "kind": "Party history research",
+      "url": "https://philadelphiaencyclopedia.org/essays/contractor-bosses-1880s-to-1930s/",
+      "description": "A section on the Vare brothers traces the rise of their contracting business in South Philadelphia.",
+      "profiles": [
+        "City Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_058",
+      "title": "Seattle waterfront historic context study",
+      "publisher": "City of Seattle",
+      "kind": "Party history research",
+      "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/HistoricResourcesSurvey/context-waterfront.pdf#page=33",
+      "description": "The city’s historical survey traces the Municipal Ownership League into the election campaign and the City Party.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_059",
+      "title": "Municipal Ownership Movement",
+      "publisher": "HistoryLink",
+      "kind": "Party history research",
+      "url": "https://www.historylink.org/File/1738",
+      "description": "The essay explains Seattle’s efforts to bring water, electricity and transit under public control.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_060",
+      "title": "The dispute over Seattle’s municipal convention",
+      "publisher": "The Socialist, April 7, 1906",
+      "kind": "Party history research",
+      "url": "https://www.marxists.org/history/usa/pubs/thesocialist-seattle/060407-seattlesocialist-v06n289.pdf#page=2",
+      "description": "The party press prints the motion seeking disciplinary action over the pledge to support the municipal ticket.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_061",
+      "title": "The Seattle election, March 8, 1906",
+      "publisher": "Morning Oregonian, via University of Oregon",
+      "kind": "Party history research",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1906-03-08/ed-1/seq-8/",
+      "description": "An editorial describes the Democratic withdrawal and the rival positions on municipal ownership.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_062",
+      "title": "Election dispatch, March 7, 1906",
+      "publisher": "Morning Oregonian, via University of Oregon",
+      "kind": "Party history research",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1906-03-07/ed-1/seq-1/",
+      "description": "The first report from Seattle prematurely gave the mayoral race to Riplinger.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_063",
+      "title": "General and special elections",
+      "publisher": "Seattle Municipal Archives",
+      "kind": "Party history research",
+      "url": "https://seattle.gov/city-archives/seattle-facts/historical-election-results",
+      "description": "The March 1906 returns show the final count for mayor and the other city offices.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_064",
+      "title": "Mayors, 1890–1948",
+      "publisher": "Seattle Municipal Archives",
+      "kind": "Party history research",
+      "url": "https://seattle.gov/city-archives/seattle-facts/city-officials/mayors/mayors-1890-1948",
+      "description": "The municipal roster records Moore’s underlying affiliation and the start of his term on March 19.",
+      "profiles": [
+        "Municipal Ownership Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_065",
+      "title": "The Independent Voters Association and the seven referrals",
+      "publisher": "North Dakota Studies",
+      "kind": "Party history research",
+      "url": "https://www.ndstudies.gov/gr8/content/unit-iii-waves-development-1861-1920/lesson-4-alliances-and-conflicts/topic-7-nonpartisan-league-and-iva/section-5-dissension-independent-voters-association",
+      "description": "The lesson reproduces campaign literature and explains which laws the association put before voters.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_066",
+      "title": "The Nonpartisan League faces a statewide challenge",
+      "publisher": "North Dakota Studies",
+      "kind": "Party history research",
+      "url": "https://www.ndstudies.gov/gr8/content/unit-iv-modern-north-dakota-1921-present/lesson-4-alliances-and-conflicts/topic-2-two-party-political-system/section-2-end-npl",
+      "description": "The election account distinguishes the vote on officeholders from the vote on the bank.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_067",
+      "title": "The recall amendment and the 1921 petitions",
+      "publisher": "North Dakota Studies",
+      "kind": "Party history research",
+      "url": "https://www.ndstudies.gov/gr8/content/unit-iii-waves-development-1861-1920/lesson-4-alliances-and-conflicts/topic-6-progressive-movements/section-3-recall",
+      "description": "A contemporary newspaper report and the amendment explain how North Dakotans gained the power to recall a governor.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_068",
+      "title": "Frazier recalled, but program is saved",
+      "publisher": "North Dakota State Library · Digital Horizons",
+      "kind": "Party history research",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ppf/id/26130/",
+      "description": "A report from the League’s side describes the close election and its plans for the next campaign.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_069",
+      "title": "Governor Ragnvald A. Nestos",
+      "publisher": "State Historical Society of North Dakota",
+      "kind": "Party history research",
+      "url": "https://history.nd.gov/exhibits/governors/governors13.html",
+      "description": "The official biography records Nestos’s inauguration and his years in office.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_070",
+      "title": "Governor Arthur G. Sorlie",
+      "publisher": "State Historical Society of North Dakota",
+      "kind": "Party history research",
+      "url": "https://history.nd.gov/exhibits/governors/governors14.html",
+      "description": "Sorlie’s biography describes the 1924 contest between the League and the Independent Voters Association.",
+      "profiles": [
+        "Independent Voters Association of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_071",
+      "title": "Citizens Charter Association",
+      "publisher": "Texas State Historical Association",
+      "kind": "Party history research",
+      "url": "https://www.tshaonline.org/handbook/entries/citizens-charter-association",
+      "description": "Recounts the charter campaign and tracks the slates that controlled the council.",
+      "profiles": [
+        "Citizens Charter Association of Dallas"
+      ]
+    },
+    {
+      "id": "LOCAL_072",
+      "title": "Dallas governmental systems",
+      "publisher": "City of Dallas",
+      "kind": "Party history research",
+      "url": "https://dallascityhall.com/government/citysecretary/archives/Pages/Archives_14-1gov.aspx",
+      "description": "Dates the changes in city government and representation.",
+      "profiles": [
+        "Citizens Charter Association of Dallas"
+      ]
+    },
+    {
+      "id": "LOCAL_073",
+      "title": "Democratic Progressive Voters League",
+      "publisher": "Texas State Historical Association",
+      "kind": "Party history research",
+      "url": "https://www.tshaonline.org/handbook/entries/democratic-progressive-voters-league",
+      "description": "Describes Black voter organizing and cooperation with Forward Dallas.",
+      "profiles": [
+        "Citizens Charter Association of Dallas"
+      ]
+    },
+    {
+      "id": "LOCAL_074",
+      "title": "A Champion for the Chicano Community, Anita N. Martínez",
+      "publisher": "University of North Texas",
+      "kind": "Party history research",
+      "url": "https://digital.library.unt.edu/ark%3A/67531/metadc84190/m2/1/high_res_d/thesis.pdf#page=99",
+      "description": "Katherine Reguero Cloer examines Martínez’s route to office and work on the council.",
+      "profiles": [
+        "Citizens Charter Association of Dallas"
+      ]
+    },
+    {
+      "id": "LOCAL_075",
+      "title": "Wise v. Lipscomb, 437 U.S. 535 (1978)",
+      "publisher": "U.S. Supreme Court via Cornell Legal Information Institute",
+      "kind": "Party history research",
+      "url": "https://www.law.cornell.edu/supremecourt/text/437/535",
+      "description": "Sets out the litigation over at-large elections and the adoption of the eight-three plan.",
+      "profiles": [
+        "Citizens Charter Association of Dallas"
+      ]
+    },
+    {
+      "id": "LOCAL_076",
+      "title": "Re-Assessing San Francisco’s Government Design, Cambridge comparison",
+      "publisher": "Rose Institute of State and Local Government, Claremont McKenna College",
+      "kind": "Party history research",
+      "url": "https://www.cmc.edu/sites/default/files/Together-SF-Report_081723_DIGITAL-1.pdf#page=28",
+      "description": "The comparative study dates the association’s competitive council slates from 1945 to 2003.",
+      "profiles": [
+        "Cambridge Civic Association"
+      ]
+    },
+    {
+      "id": "LOCAL_077",
+      "title": "Cambridge Municipal Elections",
+      "publisher": "City of Cambridge Election Commission",
+      "kind": "Party history research",
+      "url": "https://www.cambridgema.gov/departments/electioncommission/cambridgemunicipalelections",
+      "description": "The city explains the council’s composition, ballot rankings and transfers during the count.",
+      "profiles": [
+        "Cambridge Civic Association"
+      ]
+    },
+    {
+      "id": "LOCAL_078",
+      "title": "Seeking #1, Winning Under Proportional Representation",
+      "publisher": "The Harvard Crimson, November 4, 1991",
+      "kind": "Party history research",
+      "url": "https://www.thecrimson.com/article/1991/11/4/seeking-1-winning-under-proportional-representation/",
+      "description": "Candidates discuss the value of second choices and the association’s slate strategy.",
+      "profiles": [
+        "Cambridge Civic Association"
+      ]
+    },
+    {
+      "id": "LOCAL_079",
+      "title": "Forty Years With America’s Oldest Municipal Party",
+      "publisher": "The Harvard Crimson, November 4, 1985",
+      "kind": "Party history research",
+      "url": "https://www.thecrimson.com/article/1985/11/4/forty-years-with-americas-oldest-municipal/",
+      "description": "Members recall the split over urban renewal and the association’s work on housing and highway plans.",
+      "profiles": [
+        "Cambridge Civic Association"
+      ]
+    },
+    {
+      "id": "LOCAL_080",
+      "title": "Cambridge Civic Association Flounders in Search of Platform",
+      "publisher": "The Harvard Crimson, June 8, 1995",
+      "kind": "Party history research",
+      "url": "https://www.thecrimson.com/article/1995/6/8/cambridge-civic-association-flounders-in-search/",
+      "description": "A contemporary account covers the mayoral vote and the consequences of losing rent control.",
+      "profiles": [
+        "Cambridge Civic Association"
+      ]
+    },
+    {
+      "id": "LOCAL_081",
+      "title": "Bumpy road to city’s current form of government",
+      "publisher": "San Antonio Express-News via MySA",
+      "kind": "Party history research",
+      "url": "https://www.mysanantonio.com/opinion/commentary/article/Bumpy-road-to-city-s-current-form-of-government-6223668.php",
+      "description": "A retrospective follows the league from its formation through the change to district elections.",
+      "profiles": [
+        "Good Government League of San Antonio"
+      ]
+    },
+    {
+      "id": "LOCAL_082",
+      "title": "Lila May Banks Cockrell",
+      "publisher": "Texas State Historical Association",
+      "kind": "Party history research",
+      "url": "https://www.tshaonline.org/handbook/entries/cockrell-lila-may-banks",
+      "description": "Traces Cockrell’s council service and mayoral campaigns.",
+      "profiles": [
+        "Good Government League of San Antonio"
+      ]
+    },
+    {
+      "id": "LOCAL_083",
+      "title": "Felix Benjamin Treviño",
+      "publisher": "Texas State Historical Association",
+      "kind": "Party history research",
+      "url": "https://www.tshaonline.org/handbook/entries/trevino-felix-benjamin",
+      "description": "Examines the councilman’s West Side work and his relationship with the league.",
+      "profiles": [
+        "Good Government League of San Antonio"
+      ]
+    },
+    {
+      "id": "LOCAL_084",
+      "title": "Why Lila Cockrell Was One of the Most Important San Antonio Mayors",
+      "publisher": "San Antonio Report",
+      "kind": "Party history research",
+      "url": "https://sanantonioreport.org/why-lila-cockrell-was-one-of-the-most-important-san-antonio-mayors-of-the-20th-century/",
+      "description": "Places the 1975 election in the transition to district representation.",
+      "profiles": [
+        "Good Government League of San Antonio"
+      ]
+    },
+    {
+      "id": "LOCAL_085",
+      "title": "The City Elections",
+      "publisher": "The Texas Observer",
+      "kind": "Party history research",
+      "url": "https://issues.texasobserver.org/pdf/ustxtxb_obs_1965_04_16_issue.pdf#page=14",
+      "description": "Contemporary reporting examines the business groups behind municipal tickets.",
+      "profiles": [
+        "Good Government League of San Antonio"
+      ]
+    },
+    {
+      "id": "LOCAL_086",
+      "title": "National Democratic Party of Alabama",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Party history research",
+      "url": "https://encyclopediaofalabama.org/article/national-democratic-party-of-alabama-ndpa/",
+      "description": "Traces the convention, the eagle emblem and the eventual dissolution of the party.",
+      "profiles": [
+        "National Democratic Party of Alabama"
+      ]
+    },
+    {
+      "id": "LOCAL_087",
+      "title": "John L. Cashin Jr.",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Party history research",
+      "url": "https://encyclopediaofalabama.org/article/john-l-cashin-jr/",
+      "description": "Follows the Huntsville dentist from local organizing into the 1970 race for governor.",
+      "profiles": [
+        "National Democratic Party of Alabama"
+      ]
+    },
+    {
+      "id": "LOCAL_088",
+      "title": "Hadnott v. Amos, 394 U.S. 358 (1969)",
+      "publisher": "U.S. Supreme Court via GovInfo",
+      "kind": "Party history research",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-394/pdf/USREPORTS-394-358.pdf#page=4",
+      "description": "The opinion explains why Greene County had to hold another election.",
+      "profiles": [
+        "National Democratic Party of Alabama"
+      ]
+    },
+    {
+      "id": "LOCAL_089",
+      "title": "Guide to the Hardy Frye Collection",
+      "publisher": "Auburn University Libraries",
+      "kind": "Party history research",
+      "url": "https://www.lib.auburn.edu/archive/find-aid/621.htm",
+      "description": "Identifies interviews with Cashin and Branch for further research.",
+      "profiles": [
+        "National Democratic Party of Alabama"
+      ]
+    },
+    {
+      "id": "LOCAL_090",
+      "title": "Greene County celebrates its 55th Freedom Day",
+      "publisher": "Greene County Democrat",
+      "kind": "Party history research",
+      "url": "https://greenecodemocrat.com/2024/08/02/greene-county-celebrates-55th-freedom-day-to-commemorate-special-election-of-july-29-1965-when-black-people-took-control-of-the-county-commission-and-school-board/",
+      "description": "A local account of the results and the county’s commemoration of the vote.",
+      "profiles": [
+        "National Democratic Party of Alabama"
+      ]
+    },
+    {
+      "id": "LOCAL_091",
+      "title": "Guide to the DC Statehood Party Records, 1970–1986",
+      "publisher": "DC History Center",
+      "kind": "Party history research",
+      "url": "https://dchistory.org/assets/uploads/ms0816.pdf#page=5",
+      "description": "Describes the party papers and identifies the organizing campaigns documented in the collection.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_092",
+      "title": "The Minister and the Hell-Raiser",
+      "publisher": "WETA, Boundary Stones",
+      "kind": "Party history research",
+      "url": "https://boundarystones.weta.org/2021/04/20/minister-and-hell-raiser-origins-modern-statehood-movement",
+      "description": "Reconstructs the contest between Fauntroy and Hobson and explains the proposed federal district.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_093",
+      "title": "Statehood Party Loses Political Clout",
+      "publisher": "The Washington Post",
+      "kind": "Party history research",
+      "url": "https://www.washingtonpost.com/archive/local/1979/03/01/statehood-party-loses-political-clout/1704b606-7cfd-4ad8-bcb7-fef0de9fda35/?isMobile=1",
+      "description": "A contemporary assessment of the party’s council position and its organizing difficulties.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_094",
+      "title": "Hilda Mason Special Election Campaign",
+      "publisher": "Smithsonian Institution",
+      "kind": "Party history research",
+      "url": "https://access.si.edu/object/acm_2016.0006.0008",
+      "description": "A campaign object from the election to fill Hobson’s seat.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_095",
+      "title": "Ballot status history of the D.C. Statehood Green Party",
+      "publisher": "Green Party of the United States",
+      "kind": "Party history research",
+      "url": "https://gpus.org/ballot-status-history-d-c-statehood-green-party/",
+      "description": "The successor organization records the 1999 merger and ballot history.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_096",
+      "title": "DC Statehood Greens remember Hilda Mason",
+      "publisher": "D.C. Statehood Green Party",
+      "kind": "Party history research",
+      "url": "https://www.gp.org/dc_statehood_greens_mourn_hilda_mason",
+      "description": "A party tribute recounts Mason’s service and the constitutional convention campaign.",
+      "profiles": [
+        "D.C. Statehood Party"
+      ]
+    },
+    {
+      "id": "LOCAL_097",
+      "title": "Ellen McCormack, two-time pro-life candidate for president, dead at 84",
+      "publisher": "Catholic News Service, Archdiocese of Baltimore",
+      "kind": "Party history research",
+      "url": "https://www.archbalt.org/ellen-mccormack-two-time-pro-life-candidate-for-president-dead-at-84/?print=print",
+      "description": "The obituary traces the Long Island committee and McCormack’s bid for lieutenant governor in 1978.",
+      "profiles": [
+        "Right to Life Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_098",
+      "title": "President and Vice President, Ellen McCormack",
+      "publisher": "Center for American Women and Politics, Rutgers University",
+      "kind": "Party history research",
+      "url": "https://cawp.rutgers.edu/federal-executive-president-and-vice-president",
+      "description": "The presidential candidate list documents federal campaign funding and McCormack’s 1980 nomination.",
+      "profiles": [
+        "Right to Life Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_099",
+      "title": "N.Y. Right to Life Party Still Runs Candidates",
+      "publisher": "Ballot Access News, June 23, 2008",
+      "kind": "Party history research",
+      "url": "https://ballot-access.org/2008/06/23/ny-right-to-life-party-still-runs-candidates/",
+      "description": "Richard Winger reports the gubernatorial vote and later petition campaigns in the Ninth Judicial District.",
+      "profiles": [
+        "Right to Life Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_100",
+      "title": "Santa Monica Rent Control Wins!",
+      "publisher": "Santa Monicans for Renters’ Rights",
+      "kind": "Party history research",
+      "url": "https://www.smrr.org/2019/06/santa-monica-rent-control-wins/",
+      "description": "An organizer explains why the first initiative failed and how the coalition rewrote it.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_101",
+      "title": "Principles of unity, January 1981",
+      "publisher": "Cornell University Library",
+      "kind": "Party history research",
+      "url": "https://ecommons.cornell.edu/entities/publication/b6bd7203-2351-4243-b983-ecd9ede1a506",
+      "description": "This campaign document records the program the member groups agreed to pursue together.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_102",
+      "title": "SMRR’s First Council Majority",
+      "publisher": "Santa Monicans for Renters’ Rights",
+      "kind": "Party history research",
+      "url": "https://www.smrr.org/2011/03/smrrs-1st-council-majority/",
+      "description": "The coalition remembers the 1981 count at the union hall and names the four successful candidates.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_103",
+      "title": "Progressive Cities and Neighborhood Planning Collection",
+      "publisher": "Cornell University Library",
+      "kind": "Party history research",
+      "url": "https://rmc.library.cornell.edu/EAD/htmldocs/RMA03414.html",
+      "description": "The Santa Monica finding aid describes the first council victories and the campaign records available to researchers.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_104",
+      "title": "Looking Back on the Making of a Revolution",
+      "publisher": "Los Angeles Times",
+      "kind": "Party history research",
+      "url": "https://www.latimes.com/archives/la-xpm-1986-04-13-we-4303-story.html",
+      "description": "Participants dispute how a political scientist assessed the coalition’s first years in power.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_105",
+      "title": "Candidates vying for key endorsement",
+      "publisher": "Santa Monica Daily Press",
+      "kind": "Party history research",
+      "url": "https://www.smdp.com/smrr-campaign-candidates-vying-for-key-endorsement/",
+      "description": "Local candidates explain their positions ahead of a later SMRR endorsement convention.",
+      "profiles": [
+        "Santa Monicans for Renters’ Rights"
+      ]
+    },
+    {
+      "id": "LOCAL_106",
+      "title": "Eugene Sawyer mayoral records",
+      "publisher": "Chicago Public Library",
+      "kind": "Party history research",
+      "url": "https://www.chipublib.org/fa-eugene-sawyer-mayoral-records-2/",
+      "description": "The collection guide reconstructs the council vote after Washington’s death and the roles of Sawyer and Evans.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_107",
+      "title": "Daley wins Chicago’s mayoral race, April 1989",
+      "publisher": "Los Angeles Times",
+      "kind": "Party history research",
+      "url": "https://www.latimes.com/archives/la-xpm-1989-04-05-mn-898-story.html",
+      "description": "Election-night reporting documents Evans’s finish and Jesse Jackson’s part in his campaign.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_108",
+      "title": "Harold Washington Party v. Cook County Democratic Party, 1993",
+      "publisher": "U.S. Court of Appeals for the Seventh Circuit · Justia",
+      "kind": "Party history research",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F2/984/875/356431/",
+      "description": "The court traces the party’s incorporation and identifies the offices its county slate sought.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_109",
+      "title": "Norman v. Reed, 1992",
+      "publisher": "U.S. Supreme Court · Cornell Legal Information Institute",
+      "kind": "Party history research",
+      "url": "https://www.law.cornell.edu/supremecourt/text/502/279",
+      "description": "The opinion distinguishes the city, suburban and countywide signature requirements and addresses use of the party name.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_110",
+      "title": "The court orders Illinois candidates back on the ballot, October 1990",
+      "publisher": "The Washington Post",
+      "kind": "Party history research",
+      "url": "https://www.washingtonpost.com/archive/politics/1990/10/26/court-orders-candidates-of-harold-washington-party-placed-on-illinois-ballots/688e54a5-54df-4725-9763-123c2d5dd9b2/",
+      "description": "The immediate report describes the effect of the order and Pincham’s break with local Democrats.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_111",
+      "title": "Richard M. Daley’s mayoral elections",
+      "publisher": "Chicago Public Library",
+      "kind": "Party history research",
+      "url": "https://www.chipublib.org/mayor-richard-m-daley-biography/",
+      "description": "The election chronology identifies Daley’s Harold Washington Party opponents in 1989, 1991 and 1995.",
+      "profiles": [
+        "Harold Washington Party"
+      ]
+    },
+    {
+      "id": "LOCAL_112",
+      "title": "Progressive Dane constitution and bylaws",
+      "publisher": "Progressive Dane",
+      "kind": "Party history research",
+      "url": "https://prodane.org/constitution-and-bylaws",
+      "description": "The constitution sets out membership requirements and the voting rules for endorsements.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_113",
+      "title": "A new coalition endorses Madison council candidates, March 1993",
+      "publisher": "Wisconsin Light · Wisconsin LGBTQ History Project",
+      "kind": "Party history research",
+      "url": "https://archive.wislgbthistory.com/media/print/wis-light/issues-v06-10/WisLt-v06-06.pdf#page=12",
+      "description": "The contemporary report identifies the eight endorsements and the issues facing voters in District 6.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_114",
+      "title": "Marsha Rummel discusses her District 6 campaign, 2007",
+      "publisher": "Isthmus",
+      "kind": "Party history research",
+      "url": "https://isthmus.com/news/news/madison-common-council-candidate-marsha-rummel-discusses-run-for-district-6/",
+      "description": "Rummel describes her neighborhood work and proposals for affordable housing on Madison’s east side.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_115",
+      "title": "Common Council minutes, April 18, 2017",
+      "publisher": "City of Madison",
+      "kind": "Party history research",
+      "url": "https://madison.legistar.com/View.ashx?GUID=21904D52-5392-4D10-B95C-0CEE26EE03DB&ID=521212&M=M#page=3",
+      "description": "The minutes record Rummel’s nomination and the unanimous consent motion that made her council president.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_116",
+      "title": "Progressive Dane marks its twenty-fifth anniversary",
+      "publisher": "Progressive Dane · WisPolitics",
+      "kind": "Party history research",
+      "url": "https://www.wispolitics.com/2017/progressive-dane-celebrates-25th-anniversary/",
+      "description": "The 2017 announcement includes a school board member’s recollection of campaign support.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_117",
+      "title": "Accountability policy for endorsed officials",
+      "publisher": "Progressive Dane",
+      "kind": "Party history research",
+      "url": "https://prodane.org/endorsed",
+      "description": "The policy explains how elected members should handle conflicts between district concerns and the party platform.",
+      "profiles": [
+        "Progressive Dane"
+      ]
+    },
+    {
+      "id": "LOCAL_118",
+      "title": "Twin Cities Area New Party v. McKenna, 1996",
+      "publisher": "U.S. Court of Appeals for the Eighth Circuit · Justia",
+      "kind": "Party history research",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/73/196/557269/",
+      "description": "The appeals court explains why members wanted Dawkins and why it found the restriction burdensome.",
+      "profiles": [
+        "Twin Cities Area New Party"
+      ]
+    },
+    {
+      "id": "LOCAL_119",
+      "title": "The Ramsey County petition dispute, 1994",
+      "publisher": "U.S. District Court for Minnesota · Justia",
+      "kind": "Party history research",
+      "url": "https://law.justia.com/cases/federal/district-courts/FSupp/863/988/1459799/",
+      "description": "The factual record describes the nominating meeting and the encounter at the county elections office.",
+      "profiles": [
+        "Twin Cities Area New Party"
+      ]
+    },
+    {
+      "id": "LOCAL_120",
+      "title": "Andrew J. Dawkins, Minnesota legislative record",
+      "publisher": "Minnesota Legislative Reference Library",
+      "kind": "Party history research",
+      "url": "https://www.lrl.mn.gov/legdb/fulldetail?ID=10127",
+      "description": "The district history confirms Dawkins’s residence, election date and term in the Minnesota House.",
+      "profiles": [
+        "Twin Cities Area New Party"
+      ]
+    },
+    {
+      "id": "LOCAL_121",
+      "title": "Timmons v. Twin Cities Area New Party, 1997",
+      "publisher": "U.S. Supreme Court · Cornell Legal Information Institute",
+      "kind": "Party history research",
+      "url": "https://www.law.cornell.edu/supct/html/95-1608.ZO.html",
+      "description": "The majority explains the distinction between an endorsement and a second printed nomination.",
+      "profiles": [
+        "Twin Cities Area New Party"
+      ]
+    },
+    {
+      "id": "LOCAL_122",
+      "title": "Frank Fasi’s career in Honolulu and statewide politics",
+      "publisher": "Honolulu Star-Bulletin",
+      "kind": "Party history research",
+      "url": "https://archives.starbulletin.com/content/20100205_hizzoner_was_one_of_a_kind",
+      "description": "The mayor’s obituary describes his move away from the Republicans when party leaders favored Pat Saiki.",
+      "profiles": [
+        "Best Party of Hawaiʻi"
+      ]
+    },
+    {
+      "id": "LOCAL_123",
+      "title": "GOP Has Rare Shot in Hawaii Governor Race",
+      "publisher": "The Christian Science Monitor",
+      "kind": "Party history research",
+      "url": "https://www.csmonitor.com/layout/set/amphtml/1994/0923/23071.html",
+      "description": "A contemporary account explains how the new party complicated the race for governor.",
+      "profiles": [
+        "Best Party of Hawaiʻi"
+      ]
+    },
+    {
+      "id": "LOCAL_124",
+      "title": "State Data Book 1995, election tables",
+      "publisher": "State of Hawaiʻi",
+      "kind": "Party history research",
+      "url": "https://files.hawaii.gov/dbedt/economic/databook/archive/DB1995/Section08.pdf#page=12",
+      "description": "The tables give the special mayoral election figures and the 1994 gubernatorial vote by county.",
+      "profiles": [
+        "Best Party of Hawaiʻi"
+      ]
+    },
+    {
+      "id": "LOCAL_125",
+      "title": "Danny Kaleikini’s Little-Known Brush With Politics in Hawaii",
+      "publisher": "Honolulu Civil Beat",
+      "kind": "Party history research",
+      "url": "https://www.civilbeat.org/2023/01/chad-blair-danny-kaleikinis-little-known-brush-with-politics-in-hawaii/",
+      "description": "Chad Blair draws on contemporary reporting to reconstruct the entertainer’s campaign for lieutenant governor.",
+      "profiles": [
+        "Best Party of Hawaiʻi"
+      ]
+    },
+    {
+      "id": "LOCAL_126",
+      "title": "Frank Fasi’s political career",
+      "publisher": "Honolulu Star-Bulletin",
+      "kind": "Party history research",
+      "url": "https://archives.starbulletin.com/content/20100204_Frank_Fasis_political_career",
+      "description": "This chronology compares the mayor’s Best Party campaign with his later attempt to win the Republican nomination.",
+      "profiles": [
+        "Best Party of Hawaiʻi"
+      ]
+    },
+    {
+      "id": "LOCAL_127",
+      "title": "State, Division of Elections v. Metcalfe, 2005",
+      "publisher": "Alaska Supreme Court, via Justia",
+      "kind": "Party history research",
+      "url": "https://law.justia.com/cases/alaska/supreme-court/2005/110-p3d-976.html",
+      "description": "The opinion recounts the vote thresholds, membership figures and litigation over Metcalfe’s Senate candidacy.",
+      "profiles": [
+        "Republican Moderate Party of Alaska"
+      ]
+    },
+    {
+      "id": "LOCAL_128",
+      "title": "Republican Moderate sample primary ballot, August 27, 2002",
+      "publisher": "Alaska Division of Elections",
+      "kind": "Party history research",
+      "url": "https://www.elections.alaska.gov/doc/sb/02PRIM/RMP/H37.pdf#page=1",
+      "description": "The ballot shows how the party appeared to primary voters in House District 37.",
+      "profiles": [
+        "Republican Moderate Party of Alaska"
+      ]
+    },
+    {
+      "id": "LOCAL_129",
+      "title": "Candidates for elected office, November 2002",
+      "publisher": "Alaska Division of Elections",
+      "kind": "Party history research",
+      "url": "https://www.elections.alaska.gov/doc/oep/2002/2002_oep_reg_3.pdf#page=14",
+      "description": "The statewide ticket list pairs the gubernatorial nominees of all six recognized parties.",
+      "profiles": [
+        "Republican Moderate Party of Alaska"
+      ]
+    },
+    {
+      "id": "LOCAL_130",
+      "title": "Raymond VinZant Sr., 2002 candidate statement",
+      "publisher": "Alaska Division of Elections",
+      "kind": "Party history research",
+      "url": "https://www.elections.alaska.gov/doc/oep/2002/2002_oep_reg_2.pdf#page=38",
+      "description": "VinZant explains his position on the primary system and the threshold for retaining recognition.",
+      "profiles": [
+        "Republican Moderate Party of Alaska"
+      ]
+    },
+    {
+      "id": "LOCAL_131",
+      "title": "Dawn Mendias, 2002 candidate statement",
+      "publisher": "Alaska Division of Elections",
+      "kind": "Party history research",
+      "url": "https://www.elections.alaska.gov/doc/oep/2002/2002_oep_reg_1.pdf#page=39",
+      "description": "The lieutenant governor nominee explains why the party allowed candidates to disagree.",
+      "profiles": [
+        "Republican Moderate Party of Alaska"
+      ]
+    },
+    {
+      "id": "LOCAL_132",
+      "title": "Mountain Party",
+      "publisher": "West Virginia Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://wvencyclopedia.org/entries/1394",
+      "description": "Introduces the petition effort and Giardina’s platform.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_133",
+      "title": "Election 2000 Across the South",
+      "publisher": "Southern Changes via Emory University",
+      "kind": "Party history research",
+      "url": "https://southernchanges.digitalscholarship.emory.edu/sc22-2_000/sc22-2_012/",
+      "description": "Places the new party in the regional politics of the 2000 election.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_134",
+      "title": "West Virginia Code §3-1-8",
+      "publisher": "West Virginia Legislature",
+      "kind": "Party history research",
+      "url": "https://code.wvlegislature.gov/3-1-8/",
+      "description": "Defines the vote test used to recognize a political party.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_135",
+      "title": "Ballot status history of the Mountain Party of West Virginia",
+      "publisher": "Green Party of the United States",
+      "kind": "Party history research",
+      "url": "https://www.gpelections.org/ballot-status-history/west-virginia/",
+      "description": "The elections database compiles vote totals and ballot status by year.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_136",
+      "title": "Charlotte Pritt, the Mountain Party’s Maverick",
+      "publisher": "West Virginia Public Broadcasting",
+      "kind": "Party history research",
+      "url": "https://wvpublic.org/story/wvpb-news/charlotte-pritt-the-mountain-partys-maverick/",
+      "description": "A campaign profile explores the former Democratic nominee’s return to the race.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_137",
+      "title": "A Coal Miner’s Daughter Is Fighting King Coal",
+      "publisher": "Women’s eNews",
+      "kind": "Party history research",
+      "url": "https://womensenews.org/2000/10/coal-miners-daughter-fighting-king-coal/",
+      "description": "A contemporary account of Giardina’s objections to mountaintop removal.",
+      "profiles": [
+        "Mountain Party of West Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_138",
+      "title": "Butte Socialists Nominate",
+      "publisher": "Montana News, March 7, 1907",
+      "kind": "Party history research",
+      "url": "https://www.marxists.org/history/usa/pubs/montana-news/070307-montananews-v05n17.pdf#page=4",
+      "description": "The newspaper prints the local convention’s ticket and its program for municipal government.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_139",
+      "title": "Historic Butte",
+      "publisher": "EBSCO Research Starters",
+      "kind": "Party history research",
+      "url": "https://www.ebsco.com/research-starters/history/historic-butte/",
+      "description": "The city history describes public works and health measures under the Socialist administration.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_140",
+      "title": "Socialists Carry Butte Again!",
+      "publisher": "Social Democratic Herald, April 19, 1913",
+      "kind": "Party history research",
+      "url": "https://www.marxists.org/history/usa/pubs/social-democratic-herald-us/130419-socdemherald-v15n51w768.pdf#page=1",
+      "description": "A partisan report identifies several winners and describes opposition to Duncan’s reelection.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_141",
+      "title": "Labor situation in Butte",
+      "publisher": "The Engineering and Mining Journal, October 17, 1914",
+      "kind": "Party history research",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_Engineering_and_Mining_Journal_1914-10-17-_Vol_98_Iss_16_%28IA_sim_engineering-and-mining-journal_1914-10-17_98_16%29.pdf#page=37",
+      "description": "The industry paper reports the court order removing the mayor and sheriff and records Duncan’s response.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_142",
+      "title": "Socialist Hall, Montana National Register sign texts",
+      "publisher": "Montana Historical Society",
+      "kind": "Party history research",
+      "url": "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf#page=529",
+      "description": "The historical marker traces the organizations that shared the building and its later transfer to a newspaper publisher.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_143",
+      "title": "Socialist Hall, National Register record 95000661",
+      "publisher": "National Park Service",
+      "kind": "Party history research",
+      "url": "https://npgallery.nps.gov/AssetDetail/NRIS/95000661",
+      "description": "The register identifies the building’s location, architect and year of significance.",
+      "profiles": [
+        "Socialist Party of Butte"
+      ]
+    },
+    {
+      "id": "LOCAL_144",
+      "title": "Mary Anne Hering explains Michigan’s Working Class Party, 2022",
+      "publisher": "Oakland County Times",
+      "kind": "Party history research",
+      "url": "https://oaklandcounty115.com/2022/10/31/whats-the-wc-on-the-ballot-mary-anne-hering-explains-the-working-class-party/",
+      "description": "Hering recalls the early campaigns and the places where volunteers collected signatures.",
+      "profiles": [
+        "Working Class Party of Michigan"
+      ]
+    },
+    {
+      "id": "LOCAL_145",
+      "title": "The Working Class Party gains ballot access, August 2016",
+      "publisher": "Michigan Public",
+      "kind": "Party history research",
+      "url": "https://www.michiganpublic.org/politics-government/2016-08-22/michigans-newest-political-party-gets-certified-today",
+      "description": "An interview with Hering covers the petition threshold, the Flint water crisis and Detroit schools.",
+      "profiles": [
+        "Working Class Party of Michigan"
+      ]
+    },
+    {
+      "id": "LOCAL_146",
+      "title": "Michigan campaign archive and returns, 2018",
+      "publisher": "Working Class Party · Working Class Fight",
+      "kind": "Party history research",
+      "url": "https://www.workingclassfight.com/elections/michigan-2018/",
+      "description": "The archive compares the small first ticket with the expanded slate and lists results by office.",
+      "profiles": [
+        "Working Class Party of Michigan"
+      ]
+    },
+    {
+      "id": "LOCAL_147",
+      "title": "Eleven Michigan nominees, July 2018",
+      "publisher": "Working Class Party · Working Class Fight",
+      "kind": "Party history research",
+      "url": "https://www.workingclassfight.com/blog/11-working-class-candidates-for-michigan-2018-1/",
+      "description": "The convention announcement identifies the candidates and explains who could vote on nominations.",
+      "profiles": [
+        "Working Class Party of Michigan"
+      ]
+    }
+  ];
+  const additions = [
+    {
+      "id": "aph-troup-and-clark-parties-of-georgia",
+      "title": "Troup and Clark Parties of Georgia",
+      "aliases": [
+        "Troup Party",
+        "Clark Party",
+        "John Clark",
+        "George Troup",
+        "Indian Springs"
+      ],
+      "sectionId": "aph-section-the-early-parties-and-the-civil-war",
+      "dateLabel": "1819–1830s",
+      "scopeLabel": "Georgia state factions",
+      "summary": "Two contests for governor helped divide Georgia’s Jeffersonian Republicans into rival state parties. Long after John Clark and George Troup stopped running against each other, readers could tell where a newspaper stood by which man’s followers it supported.",
+      "sections": [
+        {
+          "id": "aph-troup-and-clark-parties-of-georgia-1",
+          "heading": "A change in who voted",
+          "paragraphs": [
+            "Georgia legislators chose Clark over Troup in 1819 and again in 1821, the second time by just two votes. Troup won in 1823. When Georgia held its first popular election for governor in 1825, Troup beat Clark by 683 votes out of more than 40,000 cast. [LOCAL_001; LOCAL_002; LOCAL_005]"
+          ]
+        },
+        {
+          "id": "aph-troup-and-clark-parties-of-georgia-2",
+          "heading": "Land and removal",
+          "paragraphs": [
+            "Troup drew strength from the coastal plantation districts. Clark appealed to many smaller farmers. Both camps favored removing the Muscogee (Creek) people from Georgia. Troup pressed to enforce the disputed 1825 Treaty of Indian Springs, which his relative William McIntosh had signed over opposition within the Creek Nation. [LOCAL_001; LOCAL_002]"
+          ]
+        },
+        {
+          "id": "aph-troup-and-clark-parties-of-georgia-3",
+          "heading": "Reading the party press",
+          "paragraphs": [
+            "Editors carried the rivalry into the next generation of political contests. In the 1830s many Troup men moved toward the Whigs, while Clark’s followers generally joined the Democrats. The old names help explain local alliances that predated those national labels. [LOCAL_003; LOCAL_004]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_001",
+        "LOCAL_002",
+        "LOCAL_003",
+        "LOCAL_004",
+        "LOCAL_005"
+      ],
+      "relatedIds": [
+        "aph-democratic-republican-party-or-jeffersonian-republicans",
+        "aph-whig-party",
+        "aph-democratic-party-institutional-origins"
+      ],
+      "timelineYear": 1825,
+      "indexedPeriod": {
+        "from": 1819,
+        "to": 1839
+      },
+      "coverage": {
+        "stateCodes": [
+          "GA"
+        ]
+      }
+    },
+    {
+      "id": "aph-relief-and-anti-relief-parties-of-kentucky",
+      "title": "Relief and Anti-Relief Parties of Kentucky",
+      "aliases": [
+        "Old Court Party",
+        "New Court Party",
+        "Judge Breaking",
+        "Francis P. Blair"
+      ],
+      "sectionId": "aph-section-the-early-parties-and-the-civil-war",
+      "dateLabel": "1819–1826",
+      "scopeLabel": "Kentucky state parties",
+      "summary": "For nearly two years Kentucky had two sets of judges claiming to be its highest court. Voters knew the rival camps as the New Court and Old Court parties. The dispute began with a question about how much time borrowers should have to pay their debts.",
+      "sections": [
+        {
+          "id": "aph-relief-and-anti-relief-parties-of-kentucky-1",
+          "heading": "After the Panic of 1819",
+          "paragraphs": [
+            "As credit dried up, Relief legislators gave debtors more time before creditors could collect. Kentucky’s Court of Appeals struck down relief legislation. Supporters of the laws lacked the votes to remove the judges, so they tried abolishing the court itself. [LOCAL_006; LOCAL_008]"
+          ]
+        },
+        {
+          "id": "aph-relief-and-anti-relief-parties-of-kentucky-2",
+          "heading": "A fight over the files",
+          "paragraphs": [
+            "On December 24, 1824, legislators reorganized the court. Four new judges took office while the three incumbents refused to leave. In February 1825 Francis P. Blair, clerk of the New Court, climbed through a window to get at the Old Court’s records. Both benches heard cases. [LOCAL_006; LOCAL_008; LOCAL_009]"
+          ]
+        },
+        {
+          "id": "aph-relief-and-anti-relief-parties-of-kentucky-3",
+          "heading": "An election decides the issue",
+          "paragraphs": [
+            "Opponents of relief campaigned to restore the Old Court, portraying the reorganization as an attack on judicial independence. An 1825 cartoon captured the charge of “judge breaking.” By 1826 Old Court election victories gave legislators the votes to restore the original bench. [LOCAL_006; LOCAL_007; LOCAL_008]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_006",
+        "LOCAL_007",
+        "LOCAL_008",
+        "LOCAL_009"
+      ],
+      "relatedIds": [
+        "aph-democratic-republican-party-or-jeffersonian-republicans",
+        "aph-national-republican-party",
+        "aph-democratic-party-institutional-origins"
+      ],
+      "timelineYear": 1825,
+      "indexedPeriod": {
+        "from": 1819,
+        "to": 1826
+      },
+      "coverage": {
+        "stateCodes": [
+          "KY"
+        ]
+      }
+    },
+    {
+      "id": "aph-constitutionalists-of-pennsylvania",
+      "title": "Constitutionalists of Pennsylvania",
+      "aliases": [
+        "Pennsylvania Constitutionalists",
+        "Constitutionalist Party of Pennsylvania"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1776–1790, the first state constitution",
+      "scopeLabel": "State politics in revolutionary Pennsylvania",
+      "summary": "Pennsylvania’s Constitutionalists defended the single legislative chamber created in 1776. Their rivalry with a state party called the Republicans divided the Assembly years before the national debate over ratification.",
+      "sections": [
+        {
+          "id": "aph-constitutionalists-of-pennsylvania-1",
+          "heading": "One chamber and twelve councillors",
+          "paragraphs": [
+            "Pennsylvania put its lawmaking power in one elected house and entrusted executive business to a president and a council of twelve. Defending that arrangement brought Philadelphia artisans and mechanics into political company with supporters from the interior. George Bryan, a leading Constitutionalist, served as vice president of the Supreme Executive Council. Among the opposition Republicans were merchants who wanted stronger institutions for managing public credit. [LOCAL_010; LOCAL_011; LOCAL_012]"
+          ]
+        },
+        {
+          "id": "aph-constitutionalists-of-pennsylvania-2",
+          "heading": "A majority that fell short",
+          "paragraphs": [
+            "The constitution provided for an elected Council of Censors to review the government’s conduct. In October 1783 Republicans won a majority of its seats. They needed two thirds to summon a convention to revise the constitution. By the time the council reconvened in June 1784, Constitutionalists held a majority among the twenty-four members present. After months of debate the council declined to call a convention. [LOCAL_012]"
+          ]
+        },
+        {
+          "id": "aph-constitutionalists-of-pennsylvania-3",
+          "heading": "A bank loses its charter",
+          "paragraphs": [
+            "In October 1784 the Constitutionalists won control of the Assembly. They arranged to pay interest on public debts partly with paper money, then revoked the state charter of the Bank of North America in September 1785. Their opponents regained the Assembly in 1786 and restored the charter for fourteen years in 1787. The constitution of 1790 finally gave Pennsylvania two legislative chambers and a governor elected by the people. [LOCAL_012; LOCAL_013; LOCAL_014]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_010",
+        "LOCAL_011",
+        "LOCAL_012",
+        "LOCAL_013",
+        "LOCAL_014"
+      ],
+      "relatedIds": [
+        "aph-anti-federalists-and-the-ratification-debates",
+        "aph-federalist-party",
+        "aph-democratic-republican-party-or-jeffersonian-republicans"
+      ],
+      "timelineYear": 1785,
+      "indexedPeriod": {
+        "from": 1776,
+        "to": 1790
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-toleration-party-of-connecticut",
+      "title": "Toleration Party of Connecticut",
+      "aliases": [
+        "Tolerationists",
+        "Toleration ticket",
+        "Connecticut Toleration Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1816–1818, formation through constitutional reform",
+      "scopeLabel": "State electoral coalition in Connecticut",
+      "summary": "Connecticut Republicans persuaded former Federalists to join a ticket for religious equality. Its victory in 1817 gave opponents of the established Congregational order the chance to rewrite the rules of state government.",
+      "sections": [
+        {
+          "id": "aph-toleration-party-of-connecticut-1",
+          "heading": "The cost of an established church",
+          "paragraphs": [
+            "Connecticut continued to govern itself under a royal charter granted in 1662. Independence left the Congregational establishment intact, and people who worshipped elsewhere could still face taxes to support it. Federalists counted on the loyalty of the established church. Even as Congregationalists became a minority of Connecticut residents, the Federalists kept winning elections with a small turnout. [LOCAL_015; LOCAL_016]"
+          ]
+        },
+        {
+          "id": "aph-toleration-party-of-connecticut-2",
+          "heading": "A ticket that crossed church lines",
+          "paragraphs": [
+            "At a New Haven convention in 1816, Republicans joined with Episcopalians who had previously supported the Federalists. Their candidate for governor, Oliver Wolcott Jr., was himself a Congregationalist and a former Federalist. They paired him with Jonathan Ingersoll, an Episcopalian Republican. In April 1817 the partners defeated Governor John Cotton Smith and his allies and won control of the General Assembly. [LOCAL_015; LOCAL_017]"
+          ]
+        },
+        {
+          "id": "aph-toleration-party-of-connecticut-3",
+          "heading": "The limits of toleration",
+          "paragraphs": [
+            "The new majority called a constitutional convention. Its work won approval by 13,918 votes to 12,364, and Wolcott proclaimed the constitution in force on October 12, 1818. The declaration of rights protected freedom of worship and the established church lost its privileged position. The rules for admitting new voters still drew a racial boundary, expressly reserving eligibility for white men. [LOCAL_016; LOCAL_017; LOCAL_018; LOCAL_019]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_015",
+        "LOCAL_016",
+        "LOCAL_017",
+        "LOCAL_018",
+        "LOCAL_019"
+      ],
+      "relatedIds": [
+        "aph-federalist-party",
+        "aph-democratic-republican-party-or-jeffersonian-republicans"
+      ],
+      "timelineYear": 1817,
+      "indexedPeriod": {
+        "from": 1816,
+        "to": 1818
+      },
+      "coverage": {
+        "stateCodes": [
+          "CT"
+        ]
+      }
+    },
+    {
+      "id": "aph-law-and-order-party-of-rhode-island",
+      "title": "Law and Order Party of Rhode Island",
+      "aliases": [
+        "Rhode Island Law and Order Party",
+        "Law & Order Party",
+        "Law and Order coalition"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1842–1845, referendum and gubernatorial contests",
+      "scopeLabel": "State constitutional and electoral coalition in Rhode Island",
+      "summary": "Opponents of Thomas Dorr’s rival government carried their own constitution in 1842 and elected James Fenner governor the following spring. Their coalition came apart over what to do with Dorr himself.",
+      "sections": [
+        {
+          "id": "aph-law-and-order-party-of-rhode-island-1",
+          "heading": "A referendum with one side absent",
+          "paragraphs": [
+            "In November 1842 supporters of Thomas Dorr boycotted the vote on Rhode Island’s Law and Order constitution. Dorr was in exile in New Hampshire. The proposal passed by 7,024 votes to 51. Each town would have a vote in the state Senate regardless of population, preserving the influence of small rural communities even as industrial towns gained seats in the lower house. [REF_359]"
+          ]
+        },
+        {
+          "id": "aph-law-and-order-party-of-rhode-island-2",
+          "heading": "Who could vote under the new rules?",
+          "paragraphs": [
+            "Black Rhode Islanders had organized for suffrage and helped defend the existing government during the rebellion. Their campaign secured a separate vote on enfranchisement, and Black men regained voting rights under the new constitution. Some native-born men without real estate could qualify through taxes or militia service, with restrictions on the questions they could decide. Naturalized citizens still faced a real estate requirement. [REF_359; LOCAL_020; LOCAL_021]"
+          ]
+        },
+        {
+          "id": "aph-law-and-order-party-of-rhode-island-3",
+          "heading": "The governor and the prisoner",
+          "paragraphs": [
+            "Fenner had previously won an election as a Jacksonian Democrat. He returned to the governorship in 1843 with Whig support and won again the following year. Dorr surrendered in October 1843. By 1845 his imprisonment had divided Fenner’s supporters. Charles Jackson defeated Fenner on a Whig Liberation ticket and signed legislation freeing prisoners convicted of treason against Rhode Island. [LOCAL_022; LOCAL_023; LOCAL_024]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "REF_359",
+        "LOCAL_020",
+        "LOCAL_021",
+        "LOCAL_022",
+        "LOCAL_023",
+        "LOCAL_024"
+      ],
+      "relatedIds": [
+        "aph-whig-party",
+        "aph-democratic-party-institutional-origins",
+        "aph-rhode-island-peoples-party-and-the-dorr-movement"
+      ],
+      "timelineYear": 1843,
+      "indexedPeriod": {
+        "from": 1842,
+        "to": 1845
+      },
+      "referenceNotes": [
+        {
+          "id": "REF_359",
+          "note": "The commentary explains the referendum boycott, qualifications for voting and apportionment among towns."
+        }
+      ],
+      "coverage": {
+        "stateCodes": [
+          "RI"
+        ]
+      }
+    },
+    {
+      "id": "aph-free-state-party-of-kansas-territory",
+      "title": "Free-State Party of Kansas Territory",
+      "aliases": [
+        "Kansas Free-State Party",
+        "Kansas Free State Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1855–1857 territorial elections",
+      "scopeLabel": "Kansas Territory · Big Springs and Topeka",
+      "summary": "Free-State organizers held their own elections after Missourians crossed the border to vote in Kansas. For two years, rival governments claimed to speak for the territory.",
+      "sections": [
+        {
+          "id": "aph-free-state-party-of-kansas-territory-1",
+          "heading": "A convention at Big Springs",
+          "paragraphs": [
+            "The territorial election of March 1855 gave supporters of slavery control of the legislature. Opponents who saw Missourians voting in Kansas challenged its legitimacy. A printed call asked districts to choose delegates on August 25. At Big Springs on September 5, delegates formed a party around one point of agreement. Kansas should enter the Union as a free state. [LOCAL_025; LOCAL_026; LOCAL_027]"
+          ]
+        },
+        {
+          "id": "aph-free-state-party-of-kansas-territory-2",
+          "heading": "Two elections for the same seat",
+          "paragraphs": [
+            "The territorial legislature scheduled an October 1 election for delegate to Congress. Free-State supporters sat it out. Eight days later they held their own vote for former governor Andrew Reeder. James Stewart slipped an account of voting for Reeder into his diary between chopping wood for sick neighbors and getting butter. Reeder claimed the seat with 2,849 votes. His rival, John Whitfield, held the territorial governor’s certificate. [LOCAL_028; LOCAL_029]"
+          ]
+        },
+        {
+          "id": "aph-free-state-party-of-kansas-territory-3",
+          "heading": "The limits of a free state",
+          "paragraphs": [
+            "The movement’s proposed Topeka constitution prohibited slavery but denied Black men the vote. With proslavery voters absent, it passed by 1,731 votes to 46. Supporters elected Charles Robinson governor under that constitution in 1856. Congress rejected the statehood bid. In October 1857 Free-State candidates finally won control of the legislature that the federal government recognized. [LOCAL_025; LOCAL_029; LOCAL_030]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_025",
+        "LOCAL_026",
+        "LOCAL_027",
+        "LOCAL_028",
+        "LOCAL_029",
+        "LOCAL_030"
+      ],
+      "relatedIds": [
+        "aph-free-soil-party",
+        "aph-anti-nebraska-coalitions-of-1854",
+        "aph-republican-party-institutional-origins"
+      ],
+      "timelineYear": 1855,
+      "indexedPeriod": {
+        "from": 1855,
+        "to": 1857
+      },
+      "coverage": {
+        "stateCodes": [
+          "KS"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-san-francisco",
+      "title": "People’s Party of San Francisco",
+      "aliases": [
+        "San Francisco People’s Party",
+        "People’s Party of 1856",
+        "San Francisco Vigilance Committee ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1856–1867 · Municipal victories",
+      "scopeLabel": "Municipal party in San Francisco, California",
+      "summary": "In 1856 the men who had taken the law into their own hands in San Francisco turned to the ballot. For a decade, their People’s Party helped decide who would govern the city.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-san-francisco-1",
+          "heading": "From the committee to the polls",
+          "paragraphs": [
+            "San Francisco had seen a Committee of Vigilance in 1851. Five years later a second committee hanged four men outside the courts. This time, after the committee disbanded, its officers, members and supporters organized an election ticket. Lell Hawley Woolley recalled that the vigilantes had demanded the resignations of city officials. On November 4, voters replaced them with candidates chosen by the new party. [LOCAL_031; LOCAL_032; LOCAL_033]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-san-francisco-2",
+          "heading": "A smaller government",
+          "paragraphs": [
+            "The victors took office as San Francisco consolidated city and county government and lost the southern part of the peninsula to San Mateo County. One board of supervisors replaced three bodies. Charles Murdock, a printer who later covered the supervisors for the San Francisco Call, credited the new board under E. W. Burr with cutting expenditures. He also thought the city’s leaders showed little foresight. [LOCAL_034]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-san-francisco-3",
+          "heading": "The supervisor who broke the streak",
+          "paragraphs": [
+            "Murdock singled out one supervisor for initiative, Frank McCoppin. In 1867 McCoppin won the mayoralty as a Democrat, ending a run of victories by candidates the People’s Party endorsed. The city organization had grown out of the violence of 1856, decades before the agrarian Populists adopted the same party name nationally. [LOCAL_034; LOCAL_035]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_031",
+        "LOCAL_032",
+        "LOCAL_033",
+        "LOCAL_034",
+        "LOCAL_035"
+      ],
+      "relatedIds": [
+        "aph-workingmens-party-of-california",
+        "aph-union-labor-party-of-san-francisco",
+        "aph-peoples-party-or-populist-party"
+      ],
+      "timelineYear": 1856,
+      "indexedPeriod": {
+        "from": 1856,
+        "to": 1867
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-independent-party-of-california",
+      "title": "People’s Independent Party of California",
+      "aliases": [
+        "Dolly Vardens",
+        "Dolly Varden Party of California",
+        "California People’s Independent Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1873–1875 · Legislative and state campaigns",
+      "scopeLabel": "California state party and county conventions",
+      "summary": "California’s fight over public subsidies for railroads split the governing Republicans. The coalition that emerged earned a nickname borrowed from a particularly colorful pattern of cloth.",
+      "sections": [
+        {
+          "id": "aph-peoples-independent-party-of-california-1",
+          "heading": "The governor breaks ranks",
+          "paragraphs": [
+            "Newton Booth had gone from the wholesale grocery business to the California Senate and then the governor’s office. He won the governorship as a Republican in 1871 after campaigning against subsidies to railroads. In 1873 he helped organize an independent party. Its mixture of political backgrounds reminded contemporaries of the varied colors and designs of Dolly Varden calico. [LOCAL_036; LOCAL_037; LOCAL_038]"
+          ]
+        },
+        {
+          "id": "aph-peoples-independent-party-of-california-2",
+          "heading": "A Senate seat from Sacramento",
+          "paragraphs": [
+            "Legislative elections carried an extra prize in an era when state lawmakers still elected U.S. senators. With support from the Dolly Vardens, Booth won a seat in Washington. He continued to govern California while waiting for his Senate term to begin, provoking a dispute over whether the state constitution should permit such an arrangement. He resigned on February 27, 1875, and began his Senate term on March 4. [LOCAL_036; LOCAL_039; LOCAL_040]"
+          ]
+        },
+        {
+          "id": "aph-peoples-independent-party-of-california-3",
+          "heading": "A county treasurer by acclamation",
+          "paragraphs": [
+            "The Independent label also appeared in local contests. At the 1875 Los Angeles County convention, Thomas Garey nominated F. P. F. Temple for treasurer. Patrick Tonner moved to nominate him by acclamation. Temple went on to win, the only candidate outside the Democratic Party to secure a local office there that year. [LOCAL_041]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_036",
+        "LOCAL_037",
+        "LOCAL_038",
+        "LOCAL_039",
+        "LOCAL_040",
+        "LOCAL_041"
+      ],
+      "relatedIds": [
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-anti-monopoly-party",
+        "aph-workingmens-party-of-california"
+      ],
+      "timelineYear": 1873,
+      "indexedPeriod": {
+        "from": 1873,
+        "to": 1875
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-citizens-league-of-new-orleans",
+      "title": "Citizens’ League of New Orleans",
+      "aliases": [
+        "Citizens League",
+        "Walter C. Flower",
+        "Charles F. Buck",
+        "Paul Capdevielle"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1896–1900",
+      "scopeLabel": "New Orleans, Louisiana · local reform ticket",
+      "summary": "In 1896 a network of ward clubs swept the regular Democratic organization out of New Orleans City Hall. The Citizens’ League held power for one mayoral term. Its victory gave reformers a chance to rewrite the rules for running the city.",
+      "sections": [
+        {
+          "id": "aph-citizens-league-of-new-orleans-1",
+          "heading": "From one ward to a ticket",
+          "paragraphs": [
+            "In January organizers began building clubs in the Eleventh Ward and across the city. The Citizens Party, which drew support from workingmen, joined the effort. The league chose Walter C. Flower, a former Cotton Exchange president, to face Congressman Charles F. Buck for mayor. [LOCAL_042; LOCAL_046]"
+          ]
+        },
+        {
+          "id": "aph-citizens-league-of-new-orleans-2",
+          "heading": "A smaller council",
+          "paragraphs": [
+            "Flower won 28,345 votes to Buck’s 17,295. The rest of the league ticket won as well. A new city charter cut the council from thirty members to seventeen. Reformers also sought to put municipal hiring under civil service rules, threatening the use of city jobs to reward political loyalty. [LOCAL_042; LOCAL_044; LOCAL_045]"
+          ]
+        },
+        {
+          "id": "aph-citizens-league-of-new-orleans-3",
+          "heading": "The regulars return",
+          "paragraphs": [
+            "Four years later the regular Democrats returned to office under Paul Capdevielle. The charter and Flower’s mayoral papers give readers two ways to follow the changes, from the powers granted on paper to the business that reached the mayor’s desk. [LOCAL_043; LOCAL_044; LOCAL_045; LOCAL_046]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_042",
+        "LOCAL_043",
+        "LOCAL_044",
+        "LOCAL_045",
+        "LOCAL_046"
+      ],
+      "relatedIds": [
+        "aph-charter-committee-of-cincinnati",
+        "aph-city-fusion-party-of-new-york",
+        "aph-citizens-charter-association-of-dallas"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1896,
+        "to": 1900
+      },
+      "coverage": {
+        "stateCodes": [
+          "LA"
+        ]
+      }
+    },
+    {
+      "id": "aph-citizens-union-of-new-york-city",
+      "title": "Citizens Union of New York City",
+      "aliases": [
+        "Citizens’ Union",
+        "Seth Low fusion ticket",
+        "Citizens Union"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1897–1908 as a municipal party",
+      "scopeLabel": "Municipal reform party in New York City, New York",
+      "summary": "Citizens Union entered the first mayoral election for Greater New York with a candidate who had already been mayor of Brooklyn. It took two campaigns and a deal with the Republicans to put Seth Low in City Hall.",
+      "sections": [
+        {
+          "id": "aph-citizens-union-of-new-york-city-1",
+          "heading": "Four boroughs nominate a Brooklyn mayor",
+          "paragraphs": [
+            "In 1897 Low was president of Columbia University. A Citizens Union committee representing Manhattan, the Bronx, Queens and Richmond nominated him for mayor of the consolidated city. The separate committee backing Low in Brooklyn had asked for a delay and took no part in the nomination. Low lost the election, and Tammany Hall’s Robert Van Wyck took office. [LOCAL_047; LOCAL_048; LOCAL_049]"
+          ]
+        },
+        {
+          "id": "aph-citizens-union-of-new-york-city-2",
+          "heading": "A fusion ticket reaches the courts",
+          "paragraphs": [
+            "In 1901 Republicans and Citizens Union backed Low together. Among the other candidates who won on his ticket was Raymond Ingersoll, a young lawyer who had worked with boys’ clubs in a Lower East Side settlement house. Brooklyn elected him magistrate at large. Six months later a state court ruled the office unconstitutional, ending his term almost as soon as it began. [LOCAL_049; LOCAL_050; LOCAL_051]"
+          ]
+        },
+        {
+          "id": "aph-citizens-union-of-new-york-city-3",
+          "heading": "From nominations to a voters directory",
+          "paragraphs": [
+            "Low’s administration pursued civil service reforms and challenged graft in the police department. He lost his reelection bid in 1903. Helping to elect a mayor exposed Citizens Union to requests for public jobs, a practice the reformers themselves wanted to end. In 1908 the group abandoned party organization to avoid patronage. Two years later it published its first directory assessing candidates for voters. [LOCAL_047; LOCAL_049]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_047",
+        "LOCAL_048",
+        "LOCAL_049",
+        "LOCAL_050",
+        "LOCAL_051"
+      ],
+      "relatedIds": [
+        "aph-united-labor-party-and-the-henry-george-coalition",
+        "aph-independence-party-and-hearsts-independence-league",
+        "aph-city-fusion-party-of-new-york"
+      ],
+      "timelineYear": 1901,
+      "indexedPeriod": {
+        "from": 1897,
+        "to": 1908
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-city-party-of-philadelphia",
+      "title": "City Party of Philadelphia",
+      "aliases": [
+        "Philadelphia City Party",
+        "Committee of Seventy’s City Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1905–1907 election campaigns",
+      "scopeLabel": "Municipal and county ticket in Philadelphia, Pennsylvania",
+      "summary": "A Philadelphia watchdog group financed its own political party during a fight over the city gas works. In six elections the Committee of Seventy tested how far it could go in selecting and backing candidates.",
+      "sections": [
+        {
+          "id": "aph-city-party-of-philadelphia-1",
+          "heading": "A public utility becomes a campaign issue",
+          "paragraphs": [
+            "Philadelphia’s Republican organization drew strength from municipal business. The Vare brothers, for instance, built a street-cleaning business on public contracts and used their wealth to organize campaigns. In May 1905, public opposition and Mayor John Weaver’s veto helped force the withdrawal of a plan to extend United Gas Improvement’s lease of the city gas works. The Committee of Seventy gave opponents of the Republican organization a place on the ballot by organizing the City Party. [LOCAL_052; LOCAL_053; LOCAL_056; LOCAL_057]"
+          ]
+        },
+        {
+          "id": "aph-city-party-of-philadelphia-2",
+          "heading": "An unusual march to City Hall",
+          "paragraphs": [
+            "On September 20, 1905, City Party delegates selected candidates for sheriff, coroner, city commissioner and two judgeships. They kept two sitting judges who already had Republican nominations. The Democratic county convention endorsed the City Party ticket that evening. After the nominations, delegates and alternates marched to City Hall, where supporters lifted Mayor John Weaver onto a table to address them. [LOCAL_054]"
+          ]
+        },
+        {
+          "id": "aph-city-party-of-philadelphia-3",
+          "heading": "The price of taking sides",
+          "paragraphs": [
+            "Edwin Owen Lewis left the Democratic Party to manage the City Party campaign. In 1907 he won a council seat for Philadelphia’s 27th Ward and served two years. By then the Committee of Seventy had begun to question whether it could claim independence while running campaigns. It dissolved the party after 1907 and continued to press state legislators for changes in election law and the civil service. [LOCAL_052; LOCAL_055]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_052",
+        "LOCAL_053",
+        "LOCAL_054",
+        "LOCAL_055",
+        "LOCAL_056",
+        "LOCAL_057"
+      ],
+      "relatedIds": [
+        "aph-democratic-party-institutional-origins",
+        "aph-republican-party-institutional-origins",
+        "aph-charter-committee-of-cincinnati",
+        "aph-city-fusion-party-of-new-york"
+      ],
+      "timelineYear": 1905,
+      "indexedPeriod": {
+        "from": 1905,
+        "to": 1907
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-municipal-ownership-party-of-seattle",
+      "title": "Municipal Ownership Party of Seattle",
+      "aliases": [
+        "Seattle Municipal Ownership ticket",
+        "Municipal Ownership League of Seattle",
+        "Seattle City Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1906–1907 · Mayoral ticket and reorganization",
+      "scopeLabel": "Municipal ticket in Seattle, Washington",
+      "summary": "The question of who should run Seattle’s utilities brought reformers and Democrats together in 1906. Their candidate for mayor won by fifteen votes.",
+      "sections": [
+        {
+          "id": "aph-municipal-ownership-party-of-seattle-1",
+          "heading": "A convention over public utilities",
+          "paragraphs": [
+            "After the great fire of 1889, Seattle took an increasing interest in owning its water and power systems. Engineer George Cotterill led a Municipal Ownership League that also supported labor reforms and women’s suffrage. In January 1906 a mass convention took up the election of a city ticket. The league gave the new party both its name and its central campaign issue. [LOCAL_058; LOCAL_059; LOCAL_060]"
+          ]
+        },
+        {
+          "id": "aph-municipal-ownership-party-of-seattle-2",
+          "heading": "A pledge with consequences",
+          "paragraphs": [
+            "Democrats stepped aside for the ticket headed by Judge William Hickman Moore. The decision caused trouble among local Socialists. Three members who attended the convention pledged to support the ticket even though their party was a competitor. A Socialist state committeewoman in North Yakima moved to revoke the Seattle organization’s charter for failing to discipline the three. [LOCAL_060; LOCAL_061]"
+          ]
+        },
+        {
+          "id": "aph-municipal-ownership-party-of-seattle-3",
+          "heading": "A premature victory report",
+          "paragraphs": [
+            "On March 7 the Morning Oregonian reported that Moore’s Republican opponent, Riplinger, had won. The next day its editorial page was explaining why Moore had prevailed. Seattle’s election records give Moore 8,490 votes to Riplinger’s 8,475. The municipal archives list Moore as a Democrat, preserving a second affiliation alongside the ticket he headed. In 1907 the organizers adopted the City Party name. [LOCAL_058; LOCAL_061; LOCAL_062; LOCAL_063; LOCAL_064]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_058",
+        "LOCAL_059",
+        "LOCAL_060",
+        "LOCAL_061",
+        "LOCAL_062",
+        "LOCAL_063",
+        "LOCAL_064"
+      ],
+      "relatedIds": [
+        "aph-washington-commonwealth-federation",
+        "aph-charter-committee-of-cincinnati",
+        "aph-socialist-party-of-america"
+      ],
+      "timelineYear": 1906,
+      "indexedPeriod": {
+        "from": 1906,
+        "to": 1907
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-independent-voters-association-of-north-dakota",
+      "title": "Independent Voters Association of North Dakota",
+      "aliases": [
+        "North Dakota Independent Voters Association",
+        "Independent Voters’ Association",
+        "North Dakota IVA"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1918–1924 organizing and recall campaigns",
+      "scopeLabel": "North Dakota · Statewide electoral coalition",
+      "summary": "Opponents of the Nonpartisan League organized across Republican and Democratic lines. Their campaign unseated a governor and two fellow officeholders while voters protected the state bank.",
+      "sections": [
+        {
+          "id": "aph-independent-voters-association-of-north-dakota-1",
+          "heading": "The newspaper in Fargo",
+          "paragraphs": [
+            "In December 1918 opponents of the Nonpartisan League formed the Independent Voters Association. Its Fargo newspaper, The Independent, gave readers the news of a split in the governing movement. Attorney General William Langer and two other elected officials had turned against League leader Arthur Townley. The association also gathered enough signatures to force a public vote on seven League laws. [LOCAL_065]"
+          ]
+        },
+        {
+          "id": "aph-independent-voters-association-of-north-dakota-2",
+          "heading": "Seven laws survive the vote",
+          "paragraphs": [
+            "Voters upheld all seven laws. The measure establishing the Bank of North Dakota fared best, winning by 13,256 votes. The association then campaigned against League candidates through both major parties in 1920. Governor Lynn Frazier still won a third term. That spring, however, North Dakotans had approved a constitutional amendment that gave his opponents another route to the governor’s office. [LOCAL_065; LOCAL_066; LOCAL_067]"
+          ]
+        },
+        {
+          "id": "aph-independent-voters-association-of-north-dakota-3",
+          "heading": "A recall with a divided result",
+          "paragraphs": [
+            "By September 1921 organizers had delivered petitions bearing 73,000 signatures. On October 28 voters replaced Frazier with Ragnvald Nestos and removed Attorney General William Lemke and agriculture commissioner John Hagan. On the same ballot they rejected six initiatives aimed at the state bank and its oversight. Nestos took office in November. The League regained the governorship when Arthur Sorlie defeated him in 1924. [LOCAL_066; LOCAL_067; LOCAL_068; LOCAL_069; LOCAL_070]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_065",
+        "LOCAL_066",
+        "LOCAL_067",
+        "LOCAL_068",
+        "LOCAL_069",
+        "LOCAL_070"
+      ],
+      "relatedIds": [
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-union-party-of-1936",
+        "aph-republican-party-institutional-origins"
+      ],
+      "timelineYear": 1921,
+      "indexedPeriod": {
+        "from": 1918,
+        "to": 1924
+      },
+      "coverage": {
+        "stateCodes": [
+          "ND"
+        ]
+      }
+    },
+    {
+      "id": "aph-citizens-charter-association-of-dallas",
+      "title": "Citizens Charter Association of Dallas",
+      "aliases": [
+        "CCA",
+        "Citizens Charter Association",
+        "Anita Martínez",
+        "Forward Dallas"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1930–1977",
+      "scopeLabel": "Dallas, Texas · local nonpartisan slate",
+      "summary": "For much of the twentieth century, Dallas held nonpartisan municipal elections in which one organization usually chose the winning team. The Citizens Charter Association grew out of a fight over how the city should hire its chief administrator.",
+      "sections": [
+        {
+          "id": "aph-citizens-charter-association-of-dallas-1",
+          "heading": "Thirty-nine amendments",
+          "paragraphs": [
+            "Mayor J. Waddy Tate twice vetoed proposals to put a council-manager plan before voters. Charter advocates finally secured a vote on 39 amendments on October 10, 1930. In 1931 the association’s candidates won all nine seats on the new council. [LOCAL_071; LOCAL_072]"
+          ]
+        },
+        {
+          "id": "aph-citizens-charter-association-of-dallas-2",
+          "heading": "Who chose the council?",
+          "paragraphs": [
+            "Under citywide voting, a slate with broad support among white voters could carry every seat. Black organizers in the Progressive Voters League helped the rival Forward Dallas ticket break the association’s control in the mid-1930s. By 1969 the association itself backed George Allen and Anita Martínez, the first Hispanic member of the council. [LOCAL_071; LOCAL_073; LOCAL_074]"
+          ]
+        },
+        {
+          "id": "aph-citizens-charter-association-of-dallas-3",
+          "heading": "District elections change the contest",
+          "paragraphs": [
+            "A federal district court found that the citywide system diluted minority voting strength. Dallas used eight district seats and three at-large seats in 1975. The association lost its majority and dissolved in 1977. The Supreme Court later reviewed the legal standing of the replacement plan. [LOCAL_071; LOCAL_072; LOCAL_075]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_071",
+        "LOCAL_072",
+        "LOCAL_073",
+        "LOCAL_074",
+        "LOCAL_075"
+      ],
+      "relatedIds": [
+        "aph-charter-committee-of-cincinnati",
+        "aph-city-fusion-party-of-new-york",
+        "aph-good-government-league-of-san-antonio",
+        "aph-citizens-league-of-new-orleans"
+      ],
+      "timelineYear": 1931,
+      "indexedPeriod": {
+        "from": 1930,
+        "to": 1977
+      },
+      "coverage": {
+        "stateCodes": [
+          "TX"
+        ]
+      }
+    },
+    {
+      "id": "aph-cambridge-civic-association",
+      "title": "Cambridge Civic Association",
+      "aliases": [
+        "CCA",
+        "Cambridge Civic Association slate"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1945–2003, council slates",
+      "scopeLabel": "Local electoral association in Cambridge, Massachusetts",
+      "summary": "Cambridge voters ranked individual candidates for City Council and School Committee. The Cambridge Civic Association helped voters choose among them by endorsing groups of candidates who agreed on how the city should be governed.",
+      "sections": [
+        {
+          "id": "aph-cambridge-civic-association-1",
+          "heading": "An election with nine winners",
+          "paragraphs": [
+            "Beginning in 1945, the association put together council slates to fight patronage and improve municipal administration. In Cambridge candidates for all nine council seats compete citywide. Voters number their choices, and ballots can transfer from a candidate who has more votes than needed or one who drops out of the count. Candidates therefore asked supporters of fellow slate members to consider ranking them second or third. [LOCAL_076; LOCAL_077; LOCAL_078]"
+          ]
+        },
+        {
+          "id": "aph-cambridge-civic-association-2",
+          "heading": "Housing divides the reformers",
+          "paragraphs": [
+            "A proposal to clear housing in East Cambridge in the 1960s forced the association to confront a question about urban renewal. Where would displaced residents live? The group pressed for improvements to existing homes and helped defeat the proposal. Some more conservative supporters left. The association also fought plans for the Inner Belt highway through residential neighborhoods and became a leading supporter of rent control. [LOCAL_079]"
+          ]
+        },
+        {
+          "id": "aph-cambridge-civic-association-3",
+          "heading": "Winning a seat and choosing a mayor",
+          "paragraphs": [
+            "The council chooses a mayor from its membership. After the 1993 election, association candidate Kenneth Reeves won a second consecutive term as mayor with help from councillors outside the slate. The next year Massachusetts voters chose to abolish rent control, depriving the association of a central issue. It continued organizing competitive council slates through 2003. [LOCAL_076; LOCAL_077; LOCAL_080]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_076",
+        "LOCAL_077",
+        "LOCAL_078",
+        "LOCAL_079",
+        "LOCAL_080"
+      ],
+      "relatedIds": [
+        "aph-charter-committee-of-cincinnati",
+        "aph-city-fusion-party-of-new-york"
+      ],
+      "timelineYear": 1993,
+      "indexedPeriod": {
+        "from": 1945,
+        "to": 2003
+      },
+      "coverage": {
+        "stateCodes": [
+          "MA"
+        ]
+      }
+    },
+    {
+      "id": "aph-good-government-league-of-san-antonio",
+      "title": "Good Government League of San Antonio",
+      "aliases": [
+        "GGL",
+        "Lila Cockrell",
+        "Félix Treviño",
+        "Tom Powell"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1955–1976",
+      "scopeLabel": "San Antonio, Texas · local nonpartisan slate",
+      "summary": "A San Antonio voter in the 1960s could cast a ballot for a full slate of council candidates endorsed by the Good Government League. Business leaders used that power to defend a system in which a professional manager ran city departments.",
+      "sections": [
+        {
+          "id": "aph-good-government-league-of-san-antonio-1",
+          "heading": "The first slate",
+          "paragraphs": [
+            "In 1955 chamber of commerce president Tom Powell and allies of businessman Walter McAllister helped organize the league. Its candidates won control of the council in citywide elections. The league expected council members to leave hiring decisions to the city manager. [LOCAL_081; LOCAL_085]"
+          ]
+        },
+        {
+          "id": "aph-good-government-league-of-san-antonio-2",
+          "heading": "The West Side and City Hall",
+          "paragraphs": [
+            "A place on the slate gave candidates an advantage across the city. It also raised questions about whose interests they represented. Félix Treviño faced criticism for accepting league support while working to secure improvements for West Side residents. In 1963 Lila Cockrell became the first woman on the league’s council ticket. [LOCAL_082; LOCAL_083]"
+          ]
+        },
+        {
+          "id": "aph-good-government-league-of-san-antonio-3",
+          "heading": "The end of citywide slates",
+          "paragraphs": [
+            "Cockrell won the April 1975 mayoral runoff as the league lost its council majority. The organization disbanded the next year. In 1977 voters approved ten single-member council districts, leaving the mayor as the one official elected by the whole city to sit on the council. [LOCAL_081; LOCAL_082; LOCAL_084]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_081",
+        "LOCAL_082",
+        "LOCAL_083",
+        "LOCAL_084",
+        "LOCAL_085"
+      ],
+      "relatedIds": [
+        "aph-charter-committee-of-cincinnati",
+        "aph-city-fusion-party-of-new-york",
+        "aph-citizens-charter-association-of-dallas"
+      ],
+      "timelineYear": 1975,
+      "indexedPeriod": {
+        "from": 1955,
+        "to": 1976
+      },
+      "coverage": {
+        "stateCodes": [
+          "TX"
+        ]
+      }
+    },
+    {
+      "id": "aph-national-democratic-party-of-alabama",
+      "title": "National Democratic Party of Alabama",
+      "aliases": [
+        "NDPA",
+        "John L. Cashin Jr.",
+        "Greene County",
+        "Hadnott v. Amos"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1968–1976",
+      "scopeLabel": "Alabama state party",
+      "summary": "In Alabama in 1968, a voter could support the national Democratic ticket and still have few opportunities to elect Black candidates at home. Huntsville dentist John Cashin helped organize a separate state party to contest those local offices.",
+      "sections": [
+        {
+          "id": "aph-national-democratic-party-of-alabama-1",
+          "heading": "The eagle on the ballot",
+          "paragraphs": [
+            "Delegates met on July 20, 1968. The regular Democrats already had the donkey, so the new party adopted an eagle. Its distinctive emblem helped voters find its candidates in a crowded field of local and statewide races. [LOCAL_086; LOCAL_087]"
+          ]
+        },
+        {
+          "id": "aph-national-democratic-party-of-alabama-2",
+          "heading": "An election held twice",
+          "paragraphs": [
+            "The Greene County probate judge left the party’s candidates off the November ballot. In Hadnott v. Amos, the U.S. Supreme Court ordered another election. On July 29, 1969, Black candidates won majorities on the county commission and school board. Residents still mark the anniversary as Freedom Day. [LOCAL_088; LOCAL_090]"
+          ]
+        },
+        {
+          "id": "aph-national-democratic-party-of-alabama-3",
+          "heading": "Looking beyond the governor’s race",
+          "paragraphs": [
+            "Cashin challenged George Wallace for governor in 1970 and took about 15 percent of the vote. The organization dissolved in 1976. Interviews with Cashin and Greene County’s William McKinley Branch preserve a local perspective on the campaigns that changed who governed the county. [LOCAL_086; LOCAL_087; LOCAL_089]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_086",
+        "LOCAL_087",
+        "LOCAL_088",
+        "LOCAL_089",
+        "LOCAL_090"
+      ],
+      "relatedIds": [
+        "aph-democratic-party-institutional-origins",
+        "aph-lowndes-county-freedom-organization",
+        "aph-mississippi-freedom-democratic-party-mfdp",
+        "aph-progressive-democratic-party-of-south-carolina"
+      ],
+      "timelineYear": 1969,
+      "indexedPeriod": {
+        "from": 1968,
+        "to": 1976
+      },
+      "coverage": {
+        "stateCodes": [
+          "AL"
+        ]
+      }
+    },
+    {
+      "id": "aph-d-c-statehood-party",
+      "title": "D.C. Statehood Party",
+      "aliases": [
+        "DC Statehood Party",
+        "Julius Hobson",
+        "Josephine Butler",
+        "Hilda Mason",
+        "Washington DC"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1970–1999",
+      "scopeLabel": "District of Columbia · local party",
+      "summary": "The D.C. Statehood Party asked how Washington residents could gain voting representation in Congress. Its organizers proposed keeping a small federal district around the seat of government and admitting the rest of the city as a state.",
+      "sections": [
+        {
+          "id": "aph-d-c-statehood-party-1",
+          "heading": "The delegate campaign",
+          "paragraphs": [
+            "Julius Hobson made that proposal central to his 1971 campaign against Walter Fauntroy for the District’s nonvoting seat in the House. Fauntroy won. Hobson and fellow organizers, including Josephine Butler and Hilda and Charles Mason, helped build a party that outlasted the contest. [LOCAL_091; LOCAL_092]"
+          ]
+        },
+        {
+          "id": "aph-d-c-statehood-party-2",
+          "heading": "A place on the council",
+          "paragraphs": [
+            "The party supported the limited home rule Congress approved in 1973. Hobson won an at-large seat on the new council in 1974. After his death, Hilda Mason won the special election on July 19, 1977. A surviving campaign button records that appeal to voters. [LOCAL_093; LOCAL_094; LOCAL_096]"
+          ]
+        },
+        {
+          "id": "aph-d-c-statehood-party-3",
+          "heading": "From initiative to merger",
+          "paragraphs": [
+            "Statehood advocates won a citywide vote in 1980 to call a constitutional convention. Mason continued to serve through 1998. In 1999 the party joined with local Greens to form the D.C. Statehood Green Party. [LOCAL_095; LOCAL_096]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_091",
+        "LOCAL_092",
+        "LOCAL_093",
+        "LOCAL_094",
+        "LOCAL_095",
+        "LOCAL_096"
+      ],
+      "relatedIds": [
+        "aph-green-parties-and-the-green-party-of-the-united-states",
+        "aph-peoples-party-of-the-1970s"
+      ],
+      "timelineYear": 1977,
+      "indexedPeriod": {
+        "from": 1970,
+        "to": 1999
+      },
+      "coverage": {
+        "stateCodes": [
+          "DC"
+        ]
+      }
+    },
+    {
+      "id": "aph-right-to-life-party-of-new-york",
+      "title": "Right to Life Party of New York",
+      "aliases": [
+        "New York State Right to Life Party",
+        "New York Right to Life Party",
+        "RTL",
+        "NYRTLP"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1978–2002 on the state ballot, petition campaigns through at least 2007",
+      "scopeLabel": "New York statewide party and local petition tickets",
+      "summary": "New York’s Right to Life Party used a separate ballot line to support candidates opposed to abortion. The line depended on one statewide result every four years, even when the party’s main interest lay farther down the ballot.",
+      "sections": [
+        {
+          "id": "aph-right-to-life-party-of-new-york-1",
+          "heading": "A national campaign and a state ticket",
+          "paragraphs": [
+            "After New York liberalized its abortion law in 1970, Ellen McCormack and other women on Long Island organized the Pro-Life Action Committee. McCormack sought the Democratic presidential nomination in 1976 and became the first woman to qualify for federal presidential matching funds. Two years later she ran for lieutenant governor on New York’s Right to Life ticket. In 1980 the party nominated her for president. [LOCAL_097; LOCAL_098]"
+          ]
+        },
+        {
+          "id": "aph-right-to-life-party-of-new-york-2",
+          "heading": "The importance of 50,000 votes",
+          "paragraphs": [
+            "The party sometimes endorsed a Democrat or Republican who supported restrictions on abortion. More often it nominated a candidate running only on its line. Under New York’s rules at the time, 50,000 votes for governor qualified a party for automatic ballot access. In 1998 the Reynolds and Prior ticket cleared that mark by 6,683 votes, securing a place for the next four years. [APH_REG23; REF_135]"
+          ]
+        },
+        {
+          "id": "aph-right-to-life-party-of-new-york-3",
+          "heading": "Petitions in Westchester",
+          "paragraphs": [
+            "Gerard Cronin and Stasia T. Vogel headed the ticket in 2002. Their 44,195 votes cost the party automatic access. Local organizers could still gather signatures for particular contests. In the Ninth Judicial District, which includes Westchester County, Right to Life candidates appeared in elections for the state Supreme Court in 2004, 2005 and 2007. The strongest of the party’s candidates in 2005 took just over four percent. [REF_137; LOCAL_099]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_097",
+        "LOCAL_098",
+        "APH_REG23",
+        "REF_135",
+        "REF_137",
+        "LOCAL_099"
+      ],
+      "relatedIds": [
+        "aph-liberal-party-of-new-york",
+        "aph-conservative-party-of-new-york-state",
+        "aph-independence-party-of-new-york",
+        "aph-working-families-party"
+      ],
+      "timelineYear": 1998,
+      "indexedPeriod": {
+        "from": 1978,
+        "to": 2007
+      },
+      "referenceNotes": [
+        {
+          "id": "APH_REG23",
+          "note": "The chapter on political parties compares endorsement practices and the former gubernatorial vote threshold.",
+          "url": "https://rockinst.org/wp-content/uploads/2017/10/New-York-State-Government-Second-Edition.pdf#page=586"
+        },
+        {
+          "id": "REF_135",
+          "note": "The certification reports 56,683 votes for Reynolds and Prior and identifies the qualifying parties.",
+          "url": "https://elections.ny.gov/system/files/documents/2023/10/12-16-98-1998-election-results-certified-by-state-board-of-canvassers.pdf#page=2"
+        },
+        {
+          "id": "REF_137",
+          "note": "The state lists Cronin and Vogel on the Right to Life line and provides downloadable returns."
+        }
+      ],
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-santa-monicans-for-renters-rights",
+      "title": "Santa Monicans for Renters’ Rights",
+      "aliases": [
+        "SMRR",
+        "Santa Monicans for Renters Rights"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1978–1984 · First council campaigns",
+      "scopeLabel": "Municipal electoral coalition in Santa Monica, California",
+      "summary": "Santa Monicans for Renters’ Rights combined a campaign for a rent control charter amendment with a slate of candidates for City Council. Its organizing continued through membership meetings and candidate endorsements.",
+      "sections": [
+        {
+          "id": "aph-santa-monicans-for-renters-rights-1",
+          "heading": "Rewriting a defeated proposal",
+          "paragraphs": [
+            "Senior tenants helped put rent control before Santa Monica voters in June 1978. The proposal lost. Organizers went back to attorney Robert Myers and changed the language to exempt owner-occupied buildings with up to three units. The coalition drew together tenant activists, the Santa Monica Democratic Club and a local chapter of the Campaign for Economic Democracy. [LOCAL_100; LOCAL_101]"
+          ]
+        },
+        {
+          "id": "aph-santa-monicans-for-renters-rights-2",
+          "heading": "Two elections at the union hall",
+          "paragraphs": [
+            "On April 10, 1979, supporters gathered at the Retail Clerks union hall to celebrate the passage of Proposition A. Two council candidates backed by the coalition also won. On April 14, 1981, volunteers heard even better news at the hall. All four candidates on their council slate had won, giving the organization its first majority. Ruth Yannatta Goldway became mayor. [LOCAL_100; LOCAL_102; LOCAL_103]"
+          ]
+        },
+        {
+          "id": "aph-santa-monicans-for-renters-rights-3",
+          "heading": "What to do with a majority",
+          "paragraphs": [
+            "The council’s new majority imposed a moratorium on commercial development and set up task forces for residents to help shape policy. In 1984 the coalition lost its council majority and reorganized as a membership group. Its endorsements remained valuable enough that local candidates competed for the backing of delegates at annual conventions decades later. [LOCAL_100; LOCAL_102; LOCAL_104; LOCAL_105]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_100",
+        "LOCAL_101",
+        "LOCAL_102",
+        "LOCAL_103",
+        "LOCAL_104",
+        "LOCAL_105"
+      ],
+      "relatedIds": [
+        "aph-charter-committee-of-cincinnati",
+        "aph-human-rights-party-of-michigan-especially-ann-arbor",
+        "aph-vermont-progressive-party"
+      ],
+      "timelineYear": 1981,
+      "indexedPeriod": {
+        "from": 1978,
+        "to": 1984
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-harold-washington-party",
+      "title": "Harold Washington Party",
+      "aliases": [
+        "Harold Washington Party of Chicago",
+        "Harold Washington Party of Cook County"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1989–1995 city and county campaigns",
+      "scopeLabel": "Illinois · Chicago and Cook County",
+      "summary": "A party named for Chicago’s first Black mayor contested three mayoral races. Its attempt to carry that name into the suburbs led to a Supreme Court decision about who could appear on a county ballot.",
+      "sections": [
+        {
+          "id": "aph-harold-washington-party-1",
+          "heading": "A divided City Council",
+          "paragraphs": [
+            "When Harold Washington died in November 1987, two of his allies competed to succeed him. Chicago’s City Council debated for nineteen hours before choosing Eugene Sawyer over Fourth Ward alderman Timothy Evans as acting mayor. Evans returned to the contest in April 1989 on the Harold Washington Party ticket. With Jesse Jackson campaigning for him, he took about two votes in five and finished second to Democrat Richard M. Daley. [LOCAL_106; LOCAL_107]"
+          ]
+        },
+        {
+          "id": "aph-harold-washington-party-2",
+          "heading": "A new party across the city line",
+          "paragraphs": [
+            "The party had established itself in Chicago. To run for Cook County offices in 1990, it had to qualify again. Its slate included candidates for sheriff, assessor and county board president. Organizers gathered 44,000 signatures for their city district petition but just 7,800 for the suburban district, well below the 25,000 required there. Opponents argued that the shortfall should disqualify the entire ticket. [LOCAL_108; LOCAL_109]"
+          ]
+        },
+        {
+          "id": "aph-harold-washington-party-3",
+          "heading": "Which candidates could stay?",
+          "paragraphs": [
+            "In October 1990 the U.S. Supreme Court intervened to put candidates back on the ballot. Its 1992 opinion allowed Illinois to enforce the suburban requirement while protecting candidates who had qualified elsewhere in the county. Back in Chicago, former appellate judge R. Eugene Pincham ran for mayor under the party name in 1991 and Lawrence Redmond followed in 1995. [LOCAL_109; LOCAL_110; LOCAL_111]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_106",
+        "LOCAL_107",
+        "LOCAL_108",
+        "LOCAL_109",
+        "LOCAL_110",
+        "LOCAL_111"
+      ],
+      "relatedIds": [
+        "aph-democratic-party-institutional-origins",
+        "aph-freedom-now-party",
+        "aph-city-fusion-party-of-new-york"
+      ],
+      "timelineYear": 1989,
+      "indexedPeriod": {
+        "from": 1989,
+        "to": 1995
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-dane",
+      "title": "Progressive Dane",
+      "aliases": [
+        "ProDane",
+        "Progressive Dane County"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1992–2017 first twenty-five years",
+      "scopeLabel": "Wisconsin · Madison and Dane County",
+      "summary": "Progressive Dane built an independent local party around endorsements for city, school and county offices. Its members expected elected officials to keep meeting with one another after the campaign.",
+      "sections": [
+        {
+          "id": "aph-progressive-dane-1",
+          "heading": "Eight candidates for the council",
+          "paragraphs": [
+            "Progressive Dane began organizing in 1992. By the spring of 1993 it had endorsed eight candidates for Madison’s Common Council. One was Bert Zipperer of District 6, an advocate for extending city benefits to same-sex partners. During the campaign, a local organization scheduled a debate between Zipperer and challenger Becky Steinhoff devoted to gay and lesbian civil rights. [LOCAL_112; LOCAL_113]"
+          ]
+        },
+        {
+          "id": "aph-progressive-dane-2",
+          "heading": "From a neighborhood board to the council chair",
+          "paragraphs": [
+            "When founding member Marsha Rummel ran in District 6 in 2007, she brought experience as president of the Marquette Neighborhood Association and manager of a cooperative bookstore. In a campaign interview she discussed the difficulty of adding affordable homes as construction slowed. Ten years later, on April 18, 2017, her fellow council members elected her president by unanimous consent. [LOCAL_114; LOCAL_115]"
+          ]
+        },
+        {
+          "id": "aph-progressive-dane-3",
+          "heading": "After the endorsement",
+          "paragraphs": [
+            "Madison school board member Anna Mueller Moffit credited party volunteers with teaching her how to run a campaign and helping organize the daily work. After election, the party’s written rules call for members to meet in caucuses. An officeholder who anticipates voting against the platform because of a district concern is expected to alert fellow caucus members and the steering committee in advance. [LOCAL_116; LOCAL_117]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_112",
+        "LOCAL_113",
+        "LOCAL_114",
+        "LOCAL_115",
+        "LOCAL_116",
+        "LOCAL_117"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-wisconsin",
+        "aph-human-rights-party-of-michigan-especially-ann-arbor",
+        "aph-charter-committee-of-cincinnati"
+      ],
+      "timelineYear": 1993,
+      "indexedPeriod": {
+        "from": 1992,
+        "to": 2017
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-twin-cities-area-new-party",
+      "title": "Twin Cities Area New Party",
+      "aliases": [
+        "Twin Cities New Party",
+        "Minnesota Twin Cities Area New Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1994–1997 legislative campaign and ballot case",
+      "scopeLabel": "Minnesota · Saint Paul, House District 65A",
+      "summary": "A local chapter of the national New Party wanted voters to be able to support an incumbent Democrat under a second label. Its nomination of Andy Dawkins set off a three-year fight over fusion voting.",
+      "sections": [
+        {
+          "id": "aph-twin-cities-area-new-party-1",
+          "heading": "One candidate, two nominations",
+          "paragraphs": [
+            "In April 1994 members chose Saint Paul representative Andy Dawkins for another term in the Minnesota House. They believed he could carry out their platform. Dawkins already had a clear path to the Democratic-Farmer-Labor nomination in District 65A, where he faced no primary opponent. He signed a second declaration of candidacy, and the DFL raised no objection to the arrangement. [LOCAL_118; LOCAL_119]"
+          ]
+        },
+        {
+          "id": "aph-twin-cities-area-new-party-2",
+          "heading": "Six hundred signatures in Ramsey County",
+          "paragraphs": [
+            "The New Party nominated by petition. On July 18 its representatives took roughly 600 signatures to the county elections office. Supervisor Joan Pelzer refused to accept the petition because Dawkins had already filed as a DFL candidate. A federal judge upheld Minnesota’s rule that September. Dawkins won reelection on November 8, leaving his supporters to pursue the case after the campaign ended. [LOCAL_119; LOCAL_120]"
+          ]
+        },
+        {
+          "id": "aph-twin-cities-area-new-party-3",
+          "heading": "What a party label could say",
+          "paragraphs": [
+            "In January 1996 the Eighth Circuit sided with the New Party. The judges found that making members choose another candidate placed a severe burden on their freedom to organize. The Supreme Court reversed in April 1997. Minnesota could limit each candidate to one ballot line to protect ballot integrity and political stability. The chapter remained free to endorse Dawkins publicly. [LOCAL_118; LOCAL_121; APH_SYS09]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_118",
+        "LOCAL_119",
+        "LOCAL_120",
+        "LOCAL_121",
+        "APH_SYS09"
+      ],
+      "relatedIds": [
+        "aph-minnesota-farmer-labor-party",
+        "aph-american-labor-party-of-new-york",
+        "aph-working-families-party"
+      ],
+      "timelineYear": 1994,
+      "indexedPeriod": {
+        "from": 1994,
+        "to": 1997
+      },
+      "referenceNotes": [
+        {
+          "id": "APH_SYS09",
+          "note": "David Schultz traces the successive court rulings and explains the interests Minnesota asserted."
+        }
+      ],
+      "coverage": {
+        "stateCodes": [
+          "MN"
+        ]
+      }
+    },
+    {
+      "id": "aph-best-party-of-hawaii",
+      "title": "Best Party of Hawaiʻi",
+      "aliases": [
+        "Best Party of Hawaii",
+        "Frank Fasi’s Best Party",
+        "Hawaii Best Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1994 election",
+      "scopeLabel": "Hawaiʻi state party and gubernatorial ticket",
+      "summary": "Honolulu mayor Frank Fasi and entertainer Danny Kaleikini took a new party to second place in the 1994 race for governor and lieutenant governor. The margin over the Republicans came from outside Honolulu.",
+      "sections": [
+        {
+          "id": "aph-best-party-of-hawaii-1",
+          "heading": "A vacancy at Honolulu Hale",
+          "paragraphs": [
+            "Frank Fasi spent a total of 22 years as Honolulu’s mayor, first as a Democrat and later as a Republican. In 1994 Republican leaders favored former U.S. representative Pat Saiki for governor. Fasi resigned as mayor to run under his own Best Party label. His departure set off a special election in which fourteen candidates competed to finish his term. Jeremy Harris won. [LOCAL_122; LOCAL_123; LOCAL_124]"
+          ]
+        },
+        {
+          "id": "aph-best-party-of-hawaii-2",
+          "heading": "A running mate from the stage",
+          "paragraphs": [
+            "Fasi recruited Danny Kaleikini, a singer and businessman widely known as Hawaiʻi’s Ambassador of Aloha. Kaleikini had helped Democratic campaigns before running himself. On the trail he urged politicians to take Native Hawaiian sovereignty seriously while explaining that he wanted to retain his American citizenship. The ticket also promised to cut income taxes. [LOCAL_125]"
+          ]
+        },
+        {
+          "id": "aph-best-party-of-hawaii-3",
+          "heading": "The county returns",
+          "paragraphs": [
+            "On November 8, Democrats Ben Cayetano and Mazie Hirono won with 134,978 votes. Fasi and Kaleikini received 113,158, ahead of Saiki and Fred Hemmings at 107,908. The Republicans edged the Best ticket by 354 votes in Honolulu, but the Best ticket led them in Hawaiʻi, Maui and Kauaʻi counties. Fasi returned to the Republican primary in 1998 and lost to Linda Lingle. [LOCAL_124; LOCAL_125; LOCAL_126]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_122",
+        "LOCAL_123",
+        "LOCAL_124",
+        "LOCAL_125",
+        "LOCAL_126"
+      ],
+      "relatedIds": [
+        "aph-aloha-aina-party-of-hawaii",
+        "aph-hawaiian-independent-home-rule-party",
+        "aph-alaskan-independence-party"
+      ],
+      "timelineYear": 1994,
+      "indexedPeriod": {
+        "from": 1994,
+        "to": 1994
+      },
+      "coverage": {
+        "stateCodes": [
+          "HI"
+        ]
+      }
+    },
+    {
+      "id": "aph-republican-moderate-party-of-alaska",
+      "title": "Republican Moderate Party of Alaska",
+      "aliases": [
+        "Alaska Republican Moderate Party",
+        "Republican Moderates of Alaska",
+        "RMP"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1998–2005 · Ballot qualification and litigation",
+      "scopeLabel": "Alaska state party",
+      "summary": "Alaska offered separate Republican and Republican Moderate primary ballots in 2002. Founder Ray Metcalfe’s earlier showing for governor had earned the smaller organization the right to nominate its own candidates.",
+      "sections": [
+        {
+          "id": "aph-republican-moderate-party-of-alaska-1",
+          "heading": "A petition puts the party on the ballot",
+          "paragraphs": [
+            "In 1998 Ray Metcalfe collected signatures to run for governor. At that point the petition qualified him alone. When he won more than six percent of the vote, the Republican Moderates gained recognition as a party. By August 2002 an unaffiliated voter could select their ballot from six party choices at the primary. [LOCAL_127; DIR_048B; LOCAL_128]"
+          ]
+        },
+        {
+          "id": "aph-republican-moderate-party-of-alaska-2",
+          "heading": "Two candidates explain moderation",
+          "paragraphs": [
+            "The 2002 general election paired Raymond VinZant Sr. for governor with retired teacher Dawn Mendias for lieutenant governor. Their statements in Alaska’s election pamphlet offered different definitions of the party. VinZant emphasized fiscal restraint and social tolerance. Mendias considered the absence of a binding platform a virtue that let candidates respond to their constituents. VinZant also explained why he wanted at least three percent of the vote. [LOCAL_129; LOCAL_130; LOCAL_131]"
+          ]
+        },
+        {
+          "id": "aph-republican-moderate-party-of-alaska-3",
+          "heading": "When recognition expired",
+          "paragraphs": [
+            "The ticket polled just 0.65 percent. Its 3,151 registered voters also fell short of the 6,945 required under the alternative membership test. The state withdrew recognition in February 2003. Metcalfe challenged the rules while seeking a U.S. Senate place on the 2004 ballot. The Alaska Supreme Court reversed a preliminary order that would have put him on it. [LOCAL_127]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_127",
+        "DIR_048B",
+        "LOCAL_128",
+        "LOCAL_129",
+        "LOCAL_130",
+        "LOCAL_131"
+      ],
+      "relatedIds": [
+        "aph-alaskan-independence-party",
+        "aph-independence-reform-independence-alliance-party-of-minnesota",
+        "aph-independence-party-of-new-york"
+      ],
+      "timelineYear": 2002,
+      "indexedPeriod": {
+        "from": 1998,
+        "to": 2005
+      },
+      "referenceNotes": [
+        {
+          "id": "DIR_048B",
+          "note": "The state explains who could choose among six party ballots in 2002."
+        }
+      ],
+      "coverage": {
+        "stateCodes": [
+          "AK"
+        ]
+      }
+    },
+    {
+      "id": "aph-mountain-party-of-west-virginia",
+      "title": "Mountain Party of West Virginia",
+      "aliases": [
+        "Denise Giardina",
+        "Charlotte Pritt",
+        "Chase Linko-Looper",
+        "Mountain Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "2000–2024 elections",
+      "scopeLabel": "West Virginia state party",
+      "summary": "In West Virginia, a vote for a minor party’s candidate for governor could decide whether that party would appear on the next ballot. The Mountain Party first met that test in 2000 with a campaign against mountaintop removal mining.",
+      "sections": [
+        {
+          "id": "aph-mountain-party-of-west-virginia-1",
+          "heading": "A novelist runs for governor",
+          "paragraphs": [
+            "Organizers gathered about 13,000 petition signatures to put novelist Denise Giardina on the ballot. She drew attention to the damage blasting did to mountain communities. She also defended small schools and wanted land owned by large corporations assessed more fairly for tax purposes. [LOCAL_132; LOCAL_133; LOCAL_137]"
+          ]
+        },
+        {
+          "id": "aph-mountain-party-of-west-virginia-2",
+          "heading": "What one percent meant",
+          "paragraphs": [
+            "State law tied party recognition to a share of the vote for governor. Giardina received 10,416 votes, about 1.6 percent. That result cleared the one percent threshold and gave organizers a way to field candidates again without repeating the original petition drive. [LOCAL_132; LOCAL_134; LOCAL_135]"
+          ]
+        },
+        {
+          "id": "aph-mountain-party-of-west-virginia-3",
+          "heading": "Two later tests",
+          "paragraphs": [
+            "Charlotte Pritt had carried the Democratic nomination for governor in 1996. Twenty years later she ran under the Mountain Party label and earned 42,068 votes, close to six percent. In 2024 Chase Linko-Looper’s 9,596 votes again cleared the threshold. [LOCAL_135; LOCAL_136]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_132",
+        "LOCAL_133",
+        "LOCAL_134",
+        "LOCAL_135",
+        "LOCAL_136",
+        "LOCAL_137"
+      ],
+      "relatedIds": [
+        "aph-green-parties-and-the-green-party-of-the-united-states",
+        "aph-independent-party-of-oregon"
+      ],
+      "timelineYear": 2016,
+      "indexedPeriod": {
+        "from": 2000,
+        "to": 2024
+      },
+      "coverage": {
+        "stateCodes": [
+          "WV"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-butte",
+      "title": "Socialist Party of Butte",
+      "aliases": [
+        "Butte Socialist local",
+        "Butte Local of the Socialist Party of Montana",
+        "Butte municipal Socialists"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1907–1920 · City campaigns and Socialist Hall",
+      "scopeLabel": "Local Socialist Party organization in Butte, Montana",
+      "summary": "In a copper town where the Anaconda company dominated the economy, the Butte Socialists put forward candidates for city jobs ranging from mayor to police magistrate. Their organization also ran a meeting place for the wider Montana movement.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-butte-1",
+          "heading": "A slate down to the wards",
+          "paragraphs": [
+            "On March 5, 1907, the city convention assembled at Engineers’ Hall and promptly moved to Judge Donald’s courtroom. Delegates endorsed the Socialist Party’s state and national programs and asked the city to provide work for unemployed residents. They chose candidates for mayor, treasurer and police magistrate and nominated aldermen in six wards. Two more wards would choose their candidates in caucuses. [LOCAL_138]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-butte-2",
+          "heading": "A minister in the mayor’s office",
+          "paragraphs": [
+            "In 1911 voters elected Lewis Duncan, a Unitarian minister, as mayor. His administration paved streets, built sidewalks in working-class neighborhoods and applied health codes to local businesses. In 1913 the Social Democratic Herald reported that Duncan had won another term despite a joint effort by Democrats and Republicans to defeat him. Seven Socialist aldermen won alongside him. [LOCAL_139; LOCAL_140]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-butte-3",
+          "heading": "The meeting hall on Harrison Avenue",
+          "paragraphs": [
+            "A judge removed Duncan from office amid the labor conflict of 1914. Two years later party members built Socialist Hall at 1957 Harrison Avenue. The Butte local shared space with the state party and its publishing company. In 1920 the party transferred the building to the publishers of the Butte Bulletin, whose editor supported the Nonpartisan League. [LOCAL_141; LOCAL_142; LOCAL_143]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_138",
+        "LOCAL_139",
+        "LOCAL_140",
+        "LOCAL_141",
+        "LOCAL_142",
+        "LOCAL_143"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-union-labor-party-of-san-francisco"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1907,
+        "to": 1920
+      },
+      "coverage": {
+        "stateCodes": [
+          "MT"
+        ]
+      }
+    },
+    {
+      "id": "aph-working-class-party-of-michigan",
+      "title": "Working Class Party of Michigan",
+      "aliases": [
+        "Michigan Working Class Party",
+        "Working Class Party in Michigan"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "2014–2022 organizing and early campaigns",
+      "scopeLabel": "Michigan · Statewide and congressional campaigns",
+      "summary": "Organizers who first worked together on Michigan races in 2014 won a place on the state ballot in 2016. They used elections for the State Board of Education to reach voters far beyond their congressional districts.",
+      "sections": [
+        {
+          "id": "aph-working-class-party-of-michigan-1",
+          "heading": "Petitioning at the grocery store",
+          "paragraphs": [
+            "Mary Anne Hering traced the party’s beginnings to a group that worked on congressional and Dearborn school board campaigns in 2014. In January 2016 volunteers began collecting signatures at farmers markets, supermarkets and secretary of state offices. Hering recalled that the effort grew to about seventy volunteers. They collected more than 50,000 signatures against a state requirement of 31,566. [LOCAL_144; LOCAL_145]"
+          ]
+        },
+        {
+          "id": "aph-working-class-party-of-michigan-2",
+          "heading": "Three names in the first election",
+          "paragraphs": [
+            "Hering ran for the State Board of Education. Interviewed on Michigan public radio, she pointed to unsafe water in Flint and conditions in Detroit schools as reasons to organize independently of both major parties. The ticket also included two congressional candidates. Gary Walkowicz received 9,183 votes in the contest won by incumbent Democrat Debbie Dingell, finishing ahead of Libertarian Tom Bagwell. [LOCAL_144; LOCAL_145; REF_427; LOCAL_146]"
+          ]
+        },
+        {
+          "id": "aph-working-class-party-of-michigan-3",
+          "heading": "Who could choose the next slate?",
+          "paragraphs": [
+            "At the July 2018 convention, the party reserved the nomination vote for people who had helped qualify it for the ballot or worked on its first campaign. Delegates chose five congressional candidates, four state Senate candidates and two for the education board. The last pair, Hering and Logan Smith, brought a teacher and a recent Detroit public school graduate together on the statewide ticket. [LOCAL_146; LOCAL_147]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_144",
+        "LOCAL_145",
+        "REF_427",
+        "LOCAL_146",
+        "LOCAL_147"
+      ],
+      "relatedIds": [
+        "aph-labor-party-of-the-1996-founding-convention",
+        "aph-working-families-party",
+        "aph-human-rights-party-of-michigan-especially-ann-arbor"
+      ],
+      "timelineYear": 2016,
+      "indexedPeriod": {
+        "from": 2014,
+        "to": 2022
+      },
+      "referenceNotes": [
+        {
+          "id": "REF_427",
+          "note": "The Michigan tables give the votes for Walkowicz and the other congressional candidates.",
+          "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf#page=136"
+        }
+      ],
+      "coverage": {
+        "stateCodes": [
+          "MI"
+        ]
+      }
+    }
+  ];
+
+  const directory = window.ATLAS_COMPANION;
+  const profiles = new Map(directory.profiles.map(p => [p.id, p]));
+  const themes = new Map(directory.sections.map(s => [s.id, s]));
+  window.ATLAS_DATA.content.sources.push(...sources);
+  for (const profile of additions) {
+    profile.isLocalAddition = true;
+    profile.order = directory.profiles.length + 1;
+    directory.profiles.push(profile);
+    profiles.set(profile.id, profile);
+    themes.get(profile.sectionId).profileIds.push(profile.id);
+    for (const label of new Set([profile.title, ...profile.aliases])) {
+      const normalized = label.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g, '');
+      directory.aliasIndex.push({label, normalized, targetType: 'profile', targetId: profile.id});
+    }
+  }
+  for (const profile of additions) {
+    for (const id of profile.relatedIds) {
+      const other = profiles.get(id);
+      if (!other.relatedIds.includes(profile.id)) other.relatedIds.push(profile.id);
+    }
+  }
+})();
