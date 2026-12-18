@@ -103,7 +103,7 @@ module.exports = function studies({A, C, U, F, Q, page, data, h, link, paras, re
         ${events.filter(e => e.year === year).map(e => {
           const context = [e.state && stateLink(e.state), e.city && h(e.city), e.office && h(e.office), e.district && h(e.district)];
           return `<article id="${h(e.id)}"><h3>${h(e.title)}</h3>
-            <p>${[link(e.path, dateLabel(e.date)), ...context].filter(Boolean).join(' · ')}</p>
+            <p>${[link(e.path, dateLabel(e.date), dateLabel(e.date)+' · '+e.title), ...context].filter(Boolean).join(' · ')}</p>
             ${refs(e.sourceIds)}</article>`;
         }).join('')}</section>`).join('')}
       <p>${link(anchor(questionsPath, 'midterms'), 'Questions about the 2026 election')}</p>`
@@ -142,7 +142,7 @@ module.exports = function studies({A, C, U, F, Q, page, data, h, link, paras, re
       ${versions.map(f => `<section id="${h(f.id)}"><h3>${h(flagRange(f))} · ${h(f.label)}</h3>
         <figure><img src="${h(f.asset)}" width="380" height="200" loading="lazy"
           alt="${h(`United States flag with ${f.stars} stars and ${f.stripes} stripes`)}">
-          <figcaption>${h(f.description)} Stars per row from top to bottom, ${h(f.rowCounts.join(', '))}.</figcaption>
+          <figcaption>${h(f.description.replace(f.label+'. ',''))} Stars per row from top to bottom, ${h(f.rowCounts.join(', '))}.</figcaption>
         </figure><p>${link(f.asset, `Open the ${f.stars}-star flag as SVG`)} · ${link(anchor(flagsPath, 'chronology'), 'Back to the chronology')}</p></section>`).join('')}
       <h2 id="references">Historical references</h2>
       ${list(flagSources.map(s => link(s.url, s.title)))}
@@ -301,6 +301,11 @@ module.exports = function studies({A, C, U, F, Q, page, data, h, link, paras, re
     const rows = t.rows.map(row => row.map((cell, i) => {
       if (t.headers[i] === 'Source') return source(cell);
       if (t.headers[i] === 'Year') return link(`/atlas/years/${cell}.html`, String(cell));
+      const pair = /^(\d+) \/ (\d+)$/.exec(cell);
+      if (pair) {
+        return `<span aria-hidden="true">${h(cell)}</span><span class="sr-only">${pair[1]} percent Democratic, ${pair[2]} percent Republican</span>`;
+      }
+      if (/^\d+$/.test(cell)) return h(cell)+'<span class="sr-only"> percent</span>';
       return h(cell);
     }));
     return `<article id="${h(t.id)}"><h3>${h(t.title)}</h3><p>${h(t.description)}</p>

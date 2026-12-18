@@ -2,10 +2,11 @@
 // Run against the same reviewed data as the generator and the files actually on disk.
 const assert = require('node:assert/strict');
 const fs = require('node:fs'), path = require('node:path');
-const {root,files,pages,origin,A,C,Q,sources,build} = require('./build.cjs');
+const {root,files,pages,origin,A,C,Q,sources,build,h} = require('./build.cjs');
 build(true);
 const read = p=>fs.readFileSync(path.join(root,p),'utf8');
 const home = read('index.html');
+const titles = new Set();
 const docs = new Map([['/',home],...[...pages.keys()].map(f=>[f,files.get(f)])]);
 const seen = new Set(['/']), queue = ['/'], fragments = new Map();
 const repeated = (str,re)=>[...str.matchAll(re)].map(m=>m[1]);
@@ -34,7 +35,7 @@ for (const [file,html] of docs) {
   const ids = repeated(html,/\sid="([^"]+)"/g);
   assert.equal(ids.length,new Set(ids).size,'Duplicate id on '+file);
   fragments.set(file,new Set(ids));
-  for (const required of ['<html lang="en">','<title>','<main id="main">','href="#main"','<nav aria-label=','<h1','<link rel="canonical" href="'+origin+file+'"']) {
+  for (const required of ['<html lang="en">','<title>','<main id="main" tabindex="-1">','href="#main"','<nav aria-label=','<h1','<link rel="canonical" href="'+origin+file+'"']) {
     assert(html.includes(required),file+' missing '+required);
   }
   const ld = repeated(html,/<script type="application\/ld\+json">(.+?)<\/script>/gs);
@@ -44,11 +45,26 @@ for (const [file,html] of docs) {
   inspect(meta,file);
   for (const tag of html.match(/<img\b[^>]*>/gi)||[]) assert(/\salt="[^"]*"/.test(tag),'Missing alt '+file);
   for (const tag of html.match(/<nav\b[^>]*>/gi)||[]) assert(/\saria-label(?:ledby)?="/.test(tag),'Unnamed navigation '+file);
+  const title = html.match(/<title>([^<]+)<\/title>/)[1];
+  assert(!titles.has(title),'Indistinguishable page title '+title);
+  titles.add(title);
   if(file==='/') continue;
-  assert(!/<script(?! type="application\/ld\+json")|<button|<details|<iframe|<[^>]*\s(?:hidden\b|on\w+=)/i.test(html),'Reading page must stand alone '+file);
+  for (const [,id,name] of html.matchAll(/<a href="\/atlas\/sources\/([\w-]+)\.html"([^>]*)>\[[\w-]+\]<\/a>/g)) {
+    assert(name.includes('aria-label="['+id+'] '+h(sources.get(id).title)+'"'),'Opaque citation '+id+' on '+file);
+  }
+  if (/^\/atlas\/years\/\d+\.html$/.test(file)) {
+    const skip=html.indexOf('href="#allocation-table"'), first=html.indexOf('href="#state-');
+    assert(skip>=0 && first>skip && html.indexOf('id="allocation-table" tabindex="-1"')>first, 'Missing state table shortcut '+file);
+    const tiles = [...html.matchAll(/href="#state-([A-Z]{2})" aria-label="([^"]+)">([^<]+)<\/a>/g)];
+    assert.equal(tiles.length,Object.keys(A.states.states).length,'Missing map link names '+file);
+    for(const [,code,label,marker] of tiles) {
+      assert(label.includes(A.states.states[code].name) && label.includes(marker),'Incomplete map name '+code+' on '+file);
+    }
+  }
+  assert(!/<script(?! type="application\/ld\+json")|<button|<details|<iframe|<[a-z][^>]*\s(?:hidden\b|on\w+=)/i.test(html),'Reading page must stand alone '+file);
   const headings = repeated(html,/<h([1-6])(?:\s|>)/g).map(Number);
   assert(headings[0]===1 && headings.filter(x=>x===1).length===1 && headings.every((x,i)=>!i||x<=headings[i-1]+1),'Heading levels '+file);
-  assert(!/\[[A-Z][A-Z0-9_]+\](?!<\/a>)/.test(html),'Unlinked reference '+file);
+  assert(!/\[[A-Z][A-Z0-9_]+\](?!<\/a>)/.test(html.replace(/ aria-label="[^"]+"/g,'')),'Unlinked reference '+file);
   for(const t of html.match(/<table\b.*?<\/table>/gs)||[]) {
     tables++;
     assert(t.includes('<caption>') && t.includes('<th scope="col">') && t.includes('<th scope="row">'),file);
@@ -92,4 +108,6 @@ for (let y=1789;y<=2026;y++) assert(pages.has('/atlas/years/'+y+'.html'),String(
 assert(home.includes('>'+C.profiles.length+'</b> party') && home.includes('>'+sources.size+'</b> linked'),'Refresh homepage counts');
 assert(home.includes('<section class="reading-start"') && home.includes('href="/atlas/index.html"') && home.includes('href="/atlas/years/index.html"'));
 console.log('Crawled',edges,'internal links and',tables,'tables. Checked accessibility, JSON-LD, data, evidence and sitemap.');
-require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'keyboard.cjs')],{stdio:'inherit'});
+for (const suite of ['keyboard.cjs','discovery-check.cjs']) {
+  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,suite)],{stdio:'inherit'});
+}

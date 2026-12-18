@@ -18,10 +18,11 @@ const h = s => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').re
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f’'ʻ]/g,'').toLowerCase()
   .replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const json = x => JSON.stringify(x).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
-function link(href, label) {
+function link(href, label, spokenName) {
   const u = new URL(href, origin);
   assert(/^https?:$/.test(u.protocol) && !u.username && !u.password && !/^\/\//.test(href), href);
-  return `<a href="${h(href)}">${h(label)}</a>`;
+  const name = spokenName ? ' aria-label="'+h(spokenName)+'"' : '';
+  return `<a href="${h(href)}"${name}>${h(label)}</a>`;
 }
 const sourcePath = id => '/atlas/sources/'+id+'.html';
 function source(id) {
@@ -38,7 +39,7 @@ function paras(text) {
     const content = h(p).replace(/\[([^\]]+)\]/g, (original, raw) => {
       const ids = raw.split(/[;,]/).map(x => x.trim());
       if (!ids.some(id => sources.has(id))) return original;
-      return ids.map(id => sources.has(id) ? link(sourcePath(id),'['+id+']') : '['+id+']').join(' ');
+      return ids.map(id => sources.has(id) ? link(sourcePath(id),'['+id+']','['+id+'] '+sources.get(id).title) : '['+id+']').join(' ');
     });
     return '<p>'+content+'</p>';
   }).join('\n');
@@ -49,7 +50,7 @@ function table(caption, headings, rows) {
     assert.equal(row.length,headings.length,caption);
     return '<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(cell => '<td>'+cell+'</td>').join('')+'</tr>';
   }).join('\n');
-  return `<div class="scroll" role="region" aria-label="${h(caption)}" tabindex="0"><table><caption>${h(caption)}</caption><thead><tr>${cells}</tr></thead><tbody>${body}</tbody></table></div>`;
+  return `<div class="scroll" role="group" aria-label="Scrollable table" tabindex="0"><table><caption>${h(caption)}</caption><thead><tr>${cells}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
 function put(file, text) {
   assert(/^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(file),file);
@@ -84,10 +85,10 @@ function page({path:file, title, section, body, description, type, about, mainEn
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${h(title)} · American Political History</title>
+<title>${h(title)}${section.startsWith('Source library · ') ? ' · '+h(section) : ''} · American Political History</title>
 ${description?'<meta name="description" content="'+h(description)+'">':''}
 <link rel="canonical" href="${h(url)}">
-<link rel="stylesheet" href="/reading.css?v=1">
+<link rel="stylesheet" href="/reading.css?v=2">
 <link rel="icon" href="/flags/us-50.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script type="application/ld+json">${json(ld)}</script>
@@ -96,12 +97,12 @@ ${description?'<meta name="description" content="'+h(description)+'">':''}
 <a class="skip" href="#main">Skip to content</a>
 <header><div><a class="brand" href="/">American Political History</a>
 <nav aria-label="Atlas collections">${nav.map(([target,label])=>link(target,label)).join(' ')}</nav></div></header>
-<main id="main"><article>
+<main id="main" tabindex="-1"><article>
 <p class="kicker">${h(section)}</p>
 <h1>${h(title)}</h1>
 ${body}
 </article></main>
-<footer><p><b>Permanent link</b> ${link(url,url)}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
+<footer><p>${link(url,'Permanent link to '+title)}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
 </body></html>`);
 }
 const api = {A,C,U,F,Q,page,data,h,link,paras,refs,table,source,slug,origin};

@@ -8,25 +8,97 @@ const engine=window.AtlasQuestions.create({answers,sources:data.content.sources,
 const sourceMap=new Map(data.content.sources.map(s=>[s.id,s])), answerMap=new Map(answers.map(a=>[a.id,a]));
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const recent=[];let previousFocus=null;
+input.autofocus=true;
 const stars=document.createElement('span');stars.className='ask-bg-stars';stars.setAttribute('aria-hidden','true');stars.textContent='★ ★ ★ ★ ★ ★ ★ ★ ★';$('.ask-header').prepend(stars);
 const nav=document.createElement('button');nav.type='button';nav.className='nav-btn ask-nav-button';nav.textContent='ASK THE ATLAS';nav.setAttribute('aria-haspopup','dialog');nav.setAttribute('aria-controls','ask-dialog');nav.setAttribute('aria-expanded','false');$('.site-header nav').append(nav);
-function open(){if(dialog.open)return;previousFocus=document.activeElement;dialog.showModal();document.body.classList.add('ask-no-scroll');launcher.setAttribute('aria-expanded','true');nav.setAttribute('aria-expanded','true');$('#ask-scroll').scrollTop=0;input.focus({preventScroll:true})}
+function open(e){if(dialog.open)return;previousFocus=e.currentTarget;dialog.showModal();document.body.classList.add('ask-no-scroll');launcher.setAttribute('aria-expanded','true');nav.setAttribute('aria-expanded','true');$('#ask-scroll').scrollTop=0;input.focus()}
 function close(){dialog.close()}
-dialog.addEventListener('close',()=>{document.body.classList.remove('ask-no-scroll');launcher.setAttribute('aria-expanded','false');nav.setAttribute('aria-expanded','false');previousFocus?.focus({preventScroll:true})});
+function leaveDialog(){previousFocus=null;close()}
+dialog.addEventListener('close',()=>{if(dialog.open)return;document.body.classList.remove('ask-no-scroll');launcher.setAttribute('aria-expanded','false');nav.setAttribute('aria-expanded','false');if(previousFocus && document.activeElement!==previousFocus)previousFocus.focus();previousFocus=null});
 launcher.onclick=open;nav.onclick=open;$('#ask-close').onclick=close;
 dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close()});
 function safeUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}}
-function citations(text){return esc(text).replace(/\[([^\]]+)\]/g,(all,group)=>{const ids=group.split(/[;,]/).map(s=>s.trim());if(!ids.some(id=>sourceMap.has(id)))return all;return ids.map(id=>sourceMap.has(id)?`<a class="ask-inline-cite" href="#ask-source-${esc(id)}" data-ask-cite="${esc(id)}" aria-label="Read source ${esc(id)}">[${esc(id)}]</a>`:esc(id)).join(' ')})}
+function citations(text){return esc(text).replace(/\[([^\]]+)\]/g,(all,group)=>{const ids=group.split(/[;,]/).map(s=>s.trim());if(!ids.some(id=>sourceMap.has(id)))return all;return ids.map(id=>sourceMap.has(id)?`<a class="ask-inline-cite" href="#ask-source-${esc(id)}" data-ask-cite="${esc(id)}" aria-label="[${esc(id)}] ${esc(sourceMap.get(id).title)}">[${esc(id)}]</a>`:esc(id)).join(' ')})}
 function paragraphs(value){return (Array.isArray(value)?value:[value]).filter(Boolean).map(p=>`<p>${citations(p)}</p>`).join('')}
-function sourceCards(ids){return [...new Set(ids)].map(id=>typeof id==='string'?sourceMap.get(id):id).filter(Boolean).map(s=>{const u=safeUrl(s.url);return `<article class="ask-source-card" id="ask-source-${esc(s.id)}"><span>${esc(s.id)} · ${esc(s.kind||'Source')}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} <span aria-hidden="true">↗</span></a><span class="ask-source-domain">${esc(new URL(u).hostname.replace(/^www\./,''))} · Open original source</span>`:`<p>${esc(s.title)}</p>`}</article>`}).join('')}
+function sourceCards(ids){return [...new Set(ids)].map(id=>typeof id==='string'?sourceMap.get(id):id).filter(Boolean).map(s=>{const u=safeUrl(s.url);return `<article class="ask-source-card" id="ask-source-${esc(s.id)}" aria-label="${esc(s.id)} · ${esc(s.title)}" tabindex="-1"><span>${esc(s.id)} · ${esc(s.kind||'Source')}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><span class="ask-source-domain">${esc(new URL(u).hostname.replace(/^www\./,''))} · Open original source</span>`:`<p>${esc(s.title)}</p>`}</article>`}).join('')}
 function collectIds(a){return [...new Set([...(a.sourceIds||[]),...(a.paragraphs||[]).flatMap(p=>[...p.matchAll(/\[([^\]]+)\]/g)].flatMap(m=>m[1].split(/[;,]/).map(s=>s.trim())))])].filter(id=>sourceMap.has(id))}
 function yearButton(year,stateCode){return Number.isFinite(Number(year))&&Number(year)>=1789&&Number(year)<=2026?`<button type="button" class="ask-timeline-link" data-ask-year="${Number(year)}"${stateCode?` data-ask-state="${esc(stateCode)}"`:""}>Explore ${Number(year)} on the timeline <span aria-hidden="true">→</span></button>`:''}
 function choiceButtons(items){return items.slice(0,5).map(item=>{const a=typeof item==='string'?answerMap.get(item):item.answer||item;return a?.id&&answerMap.has(a.id)?`<button type="button" class="ask-candidate" data-ask-answer="${esc(a.id)}">${esc(a.question)} <span aria-hidden="true">→</span></button>`:''}).join('')}
-function renderAnswer(a){const ids=collectIds(a);return `<article class="ask-answer"><div class="ask-answer-kicker">FROM THE ATLAS RESEARCH · MATCHED QUESTION</div><h3>${esc(a.question)}</h3>${paragraphs(a.paragraphs)}${yearButton(a.year,a.stateCode)?`<div class="ask-answer-actions">${yearButton(a.year,a.stateCode)}</div>`:''}</article>${ids.length?`<h4 class="ask-source-heading">CHECK THE SOURCES · ${ids.length} ${ids.length===1?'REFERENCE':'REFERENCES'}</h4><div class="ask-sources">${sourceCards(ids)}</div>`:''}${a.related?.length?`<div class="ask-related"><p>KEEP EXPLORING</p>${choiceButtons(a.related.slice(0,3))}</div>`:''}`}
-function renderSearch(response){const evidence=response.evidence||[],sources=response.sources||[];let html=`<p class="ask-results-note">${esc(response.message||'I found related material, but no prepared answer that clearly matches the whole question. Choose a question below or examine the evidence in context.')}</p>`;if(response.candidates?.length)html+=`<p class="ask-section-label">RELATED QUESTIONS · CHOOSE ONE TO EXPLORE</p>${choiceButtons(response.candidates)}`;if(evidence.length)html+='<p class="ask-section-label">RELATED EVIDENCE FROM THE ATLAS</p>'+evidence.slice(0,4).map(e=>`<article class="ask-evidence-card"><h3>${esc(e.title)}</h3>${paragraphs(e.excerpt||e.text||'')}${yearButton(e.year)}</article>`).join('');let ids=[...new Set([...sources.map(s=>typeof s==='string'?s:s.id),...evidence.flatMap(e=>e.sourceIds||[])])].filter(id=>sourceMap.has(id)).slice(0,8);if(ids.length)html+=`<h4 class="ask-source-heading">RELATED SOURCES · READ IN CONTEXT</h4><div class="ask-sources">${sourceCards(ids)}</div>`;if(!response.candidates?.length&&!evidence.length&&!ids.length)html+=`<div class="ask-related"><p>TRY A QUESTION THE ATLAS COVERS</p>${choiceButtons(answers.filter(a=>/switch|1964|lincoln/i.test(a.question)).slice(0,3))}</div>`;return html}
-function directorySuggestions(query){const entries=window.ATLAS_PARTY_DIRECTORY?.matchQuery(query,4)||[];if(!entries.length)return '';return '<section class="directory-ask-matches"><h4>PARTY HISTORY PROFILES</h4><p>These companion profiles match the party name. Open a complete history and its sources; this is directory retrieval, not a newly generated answer.</p>'+entries.map(p=>`<button type="button" data-ask-profile="${esc(p.id)}"><strong>${esc(p.title)} →</strong><small>${esc(p.dateLabel)} · ${esc(p.scopeLabel)}</small></button>`).join('')+'</section>'}
-function ask(query,selected){query=String(query||'').trim().slice(0,600);if(!query){input.focus();return}input.value=query;const response=selected?{kind:'answer',answer:selected}:engine.ask(query);result.hidden=false;result.tabIndex=-1;result.innerHTML=`<p class="ask-you-asked"><b>YOUR QUESTION</b>${esc(query)}</p>`+(response.kind==='answer'&&response.answer?renderAnswer(response.answer)+directorySuggestions(query):directorySuggestions(query)+renderSearch(response));$('#ask-status').textContent=response.kind==='answer'?`Answer ready: ${response.answer.question}. Sources follow the explanation.`:'Related questions and evidence are ready.';const at=recent.indexOf(query);if(at>=0)recent.splice(at,1);recent.unshift(query);recent.splice(5);renderRecent();result.focus({preventScroll:true});result.scrollIntoView({block:'start',behavior:'instant'})}
-function renderRecent(){const node=$('#ask-recent');node.hidden=recent.length<2;node.innerHTML='<p class="ask-section-label">RECENT QUESTIONS · THIS TAB ONLY</p><div class="ask-chips">'+recent.slice(1).map(q=>`<button type="button" data-ask-query="${esc(q)}">${esc(q)}</button>`).join('')+'</div>'}
+function renderAnswer(a){const ids=collectIds(a);return `<article class="ask-answer"><div class="ask-answer-kicker">FROM THE ATLAS RESEARCH · MATCHED QUESTION</div><h3 id="ask-answer-title" tabindex="-1">${esc(a.question)}</h3>${paragraphs(a.paragraphs)}${yearButton(a.year,a.stateCode)?`<div class="ask-answer-actions">${yearButton(a.year,a.stateCode)}</div>`:''}</article>${ids.length?`<h4 class="ask-source-heading">CHECK THE SOURCES · ${ids.length} ${ids.length===1?'REFERENCE':'REFERENCES'}</h4><div class="ask-sources">${sourceCards(ids)}</div>`:''}${a.related?.length?`<div class="ask-related"><h4 class="ask-section-label">KEEP EXPLORING</h4>${choiceButtons(a.related.slice(0,3))}</div>`:''}`}
+function renderSearch(response){const evidence=(response.evidence||[]).slice(0,4),sources=response.sources||[];let html=`<p class="ask-results-note">${esc(response.message||'I found related material, but no prepared answer that clearly matches the whole question. Choose a question below or examine the evidence in context.')}</p>`;if(response.candidates?.length)html+=`<h4 class="ask-section-label">RELATED QUESTIONS · CHOOSE ONE TO EXPLORE</h4>${choiceButtons(response.candidates)}`;if(evidence.length)html+='<h4 class="ask-section-label">RELATED EVIDENCE FROM THE ATLAS</h4>'+evidence.slice(0,4).map(e=>`<article class="ask-evidence-card"><h3>${esc(e.title)}</h3>${paragraphs(e.excerpt||e.text||'')}${yearButton(e.year)}</article>`).join('');const inline = collectIds({paragraphs:evidence.map(e=>e.excerpt||e.text||'')});const relatedIds=[...new Set([...sources.map(s=>typeof s==='string'?s:s.id),...evidence.flatMap(e=>e.sourceIds||[])])].filter(id=>sourceMap.has(id)).slice(0,8);const ids=[...new Set([...inline,...relatedIds])];if(ids.length)html+=`<h4 class="ask-source-heading">RELATED SOURCES · READ IN CONTEXT</h4><div class="ask-sources">${sourceCards(ids)}</div>`;if(!response.candidates?.length&&!evidence.length&&!ids.length)html+=`<div class="ask-related"><h4 class="ask-section-label">TRY A QUESTION THE ATLAS COVERS</h4>${choiceButtons(answers.filter(a=>/switch|1964|lincoln/i.test(a.question)).slice(0,3))}</div>`;return html}
+function directorySuggestions(query){const entries=window.ATLAS_PARTY_DIRECTORY?.matchQuery(query,4)||[];if(!entries.length)return '';return '<section class="directory-ask-matches"><h4>PARTY HISTORY PROFILES</h4><p>Choose a matching party to read its history and sources.</p>'+entries.map(p=>`<button type="button" data-ask-profile="${esc(p.id)}"><strong>${esc(p.title)} <span aria-hidden="true">→</span></strong><small>${esc(p.dateLabel)} · ${esc(p.scopeLabel)}</small></button>`).join('')+'</section>'}
+function focusInDialog(node) {
+  if (!node) return;
+  node.focus({preventScroll:true});
+  node.scrollIntoView({block:'center',behavior:'instant'});
+}
+function ask(query,selected) {
+  query=String(query||'').trim().slice(0,600);
+  const status=$('#ask-status');
+  if(!query){
+    const message='Enter a question or choose one of the suggested questions.';
+    result.hidden=true;
+    status.textContent='';
+    input.setAttribute('aria-invalid','true');
+    input.setAttribute('aria-describedby','ask-error ask-input-note');
+    $('#ask-error').textContent=message;
+    input.setCustomValidity(message);
+    // The inline error remains available after focus returns to the question.
+    input.focus();
+    return;
+  }
+  clearAskError();
+  input.value=query;
+  const response=selected?{kind:'answer',answer:selected}:engine.ask(query);
+  const answer=response.kind==='answer'&&response.answer;
+  const profiles=directorySuggestions(query);
+  const heading=answer?'':'<h3 id="ask-answer-title" tabindex="-1">Search results</h3>';
+  const material=answer?renderAnswer(answer)+profiles:profiles+renderSearch(response);
+  result.hidden=false;
+  result.innerHTML='<p class="ask-you-asked"><b>YOUR QUESTION</b>'+esc(query)+'</p>'+heading+material+
+    '<button type="button" class="ask-candidate" data-ask-again>Ask another question</button>';
+  const at=recent.indexOf(query);
+  if(at>=0)recent.splice(at,1);
+  recent.unshift(query);
+  recent.splice(5);
+  renderRecent();
+  const count=result.querySelectorAll('.ask-source-card').length;
+  status.textContent=count?count+' '+(count===1?'source follows':'sources follow')+' the results.':'';
+  focusInDialog($('#ask-answer-title'));
+}
+function renderRecent(){const node=$('#ask-recent');node.hidden=recent.length<2;node.innerHTML='<h3 class="ask-section-label">RECENT QUESTIONS · THIS TAB ONLY</h3><div class="ask-chips">'+recent.slice(1).map(q=>`<button type="button" data-ask-query="${esc(q)}">${esc(q)}</button>`).join('')+'</div>'}
+function clearAskError(){
+  input.setCustomValidity('');
+  input.removeAttribute('aria-invalid');
+  input.setAttribute('aria-describedby','ask-input-note');
+  $('#ask-error').textContent='';
+}
+input.addEventListener('input',clearAskError);
 $('#ask-form').addEventListener('submit',e=>{e.preventDefault();ask(input.value)});
-dialog.addEventListener('click',e=>{const cite=e.target.closest('[data-ask-cite]');if(cite){e.preventDefault();const source=document.getElementById('ask-source-'+cite.dataset.askCite);if(source){source.tabIndex=-1;source.focus({preventScroll:true});source.scrollIntoView({block:'start',behavior:'instant'})}return}const b=e.target.closest('button');if(!b)return;if(b.dataset.askQuery)ask(b.dataset.askQuery);if(b.dataset.askAnswer){const a=answerMap.get(b.dataset.askAnswer);if(a)ask(a.question,a)}if(b.dataset.askProfile){close();window.ATLAS_NAV?.openParty(b.dataset.askProfile)}if(b.dataset.askYear){close();window.ATLAS_NAV?.jumpToYear(Number(b.dataset.askYear),{state:b.dataset.askState})}});
+dialog.addEventListener('click',e=>{
+  const cite=e.target.closest('[data-ask-cite]');
+  if(cite){
+    e.preventDefault();
+    const source=document.getElementById('ask-source-'+cite.dataset.askCite);
+    if (source) {
+      result.querySelector('[data-ask-return]')?.remove();
+      const back=document.createElement('button');
+      back.type='button';
+      back.className='ask-candidate';
+      back.dataset.askReturn='';
+      back.textContent='Return to citation';
+      back.onclick=()=>{focusInDialog(cite);back.remove()};
+      source.append(back);
+      focusInDialog(source);
+    }
+    return;
+  }
+  const b=e.target.closest('button');
+  if(!b)return;
+  if (b.hasAttribute('data-ask-again')) {focusInDialog(input);input.select()}
+  if (b.dataset.askQuery)ask(b.dataset.askQuery);
+  if (b.dataset.askAnswer){const a=answerMap.get(b.dataset.askAnswer);if(a)ask(a.question,a)}
+  if (b.dataset.askProfile){leaveDialog();window.ATLAS_NAV?.openParty(b.dataset.askProfile)}
+  if (b.dataset.askYear){leaveDialog();window.ATLAS_NAV?.jumpToYear(Number(b.dataset.askYear),{state:b.dataset.askState})}
+});
 })();

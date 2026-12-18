@@ -36,7 +36,7 @@ module.exports = function({A,C,page,data,h,link,paras,source,origin}) {
       ...sections.map(s=>'<section id="'+h(s.id)+'"><h2>'+h(s.heading)+'</h2>'+paras(s.paragraphs)+'</section>'),
       related.length?'<h2>Related histories</h2><p>These profiles offer comparisons across organizations and elections.</p>'+list(related):'',
       '<h2 id="evidence">Sources and further reading</h2><ol>'+reading.map(r=>
-        '<li>'+source(r.id)+(r.note?paras(r.note):'')+link(r.url,'Open original · '+r.id)+'</li>').join('')+'</ol>',
+        '<li>'+source(r.id)+(r.note?paras(r.note):'')+link(r.url,'Open original · '+r.id,'Open original · '+r.id+' · '+sources.get(r.id).title)+'</li>').join('')+'</ol>',
       '<p>'+link('/#view=parties&party='+p.id,'View in the interactive directory')+'</p>'
     ].join('\n');
     page({path:file,title:p.title,section:'Party history · '+theme.title,description:p.summary,type:'Article',body,about});

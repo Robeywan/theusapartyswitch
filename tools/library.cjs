@@ -10,7 +10,7 @@ module.exports = function({page,data,h,link,paras,source,origin,sources,sourcePa
     const body = [
       '<p class="detail">'+h([s.kind,publication].filter(Boolean).join(' · '))+'</p>',
       paras(details),
-      '<p>'+link(s.url,'Original publication · '+new URL(s.url).hostname)+'</p>',
+      '<p>'+link(s.url,'Original publication · '+new URL(s.url).hostname,'Original publication · '+new URL(s.url).hostname+' · '+s.title)+'</p>',
       used.length ? '<h2>Where the Atlas uses this source</h2><ul>'+used.map(p=>'<li>'+link(p.file,p.title)+'</li>').join('')+'</ul>' : '',
       '<p>'+link('/atlas/sources/index.html','Browse all sources')+' · '+link('/atlas/guide/index.html','How to read the evidence')+'</p>'
     ].join('\n');
@@ -26,7 +26,11 @@ module.exports = function({page,data,h,link,paras,source,origin,sources,sourcePa
   }
   const batch = 10, count = Math.ceil(register.length/batch);
   const file = n=>'/atlas/sources/'+(n===1?'index':('page-'+n))+'.html';
-  const pointer = n=>link(file(n),((n-1)*batch+1)+'–'+Math.min(n*batch,register.length));
+  const pointer = n=>{
+    const range = ((n-1)*batch+1)+'–'+Math.min(n*batch,register.length);
+    const anchor = link(file(n),range,'Source records '+range);
+    return n===1 ? anchor.replace('<a ', '<a aria-current="page" ') : anchor;
+  };
   for (let n=1;n<=count;n++) {
     const start = (n-1)*batch;
     const current = register.slice(start,start+batch);
