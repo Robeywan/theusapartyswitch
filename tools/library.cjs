@@ -1,5 +1,5 @@
 'use strict';
-module.exports = function({page,data,h,link,paras,source,origin,sources,sourcePath,backlinks,catalog}) {
+module.exports = function({page,data,h,link,originalLink,paras,source,origin,sources,sourcePath,backlinks,catalog}) {
   const register = [];
   for (const [id,s] of sources) {
     const url = origin+sourcePath(id);
@@ -9,12 +9,12 @@ module.exports = function({page,data,h,link,paras,source,origin,sources,sourcePa
     const publication = [s.publisher,date].filter(Boolean).join(' · ');
     const body = [
       '<p class="detail">'+h([s.kind,publication].filter(Boolean).join(' · '))+'</p>',
-      paras(details),
-      '<p>'+link(s.url,'Original publication · '+new URL(s.url).hostname,'Original publication · '+new URL(s.url).hostname+' · '+s.title)+'</p>',
+      paras(details,id),
+      '<p>'+originalLink(id,s.url,'Original publication · '+new URL(s.url).hostname)+'</p>',
       used.length ? '<h2>Where the Atlas uses this source</h2><ul>'+used.map(p=>'<li>'+link(p.file,p.title)+'</li>').join('')+'</ul>' : '',
       '<p>'+link('/atlas/sources/index.html','Browse all sources')+' · '+link('/atlas/guide/index.html','How to read the evidence')+'</p>'
     ].join('\n');
-    page({path:sourcePath(id),title:s.title,section:'Source library · '+id,body,
+    page({path:sourcePath(id),title:s.title,section:'Source library · '+id,body,sourceId:id,
       description:s.description || s.title,citation:[s.url],
       mainEntity:{'@type':'CreativeWork',name:s.title,url:s.url,identifier:id}});
     register.push({id,title:s.title,kind:s.kind,publisher:s.publisher,date,description:s.description,
@@ -34,8 +34,13 @@ module.exports = function({page,data,h,link,paras,source,origin,sources,sourcePa
   for (let n=1;n<=count;n++) {
     const start = (n-1)*batch;
     const current = register.slice(start,start+batch);
-    const controls = [n>1?link(file(n-1),'Previous ten'):'',n>1?link(file(1)+'#ranges','All ranges'):'',
-      n<count?link(file(n+1),'Next ten'):''].filter(Boolean).join(' · ');
+    const nextCount = Math.min(batch, register.length - n*batch);
+    const next = nextCount === batch ? 'Next ten' : 'Next ' + nextCount;
+    const controls = [
+      n>1 ? link(file(n-1),'Previous ten','Previous ten source records, '+(start-batch+1)+' to '+start) : '',
+      n>1 ? link(file(1)+'#ranges','All ranges','All ranges of source records') : '',
+      n<count ? link(file(n+1),next,next+' source records, '+(start+batch+1)+' to '+(start+batch+nextCount)) : ''
+    ].filter(Boolean).join(' · ');
     page({path:file(n),title:n===1?'Source library':'Source library · Page '+n,
       type:'CollectionPage',section:'Evidence and further reading',
       body:`<p>Records ${start+1}–${start+current.length} of ${register.length}. Source IDs also appear alongside the passages they support. Some original publications require a subscription.</p>

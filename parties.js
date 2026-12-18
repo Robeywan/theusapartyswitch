@@ -89,7 +89,7 @@ function sourceCard(id, profile) {
   const publisher = s.profiles || local ? s.publisher : '';
   return `<article id="directory-source-${esc(id)}" class="directory-source" tabindex="-1" aria-labelledby="directory-title-${esc(id)}">
     <span>${esc(id)} · ${esc(publisher || s.kind || 'Source')}</span>
-    <a id="directory-title-${esc(id)}" href="${esc(safeUrl(local?.url || s.url))}" target="_blank" rel="noopener">${esc(s.title)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <a id="directory-title-${esc(id)}" href="${esc(safeUrl(local?.url || s.url))}" target="_blank" rel="noopener">${window.atlasSourceTitle(s,esc)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
     ${note ? `<p>${esc(note)}</p>` : ''}
     <button class="text-button" data-source="${esc(id)}" aria-label="Source library record for ${esc(s.title)}">Source library record →</button> <a class="text-button" href="/atlas/sources/${esc(id)}.html">Cite ${esc(id)}</a>
   </article>`;
@@ -111,7 +111,15 @@ function profileHTML(p){const related=(p.relatedIds||[]).map(id=>byId.get(id)).f
  ${themeIllustration(p.sectionId)}
  <p class="eyebrow">${esc(themes.get(p.sectionId)?.title||'PARTY HISTORY')}</p><h1 id="party-profile-title" tabindex="-1">${esc(p.title)}</h1><div class="party-labels"><span>${esc(p.dateLabel)}</span><span>${esc(p.scopeLabel)}</span><button class="text-button" data-party-jump="sources-title" aria-controls="profile-sources">View ${p.sourceIds.length} sources →</button></div><p class="directory-lead">${esc(p.summary)}</p>${paragraphs((p.overviewParagraphs||[]).slice(1))}${(p.sections||[]).map(s=>`<section${s.isEpisode?' class="profile-episode"':''}><h2>${esc(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join('')}${canMap?`<div class="directory-map-link"><p class="eyebrow">RETURN TO THE MAP</p><p>Compare this history with the ${Math.max(1789,year)} timeline checkpoint. The map displays presidential electoral allocations, rather than the geographic membership of this organization.</p><button class="quiet-button" data-party-year="${year}">Explore ${year} on the timeline →</button></div>`:''}${related.length?`<section class="directory-related"><h2>Connected histories</h2>${related.map(r=>`<a data-party-open="${esc(r.id)}" href="/atlas/parties/${esc(r.id)}.html">${esc(r.title)} <span aria-hidden="true">→</span></a>`).join('')}</section>`:''}<p><button class="text-button" data-view="guide">Read about parties and repeated names →</button></p></article>${evidenceFor(p)}</div>`}
 function card(p){return `<article class="party-card" data-art="${themeArt[p.sectionId].name}"><p class="eyebrow">${esc(themes.get(p.sectionId)?.shortTitle||themes.get(p.sectionId)?.title||'PARTY PROFILE')}</p><h2><a data-party-open="${esc(p.id)}" href="/atlas/parties/${esc(p.id)}.html">${esc(p.title)}</a></h2><p class="party-card-date">${esc(p.dateLabel)}</p><span class="party-scope">${esc(p.scopeLabel)}</span><p class="party-card-summary">${esc(p.summary)}</p><a class="party-read" data-party-open="${esc(p.id)}" data-party-evidence href="/atlas/parties/${esc(p.id)}.html#evidence" aria-label="View ${p.sourceIds.length} sources for ${esc(p.title)}">View ${p.sourceIds.length} sources <span aria-hidden="true">→</span></a></article>`}
-function renderResults(){const all=profiles.filter(matches);if(state.q){const tokens=normal(state.q).split(' ').filter(Boolean),score=p=>tokens.filter(t=>index.find(x=>x.p.id===p.id).title.includes(t)).length;all.sort((a,b)=>score(b)-score(a)||a.order-b.order)}const shown=all.slice(0,state.limit);$('#party-result-count').textContent=`Showing ${shown.length} of ${all.length} profiles${state.q?' matching your search':all.length<profiles.length?' matching the filters':''}`;$('#party-results').innerHTML=shown.length?shown.map(card).join(''):'<div class="party-empty"><h2>No matching profiles</h2><p>Try a broader name, remove a filter, or search a place such as Puerto Rico or Virginia.</p><button class="quiet-button" data-party-clear>Clear filters</button></div>';$('#party-more').hidden=shown.length>=all.length;$('#party-more').textContent=`Show more profiles (${all.length-shown.length} remaining)`;document.querySelectorAll('[data-party-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.partyTheme===state.section)))}
+function resultLabel(shown, total) {
+  const filters = ['party-section','party-scope','party-period'].map(id => $('#'+id))
+    .filter(control => control.value !== 'all')
+    .map(control => control.selectedOptions[0]?.textContent).filter(Boolean);
+  const count = 'Showing ' + shown + ' of ' + total + ' ' + (total === 1 ? 'profile' : 'profiles');
+  const details = filters.length ? ' · ' + filters.join(' · ') : '';
+  return count + (state.q ? ' matching your search' : '') + details;
+}
+function renderResults(){const all=profiles.filter(matches);if(state.q){const tokens=normal(state.q).split(' ').filter(Boolean),score=p=>tokens.filter(t=>index.find(x=>x.p.id===p.id).title.includes(t)).length;all.sort((a,b)=>score(b)-score(a)||a.order-b.order)}const shown=all.slice(0,state.limit);$('#party-result-count').textContent=resultLabel(shown.length,all.length);$('#party-results').innerHTML=shown.length?shown.map(card).join(''):'<div class="party-empty"><h2>No matching profiles</h2><p>Try a broader name, remove a filter, or search a place such as Puerto Rico or Virginia.</p><button class="quiet-button" data-party-clear>Clear filters</button></div>';$('#party-more').hidden=shown.length>=all.length;$('#party-more').textContent=`Show more profiles (${all.length-shown.length} remaining)`;document.querySelectorAll('[data-party-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.partyTheme===state.section)))}
 function render() {
   const profile = byId.get(state.profile);
   $('#party-directory-index').hidden = !!profile;
@@ -129,7 +137,7 @@ function render() {
   $('#party-themes').innerHTML = C.sections.map(section => {
     const art = themeArt[section.id];
     const count = profiles.filter(p => p.sectionId === section.id).length;
-    return `<button type="button" aria-controls="party-results" data-party-theme="${esc(section.id)}" data-art="${art.name}" aria-pressed="${state.section === section.id}">
+    return `<button type="button" aria-controls="party-results" data-party-theme="${esc(section.id)}" data-art="${art.name}" aria-label="${esc(art.title)} ${count} profiles" aria-pressed="${state.section === section.id}">
       <img src="assets/theme-${art.name}.jpg" alt="">
       <b>${esc(art.title)}</b>
       <span>${count} profiles <i aria-hidden="true">→</i></span>
@@ -155,7 +163,7 @@ $('#party-result-count').setAttribute('aria-atomic','true');
 $('#party-filters').setAttribute('role','search');
 $('#party-filters').setAttribute('aria-label','Party directory');
 const searchHelp = document.createElement('span');
-searchHelp.className = 'sr-only';
+searchHelp.className = 'directory-search-help';
 searchHelp.id = 'party-search-help';
 searchHelp.textContent = 'Results update as you type. Press Enter to jump to the first result.';
 $('#party-filters').append(searchHelp);
@@ -207,9 +215,7 @@ document.addEventListener('click',e=>{
  }
  if(b.dataset.partyYear)window.ATLAS_NAV?.jumpToYear(Number(b.dataset.partyYear));
  if (b.dataset.partyJump) {
-   const destination = document.getElementById(b.dataset.partyJump);
-   destination?.focus({preventScroll:true});
-   destination?.scrollIntoView({block:'start',behavior:'instant'});
+   focusResult(document.getElementById(b.dataset.partyJump));
  }
  if (b.dataset.partyCite) {
    const target = document.getElementById('directory-source-' + b.dataset.partyCite);

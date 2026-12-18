@@ -3,24 +3,26 @@
 @font-face{font-family:Caslon;src:url(/fonts/font-4.ttf);font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;background:#f7f3eb;color:#172f40;font:1.05rem/1.65 Atlas,Arial,sans-serif;overflow-wrap:anywhere}
-a{color:#174e7c;text-underline-offset:.2em;text-decoration-thickness:1px}
+a{color:#174e7c;text-underline-offset:.2em;text-decoration-thickness:1px;scroll-margin:.6rem}
 a:hover{color:#972e3e;text-decoration-thickness:2px}
 :focus-visible{outline:3px solid #122d48;outline-offset:3px;box-shadow:0 0 0 7px white}
-:target{scroll-margin-block:1rem}
+:target{scroll-margin:1rem}
 .skip{position:absolute;top:-10rem;left:.65rem;background:white;padding:.75rem}
 .skip:focus{top:.65rem;z-index:10}
 .sr-only,.skip:not(:focus){position:absolute;inset-inline-start:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.skip:focus{position:fixed;max-width:calc(100% - 1.3rem)}
+.skip:focus{position:fixed;max-width:calc(100% - 1.3rem);max-height:calc(100% - 1.3rem);overflow:auto}
 [aria-current="page"]{font-weight:700;text-decoration-thickness:3px}
 [tabindex="-1"]:focus{outline-offset:-2px}
-main:focus{outline:none;box-shadow:none}
+main:focus{box-shadow:none}
 header{background:#102943;color:white;border-top:5px solid #963145;border-bottom:3px solid #cca563}
 header>div,main,footer{max-width:70rem;margin:auto;padding:1.4rem clamp(1rem,5vw,4rem)}
 header a{color:#fff}
 header a:hover{color:#ffdf9c}
+header a:focus-visible{outline-color:white;box-shadow:none}
 .brand{color:#fff4d8;font:normal clamp(1.5rem,4vw,2.2rem)/1.2 Caslon,Georgia,serif;text-decoration:none}
 header nav,.ranges{display:flex;gap:.2rem 1.4rem;margin-top:.7rem;flex-wrap:wrap}
-nav a,li a{display:inline-block;max-width:100%;min-height:1.6rem}
+nav a,li a,.jump-links a,footer a,table a{display:inline-block;max-width:100%;min-width:24px;min-height:max(24px,1.6rem);overflow-wrap:anywhere}
+.jump-links a[href^="#letter-"]{text-align:center}
 header nav a{font-size:.95rem;line-height:2}
 main{padding-block:clamp(1.3rem,4vw,3.5rem)}
 article>p,section>p,ol,ul,dl{max-width:76ch}
@@ -39,13 +41,28 @@ li p{margin:.15rem 0}
 figure{margin:1.25rem 0}
 img{max-width:100%;height:auto}
 figcaption,footer{font-size:.95rem}
-.scroll{position:relative;max-width:100%;overflow-x:auto;margin:1.5rem 0 2rem}
+.scroll{position:relative;max-width:100%;overflow-x:auto;scroll-padding-inline:.6rem;margin:1.5rem 0 2rem}
+.electoral-grid{display:grid;grid-template-columns:repeat(12,minmax(7ch,max-content));gap:.35rem .5rem;width:max-content;padding:.55rem;font-family:ui-monospace,Consolas,monospace}
+.electoral-grid a{justify-self:start;min-width:24px;min-height:24px;white-space:nowrap}
 table{width:100%;border-collapse:collapse;font-size:.95rem;background:#fffdf9;overflow-wrap:normal}
 caption{text-align:left;padding:.7rem 0;font-weight:bold;font-size:1.1rem}
 th,td{text-align:left;vertical-align:top;border-bottom:1px solid #d0c6b6;padding:.65rem .85rem}
 thead th{background:#183650;color:white}
 tbody tr:nth-child(even){background:#f0eade}
 footer{border-top:2px solid #8c253b}
+/* Keep two-dimensional comparisons scrollable without making a reader
+   scroll sideways within one cell, including long citation identifiers. */
+@media screen {
+  table{overflow-wrap:anywhere}
+  caption,th,td{max-width:min(78vw,calc(100vw - 3rem))}
+  th,td{min-width:min(7rem,65vw)}
+}
+@media screen and (max-width:36rem){
+  th,td{padding:.6rem .5rem}
+}
+@media (forced-colors:active){
+  :focus-visible,header a:focus-visible{outline-color:Highlight;box-shadow:none}
+}
 @media print{
   header,.skip,footer p+p{display:none}
   body,table{font:11pt/1.4 Georgia,serif;background:white}
@@ -53,6 +70,8 @@ footer{border-top:2px solid #8c253b}
   h1,h2,h3,caption{break-after:avoid}
   tr,figure{break-inside:avoid}
   .scroll{overflow:visible}
+  .electoral-grid{font-size:8pt;gap:.15em .3em;padding:0}
+  .electoral-grid a,table a{min-height:0;min-width:0}
   table{overflow-wrap:anywhere;font-size:9pt}
   th,td{padding:.2em}
   thead th{color:black}

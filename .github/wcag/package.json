@@ -1,0 +1,13 @@
+{
+  "name": "atlas-accessibility-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node rendered.cjs",
+    "browser": "playwright install --only-shell chromium"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.62.1"
+  }
+}

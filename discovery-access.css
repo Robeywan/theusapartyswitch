@@ -1,0 +1,286 @@
+/* Directory and Ask use the same controls at every zoom level. */
+@media screen {
+  :is(#parties-view, #ask-dialog, .period-party-links) {
+    overflow-wrap: anywhere;
+  }
+  :is(#parties-view, #ask-dialog, .period-party-links) :is(a, button, input, select, textarea, [tabindex="-1"]) {
+    scroll-margin-block: 1rem;
+    overflow-wrap: anywhere;
+  }
+  :is(#parties-view, #ask-dialog, .period-party-links) button {
+    min-inline-size: 24px;
+    min-block-size: 24px;
+    max-inline-size: 100%;
+    white-space: normal;
+    line-height: 1.5;
+  }
+  :is(#parties-view, #ask-dialog, .period-party-links) :is(a, .source-cite, .text-button) {
+    text-decoration: underline;
+    text-underline-offset: .18em;
+    text-decoration-thickness: max(1px, .07em);
+  }
+  :is(#parties-view, #ask-dialog, .period-party-links) :is(a, .text-button):hover {
+    text-decoration-thickness: .14em;
+  }
+  :is(#parties-view, #ask-dialog, .period-party-links) :is(a, button, select, input, textarea):focus-visible,
+  :is(#parties-view, #ask-dialog) [tabindex="-1"]:focus {
+    outline: 3px solid #102c50;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #fff, 0 0 0 6px #fff;
+  }
+
+  /* A native select has a single line. Repeat active choices in wrapping text. */
+  #party-filters :is(input, select) {
+    height: auto;
+    min-height: max(44px, 2.75em);
+    font-size: 1rem;
+    line-height: 1.5;
+    border-color: #5b6879;
+  }
+  #party-search::placeholder, #ask-input::placeholder { color: #505f70; opacity: 1; }
+  #party-filters label { font-size: .8125rem; line-height: 1.5; }
+  #party-search-help {
+    display: block;
+    font-size: .8125rem;
+    line-height: 1.5;
+    color: #fff1d4;
+    grid-column: 1 / -1;
+  }
+  #party-results, #party-profile, .directory-profile-layout, .directory-results-bar > *,
+  .directory-profile-top > *, .party-labels > *, .party-card > *, #party-themes button > :is(b, span) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  #party-result-count { flex: 1 1 15rem; }
+  #parties-view .new-profiles-filter {
+    min-height: 36px;
+    flex-wrap: wrap;
+    color: #1c4369;
+  }
+  #party-added {
+    width: 24px;
+    height: 24px;
+    outline: 1px solid #435a70;
+    outline-offset: -2px;
+  }
+  #party-added:focus-visible { outline: 3px solid #102c50; outline-offset: 2px; }
+  #parties-view :is(.directory-results-bar, .directory-profile-top, .party-labels) {
+    line-height: 1.6;
+    font-size: .875rem;
+    color: #364e64;
+  }
+  #parties-view :is(.text-button, .quiet-button) {
+    font-size: .8125rem;
+    min-block-size: 32px;
+  }
+  #parties-view .directory-profile-top :is(button, a),
+  #parties-view .directory-results-bar :is(button, a) {
+    display: inline-block;
+    min-height: 32px;
+    padding-block: .35rem;
+  }
+  #parties-view .quiet-button { border-color: #796143; color: #173b5f; }
+  #parties-view .text-button { color: #84223b; }
+  #parties-view .directory-guide-link, #parties-view .party-empty p,
+  #parties-view .party-card-date, #parties-view .party-card-summary,
+  #parties-view .directory-source p, #parties-view .profile-illustration figcaption {
+    color: #46596d;
+    font-size: .875rem;
+  }
+  #parties-view .directory-source > span { color: #764829; font-size: .8125rem; }
+  #parties-view .party-scope, .period-party-links small { font-size: .75rem; }
+  #parties-view .directory-source > a, #parties-view .party-read,
+  #parties-view .party-card h2 a {
+    display: inline-block;
+    min-height: 28px;
+    max-width: 100%;
+  }
+  #parties-view .party-read { border-bottom: none; }
+  #parties-view .directory-reading .source-cite {
+    font-size: .8125rem;
+    color: #84223b;
+    margin-inline-end: .25rem;
+  }
+  #parties-view .directory-reading section p { font-size: .9375rem; }
+  #parties-view .profile-episode, #parties-view .party-empty { min-width: 0; }
+  #parties-view .directory-related a { flex-wrap: wrap; gap: .25rem; }
+  #parties-view .directory-related span { margin-inline-start: auto; }
+  #party-themes button {
+    min-inline-size: 0;
+    min-block-size: clamp(176px, 14vw, 222px);
+    padding-block-start: max(48px, 3rem);
+  }
+  /* Keep the photograph visible at the top even on a tall, wrapped theme. */
+  #party-themes button::before {
+    background:
+      linear-gradient(to top, var(--accent), transparent 85%),
+      linear-gradient(to bottom, transparent, #081b32c9 46px);
+  }
+  #party-themes b { line-height: 1.2; }
+  #party-themes span { flex-wrap: wrap; font-size: .8125rem; color: #fff1cf; }
+  #party-themes button[aria-pressed="true"]::after {
+    width: 1.75rem;
+    height: 1.75rem;
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  #party-themes button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 1px;
+    box-shadow: 0 0 0 6px #102c50;
+  }
+  #party-directory-index h1.sr-only:focus-visible {
+    position: static;
+    clip: auto;
+    width: auto;
+    height: auto;
+    white-space: normal;
+    margin: 1rem 0 0;
+    padding: .4rem .8rem;
+    color: #fff;
+    background: #102c50;
+    font-size: 1.125rem;
+  }
+
+  /* The dialog scrolls in one direction. Its close controls stay in the
+     reading order, away from the answer text and keyboard focus. */
+  #ask-scroll {
+    scroll-padding-block: .75rem;
+    scrollbar-width: auto;
+  }
+  #ask-dialog .ask-header-top { padding-right: 0; }
+  #ask-close {
+    position: static;
+    width: auto;
+    height: auto;
+    min-inline-size: max(40px, 2.5rem);
+    min-block-size: max(40px, 2.5rem);
+    border-color: #fff5d9;
+    background: #102c50;
+    font-size: 1.5rem;
+    line-height: 1.35;
+  }
+  #ask-close:hover, #ask-close:focus-visible { background: #fff5d9; color: #102c50; }
+  #ask-dialog .ask-heading > div:first-child,
+  #ask-dialog .ask-header-top > p,
+  #ask-dialog .ask-form-bottom > *,
+  #ask-dialog .ask-body > *,
+  #ask-dialog .ask-sources > *,
+  #ask-dialog .ask-method p {
+    min-inline-size: 0;
+  }
+  #ask-dialog .ask-sources { grid-template-columns: minmax(0, 1fr); }
+  #ask-dialog .ask-heading h2 { line-height: 1.15; }
+  #ask-dialog .ask-header { background-color: #102c50; }
+  #ask-dialog .ask-bg-stars { color: #ffffff14; }
+  #ask-dialog .ask-eyebrow, #ask-dialog .ask-overline { color: #ffedc2; font-size: .75rem; }
+  #ask-description { font-size: .875rem; color: white; }
+  #ask-form .ask-label { font-size: 1rem; }
+  #ask-limit { font-size: .875rem; color: #77213a; }
+  #ask-limit:empty { margin: 0; }
+  #ask-form .ask-input-wrap {
+    overflow: visible;
+    border-color: #576779;
+  }
+  #ask-form .ask-input-wrap:focus-within { outline-color: #173b5f; }
+  #ask-input {
+    min-height: 6em;
+    max-height: none;
+    font-size: 1rem;
+    line-height: 1.6;
+    border-radius: 8px;
+  }
+  #ask-input[aria-invalid="true"] { border: 2px solid #93263c; }
+  #ask-dialog .ask-form-bottom { flex-wrap: wrap; align-items: center; padding-top: .5rem; }
+  #ask-input-note { flex: 1 1 12rem; max-width: none; color: #425266; font-size: .8125rem; }
+  #ask-dialog .ask-submit { font-size: .875rem; margin-inline-start: auto; }
+  #ask-dialog :is(.ask-section-label, .ask-source-heading, .ask-answer-kicker,
+    .ask-you-asked b, .directory-ask-matches h4) {
+    font-size: .75rem;
+    color: #69421c;
+    line-height: 1.6;
+  }
+  #ask-dialog :is(.ask-answer p, .ask-you-asked, .ask-results-note, .ask-evidence-card p) { font-size: .9375rem; }
+  #ask-dialog .ask-evidence-card h4 { font-size: 1rem; margin: 0 0 .5rem; }
+  #ask-dialog :is(.ask-answer, .ask-evidence-card) { color: #18304d; }
+  #ask-dialog :is(.ask-inline-cite, .ask-source-card > span, .ask-method p, .directory-ask-matches button small) {
+    font-size: .8125rem;
+    color: #415469;
+  }
+  #ask-dialog .ask-inline-cite { color: #174e79; border-bottom: 0; }
+  #ask-dialog .ask-source-card a {
+    font-size: .875rem;
+    min-height: 28px;
+    line-height: 1.6;
+  }
+  #ask-dialog .ask-source-domain {
+    color: #415469 !important;
+    font-size: .8125rem !important;
+  }
+  #ask-dialog :is(.ask-chips button, .ask-candidate, .ask-timeline-link, [data-ask-profile]) {
+    font-size: .875rem;
+    color: #1a4163;
+    border-color: #72644d;
+  }
+  #ask-dialog [data-ask-profile] strong { font-size: .9375rem; text-decoration: underline; }
+  #ask-dialog :is(.ask-chips button, .ask-candidate, .ask-timeline-link):hover {
+    border-color: #9c2541;
+    color: #84223b;
+    text-decoration: underline;
+  }
+  #ask-dialog .ask-finish {
+    margin-block: 1rem .25rem;
+    padding: .5rem .875rem;
+    color: #fff5d9;
+    background: #102c50;
+    font-size: .875rem;
+    border-radius: .25rem;
+  }
+  #ask-launcher {
+    max-width: calc(100% - 3rem);
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  /* The header still has Ask. Keep the second shortcut clear of text at high zoom. */
+  @media (max-width: 920px), (max-height: 520px) {
+    #ask-launcher { position:static; margin:1rem auto; display:flex; }
+  }
+  #ask-launcher[data-overlap]:not(:focus) {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .site-header nav .ask-nav-button { white-space: normal; overflow-wrap: anywhere; }
+}
+
+@media screen and (max-width: 48rem) {
+  #party-directory-index #party-filters { grid-template-columns: minmax(0, 1fr); }
+  #parties-view .directory-profile-layout { grid-template-columns: minmax(0, 1fr); }
+  #party-themes button { min-block-size: 155px; }
+}
+@media screen and (max-width: 34rem) {
+  #parties-view #party-themes button { grid-column: 1 / -1; min-block-size: 132px; }
+  #parties-view .directory-profile-top { gap: .5rem 1rem; }
+  #ask-dialog .ask-seal { display: none; }
+  #ask-dialog .ask-header { padding-inline: 1rem; }
+  #ask-dialog .ask-body { padding-inline: .875rem; }
+  #ask-dialog :is(.ask-answer, .ask-evidence-card, .directory-ask-matches) { padding: .875rem; }
+  #ask-dialog .ask-submit { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ask-dialog, #ask-dialog *, #ask-launcher, .ask-nav-button, #parties-view * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  #ask-launcher:hover { transform: none; }
+}
+@media (forced-colors: active) {
+  :is(#parties-view, #ask-dialog, .period-party-links) :focus-visible, #ask-launcher:focus-visible {
+    outline: 3px solid Highlight !important;
+    box-shadow: none;
+  }
+  #party-themes img, #ask-dialog .ask-bg-stars { display: none; }
+  #party-themes button[aria-pressed="true"] { border: 3px solid Highlight; }
+  #party-themes button[aria-pressed="true"]::after { border: 1px solid ButtonText; }
+  #ask-launcher, #ask-dialog button { border: 1px solid ButtonText; }
+}

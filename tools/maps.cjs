@@ -21,7 +21,7 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
   const personId = name => 'person-' + slug(names(name));
   const person = name => link(peoplePath + '#' + personId(name), name);
   const join = items => items.filter(Boolean).join(' · ');
-  const nav = (...items) => '<p>' + join(items) + '</p>';
+  const nav = (...items) => '<p class="jump-links">' + join(items) + '</p>';
   const heading = (id, text) => '<h2 id="' + h(id) + '">' + h(text) + '</h2>';
   const tag = (id, html) => '<span id="' + h(id) + '">' + html + '</span>';
   const citations = (numbers, topic) => numbers.length ? '<h3>Sources for ' + h(topic) + '</h3>' + refs(numbers) : '';
@@ -178,8 +178,8 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
       + (c.question ? '<h3>Question for study</h3>' + paras(c.question) : '') + citations(ids(c),'party history');
   }
 
-  // A schematic tile map keeps postal codes legible and links directly to the
-  // state-by-state transcript. The adjacent table carries the full allocations.
+  // Real grid cells keep the geography intact under custom text and word
+  // spacing. The adjacent table carries the full allocation for each link.
   const grid = [
     'AK .. .. .. .. .. .. .. .. .. .. ME',
     '.. .. .. .. .. .. .. .. .. VT NH ..',
@@ -193,18 +193,18 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
   function tileMap(e) {
     const codes = new Set();
     const layout = grid.map(line => line.split(' ').map(code => {
-      if (code === '..') return '        ';
+      if (code === '..') return '<span aria-hidden="true"></span>';
       const s = e.states[code];
       if (s) codes.add(s.party);
       const marker = code + ':' + (s?.party || '–') + (s?.split ? '*' : '');
       const result = !s ? 'no recorded allocation' : party(s.party) + (s.split && s.party !== 'TIE' ? ', split allocation' : '');
       const label = marker + ' · ' + A.states.states[code].name + ', ' + result;
-      return link('#state-' + code, marker, label) + ' '.repeat(8-marker.length);
-    }).join('').trimEnd()).join('\n');
+      return link('#state-' + code, marker, label);
+    }).join(' ')).join('\n');
     const key = [...codes].map(c => h(c + ' = ' + party(c))).join(' · ');
     return nav(link('#allocation-table','Skip the map and go to the full state table'))
       + '<figure><figcaption>' + h(e.year) + ' electoral map by party or faction. Each map abbreviation links to its row in the results table.</figcaption>'
-      + '<div class="scroll" role="group" aria-label="Scrollable electoral map" tabindex="0"><pre>' + layout + '</pre></div><p>' + key + ' · * split allocation · – no recorded allocation</p></figure>';
+      + '<div class="scroll" role="group" aria-label="Scrollable electoral map" tabindex="0"><div class="electoral-grid">' + layout + '</div></div><p>' + key + ' · * split allocation · – no recorded allocation</p></figure>';
   }
 
   function presidentialText(e,year) {
@@ -274,7 +274,7 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
     const topic = m?.title || (y === e.year ? e.title : c.title);
     const title = topic.includes(String(y)) ? topic : y + ' · ' + topic;
     const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
-    const body = '<p id="year-' + y + '">' + join([
+    const body = '<p class="jump-links" id="year-' + y + '">' + join([
         link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
         link('#president',e.year + ' presidential election'),link('#map','State allocations'),link('#allocation-table','State results table'),
         link(flagsPath + '#flag-' + a.flag.stars,'U.S. flag · ' + a.flag.label)

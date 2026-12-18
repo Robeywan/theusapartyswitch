@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 # Do not publish unstaged changes by regenerating against a partially staged input.
-if ! git diff --quiet -- '*.js' index.html tools atlas sitemap.xml robots.txt; then
+if ! git diff --quiet -- '*.js' '*.css' index.html tools .github/wcag .github/workflows atlas sitemap.xml robots.txt; then
   echo "Stage your Atlas inputs and review any generated changes before committing." >&2
   exit 1
 fi

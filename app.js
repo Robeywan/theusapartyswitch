@@ -22,12 +22,12 @@ function citationText(text){return esc(text).replace(/\[([^\]]+)\]/g,(whole,keys
 function paragraphs(x,limit){let a=bodyArray(x);return(limit?a.slice(0,limit):a).map(p=>`<p>${citationText(p)}</p>`).join('')}
 function safeUrl(u){try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:'#'}catch{return '#'}}
 function sourceDateText(s){if(s.sourceDateLabel)return s.sourceDateLabel;const value=s.publishedAt||s.updatedAt||s.date;return value?'Source date: '+value:s.year?'Document year: '+s.year:''}
-function sourceCard(s,compact=false){let url=safeUrl(s.url||''),kind=s.kind||'Source';if(compact)return `<a class="source-link" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s.id)} · ${esc(kind)}</small>${esc(s.title)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;return `<article class="source-card" id="source-${esc(s.id)}" aria-labelledby="source-title-${esc(s.id)}"><p class="eyebrow">${esc(s.id)} <span class="document-kind">${esc(kind)}</span></p><h2 id="source-title-${esc(s.id)}"><a class="record-link" href="/atlas/sources/${encodeURIComponent(s.id)}.html">${esc(s.title)}</a></h2>${sourceDateText(s)?`<p class="source-record-date">${esc(sourceDateText(s))}</p>`:""}${s.profiles?`<p class="source-byline">${esc(s.publisher)} · ${esc(s.profiles.join(" / "))}</p>`:""}${s.description?`<p>${esc(s.description)}</p>`:''}${url!=='#'?`<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="Open original source for ${esc(s.title)} in a new tab">Open original source ↗</a>`:'<span class="muted">See manuscript source register for access details.</span>'}</article>`}
+function sourceCard(s,compact=false){let url=safeUrl(s.url||''),kind=s.kind||'Source';if(compact)return `<a class="source-link" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s.id)} · ${esc(kind)}</small>${window.atlasSourceTitle(s,esc)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;return `<article class="source-card" id="source-${esc(s.id)}" aria-labelledby="source-title-${esc(s.id)}"><p class="eyebrow">${esc(s.id)} <span class="document-kind">${esc(kind)}</span></p><h2 id="source-title-${esc(s.id)}"><a class="record-link" href="/atlas/sources/${encodeURIComponent(s.id)}.html">${window.atlasSourceTitle(s,esc)}</a></h2>${sourceDateText(s)?`<p class="source-record-date">${esc(sourceDateText(s))}</p>`:""}${s.profiles?`<p class="source-byline">${esc(s.publisher)} · ${esc(s.profiles.join(" / "))}</p>`:""}${s.description?`<p>${esc(s.description)}</p>`:''}${url!=='#'?`<a href="${esc(url)}" target="_blank" rel="noopener" >Open original source <span aria-hidden="true">↗</span><span class="sr-only"> for ${window.atlasSourceTitle(s,esc)} in a new tab</span></a>`:'<span class="muted">See manuscript source register for access details.</span>'}</article>`}
 function chapterSources(c=chapter()){let ids=new Set(c.sourceIds||[]);let en=(A.content.elections||[]).find(x=>x.year===election(c===chapter()?model.year:c.year).year);(en?.sourceIds||[]).forEach(id=>ids.add(id));(c.primarySourceIds||[]).forEach(id=>ids.add(id));if(c===chapter()){let mt=(A.content.midterms||[]).find(x=>x.year===model.year);(mt?.sourceIds||[]).forEach(id=>ids.add(id))}return [...ids].map(id=>sourceMap.get(id)).filter(Boolean)}
 const era=(y)=>y<1824?'The first party system':y<1854?'Democrats and Whigs':y<1877?'Slavery, Civil War & Reconstruction':y<1929?'Industry, reform & the Solid South':y<1964?'The New Deal coalition':y<1994?'Civil rights & conservative mobilization':'Regional and ideological sorting';
 const quick=[1789,1828,1860,1877,1896,1932,1948,1964,1968,1980,1994,2008,2016,2024,2025,2026];
 const checkpointYears=[...new Set([...C.map(c=>c.year),...E.map(e=>e.year),...(A.content.midterms||[]).map(x=>x.year),1959,1965,2026])].sort((a,b)=>a-b);
-$('#checkpoint-select').innerHTML=checkpointYears.map(y=>`<option value="${y}">${y} · ${esc(C.find(c=>c.year===y)?.shortTitle||C.find(c=>c.year===y)?.title||(E.some(e=>e.year===y)?'Presidential election':y===2026?'Midterm election snapshot':'Midterm / historical checkpoint'))}</option>`).join('');
+$('#checkpoint-select').innerHTML='<option value="" disabled>Choose a checkpoint</option>'+checkpointYears.map(y=>`<option value="${y}">${y} · ${esc(C.find(c=>c.year===y)?.shortTitle||C.find(c=>c.year===y)?.title||(E.some(e=>e.year===y)?'Presidential election':y===2026?'Midterm election snapshot':'Midterm / historical checkpoint'))}</option>`).join('');
 $$('.range-labels span').forEach((n,i,arr)=>{n.style.left=((Number(n.textContent)-1789)/237*100)+'%';n.style.transform=i===0?'none':i===arr.length-1?'translateX(-100%)':'translateX(-50%)'});
 $('#quick-stops').innerHTML=quick.map(y=>`<button data-year="${y}" aria-label="${y}, show this year on the timeline" aria-controls="us-map story-content">${y}</button>`).join('');
 $('#quick-stops').setAttribute('role', 'group');
@@ -81,10 +81,12 @@ function currentHeading() {
   if (model.view === 'parties' && $('#party-directory-index').hidden) return $('#party-profile-title');
   return $('#' + model.view + '-view h1');
 }
-function focusHeading(target) {
+function focusHeading(target, reveal = false) {
   if (!target) return;
   target.tabIndex = -1;
   target.focus({preventScroll: true});
+  // At high zoom a page heading may begin below the entire navigation bar.
+  if (reveal) target.scrollIntoView({block: 'nearest', behavior: 'instant'});
 }
 
 function showView(view, scroll = true, moveFocus = scroll) {
@@ -112,7 +114,7 @@ function showView(view, scroll = true, moveFocus = scroll) {
   if (scroll) {
     window.scrollTo({top: 0, behavior: 'instant'});
   }
-  if (moveFocus) focusHeading(heading);
+  if (moveFocus) focusHeading(heading, true);
 
 }
 function goHome(){stop();model.year=1964;model.state=null;model.mode='election';model.baseline=1960;window.ATLAS_PARTY_DIRECTORY?.reset();setPanel('story');render();showView('atlas')}
@@ -162,7 +164,7 @@ function allocationText(s) {
 }
 function stateDescription(g, e = election()) {
   const s = e.states[g.id];
-  let label = g.name + '. ' + e.year + ' presidential election. ' + (s ? allocationText(s) : inactiveReason(g.id, e));
+  let label = g.name + ' (' + g.id + '). ' + e.year + ' presidential election. ' + (s ? allocationText(s) : inactiveReason(g.id, e));
   if (s?.note) label += ' ' + s.note;
   if (model.mode === 'changes') {
     const base = E.find(x => x.year === model.baseline) || E[0];
@@ -184,10 +186,106 @@ $('#view-state').onclick = () => {
 // Keep one Tab stop on the map in both the presidential and Senate layers.
 const map = $('#us-map');
 const statesByName = [...G].sort((a,b) => a.name.localeCompare(b.name));
+const stateOptions = statesByName.map(state =>
+  `<option value="${state.id}">${esc(state.name)}</option>`).join('');
 const mapPath = id => map.querySelector('[data-state="' + id + '"]');
 let mapCursor = model.state || statesByName[0].id;
 map.setAttribute('aria-describedby', 'map-keys');
-$('#map-tooltip').setAttribute('aria-hidden', 'true');
+// Keep the same selection controls mounted across map and timeline changes.
+$('#view-state').insertAdjacentHTML('beforebegin', `
+  <details id="map-results">
+    <summary id="map-results-title">View map data by state</summary>
+    <label for="map-state-select">Select a state or district on the map</label>
+    <select id="map-state-select" aria-controls="us-map story-content">
+      <option value="">Select a state…</option>${stateOptions}
+    </select>
+    <div class="table-scroll" id="map-results-scroll" tabindex="0" role="region"
+         aria-labelledby="map-results-title"><table id="map-results-table"></table></div>
+  </details>`);
+$('#map-results').addEventListener('toggle', () => {
+  if ($('#map-results').open && model.timer) stop();
+});
+
+function leadingParty(state) {
+  return state ? party(state.party).name : 'No recorded allocation';
+}
+
+function compareStates(prior, current) {
+  if (!prior || !current) return 'No comparable allocation';
+  return prior.party === current.party ? 'Unchanged' : 'Changed';
+}
+
+// This table uses the map's actual election year, even between elections.
+// Keep cells as plain text until the final HTML escaping step.
+function mapTableData() {
+  if (model.mode === 'midterms' && window.ATLAS_UPDATE) return window.ATLAS_UPDATE.tableData();
+  const current = election();
+  if (model.mode === 'changes') {
+    const baseline = E.find(item => item.year === model.baseline);
+    return {
+      title: 'Compare ' + baseline.year + ' and ' + current.year + ' by state',
+      caption: 'Leading presidential party or affiliation in each jurisdiction. A comparison requires recorded allocations in both elections.',
+      columns: [baseline.year + ' baseline', current.year + ' election', 'Leading party'],
+      cells(id) {
+        const prior = baseline.states[id], result = current.states[id];
+        return [leadingParty(prior), leadingParty(result), compareStates(prior, result)];
+      }
+    };
+  }
+  return {
+    title: current.year + ' presidential results by state',
+    caption: 'Recorded electoral votes for president in ' + current.year + '. ' +
+      (current.year < 1804 ? 'Each elector cast two undifferentiated votes under the original rules.' : 'All recipients are listed, including split allocations.'),
+    columns: ['Leading party or affiliation', 'Electoral votes by candidate'],
+    cells(id) {
+      const result = current.states[id];
+      const description = result ? allocationText(result) : inactiveReason(id, current);
+      return [leadingParty(result), description + (result?.note ? '. ' + result.note : '')];
+    }
+  };
+}
+
+let renderedTable = '';
+function renderMapTable() {
+  const select = $('#map-state-select');
+  if (select.value !== (model.state || '')) select.value = model.state || '';
+  const key = [model.mode, model.year, model.baseline].join('/');
+  if (key === renderedTable) return;
+  const {title, caption, columns, cells} = mapTableData();
+  $('#map-results-title').textContent = 'View table · ' + title;
+  const headers = ['State or district', ...columns].map(label =>
+    `<th scope="col">${esc(label)}</th>`).join('');
+  const rows = statesByName.map(state => {
+    const data = cells(state.id).map(value => `<td>${esc(value)}</td>`).join('');
+    return `<tr><th scope="row">${esc(state.name)} (${state.id})</th>${data}</tr>`;
+  });
+  $('#map-results-table').innerHTML = `<caption>${esc(caption)}</caption>
+    <thead><tr>${headers}</tr></thead><tbody>${rows.join('')}</tbody>`;
+  renderedTable = key;
+}
+
+const mapReadout = $('#map-tooltip');
+mapReadout.setAttribute('aria-hidden', 'true');
+mapReadout.removeAttribute('role');
+function showReadout(path) {
+  if (!path?.dataset.state) return;
+  mapReadout.textContent = path.getAttribute('aria-label');
+  mapReadout.hidden = false;
+}
+function hideReadout() {
+  mapReadout.hidden = true;
+  mapReadout.textContent = '';
+}
+// The readout stays below the SVG, so the pointer can move onto it without
+// obscuring a state or losing the text. Touch uses explicit state selection.
+map.addEventListener('pointerover', event => {
+  if (event.pointerType !== 'touch') showReadout(event.target);
+});
+$('.map-canvas').addEventListener('pointerleave', () => {
+  if (map.contains(document.activeElement)) showReadout(document.activeElement);
+  else hideReadout();
+});
+map.addEventListener('focusout', hideReadout);
 $('.map-canvas').insertAdjacentHTML('beforebegin',
   '<button type="button" class="skip" id="map-skip" aria-controls="story-content">Choose a state from a list</button>');
 $('#map-skip').onclick = () => {
@@ -210,10 +308,11 @@ map.addEventListener('focusin', event => {
   if (id !== mapCursor) mapPath(mapCursor)?.setAttribute('tabindex', '-1');
   mapCursor = id;
   event.target.setAttribute('tabindex', '0');
+  showReadout(event.target);
 });
 
 map.addEventListener('keydown', event => {
-  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.activeElement || event.altKey || event.ctrlKey || event.metaKey) return;
   const id = event.target.dataset.state;
   if (!id) return;
   const i = statesByName.findIndex(g => g.id === id);
@@ -231,7 +330,10 @@ map.addEventListener('keydown', event => {
 });
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape') $('#map-tooltip').hidden = true;
+  if (event.key === 'Escape') {
+    hideReadout();
+    if (model.timer) stop();
+  }
 });
 
 function announceMap(message) {
@@ -243,6 +345,7 @@ function renderMap(announce = true) {
   if (!E.some(e => e.year === model.baseline)) model.baseline = 1960;
   const focused = map.contains(document.activeElement) && document.activeElement.dataset.state;
   drawMap();
+  renderMapTable();
   mapCursor = focused || model.state || mapCursor;
   mapPath(mapCursor).setAttribute('tabindex', '0');
   for (const node of map.querySelectorAll('text, line')) node.setAttribute('aria-hidden', 'true');
@@ -277,18 +380,25 @@ function renderMap(announce = true) {
   if (model.timer) announceMap(String(model.year));
   else if (document.activeElement !== $('#year-range') && model.view === 'atlas') {
     const context = !senate && model.year !== year ? model.year + ' checkpoint. ' : '';
-    announceMap(context + map.getAttribute('aria-label') +
+    const comparison = compare ? '. ' + comparisonSummary() : '';
+    announceMap(context + map.getAttribute('aria-label') + comparison +
       (selected ? '. ' + selected.name + ' selected.' : '.'));
   }
+}
 
-
+function comparisonSummary() {
+  const base = E.find(item => item.year === model.baseline);
+  const current = election();
+  const comparable = G.filter(({id}) => base.states[id] && current.states[id]);
+  const changed = comparable.filter(({id}) => base.states[id].party !== current.states[id].party);
+  return changed.length + ' of ' + comparable.length + ' comparable jurisdictions had different leading parties';
 }
 
 function drawMap() {
  const selected = stateMap.get(model.state);
  $('#view-state').hidden = !selected;
  if (selected) $('#view-state').textContent = 'View ' + selected.name + ' details ↓';
- $('#map-tooltip').hidden=true;
+ hideReadout();
  if(model.mode==='midterms'&&window.ATLAS_UPDATE){window.ATLAS_UPDATE.renderMap({selectedState:model.state,onSelectState:selectState});return}
  $('#download-csv').textContent='Download map data ↓';
  let e=election(),base=E.find(x=>x.year===model.baseline)||E[0],svg=$('#us-map');svg.innerHTML='';svg.setAttribute('viewBox',A.geometry.viewBox);
@@ -302,8 +412,8 @@ function drawMap() {
  let split=(s?.allocations||[]).filter(x=>x.votes>0).length>1,fill=color;
  if(split&&model.mode==='election'){let id='split-'+g.id,pattern=svgEl('pattern',{id,patternUnits:'userSpaceOnUse',width:7,height:7,patternTransform:'rotate(35)'});pattern.append(svgEl('rect',{width:7,height:7,fill:color}),svgEl('line',{x1:0,y1:0,x2:0,y2:7,stroke:'#ffffff', 'stroke-opacity':'.7','stroke-width':2}));defs.append(pattern);fill=`url(#${id})`}
  let path=svgEl('path',{d:g.d,fill,class:'state-path'+(model.state===g.id?' selected':''),tabindex:-1,role:'button','aria-controls':'story-content','aria-label':stateDescription(g,e),'aria-pressed':String(model.state===g.id),'data-state':g.id});
- path.append(svgEl('title',{},stateDescription(g,e)));path.addEventListener('click',()=>selectState(g.id));path.addEventListener('keydown',ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();selectState(g.id)}});
- path.addEventListener('pointermove',ev=>{const tip=$('#map-tooltip'),r=$('.map-canvas').getBoundingClientRect();tip.innerHTML=`<b>${esc(g.name)} · ${e.year}</b>${active?esc(s.candidate||party(s.party).name):esc(inactiveReason(g.id,e))}${split?'<br>Multiple electoral recipients · select for details':''}`;tip.hidden=false;tip.style.left=Math.min(Math.max(4,ev.clientX-r.left+14),r.width-225)+'px';tip.style.top=Math.max(0,ev.clientY-r.top-60)+'px'});path.addEventListener('pointerleave',()=>$('#map-tooltip').hidden=true);svg.append(path);
+ path.addEventListener('click',()=>selectState(g.id));path.addEventListener('keydown',ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();selectState(g.id)}});
+ svg.append(path);
  });
  const external={RI:[1005,194],DE:[1000,258],DC:[965,294],MD:[1000,278],NJ:[1001,238],MA:[1007,170],CT:[1000,215],NH:[991,134]};
  G.forEach(g=>{let pos=external[g.id]||[g.cx,g.cy];if(external[g.id])svg.append(svgEl('line',{x1:g.cx,y1:g.cy,x2:pos[0]-10,y2:pos[1]-3,stroke:'#879b9f','stroke-width':.7}));let t=svgEl('text',{x:pos[0],y:pos[1]+3,'text-anchor':'middle',class:'state-label'+(!e.states[g.id]||external[g.id]?' inactive':'')},g.id);svg.append(t)});
@@ -313,7 +423,13 @@ function drawMap() {
  $('#map-kicker').textContent=(model.mode==='changes'?'ELECTORAL COMPARISON':'PRESIDENTIAL ELECTION')+' · '+e.year;
  $('#map-heading').textContent=model.mode==='changes'?`${base.year} → ${e.year}`:'Electoral votes by state';
  $('#map-context').innerHTML=`${model.year!==e.year?`<b>${model.year} checkpoint</b> · Map shows the latest completed presidential election: ${e.year}.`:`<b>${e.year} official electoral allocation</b> · Select a state to inspect the votes.`}`;
+ if (model.mode === 'changes') {
+   $('#map-context').textContent = comparisonSummary() + '. The table identifies each change by state.';
+ }
  const notes=bodyArray(e.notes).filter(Boolean);$('#map-note').innerHTML=`<p><b>How to read:</b> ${e.year<1804?'Color follows the leading candidate’s affiliation; in 1789 and 1792 it identifies nonpartisan Washington.':'Color identifies the party with the most recorded presidential electoral votes in a state.'} Hatching marks votes for more than one candidate. This is not a popular-vote or margin map.</p>${e.year<1804?'<p><b>Early election rules:</b> Each elector cast two undifferentiated votes before the Twelfth Amendment. Multiple recipients do not mean a split popular vote.</p>':''}${notes.length?`<details><summary>Election-specific notes (${notes.length})</summary>${paragraphs(notes)}</details>`:''}<p><a href="${esc(safeUrl(e.sourceUrl))}" target="_blank" rel="noopener">National Archives electoral table ↗</a></p>`;
+ if (model.mode === 'changes') {
+   $('#map-note p').textContent = 'Gold marks a different leading party in the two elections. Blue-gray marks the same leading party or a missing baseline. Light gray marks a missing allocation in the selected election. The comparison uses electoral votes.';
+ }
  $('#compare-controls').hidden=model.mode!=='changes';$('#compare-year').value=String(model.baseline);$$('.map-top [data-mapmode]').forEach(b=>{b.classList.toggle('active',b.dataset.mapmode===model.mode);b.setAttribute('aria-pressed',String(b.dataset.mapmode===model.mode))});$('#reset-state').hidden=!model.state;
 }
 function renderFlag(){
@@ -381,7 +497,7 @@ function selectState(id) {
   setPanel('state');
   updateHash();
   if (!model.state) announceMap('State selection cleared.');
-  else if (document.activeElement === $('#state-select')) {
+  else if (document.activeElement === $('#state-select') || document.activeElement === $('#map-state-select')) {
     announceMap(mapPath(model.state).getAttribute('aria-label'));
   } else {
     announceMap(stateMap.get(model.state).name + ' selected. State details are in the State detail tab.');
@@ -392,12 +508,10 @@ function renderState(panel, e) {
   // assistive technology steps through options without closing the list.
   const id = model.state, g = stateMap.get(id), s = e.states[id];
   if (!panel.querySelector('#state-select')) {
-    const options = statesByName.map(state =>
-      `<option value="${state.id}">${esc(state.name)}</option>`).join('');
     panel.innerHTML = `<p class="eyebrow" id="state-context"></p>
       <label class="sr-only" for="state-select">Choose a state or Washington, DC</label>
       <select id="state-select" class="state-selector" aria-controls="state-data us-map">
-        <option value="">Select a state…</option>${options}
+        <option value="">Select a state…</option>${stateOptions}
       </select><div id="state-data"></div>`;
   }
   const select = $('#state-select');
@@ -413,7 +527,7 @@ function renderState(panel, e) {
   }
  if(!g){out.innerHTML='<h2>A closer look</h2><p>Select a state on the map or from the list above to see its recorded electoral votes, regional context, and election history.</p>';return}
  let regional=(A.content.regionalStudies||[]).filter(x=>x.state===id||x.state===g.name),info=A.states?.states?.[id]||A.states?.[id],admission=info?.date||info?.admissionDate||info?.year||info?.admissionYear;
- out.innerHTML=`<h2>${esc(g.name)}</h2><p class="muted">${id==='DC'?'Federal district · electoral participation since 1964':admission?'Statehood: '+esc(admission):'Modern boundary shown for geographic reference'}</p><h3 class="section-label">${e.year} recorded presidential electoral votes</h3>${s?(s.allocations||[]).map(a=>`<div class="allocation-row"><span class="candidate"><i class="legend-swatch" style="background:${esc(party(a.party).color)}"></i><span>${esc(a.candidate)}<br><span class="muted">${esc(party(a.party).name)}</span></span></span><b>${esc(a.votes)}<span class="sr-only">${a.votes===1?' electoral vote':' electoral votes'}</span></b></div>`).join(''):`<p>${esc(inactiveReason(id,e))}</p>`}${s?.note?`<p style="margin-top:12px">${esc(s.note)}</p>`:''}${e.year<1804?'<p class="muted">Electors cast two undifferentiated votes under the original constitutional rules.</p>':''}${regional.map(r=>`<details class="read-more"><summary>${esc(r.title||'Regional case study')}</summary><div class="longread">${paragraphs(r.body)}</div></details>`).join('')}<h3 class="section-label">Electoral history · ${s?'select a year to compare':'available allocations'}</h3><p class="muted">These rows describe electoral votes, including split or faithless votes. They do not measure each resident’s views.</p><button class="skip" type="button" id="history-skip">Skip electoral history</button><div class="state-history" role="group" aria-label="${esc(g.name)} presidential elections">${E.filter(x=>x.states[id]).map(x=>`<button class="history-row ${x.year===e.year?'active':''}" data-history-year="${x.year}" aria-controls="state-data us-map" aria-describedby="allocations-${x.year}" ${x.year===e.year?'aria-current="date"':''}><span>${x.year}</span><i class="legend-swatch" style="background:${esc(party(x.states[id].party).color)}"></i><span>${esc(x.states[id].candidate||party(x.states[id].party).name)}${(x.states[id].allocations||[]).length>1?' · multiple recipients':''}<span id="allocations-${x.year}" hidden>${esc(allocationText(x.states[id]))}</span></span></button>`).join('')}</div>`;
+ out.innerHTML=`<h2>${esc(g.name)}</h2><p class="muted">${id==='DC'?'Federal district · electoral participation since 1964':admission?'Statehood: '+esc(admission):'Modern boundary shown for geographic reference'}</p><h3 class="section-label">${e.year} recorded presidential electoral votes</h3>${s?(s.allocations||[]).map(a=>`<div class="allocation-row"><span class="candidate"><i class="legend-swatch" style="background:${esc(party(a.party).color)}"></i><span>${esc(a.candidate)}<br><span class="muted">${esc(party(a.party).name)}</span></span></span><b>${esc(a.votes)}<span class="sr-only">${a.votes===1?' electoral vote':' electoral votes'}</span></b></div>`).join(''):`<p>${esc(inactiveReason(id,e))}</p>`}${s?.note?`<p style="margin-top:12px">${esc(s.note)}</p>`:''}${e.year<1804?'<p class="muted">Electors cast two undifferentiated votes under the original constitutional rules.</p>':''}${regional.map(r=>`<details class="read-more"><summary>${esc(r.title||'Regional case study')}</summary><div class="longread">${paragraphs(r.body)}</div></details>`).join('')}<h3 class="section-label">Electoral history · ${s?'select a year to compare':'available allocations'}</h3><p class="muted">These rows describe electoral votes, including split or faithless votes. They do not measure each resident’s views.</p><button class="skip" type="button" id="history-skip">Skip electoral history</button><div class="state-history" role="group" aria-label="${esc(g.name)} presidential elections">${E.filter(x=>x.states[id]).map(x=>`<button class="history-row ${x.year===e.year?'active':''}" data-history-year="${x.year}" aria-controls="state-data us-map" aria-describedby="allocations-${x.year}" ${x.year===e.year?'aria-current="date"':''}><span>${x.year}</span><i class="legend-swatch" style="background:${esc(party(x.states[id].party).color)}"></i><span>${esc(x.states[id].candidate || "Recorded allocation")} · ${esc(leadingParty(x.states[id]))}${(x.states[id].allocations||[]).length>1?' · multiple recipients':''}<span id="allocations-${x.year}" hidden>${esc(allocationText(x.states[id]))}</span></span></button>`).join('')}</div>`;
  $('#history-skip').onclick = () => {
    const heading = $('#heritage-title');
    focusHeading(heading);
@@ -424,7 +538,7 @@ function renderEvolution(){let sel=$('#evolution-select'),c=C.find(x=>x.id===sel
 const sourcesPerPage = 10;
 $('#source-results').setAttribute('role', 'region');
 $('#source-results').setAttribute('aria-label', 'Source search results');
-setPlaybackLabel(false);
+
 
 function renderLibrary(requestedPage = 1) {
   const query = $('#source-search').value.trim().toLowerCase();
@@ -530,9 +644,9 @@ function setPlaybackLabel(playing) {
   const label = playing ? 'Pause' : 'Play';
   $('#play').innerHTML = `<span aria-hidden="true">${playing ? 'Ⅱ' : '▶'}</span> ${label}`;
   $('#play').setAttribute('aria-label', label + ' timeline');
-  $('#play').setAttribute('aria-controls', 'year-range us-map');
+  $('#play').setAttribute('aria-controls', 'year-range us-map map-results-table');
 }
-
+setPlaybackLabel(false);
 function stop() {
   const wasPlaying = Boolean(model.timer);
   clearInterval(model.timer);
@@ -567,7 +681,7 @@ $('#play').onclick = () => {
   const map = $('.map-canvas').getBoundingClientRect();
   if (map.bottom > window.innerHeight) scrollToMap(false);
   setPlaybackLabel(true);
-  announceMap('Playing the timeline from ' + model.year + '.');
+  announceMap('Playing the timeline from ' + model.year + '. Press Escape to pause.');
   model.timer = setInterval(advanceElection, 3500);
 };
 $('#previous-year').onclick=()=>{stop();setYear(model.year-1)};$('#next-year').onclick=()=>{stop();setYear(model.year+1)};$('#year-range').oninput=ev=>{stop();setYear(ev.target.value)};$('#checkpoint-select').onchange=ev=>{stop();setYear(ev.target.value)};$('#compare-year').onchange=ev=>{stop();model.baseline=Number(ev.target.value);renderMap();updateHash()};
@@ -678,11 +792,15 @@ document.addEventListener('click', ev => {
   }
 });
 document.addEventListener('change', ev => {
-  if (ev.target.id === 'state-select') selectState(ev.target.value);
+  if (ev.target.id === 'state-select' || ev.target.id === 'map-state-select') selectState(ev.target.value);
 });
-// Playback replaces links inside these sections on each tick. Pause when a
-// reader reaches one so that its focused element stays in the document.
-for (const section of ['.story-panel', '#map-tables', '#map-note', '#flag-details']) {
+// Pause before playback can replace a focused link or change a control while
+// someone operates it. The question dialog should have uninterrupted focus.
+for (const section of [
+  '.story-panel', '#map-tables', '#map-note', '#flag-details', '#map-results',
+  '#compare-controls', '#year-range', '#checkpoint-select', '#flag-info-toggle',
+  '.map-top', '#ask-dialog'
+]) {
   $(section).addEventListener('focusin', () => {
     if (model.timer) stop();
   });
@@ -718,7 +836,7 @@ function restoreRoute() {
   window.ATLAS_PARTY_DIRECTORY?.restore(p);
   render();
   showView(model.view, false);
-  focusHeading(model.view === 'atlas' ? $('#period-title') : currentHeading());
+  focusHeading(model.view === 'atlas' ? $('#period-title') : currentHeading(), true);
 }
 window.addEventListener('hashchange',restoreRoute);window.addEventListener('popstate',restoreRoute);
 window.ATLAS_NAV=Object.freeze({

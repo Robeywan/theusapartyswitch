@@ -1,0 +1,99 @@
+# American Political History accessibility review
+
+Reviewed 18 December 2026 against [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/), Levels A and AA. This is a record of the work performed on [the Atlas](https://americanpoliticalhistory.org/). Human verification remains incomplete. No certification or claim of full conformance is made.
+
+## Scope and observations
+
+- The build checked 2,297 generated HTML pages, 24 datasets, 104,466 internal links and 612 tables. It checked title uniqueness, document structure, map link names, references, data, structured metadata and sitemap membership. All 238 year pages contain links for 51 jurisdictions, a total of 12,138 map links.
+- Scripted interaction checks covered all 238 timeline years, 60 presidential elections, 169 party profiles, 93 question answers and 1,577 source records. They checked keyboard behavior, focus, citations, updates, map data and the source export.
+- Playwright 1.62.1 and axe-core 4.14.1 ran against a local build with Chromium. Each viewport, 1366 and 320 CSS pixels wide, included seven interactive views, 21 representative reading pages and six expanded or changed states. These include a presidential comparison, Senate projections, historical flag information, a guide table, invalid input and a question answer. Static samples include a party, a territory, an early election, a state, the people index, translated titles and a later page of sources. Both widths also followed links from the script-disabled homepage to the year index and 1964 results.
+- Browser checks included keyboard focus and visibility, a landscape touch simulation, forced-colors focus, reduced motion, [reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html), doubled computed text sizes and [text spacing overrides](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html). Enlarging text by CSS is a simulation. The visual review also covered the slider between checkpoints, playback, first and last years, reading order, state selection and the placement of the Ask shortcut.
+- Scope ends at outgoing links to third-party sites. No external source publication, operating-system dialog, browser extension or third-party reader is assessed here.
+
+## Reading the results
+
+**Fixed** means a specific barrier was corrected and the affected behavior was checked. **Checked** means the review found no other issue in the sampled behavior. **Open** identifies a remaining human check, including where fixes have already been tested. **N/A** means the applicable feature or situation was absent. These are findings within scope. The 55 rows cover all current A and AA criteria. WCAG 2.2 removed obsolete criterion 4.1.1.
+
+## Perceivable
+
+| Criterion | Level | Result and evidence |
+| --- | --- | --- |
+| 1.1.1 Non-text Content | A | Fixed, open. Map entries have names and text results. Each map mode has a state table and state picker. Flags have accompanying descriptions and decorative images use empty alternatives or are hidden. Human editorial review of every image in context remains open. |
+| 1.2.1 Audio-only and Video-only (Prerecorded) | A | N/A. No prerecorded audio or video player. |
+| 1.2.2 Captions (Prerecorded) | A | N/A. No synchronized media. |
+| 1.2.3 Audio Description or Media Alternative (Prerecorded) | A | N/A. No synchronized media. |
+| 1.2.4 Captions (Live) | AA | N/A. No live media. |
+| 1.2.5 Audio Description (Prerecorded) | AA | N/A. No synchronized media. |
+| 1.3.1 Info and Relationships | A | Fixed. Results use captions, column and row headers. The table names identify years and projections. Headings, groups and labels are checked on generated pages and interactive examples. |
+| 1.3.2 Meaningful Sequence | A | Checked. Navigation, timeline, results, narrative and citations have a usable reading order. Reviewed the narrow layout and script-disabled index route. |
+| 1.3.3 Sensory Characteristics | A | Fixed. Map instructions and named states provide a route independent of location, size or color. |
+| 1.3.4 Orientation | AA | Checked. Responsive portrait and landscape views, no orientation lock. |
+| 1.3.5 Identify Input Purpose | AA | N/A. Search and question fields collect no designated personal data. |
+| 1.4.1 Use of Color | A | Fixed. Active controls have a second cue. Links are underlined where needed. Results and changes are explicit in tables, including missing and split results. |
+| 1.4.2 Audio Control | A | N/A. No site audio starts automatically. |
+| 1.4.3 Contrast (Minimum) | AA | Fixed, open. Strengthened muted text, link and image-overlay colors. Sampled palette calculations are below. All image crops, hover states and browser variations still need human verification. |
+| 1.4.4 Resize Text | AA | Fixed, open. Text now wraps in flexible controls and headings. Tested doubled font sizes. Actual browser text-only zoom and platform select menus still need review. |
+| 1.4.5 Images of Text | AA | Checked. Headings, article text, button labels and table data are text. Historical illustrations retain contextual labels. |
+| 1.4.10 Reflow | AA | Fixed. Flexible layouts and locally scrollable tables replace page overflow. The timeline keeps both endpoints and hides intermediate decorative ticks as space runs out. |
+| 1.4.11 Non-text Contrast | AA | Fixed, open. Strengthened input borders, slider thumb, map labels and focus indicators. A forced-colors focus test runs in Chromium. Verify real high-contrast themes and state boundaries with users. |
+| 1.4.12 Text Spacing | AA | Fixed. Tested line height 1.5, paragraph spacing 2em, letter spacing .12em and word spacing .16em, including expanded tables and answers. |
+| 1.4.13 Content on Hover or Focus | AA | Fixed. State details appear in a stationary readout outside the map. The readout can be dismissed with Escape. Equivalent results remain in the table and state history. |
+
+## Operable
+
+| Criterion | Level | Result and evidence |
+| --- | --- | --- |
+| 2.1.1 Keyboard | A | Fixed. Checked timeline keys, state navigation, state list, comparison selection, directory return, search, pagination, guide and Ask actions. |
+| 2.1.2 No Keyboard Trap | A | Checked. The modal can be closed from the keyboard, restores focus and has visible close controls. Map navigation can be left with Tab. |
+| 2.1.4 Character Key Shortcuts | A | Fixed. Single-character map commands are limited to the focused map control. Text fields accept normal typing. |
+| 2.2.1 Timing Adjustable | A | N/A. No task deadline, session expiry or timed response requirement. |
+| 2.2.2 Pause, Stop, Hide | A | Fixed. Stopped continuous flag motion. Timeline playback is user-started and can be paused by the playback control or Escape. Focus on controls for reading results also pauses playback. |
+| 2.3.1 Three Flashes or Below Threshold | A | Checked. No flashing sequence found in the reviewed styles or transitions. |
+| 2.4.1 Bypass Blocks | A | Fixed. Skip links become visible on focus. A shortcut reaches the state selector. Static years offer a direct jump past the map links. |
+| 2.4.2 Page Titled | A | Fixed. Reviewed dynamic titles, checked unique static titles and recovered 15 incomplete publication names from the records’ own citations. |
+| 2.4.3 Focus Order | A | Fixed. Verified focus after changing state, entering and leaving a profile, pagination, invalid input, viewing an answer and closing the dialog. |
+| 2.4.4 Link Purpose (In Context) | A | Fixed. Publication names accompany citation IDs. Pagination labels indicate the remaining result count. State links include the jurisdiction and recorded result. |
+| 2.4.5 Multiple Ways | AA | Checked. Permanent index pages, search, years, state links, directory filters, evidence links and related records provide several entry routes. |
+| 2.4.6 Headings and Labels | AA | Fixed. Source headings identify the work. Fields have names and instructions. A non-checkpoint year now displays a prompt in the checkpoint selector. |
+| 2.4.7 Focus Visible | AA | Fixed. Added contrasting outlines and inset indicators where containers could clip focus. Inspected the slider, buttons, skip link and selector. |
+| 2.4.11 Focus Not Obscured (Minimum) | AA | Fixed. The Ask shortcut moves below content on short or narrow screens and yields to focused controls elsewhere. Tests check focused elements at their viewport positions. |
+| 2.5.1 Pointer Gestures | A | Checked. Controls use single-pointer actions. No multipoint gesture or path is necessary. |
+| 2.5.2 Pointer Cancellation | A | Checked. Reviewed native controls and click activation. Moving the pointer over a state previews information without committing a selection. |
+| 2.5.3 Label in Name | A | Checked. Reviewed icon-only buttons, abbreviated year steps, visible map abbreviations, directory themes and alphabetical links. |
+| 2.5.4 Motion Actuation | A | N/A. No physical movement of a device or user is required. |
+| 2.5.7 Dragging Movements | AA | Fixed. Single presses, step buttons, quick jumps, the year picker and state selector provide alternatives to dragging or precise map targeting. |
+| 2.5.8 Target Size (Minimum) | AA | Fixed, open. Enlarged or separated small controls, map references, reading links and grid entries. Small map shapes have a selector alternative. Physical touch verification remains open. |
+
+## Understandable and robust
+
+| Criterion | Level | Result and evidence |
+| --- | --- | --- |
+| 3.1.1 Language of Page | A | Checked. English is declared throughout the site. |
+| 3.1.2 Language of Parts | AA | Fixed, open. Added Spanish and Hawaiian language markup to 38 identified titles or portions of titles. Other quotations and pronunciations need editorial and assistive technology review. |
+| 3.2.1 On Focus | A | Checked. Tabbing to a control does not automatically navigate away. State focus previews are dismissible. |
+| 3.2.2 On Input | A | Checked. Filters and year controls update the relevant content in place. Profile navigation and opening links require deliberate activation. |
+| 3.2.3 Consistent Navigation | AA | Checked. Shared navigation is ordered consistently within the interactive and reading templates. |
+| 3.2.4 Consistent Identification | AA | Checked. Shared controls and repeated links identify the same actions across views. |
+| 3.2.6 Consistent Help | A | Checked. The header Ask control retains its position among other navigation items. The extra shortcut has a consistent placement for the current viewport. |
+| 3.3.1 Error Identification | A | Fixed. Blank and over-limit questions provide textual feedback associated with the input. Empty searches provide status text. |
+| 3.3.2 Labels or Instructions | A | Fixed. Required input and the 600-character question limit are described before submission. Search, year and state controls have specific labels. |
+| 3.3.3 Error Suggestion | AA | Fixed. The question form explains what to enter or shorten and allows revision. Tested recovery from invalid input to an answer. |
+| 3.3.4 Error Prevention (Legal, Financial, Data) | AA | N/A. No binding submission, transaction, stored record change or test submission. |
+| 3.3.7 Redundant Entry | A | N/A. No multistep task requires re-entry of previously supplied information. |
+| 3.3.8 Accessible Authentication (Minimum) | AA | N/A. Public reading and search have no sign-in step. |
+| 4.1.2 Name, Role, Value | A | Fixed, open. Verified control names, selected, pressed and expanded states, tab relationships and modal controls. Native assistive technology behavior still requires review. |
+| 4.1.3 Status Messages | AA | Checked, open. Status text covers changes in map year, selection, search results and errors. Actual speech timing and repetition need listening tests. |
+
+## Test results and further verification
+
+The release run completed 68 rendered axe scans with zero reported violations under the WCAG A and AA tags. The two separate script-disabled reading journeys also passed. The browser suite treats failed scans, missing dependencies, execution errors, failed focus or layout assertions and reported violations as release failures.
+
+Axe marked 45 rule results incomplete across the scans. Those are repeated review requests across widths and states. The 14 label checks concerned previous and next election chevrons, the dialog close symbol, and alphabetical links. The symbols have action names, and alphabet links include the visible letter in the accessible name. The remaining 31 checks concerned contrast, including layered backgrounds. CSS review and spot calculations found a text contrast of 13.16 to 1 for the cream brand on navy, 11.31 to 1 for its gold subtitle, and 7.25 to 1 for the blue links on alternating reading table rows. These calculations use the declared solid colors. They cannot verify every photograph, gradient, interactive state or device.
+
+Before a conformance determination, complete the following checks with people using assistive technologies.
+
+1. With a desktop and a mobile screen reader, follow a year through a state comparison, find a party and citation, then return to the originating result. Listen for table headers, language changes, state and year announcements, and focus placement. Screen reader speech was kept off during this review.
+2. Use physical phones and tablets in both orientations, real browser zoom up to 400%, text resizing to 200%, high contrast themes and keyboard-only navigation. Check controls near viewport edges, native selection menus and scrollable data regions.
+3. Verify all illustrations in context, color samples over imagery in every state, and language changes within historical quotations. Review any new findings against the [W3C guidance](https://www.w3.org/WAI/WCAG22/Understanding/).
+
+The [release instructions](../../README.md#reading-pages-and-development-checks) describe installation. Run `node tools/build.cjs` and `node tools/check.cjs` from the repository root. The [browser checks](rendered.cjs) enumerate the tested pages and interactions. Extend the sample whenever a layout, content type or workflow changes.

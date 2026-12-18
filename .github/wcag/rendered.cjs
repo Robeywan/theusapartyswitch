@@ -1,0 +1,485 @@
+'use strict';
+
+// Run from any working directory with node .github/wcag/rendered.cjs.
+// The current checkout must already have been built. No files are generated here.
+const fs = require('node:fs');
+const path = require('node:path');
+const http = require('node:http');
+const assert = require('node:assert/strict');
+const {chromium} = require('playwright');
+const axePath = require.resolve('axe-core/axe.min.js');
+const root = fs.realpathSync(path.resolve(__dirname, '../..'));
+const tags = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
+const failures = [];
+let scans = 0, reviews = 0;
+
+// Serve only the homepage, its declared dependencies and published reading assets.
+// Never map arbitrary URLs to the working directory, .github, tools or node_modules.
+const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const published = new Set(['/index.html', '/reading.css', '/sitemap.xml', '/robots.txt']);
+for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
+  published.add('/' + file);
+}
+const types = {
+  html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
+  svg: 'image/svg+xml', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf',
+  woff2: 'font/woff2', json: 'application/json', xml: 'application/xml', txt: 'text/plain'
+};
+function serve(request, response) {
+  const missing = () => response.writeHead(404).end();
+  if (!['HEAD', 'GET'].includes(request.method)) return missing();
+  let resource = request.url.split('?')[0];
+  if (resource === '/') resource = '/index.html';
+  const reading = /^\/atlas\/(?:[\w-]+\/)*[\w-]+\.(?:html|json)$/;
+  const asset = /^\/(?:assets|fonts|flags)\/(?:[\w-]+\/)*[\w.-]+\.(?:svg|jpg|png|webp|ttf|woff2|json)$/;
+  if (!published.has(resource) && !reading.test(resource) && !asset.test(resource)) return missing();
+  const file = path.join(root, resource);
+  try {
+    if (fs.realpathSync(file) !== file || !fs.statSync(file).isFile()) return missing();
+    const data = fs.readFileSync(file);
+    response.writeHead(200, {
+      'Content-Type': types[path.extname(file).slice(1)], 'Content-Length': data.length,
+      'X-Content-Type-Options': 'nosniff'
+    });
+    response.end(request.method === 'GET' ? data : undefined);
+  } catch { missing(); }
+}
+
+const interactive = [
+  ['timeline', '/#y=1964', '#map-heading'],
+  ['midterms', '/#y=2026&mode=midterms', '#map-kicker'],
+  ['evolution', '/#y=1964&view=evolution', '#evolution-content h2'],
+  ['guide', '/#view=guide', '#guide-content .guide-nav'],
+  ['library', '/#view=library', '#source-results .source-card'],
+  ['parties', '/#view=parties', '#party-results .party-card'],
+  ['profile', '/#view=parties&party=aph-federalist-party', '#party-profile-title']
+];
+const reading = [
+  ['index', 'main a[href="/atlas/years/index.html"]'],
+  ['years/1964', '#allocation-table'],
+  ['years/2026', '#allocation-table'],
+  ['states/CA', 'main table caption'],
+  ['years/evolution', 'main table caption'],
+  ['events/index', 'main h2'],
+  ['flags/index', 'main table caption'],
+  ['guide/index', 'main table caption'],
+  ['parties/index', '#state-local'],
+  ['parties/aph-federalist-party', '#evidence'],
+  ['questions/black-voters', 'main h2'],
+  ['sources/S01', 'main a'],
+  ['sources/APH_AGR06', 'main h1'],
+  ['sources/REF_334', 'main h1 [lang="es"]'],
+  ['sources/REF_304', 'main h1 [lang="haw"]'],
+  ['sources/page-157', 'main a[href*="/atlas/sources/"]'],
+  ['people/index', 'main a'],
+  ['years/1789', '#allocation-table'],
+  ['parties/aph-puerto-rican-autonomist-party-and-its-divided-successors', '#evidence'],
+  ['sources/index', 'main a[href*="/atlas/sources/"]'],
+  ['data/index', 'main a[href$=".json"]']
+];
+
+async function visible(page, selector, exact) {
+  const elements = page.locator(selector);
+  await elements.first().waitFor({state: 'visible'});
+  if (exact !== undefined) assert.equal(await elements.count(), exact, selector + ' unexpected count');
+  return elements.first();
+}
+
+async function focusIs(page, selector, checkExposure = true) {
+  try {
+    await page.waitForFunction(s => document.activeElement?.matches(s), selector);
+  } catch (error) {
+    const found = await page.evaluate(() => document.activeElement?.outerHTML.slice(0, 150));
+    throw new Error('Expected focus on ' + selector + ', found ' + found + '. ' + error.message);
+  }
+  const exposed = await page.evaluate(async () => {
+    // Allow scroll and the fixed Ask launcher's focus protection to settle.
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    const el = document.activeElement;
+    return [...el.getClientRects()].some(box => {
+      const left = Math.max(0, box.left), right = Math.min(innerWidth, box.right);
+      const top = Math.max(0, box.top), bottom = Math.min(innerHeight, box.bottom);
+      if (right <= left || bottom <= top) return false;
+      return el.contains(document.elementFromPoint((left + right) / 2, (top + bottom) / 2));
+    });
+  });
+  if (checkExposure) assert(exposed, selector + ' focused but outside the viewport or covered');
+  assert(await page.locator(selector + ':focus').count(), selector + ' lost focus');
+}
+
+async function press(page, selector, key = 'Enter') {
+  const control = await visible(page, selector);
+  await control.scrollIntoViewIfNeeded();
+  await control.focus();
+  await focusIs(page, selector);
+  await page.keyboard.press(key);
+}
+
+async function audit(page, label) {
+  if (!await page.evaluate(() => Boolean(window.axe?.run))) await page.addScriptTag({path: axePath});
+  const result = await page.evaluate(async standards => {
+    for (const tag of standards) {
+      if (!window.axe.getRules([tag]).length) throw new Error('axe-core has no rules for ' + tag);
+    }
+    const report = await window.axe.run(document, {
+      runOnly: {type: 'tag', values: standards},
+      resultTypes: ['violations', 'incomplete']
+    });
+    return {
+      passes: report.passes.length, incomplete: report.incomplete.map(rule =>
+        rule.id + ' (' + rule.nodes.length + ') ' + rule.nodes.slice(0,8).map(n => n.target.join(' > ')).join(', ')),
+      issues: report.violations.flatMap(rule => rule.nodes.map(node => ({
+        rule: rule.id, selector: node.target.join(' > '), summary: node.failureSummary || rule.help
+      })))
+    };
+  }, tags);
+  assert(result.passes > 0, label + ' axe returned no passing rules');
+  scans++;
+  reviews += result.incomplete.length;
+  if (result.incomplete.length) console.log(label, 'needs review', result.incomplete.join(' | '));
+  for (const finding of result.issues) {
+    failures.push(label + ' [' + finding.rule + '] ' + finding.selector + ' ' + finding.summary);
+  }
+}
+
+// WCAG 1.4.12 overrides. Test both the baseline and the stressed layout.
+// A table may scroll within its own region. Page-wide horizontal scrolling fails.
+const spacing = [
+  '* { line-height:1.5 !important; letter-spacing:.12em !important; word-spacing:.16em !important; }',
+  'p { margin-block-end:2em !important; }'
+].join('\n');
+
+async function layout(page, label, ticks = false) {
+  // Double each computed text size once so fixed-pixel declarations also enlarge.
+  for (const variation of ['reflow', 'text spacing', '200% text']) {
+    const spaced = variation === 'text spacing';
+    const doubled = variation === '200% text';
+    if (doubled) await page.evaluate(() => {
+      const items = [...document.querySelectorAll('body *:not(svg,svg *,script,style,link,br)')]
+        .filter(el => el.getClientRects().length)
+        .map(el => [el, el.getAttribute('style'), parseFloat(getComputedStyle(el).fontSize)]);
+      window.restoreTextSizes = () => {
+        for (const [el, original] of items) {
+          if (original === null) el.removeAttribute('style');
+          else el.setAttribute('style', original);
+        }
+        delete window.restoreTextSizes;
+      };
+      for (const [el, , size] of items) el.style.setProperty('font-size', 2 * size + 'px', 'important');
+      const title = items.find(([el]) => el.matches('main h1'));
+      if (!title || Math.abs(parseFloat(getComputedStyle(title[0]).fontSize) - 2 * title[2]) > .1)
+        throw new Error('Text enlargement did not apply');
+    });
+    const css = spaced ? await page.addStyleTag({content: spacing}) : null;
+    const problems = await page.evaluate(async ({ticks, spaced}) => {
+      await document.fonts.ready;
+      const root = document.documentElement;
+      const problems = [];
+      const selector = el => el.id ? '#' + el.id :
+        el.localName + [...el.classList].map(name => '.' + name).join('') +
+        ' ' + (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 38);
+      if (root.scrollWidth > root.clientWidth + 1) {
+        const offender = [...document.querySelectorAll('body *')].find(el =>
+          el.getBoundingClientRect().right > root.clientWidth + 1 && !el.closest('table,.sr-only'));
+        problems.push('html scroll width ' + root.scrollWidth + ' > ' + root.clientWidth +
+          (offender ? ' near ' + selector(offender) : ''));
+      }
+      if (spaced) {
+        const example = document.querySelector('main h1');
+        const style = getComputedStyle(example);
+        if (!(parseFloat(style.letterSpacing) >= parseFloat(style.fontSize) * .119)) {
+          problems.push('main h1 letter spacing override did not apply');
+        }
+      }
+      for (const el of document.querySelectorAll('a,button,label,summary,p,h1,h2,h3,h4,li')) {
+        if (el.clientWidth < 4 || el.clientHeight < 4 || el.closest('.sr-only,[aria-hidden=true]')) continue;
+        const style = getComputedStyle(el);
+        const clips = value => ['hidden', 'clip'].includes(value);
+        if ((clips(style.overflowX) && el.scrollWidth > el.clientWidth + 2) ||
+            (clips(style.overflowY) && el.scrollHeight > el.clientHeight + 2)) {
+          // A decorative, absolutely positioned photo fills each tile beyond its edges.
+          // Check the actual text rectangles, then measure overflow without the photo.
+          const art = [...el.querySelectorAll('img[alt=""]')].filter(img => getComputedStyle(img).position === 'absolute');
+          const bounds = el.getBoundingClientRect();
+          const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+          let clipped = false;
+          for (let node; (node = walker.nextNode());) {
+            if (!node.data.trim() || node.parentElement.closest('.sr-only')) continue;
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            for (const r of range.getClientRects()) {
+              if (r.left < bounds.left - 1 || r.right > bounds.right + 1 ||
+                  r.top < bounds.top - 1 || r.bottom > bounds.bottom + 1) clipped = true;
+            }
+          }
+          const saved = art.map(img => img.style.cssText);
+          art.forEach(img => img.style.setProperty('display','none','important'));
+          if (clipped || (clips(style.overflowX) && el.scrollWidth > el.clientWidth + 2) ||
+              (clips(style.overflowY) && el.scrollHeight > el.clientHeight + 2)) {
+            problems.push(selector(el) + ' clips content');
+          }
+          art.forEach((img,i) => { img.style.cssText = saved[i]; });
+        }
+      }
+      const modal = document.querySelector('#ask-dialog[open] #ask-scroll');
+      if (modal && modal.scrollWidth > modal.clientWidth + 1) problems.push('#ask-scroll has horizontal overflow');
+      if (ticks) {
+        const items = [...document.querySelectorAll('.range-labels span')].filter(el =>
+          el.getBoundingClientRect().width > 0 && getComputedStyle(el).visibility !== 'hidden');
+        if (items.length < 2 || items[0].textContent !== '1789' || items.at(-1).textContent !== '2026') {
+          problems.push('.range-labels missing timeline endpoints');
+        }
+        for (const [i, el] of items.entries()) {
+          const box = el.getBoundingClientRect();
+          if (box.left < -1 || box.right > root.clientWidth + 1) problems.push(selector(el) + ' outside viewport');
+          for (const other of items.slice(i + 1)) {
+            const next = other.getBoundingClientRect();
+            if (box.left < next.right && box.right > next.left && box.top < next.bottom && box.bottom > next.top) {
+              problems.push('.range-labels overlap at ' + el.textContent + ' and ' + other.textContent);
+            }
+          }
+        }
+      }
+      return problems;
+    }, {ticks, spaced});
+    if (doubled) await page.evaluate(() => window.restoreTextSizes());
+    for (const issue of problems) failures.push(label + ' [' + variation + '] ' + issue);
+    if (css) await css.evaluate(node => node.remove());
+  }
+}
+
+async function exercise(page, name, label) {
+  const table = '#map-results-table tbody th[scope="row"]';
+  if (name === 'timeline' || name === 'midterms') {
+    if (name === 'timeline') {
+      const slider = page.locator('#year-range');
+      await press(page, '#year-range', 'ArrowLeft');
+      assert.equal(await slider.inputValue(), '1963');
+      assert.match(await page.locator('#checkpoint-select option:checked').innerText(), /Choose a checkpoint/);
+      await page.keyboard.press('ArrowRight');
+      assert.equal(await slider.inputValue(), '1964');
+      await press(page, '#flag-info-toggle');
+      await visible(page, '#flag-details');
+      await audit(page, label + ' flag details');
+      await press(page, '#flag-info-toggle');
+      await press(page, '#play');
+      assert.match(await page.locator('#play').getAttribute('aria-label'), /Pause/);
+      await page.keyboard.press('Escape');
+      assert.match(await page.locator('#play').getAttribute('aria-label'), /Play/);
+    }
+    await page.locator('#map-skip').focus();
+    await focusIs(page, '#map-skip');
+    assert(await page.locator('#map-skip').evaluate(el => el.offsetWidth >= 24 && el.offsetHeight >= 24 &&
+      el.scrollWidth <= el.clientWidth + 1 && el.scrollHeight <= el.clientHeight + 1), 'Skip label must fit on focus');
+    await press(page, '#map-results > summary');
+    await visible(page, table, 51);
+    await focusIs(page, '#map-results > summary');
+    if (name === 'timeline') {
+      await press(page, '.map-top [data-mapmode="changes"]');
+      await visible(page, '#compare-year');
+      await page.selectOption('#compare-year', '1960');
+      const values = await page.locator('#map-results-table tbody').innerText();
+      for (const text of ['Changed', 'Unchanged', 'No comparable allocation']) {
+        assert(values.includes(text), '#map-results-table missing ' + text);
+      }
+    } else {
+      assert.match(await page.locator('#map-results-table caption').innerText(), /2026.*projections/i);
+    }
+    await layout(page, label + ' expanded map', true);
+    await audit(page, label + ' expanded map');
+    await press(page, '#map-results > summary');
+    await press(page, '#us-map [data-state="AL"]', 'ArrowRight');
+    // Alaska's bounding box includes the sea, so a midpoint hit test is inappropriate.
+    await focusIs(page, '#us-map [data-state="AK"]', false);
+    await page.keyboard.press('Enter');
+    await focusIs(page, '#us-map [data-state="AK"][aria-pressed="true"]', false);
+    assert.equal(await page.inputValue('#state-select'), 'AK', '#state-select did not follow the map');
+    await press(page, '#tab-state', 'ArrowLeft');
+    await focusIs(page, '#tab-evidence[aria-selected="true"]');
+    if (name === 'timeline') {
+      await ask(page, label);
+      if (page.viewportSize().width === 320) {
+        await page.setViewportSize({width: 768, height: 390});
+        const summary = page.locator('#map-results > summary');
+        await summary.tap();
+        await visible(page, table, 51);
+        await page.locator('#map-state-select').selectOption('RI');
+        assert.equal(await page.locator('#state-select').inputValue(), 'RI');
+        await summary.tap();
+        assert.equal(await page.locator('#map-results').getAttribute('open'), null);
+        await layout(page, label + ' landscape touch', true);
+      }
+      await page.emulateMedia({forcedColors:'active'});
+      await press(page, '#year-range', 'ArrowRight');
+      await focusIs(page, '#year-range');
+      assert(await page.evaluate(() => matchMedia('(forced-colors:active)').matches &&
+        getComputedStyle(document.activeElement).outlineStyle !== 'none'), 'Missing high contrast focus');
+      await page.emulateMedia({forcedColors:'none'});
+    }
+  } else if (name === 'library') {
+    await visible(page, '#source-results .source-card', 10);
+    const next = '.library-status button:last-child';
+    await press(page, next);
+    await focusIs(page, next);
+    assert.match(await page.locator('#source-result-count').innerText(), /11–20/);
+    await page.fill('#source-search', 'no matching record 999998877');
+    await visible(page, '#source-results .no-results');
+    await page.fill('#source-search', 'Why Did the Democrats Lose the South');
+    await page.selectOption('#source-kind', {label: 'Historical scholarship'});
+    await visible(page, '#source-S01 a.record-link', 1);
+    await page.selectOption('#source-kind', {index:0});
+    await page.fill('#source-search', 'Were the Populists Prophets?');
+    await visible(page, '#source-APH_AGR06 a.record-link', 1);
+    await page.fill('#source-search', 'REF_334');
+    await visible(page, '#source-REF_334 a.record-link [lang="es"]', 1);
+    await page.fill('#source-search', 'REF_304');
+    await visible(page, '#source-REF_304 a.record-link [lang="haw"]', 1);
+  } else if (name === 'parties') {
+    await page.fill('#party-search', 'no matching party 999998877');
+    await visible(page, '#party-results .party-empty');
+    await page.fill('#party-search', 'Federalist Party');
+    await page.selectOption('#party-scope', 'national');
+    const card = '#party-results h2 [data-party-open="aph-federalist-party"]';
+    await press(page, card);
+    await focusIs(page, '#party-profile-title');
+    await press(page, '[data-party-back]');
+    await focusIs(page, card);
+  } else if (name === 'profile') {
+    await press(page, '[data-party-jump="sources-title"]');
+    await focusIs(page, '#sources-title');
+  } else if (name === 'guide') {
+    await press(page, '#table-heading-0');
+    await visible(page, '#guide-content details[open] table caption');
+    await layout(page, label + ' expanded guide table');
+    await audit(page, label + ' expanded guide table');
+  } else if (name === 'evolution') {
+    await press(page, '#evolution-select', 'Home');
+    await focusIs(page, '#evolution-select');
+    assert.match(await page.locator('#evolution-status').textContent(), /1789/, '#evolution-status did not update');
+  } else throw new Error('No keyboard scenario for ' + name);
+}
+
+async function ask(page, label) {
+  await press(page, '.ask-nav-button');
+  await visible(page, '#ask-dialog[open]');
+  await focusIs(page, '#ask-input');
+  await press(page, '.ask-submit');
+  await focusIs(page, '#ask-input[aria-invalid="true"][aria-describedby~="ask-error"]');
+  assert((await page.locator('#ask-error[role="alert"]').innerText()).trim(), '#ask-error empty');
+  await layout(page, label + ' Ask error');
+  await audit(page, label + ' Ask error');
+  await page.fill('#ask-input', 'Why did Black voters move toward the Democratic Party?');
+  assert.equal(await page.getAttribute('#ask-input', 'aria-invalid'), null, '#ask-input still invalid');
+  await press(page, '.ask-submit');
+  await focusIs(page, '#ask-answer-title');
+  await visible(page, '#ask-result .ask-answer');
+  await layout(page, label + ' Ask answer');
+  await audit(page, label + ' Ask answer');
+  await page.keyboard.press('Escape');
+  await focusIs(page, '.ask-nav-button');
+}
+
+async function noScripts(page, origin, width) {
+  assert.equal(await page.getAttribute('body', 'data-ready'), null, 'body initialized with scripts disabled');
+  assert(!await page.locator('.atlas-grid').isVisible(), '.atlas-grid should be hidden without scripts');
+  const timeline = await visible(page, '.reading-start a[href="/atlas/years/index.html"]');
+  await timeline.click();
+  await page.waitForURL(origin + '/atlas/years/index.html');
+  const year = await visible(page, 'main a[href="/atlas/years/1964.html"]');
+  await year.click();
+  await page.waitForURL(origin + '/atlas/years/1964.html');
+  await visible(page, '#allocation-table');
+  await visible(page, 'main table caption');
+  assert.equal(await page.locator('main a[href^="#state-"]').count(), 51, 'No-script map links');
+  assert(await page.evaluate(() => document.documentElement.scrollWidth) <= width + 1, 'No-script year reflow');
+}
+
+async function contextFor(browser, origin, width, scripts) {
+  const context = await browser.newContext({
+    viewport: {width, height: 900}, hasTouch: width === 320, reducedMotion: 'reduce', locale: 'en-US',
+    javaScriptEnabled: scripts, serviceWorkers: 'block'
+  });
+  context.setDefaultTimeout(7000);
+  context.setDefaultNavigationTimeout(20000);
+  await context.route('**/*', route => {
+    const url = new URL(route.request().url());
+    if (url.origin === origin) return route.continue();
+    failures.push('Blocked nonlocal request on ' + route.request().frame().url() + ' to ' + url.origin);
+    return route.abort();
+  });
+  await context.routeWebSocket('**/*', socket => {
+    failures.push('Blocked WebSocket ' + socket.url());
+    return socket.close();
+  });
+  return context;
+}
+
+async function visit(context, origin, width, route, selector, name) {
+  const page = await context.newPage();
+  const label = width + 'px ' + route + ' (' + name + ')';
+  page.on('pageerror', error => failures.push(label + ' runtime error ' + error.message));
+  page.on('console', msg => {
+    if (msg.type() === 'error') failures.push(label + ' console error ' + msg.text());
+  });
+  page.on('response', res => {
+    if (res.status() >= 400) failures.push(label + ' HTTP ' + res.status() + ' ' + res.url());
+  });
+  page.on('requestfailed', req => {
+    const reason = req.failure()?.errorText;
+    if (reason === 'net::ERR_ABORTED' && req.resourceType() === 'image') return;
+    failures.push(label + ' failed request ' + req.url() + ' ' + reason);
+  });
+  try {
+    const response = await page.goto(origin + route, {waitUntil: 'load'});
+    assert.equal(response?.status(), 200, 'Page status');
+    await visible(page, selector);
+    if (name === 'no scripts') return await noScripts(page, origin, width);
+    if (name !== 'reading') await visible(page, 'body[data-ready="true"]');
+    await visible(page, 'main h1:visible', 1);
+    await layout(page, label, name === 'timeline' || name === 'midterms');
+    await audit(page, label);
+    if (name !== 'reading') await exercise(page, name, label);
+  } catch (error) {
+    failures.push(label + ' ' + selector + ' ' + error.stack);
+  } finally {
+    await page.close();
+  }
+}
+
+async function run() {
+  const server = http.createServer(serve);
+  await new Promise((resolve, reject) => server.once('error', reject).listen(0, '127.0.0.1', resolve));
+  const origin = 'http://127.0.0.1:' + server.address().port;
+  let browser;
+  try {
+    browser = await chromium.launch({
+      headless: true, executablePath: process.env.WCAG_CHROMIUM_PATH || undefined,
+      args: ['--mute-audio', '--disable-background-networking', '--disable-component-update',
+        '--disable-sync', '--no-first-run', '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']
+    });
+    for (const width of [1366, 320]) {
+      const enabled = await contextFor(browser, origin, width, true);
+      for (const [name, route, selector] of interactive) {
+        await visit(enabled, origin, width, route, selector, name);
+      }
+      for (const [record, selector] of reading) {
+        await visit(enabled, origin, width, '/atlas/' + record + '.html', selector, 'reading');
+      }
+      await enabled.close();
+      const disabled = await contextFor(browser, origin, width, false);
+      await visit(disabled, origin, width, '/', '.reading-start', 'no scripts');
+      await disabled.close();
+      console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
+    }
+    // Two expanded maps, flag details, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 6);
+    if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
+    console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
+    if (failures.length) throw new Error([...new Set(failures)].join('\n'));
+    console.log('Rendered checks passed for ' + scans + ' scans plus both script-disabled reading paths.');
+  } finally {
+    try { await browser?.close(); }
+    finally { server.closeAllConnections(); server.close(); }
+  }
+}
+run().catch(error => { console.error(error); process.exitCode = 1; });

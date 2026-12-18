@@ -9,11 +9,26 @@ function link(url){try{const u=new URL(url);return ['http:','https:'].includes(u
 function el(tag,attrs={},text){const n=document.createElementNS('http://www.w3.org/2000/svg',tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;return n}
 function record(id){return U.senate.states[id]||{status:'no_election',electionHeld:false,note:'No U.S. Senate election is included for this jurisdiction.'}}
 function status(r){if(r.stateCode==='DC')return 'No voting U.S. Senate seat';return r.status==='projected'?'AP-called winner':r.status==='unresolved'?'Uncalled in this snapshot':'No Senate election'}
-function description(g){const r=record(g.id);return `${g.name}. 2026 U.S. Senate. ${status(r)}.${r.status==='projected'&&(r.displayName||r.candidate)?' '+(r.displayName||r.candidate)+', '+(names[r.party]||r.party)+'.':''} Snapshot ${snapshotLabel}.`}
+function description(g){const r=record(g.id);return `${g.name} (${g.id}). 2026 U.S. Senate. ${status(r)}.${r.status==='projected'&&(r.displayName||r.candidate)?' '+(r.displayName||r.candidate)+', '+(names[r.party]||r.party)+'.':''} Snapshot ${snapshotLabel}.`}
+function tableData() {
+  return {
+    title: '2026 U.S. Senate results by state',
+    caption: 'U.S. Senate races on November 3, 2026. Associated Press projections as of ' + snapshotLabel + ', before official certification.',
+    columns: ['Contest', 'Race status', 'Projected winner and party'],
+    cells(id) {
+      const race = record(id);
+      const type = !race.electionHeld ? 'None' : race.electionType === 'special' ? 'Special' : 'Regular';
+      const result = race.status === 'projected'
+        ? (race.displayName || race.candidate) + ', ' + (names[race.party] || race.party)
+        : race.electionHeld ? 'No projection' : 'Not applicable';
+      return [type, status(race), result];
+    }
+  };
+}
 function renderMap({selectedState,onSelectState}){
  const races=U.senate.races||[],called=races.filter(r=>r.status==='projected').length,uncalled=races.filter(r=>r.status==='unresolved').length;
  const svg=$('#us-map');svg.innerHTML='';svg.setAttribute('viewBox',A.geometry.viewBox);svg.setAttribute('aria-label',`2026 United States Senate race calls, ${snapshotLabel} snapshot`);svg.append(el('title',{},`2026 U.S. Senate · called winners${uncalled?' and uncalled races':''} · ${snapshotLabel} snapshot`));
- G.forEach(g=>{const r=record(g.id),color=colors[r.status==='projected'?r.party:r.status]||colors.no_election;const path=el('path',{d:g.d,fill:color,class:'state-path'+(selectedState===g.id?' selected':''),tabindex:-1,role:'button','aria-controls':'story-content','aria-label':description(g),'aria-pressed':String(selectedState===g.id),'data-state':g.id});path.append(el('title',{},description(g)));path.addEventListener('click',()=>onSelectState(g.id));path.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();onSelectState(g.id)}});path.addEventListener('pointermove',e=>{const tip=$('#map-tooltip'),rect=$('.map-canvas').getBoundingClientRect();tip.innerHTML=`<b>${esc(g.name)} · 2026 Senate</b>${esc(r.displayName||r.candidate||status(r))}<br>${esc(status(r))}`;tip.hidden=false;tip.style.left=Math.min(Math.max(4,e.clientX-rect.left+14),Math.max(4,rect.width-225))+'px';tip.style.top=Math.max(0,e.clientY-rect.top-70)+'px'});path.addEventListener('pointerleave',()=>$('#map-tooltip').hidden=true);svg.append(path)});
+ G.forEach(g=>{const r=record(g.id),color=colors[r.status==='projected'?r.party:r.status]||colors.no_election;const path=el('path',{d:g.d,fill:color,class:'state-path'+(selectedState===g.id?' selected':''),tabindex:-1,role:'button','aria-controls':'story-content','aria-label':description(g),'aria-pressed':String(selectedState===g.id),'data-state':g.id});path.addEventListener('click',()=>onSelectState(g.id));path.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();onSelectState(g.id)}});svg.append(path)});
  const external={RI:[1005,194],DE:[1000,258],DC:[965,294],MD:[1000,278],NJ:[1001,238],MA:[1007,170],CT:[1000,215],NH:[991,134]};G.forEach(g=>{const p=external[g.id]||[g.cx,g.cy];if(external[g.id])svg.append(el('line',{x1:g.cx,y1:g.cy,x2:p[0]-10,y2:p[1]-3,stroke:'#879b9f','stroke-width':.7}));svg.append(el('text',{x:p[0],y:p[1]+3,'text-anchor':'middle',class:'state-label'+(record(g.id).status!=='projected'||external[g.id]?' inactive':'')},g.id))});svg.append(el('text',{x:170,y:616,'text-anchor':'middle',fill:'#718085','font-size':9},'ALASKA'),el('text',{x:380,y:616,'text-anchor':'middle',fill:'#718085','font-size':9},'HAWAII'));
  $('#map-kicker').textContent='2026 MIDTERM ELECTION · U.S. SENATE';$('#map-heading').textContent='Senate race calls';
  $('#map-context').innerHTML=`<b>${snapshotLabel} snapshot</b> · Select a state for the race status and dated source. Media calls are separate from official certification.`;
@@ -32,5 +47,5 @@ function renderState(out,id){
 }
 function csv(){const rows=[['election_date','office','state','state_name','status','projected_winner','party','election_type','snapshot_date','source_url']];G.forEach(g=>{const r=record(g.id);rows.push(['2026-11-03','U.S. Senate',g.id,g.name,r.status,r.displayName||r.candidate||'',r.party||'',r.electionType||'',snapshotDate,r.sourceUrl||''])});return '\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n')}
 function summaryCards(){return `<div class="midterm-control"><div><span>U.S. HOUSE</span><b>Democratic</b><small>AP called control</small></div><div><span>U.S. SENATE</span><b>Democratic</b><small>AP called control</small></div></div><p class="snapshot-note">Called control of the incoming Congress · January 3, 2027. Final seat totals and certification remain separate questions. <button class="source-cite" data-source="N26_CONTROL" aria-label="[N26_CONTROL] View the congressional control source">[N26_CONTROL]</button></p>`}
-window.ATLAS_UPDATE=Object.freeze({renderMap,renderState,csv,summaryCards});
+window.ATLAS_UPDATE=Object.freeze({renderMap,renderState,tableData,csv,summaryCards});
 })();

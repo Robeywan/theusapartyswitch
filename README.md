@@ -10,9 +10,11 @@ The repository root contains the static website published through GitHub Pages. 
 
 ## Reading pages and development checks
 
+See the [WCAG review and remaining manual checks](.github/wcag/AUDIT.md). Install the locked test dependencies with `npm ci --prefix .github/wcag --ignore-scripts` and the headless browser with `npm run --prefix .github/wcag browser`. On a Linux build agent, append `-- --with-deps` to the browser installation. No test dependency is loaded by the website.
+
 Follow [AGENTS.md](AGENTS.md) for accessibility, evidence, privacy, historical accuracy and testing. The [Atlas index](https://americanpoliticalhistory.org/atlas/index.html) connects the public HTML collections and [data catalog](https://americanpoliticalhistory.org/atlas/data/index.html). Links use permanent record IDs. The interactive view still supports the original hash routes.
 
-Use Node.js 24 from the project root. Run `node tools/build.cjs` to regenerate the reading pages, structured data, indexes, sitemap and robots file. Run `node tools/check.cjs` before publishing. It checks freshness, crawls links without executing client scripts, tests the data and runs the keyboard regression suite with a simulated DOM. Verify screen sizes, keyboard interactions and script blocking in a browser as well.
+Use Node.js 24 from the project root. Run `node tools/build.cjs` to regenerate the reading pages, structured data, indexes, sitemap and robots file. Run `node tools/check.cjs` before publishing. It checks freshness, crawls links without executing client scripts, tests the data and exercises the keyboard, search and citation flows. It runs axe-core in Chromium at desktop and narrow widths, verifies script-disabled reading and fails on violations or test errors. Review incomplete rules and complete manual checks before publishing.
 
 To enable automatic local regeneration on a new checkout with no other hooks configured, use `git config --local core.hooksPath tools/hooks`. The pre-commit hook checks for unstaged inputs before rebuilding. It stages generated files only after tests pass. Keep handwritten source files outside `atlas/` and review any newly published fields. Preserve permanent links even when reorganizing records.
 
