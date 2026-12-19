@@ -22,6 +22,14 @@ async function readCatalog() {
   return snapshot;
 }
 
+let healthDigest;
+async function healthStatus() {
+  const catalog = await readCatalog();
+  healthDigest ||= crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(catalog)))
+    .then(bytes=>Array.from(new Uint8Array(bytes),byte=>byte.toString(16).padStart(2,'0')).join(''));
+  return {snapshotSha256:await healthDigest,recordCount:Object.keys(catalog.records).length,senateAsOf:catalog.senate.asOfDate};
+}
+
 const mcp = createAtlasHandler(readCatalog, version);
 
 function staticResponse(request, file, item) {
@@ -64,6 +72,10 @@ export default {
       return new Response(result.body,{status:result.status,headers:h});
     }
     if (!['GET','HEAD'].includes(request.method)) return new Response('Method not allowed', {status:405,headers:{Allow:'GET, HEAD'}});
+    if (pathname === '/health.json') {
+      const info=await healthStatus();
+      return new Response(request.method === 'HEAD' ? null : JSON.stringify(info), {headers:{...headers,'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
+    }
     if (pathname === '/.well-known/openai-apps-challenge' && env.OPENAI_APPS_CHALLENGE) {
       return new Response(request.method === 'HEAD' ? null : env.OPENAI_APPS_CHALLENGE, {
         headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}

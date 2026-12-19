@@ -1,0 +1,25 @@
+name: Political plugin live freshness
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * *'
+  push:
+    paths:
+      - 'atlas/data/**'
+      - '.github/american-political-history/src/**'
+      - '.github/american-political-history/test/live-freshness.mjs'
+      - '.github/workflows/political-plugin-freshness.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node .github/american-political-history/test/live-freshness.mjs
