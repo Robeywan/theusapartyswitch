@@ -1,0 +1,182 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {createServer} from 'node:http';
+import {Readable} from 'node:stream';
+import {Client, StreamableHTTPClientTransport} from '@modelcontextprotocol/client';
+import worker from '../dist/worker.mjs';
+import manifest from '../package/plugin.json' with {type:'json'};
+
+const atlas = 'https://americanpoliticalhistory.org/';
+const listing = manifest.extensions['com.openai'].interface;
+
+async function start() {
+  const configured = process.env.APH_TEST_URL;
+  if (configured) {
+    assert.equal(configured,new URL(listing.websiteURL).origin,'Only test the named public plugin');
+    return {origin:configured,close(){}};
+  }
+  const server = createServer(async (req,res) => {
+    try {
+      const options = {method:req.method, headers:req.headers};
+      if (!['GET','HEAD'].includes(req.method)) {
+        options.body = Readable.toWeb(req);
+        options.duplex = 'half';
+      }
+      const response = await worker.fetch(new Request('http://' + req.headers.host + req.url,options));
+      res.writeHead(response.status,Object.fromEntries(response.headers));
+      if (response.body) Readable.fromWeb(response.body).pipe(res);
+      else res.end();
+    } catch (error) {
+      res.writeHead(500).end(String(error.message));
+    }
+  });
+  await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
+  return {origin:'http://127.0.0.1:' + server.address().port,close(){server.closeAllConnections();server.close();}};
+}
+
+const legacyHeaders = {'Content-Type':'application/json','Accept':'application/json, text/event-stream'};
+async function legacy(origin,method,params, version) {
+  const headers = {...legacyHeaders};
+  if (version) headers['MCP-Protocol-Version'] = version;
+  const response = await fetch(origin + '/mcp', {
+    method:'POST', headers, body:JSON.stringify({jsonrpc:'2.0',id:14,method,params})
+  });
+  assert(response.ok,'Legacy response status ' + response.status);
+  const content = await response.text();
+  if (response.headers.get('content-type').includes('application/json')) return JSON.parse(content);
+  const message = content.split('\n').find(line => line.startsWith('data: '));
+  assert(message,'Missing SSE data');
+  return JSON.parse(message.slice(6));
+}
+
+test('public plugin tools and transport', async t => {
+  const {origin,close} = await start();
+  const client = new Client({name:'atlas-release-check',version:'1.0.0'});
+  try {
+    await client.connect(new StreamableHTTPClientTransport(new URL(origin + '/mcp')));
+    const {tools} = await client.listTools();
+    assert.equal(tools.length,5);
+    for (const tool of tools) {
+      assert(tool.description && tool.title && tool.inputSchema && tool.outputSchema);
+      assert.equal(tool.annotations.readOnlyHint,true);
+      assert.equal(tool.annotations.destructiveHint,false);
+      assert.equal(tool.annotations.openWorldHint,false);
+      assert.deepEqual(tool._meta.securitySchemes,[{type:'noauth'}]);
+    }
+    async function call(name, args = {}) {
+      const result = await client.callTool({name,arguments:args});
+      assert.equal(result.isError,undefined,name + ': ' + JSON.stringify(result.content).slice(0,350));
+      assert.deepEqual(result.structuredContent,JSON.parse(result.content[0].text));
+      return result.structuredContent;
+    }
+    await t.test('party and evidence discovery', async () => {
+      const found = await call('search',{query:'Mississippi Freedom Democratic Party'});
+      assert.equal(found.results[0].id,'party:aph-mississippi-freedom-democratic-party-mfdp');
+      const party = await call('fetch',{id:found.results[0].id});
+      assert.match(party.text,/Freedom|delegation/i);
+      assert(party.metadata.sources.length >= 3);
+      assert(party.metadata.sources.every(source => source.url.startsWith(atlas + 'atlas/sources/')));
+    });
+    await t.test('source library and territorial results', async () => {
+      const results = await call('search',{query:'Why Did the Democrats Lose the South?'});
+      assert.equal(results.results[0].id,'source:S01');
+      const source = await call('fetch',{id:'source:S01'});
+      assert.match(source.text,/Ilyana Kuziemko and Ebonya Washington/);
+      assert.match(source.metadata.originalUrl,/^https:\/\//);
+      assert((await call('search',{query:'Puerto Rican Autonomist Party'})).results.some(item => item.id.startsWith('party:')));
+      assert((await call('search',{query:'Santa Monicans for Renters’ Rights'})).results.some(item => item.title.includes('Santa Monicans')));
+    });
+    await t.test('Maine split and early election boundary', async () => {
+      const result = await call('get_presidential_election',{year:2020,stateCode:'me'});
+      assert.equal(result.states.length,1);
+      assert.equal(result.states[0].split,true);
+      assert.deepEqual(result.states[0].allocations.map(row => row.votes),[3,1]);
+      assert.equal(result.states[0].total,4);
+      const early = await call('get_presidential_election',{year:1789,stateCode:'AK'});
+      assert.match(early.metric,/Combined elector choices/);
+      assert.equal(early.states[0].status,'no-recorded-allocation');
+      assert.equal(early.states[0].total,null);
+      const mostRecent = await call('get_presidential_election',{year:2024});
+      assert.equal(mostRecent.states.length,51);
+      assert(mostRecent.states.every(row => row.url.startsWith(atlas)));
+    });
+    await t.test('Mississippi comparison and two historical counting systems', async () => {
+      const result = await call('compare_presidential_elections',{earlierYear:1960,laterYear:1964,stateCode:'MS'});
+      assert.equal(result.states[0].status,'changed');
+      assert.equal(result.states[0].earlier.allocations[0].candidate,'Harry F. Byrd');
+      assert.equal(result.states[0].earlier.allocations[0].votes,8);
+      assert.equal(result.states[0].later.allocations[0].candidate,'Barry M. Goldwater');
+      assert.equal(result.states[0].later.allocations[0].votes,7);
+      const different = await call('compare_presidential_elections',{earlierYear:1800,laterYear:1804});
+      assert(different.states.every(row => row.status === 'not-comparable'));
+    });
+    await t.test('dated reporting and unofficial returns', async () => {
+      const single = await call('get_senate_2026',{stateCode:'AK'});
+      const row = single.contests[0];
+      assert.match(single.asOfDate,/^\d{4}-\d{2}-\d{2}$/);
+      assert.equal(row.status,'projected');
+      assert.equal(row.certified,false);
+      assert.equal(row.voteTotals.status,'unofficial');
+      assert.equal(row.voteTotals.round,'first-choice');
+      assert(row.sourceIds.includes('N26_NOV18_AK_COUNTS'));
+      const nationwide = await call('get_senate_2026');
+      assert(nationwide.contests.length >= 33 && nationwide.contests.every(contest => contest.electionHeld));
+      assert(nationwide.sources.every(source => source.url.startsWith(atlas)));
+    });
+    await t.test('unsupported or unknown records, years, states and writes', async () => {
+      assert.deepEqual(await call('search',{query:'xzzz-no-record-436595'}),{results:[]});
+      for (const [name,args] of [
+        ['get_presidential_election',{year:2026}], ['get_presidential_election',{year:2020,stateCode:'ZZ'}],
+        ['compare_presidential_elections',{earlierYear:2024,laterYear:1964}], ['fetch',{id:'source:UNKNOWN'}]
+      ]) {
+        const res = await client.callTool({name,arguments:args});
+        assert.equal(res.isError,true);
+        assert(!res.structuredContent);
+      }
+      await assert.rejects(client.callTool({name:'edit_record',arguments:{id:'source:S01'}}));
+      const oversized = await fetch(origin + '/mcp',{method:'POST',headers:legacyHeaders,body:' '.repeat(17*1024)});
+      assert.equal(oversized.status,413);
+      const wrongOrigin = await fetch(origin + '/mcp',{method:'POST',headers:{...legacyHeaders,Origin:'https://example.org'},
+        body:JSON.stringify({jsonrpc:'2.0',id:1,method:'ping'})});
+      assert.equal(wrongOrigin.status,403);
+    });
+    await t.test('legacy ChatGPT and Codex protocol', async () => {
+      const init = await legacy(origin,'initialize',{
+        protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'atlas-legacy-check',version:'1.0'}
+      });
+      assert.equal(init.result.serverInfo.name,'american-political-history');
+      assert.match(init.result.protocolVersion,/^2025-/);
+      const list = await legacy(origin,'tools/list',{},init.result.protocolVersion);
+      assert.equal(list.result.tools.length,5);
+      const result = await legacy(origin,'tools/call',{name:'search',arguments:{query:'Federalist Party'}},init.result.protocolVersion);
+      assert(result.result.structuredContent.results.some(record => record.id === 'party:aph-federalist-party'));
+    });
+    await t.test('release website, download and private path isolation', async () => {
+      for (const [path,heading] of [
+        ['/','American Political History'],['/install.html','Install American Political History'],
+        ['/examples.html','Research examples'],['/support.html','Support and corrections'],
+        ['/privacy.html','Plugin privacy'],['/terms.html','Plugin terms of use'],['/review.html','plugin walkthrough']
+      ]) {
+        const result = await fetch(origin + path);
+        assert.equal(result.status,200,path);
+        assert.match(result.headers.get('content-security-policy'),/frame-ancestors 'none'/);
+        assert((await result.text()).includes(heading),path);
+      }
+      const video = await fetch(origin + '/review/atlas-walkthrough.webm',{headers:{Range:'bytes=0-3'}});
+      assert.equal(video.status,206);
+      assert.deepEqual([...new Uint8Array(await video.arrayBuffer())],[26,69,223,163]);
+      const tracks = await fetch(origin + '/review/atlas-walkthrough-en.vtt');
+      assert.match(await tracks.text(),/^WEBVTT/);
+      const zip = await fetch(origin + '/american-political-history-' + manifest.version + '.zip');
+      assert.equal(zip.status,200);
+      assert.match(zip.headers.get('content-disposition'),/attachment/);
+      assert.equal(new Uint8Array(await zip.arrayBuffer())[0],80);
+      for (const path of ['/AGENTS.md','/test/tools.test.mjs','/src/worker.mjs','/.wcag/config.json','/catalog.gz']) {
+        assert.equal((await fetch(origin + path)).status,404,path);
+      }
+    });
+  } finally {
+    await client.close();
+    close();
+  }
+});

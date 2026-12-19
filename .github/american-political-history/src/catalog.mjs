@@ -1,0 +1,167 @@
+import assert from 'node:assert/strict';
+import {readFile, readdir} from 'node:fs/promises';
+import {join} from 'node:path';
+import {normalize} from './text.mjs';
+
+export const atlasOrigin = 'https://americanpoliticalhistory.org';
+
+function atlasUrl(value) {
+  const url = new URL(value, atlasOrigin);
+  assert.equal(url.origin, atlasOrigin);
+  assert.match(url.pathname, /^\/atlas\/[\w/-]+\.html$/);
+  assert(!url.username && !url.password && !url.search);
+  return url.href;
+}
+
+function originalUrl(value) {
+  if (!value) return null;
+  const url = new URL(value);
+  return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : null;
+}
+
+function present(items) {
+  return items.filter(Boolean);
+}
+
+export async function buildCatalog(atlasData) {
+  const files = await readdir(atlasData);
+  const load = async name => JSON.parse(await readFile(join(atlasData, name), 'utf8'));
+  const group = async pattern => {
+    const names = files.filter(name => pattern.test(name)).sort((a, b) => a.localeCompare(b, 'en', {numeric: true}));
+    assert(names.length, 'Missing public Atlas data ' + pattern);
+    return (await Promise.all(names.map(load))).flat();
+  };
+  const [parties, sources, {states}, candidates, questions, events, years, electionFiles, senateData] = await Promise.all([
+    group(/^parties-\d+\.json$/),
+    group(/^sources-\d+\.json$/),
+    load('states.json'),
+    load('candidates.json'),
+    load('questions.json'),
+    load('events.json'),
+    load('years.json'),
+    group(/^elections-\d+-\d+\.json$/),
+    load('senate-2026.json')
+  ]);
+  const records = Object.create(null);
+  const search = [];
+  const sourceIds = new Set(sources.map(source => source.id));
+  const partyNames = Object.assign({}, ...electionFiles.map(file => file.parties));
+  const stateNames = Object.fromEntries(states.map(state => [state.abbr, state.name]));
+  const idSet = ids => [...new Set(ids || [])].filter(id => sourceIds.has(id));
+  const nameForParty = code => code ? partyNames[code] || code : null;
+  const linkFor = (title, value) => ({title, url:atlasUrl(value)});
+
+  function add(type, rawId, title, path, paragraphs, metadata = {}, terms = []) {
+    const id = type + ':' + rawId;
+    assert(!Object.hasOwn(records, id) && title?.trim() && paragraphs.some(Boolean), 'Invalid public record ' + id);
+    const url = atlasUrl(path);
+    const body = present(paragraphs).join('\n\n');
+    records[id] = {id, title, url, text:body, metadata:{type, ...metadata}};
+    const headline = normalize([title, rawId, ...terms].join(' '));
+    search.push([id, normalize(title), headline, normalize(body.slice(0, 820))]);
+  }
+
+  for (const p of parties) {
+    const places = (p.stateCodes || []).map(code => stateNames[code] || code);
+    add('party', p.id, p.title, p.url, present([
+      p.scope, p.period, ...p.overview,
+      ...p.sections.flatMap(section => [section.heading, ...section.paragraphs])
+    ]), {
+      scope:p.scope, period:p.period, places, sourceIds:idSet(p.sourceIds),
+      relatedIds:(p.relatedProfileIds || []).map(id => 'party:' + id).filter(id => id !== 'party:' + p.id)
+    }, [p.theme, ...places, ...(p.searchTerms || [])]);
+  }
+
+  for (const source of sources) {
+    add('source', source.id, source.title, source.url, present([
+      source.citation, source.description !== source.citation ? source.description : null
+    ]).length ? present([source.citation, source.description !== source.citation ? source.description : null]) : [source.title],
+    {kind:source.kind, date:source.date ?? null, originalUrl:originalUrl(source.original)},
+    [source.kind, String(source.date || '')]);
+  }
+
+  for (const state of states) {
+    const related = (state.parties || []).map(record => linkFor(record.title, record.path));
+    const studies = (state.regionalStudies || []).filter(study => study.path && study.title).map(study => linkFor(study.title, study.path));
+    add('state', state.abbr, state.name, state.path, [
+      state.admissionYear ? 'Admitted to the Union in ' + state.admissionYear + '.' :
+        'Washington, DC first participated in a presidential election in 1964.',
+      ...state.results.map(row => row.year + ' · ' + nameForParty(row.party) + (row.split ? ' · Split allocation' : '')),
+      'The timeline uses recorded presidential electoral allocations.'
+    ], {related:[...related, ...studies], sourceIds:idSet(state.results.slice(-4).flatMap(row => row.sourceIds))}, [state.abbr]);
+  }
+
+  for (const item of candidates) {
+    const personId = new URL(item.path, atlasOrigin).hash.slice(1);
+    assert.match(personId, /^person-[\w-]+$/);
+    const appearances = item.appearances.map(row =>
+      row.year + ' · ' + row.office + ' · ' + row.votes + ' · ' + row.metric);
+    add('person', personId, item.name, item.path, appearances,
+      {sourceIds:idSet(item.appearances.flatMap(row => row.sourceIds)),
+       related:item.appearances.map(row => linkFor(String(row.year), row.path))});
+  }
+
+  for (const q of questions) {
+    add('question', q.id, q.question, q.path, q.paragraphs,
+      {sourceIds:idSet(q.sourceIds), relatedIds:(q.related || []).map(id => 'question:' + id)});
+  }
+
+  for (const event of events) {
+    add('event', event.id, event.title, event.path, [
+      [event.date, stateNames[event.state], event.office].filter(Boolean).join(' · '),
+      'This event is indexed in the Atlas timeline. See its linked records for the reporting date and supporting evidence.'
+    ], {sourceIds:idSet(event.sourceIds)}, [String(event.year), event.office, stateNames[event.state]]);
+  }
+
+  const elections = Object.fromEntries(electionFiles.flatMap(file => file.elections).map(e => {
+    const states = Object.fromEntries(Object.entries(e.states).map(([code, row]) => [code, {
+      total:row.electoralVotes ?? null,
+      split:row.split === true,
+      allocations:row.allocations.map(a => ({
+        candidate:a.candidate, party:nameForParty(a.party), partyCode:a.party || null, votes:a.votes
+      })),
+      url:atlasUrl(row.path)
+    }]));
+    const result = {
+      year:e.year, winner:e.winner, winnerParty:nameForParty(e.winnerParty), metric:e.metric,
+      details:present(e.notes || []), url:atlasUrl(e.path), sourceIds:idSet(e.sourceIds),
+      totals:e.totals.map(row => ({candidate:row.candidate, votes:row.votes, url:atlasUrl(row.path)})), states
+    };
+    add('election', e.year, e.year + ' presidential election', e.path, [
+      e.title, ...e.body, ...result.details, e.metric + '.',
+      ...result.totals.map(row => row.candidate + ' · ' + row.votes)
+    ], {year:e.year, winner:e.winner, metric:e.metric, sourceIds:result.sourceIds}, [e.winner, e.title]);
+    return [e.year, result];
+  }));
+
+  for (const ch of years.chapters) {
+    const yearRow = years.years.find(row => row.year === ch.year);
+    assert(yearRow, 'Missing year ' + ch.year);
+    add('era', ch.year, ch.title, yearRow.path, [ch.summary, ...ch.body],
+      {year:ch.year, endYear:ch.endYear, sourceIds:idSet(ch.sourceIds)}, ['party realignment', String(ch.endYear || '')]);
+  }
+
+  const senate = {
+    asOfDate:senateData.asOfDate, electionDate:senateData.electionDate, warning:senateData.warning,
+    coverage:senateData.coverage, url:atlasUrl('/atlas/years/2026.html'),
+    contests:senateData.contests.map(r => ({
+      stateCode:r.stateCode, state:r.state, electionHeld:r.electionHeld, electionDate:r.electionDate || null,
+      status:r.status, candidate:r.candidate || null, party:nameForParty(r.party), certified:r.certified === true,
+      note:r.note || null, url:atlasUrl(r.path), sourceIds:idSet([...(r.sourceIds || []), ...(r.voteTotals?.sourceIds || [])]),
+      voteTotals:r.voteTotals ? {
+        status:r.voteTotals.status, round:r.voteTotals.round, certified:r.voteTotals.certified === true,
+        totalVotes:r.voteTotals.totalVotes,
+        candidates:r.voteTotals.candidates.map(row => ({
+          candidate:row.candidate, party:nameForParty(row.party), votes:row.votes, percent:row.percent
+        }))
+      } : null
+    }))
+  };
+  for (const row of senate.contests.filter(contest => contest.electionHeld)) {
+    add('senate', row.stateCode, '2026 U.S. Senate · ' + row.state, row.url, [
+      senate.warning, 'Snapshot date ' + senate.asOfDate + '.', row.note
+    ], {asOfDate:senate.asOfDate, status:row.status, sourceIds:row.sourceIds}, [row.stateCode, row.candidate]);
+  }
+
+  return {records, search, stateNames, elections, senate};
+}

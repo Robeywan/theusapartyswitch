@@ -1,0 +1,6 @@
+/dist/
+/node_modules/
+/.wcag/release.log
+/.wcag/last-run.json
+/test-results/
+/.wrangler/

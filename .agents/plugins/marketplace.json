@@ -1,0 +1,20 @@
+{
+  "name": "american-political-history-atlas",
+  "interface": {
+    "displayName": "American Political History"
+  },
+  "plugins": [
+    {
+      "name": "american-political-history",
+      "source": {
+        "source": "local",
+        "path": "./.github/american-political-history/package"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

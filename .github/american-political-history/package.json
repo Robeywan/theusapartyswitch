@@ -1,0 +1,21 @@
+{
+  "name": "american-political-history-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test:tools": "node --test test/tools.test.mjs",
+    "test:wcag": "node .wcag/check.cjs",
+    "release:check": "node test/release.mjs",
+    "prepublishOnly": "node test/release.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "fflate": "0.8.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "esbuild": "0.28.2"
+  }
+}

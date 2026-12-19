@@ -1,0 +1,34 @@
+name: American Political History plugin
+on:
+  push:
+    paths:
+      - '.github/american-political-history/**'
+      - '.agents/plugins/**'
+      - '.github/workflows/atlas-plugin.yml'
+      - 'atlas/data/**'
+  pull_request:
+    paths:
+      - '.github/american-political-history/**'
+      - '.agents/plugins/**'
+      - '.github/workflows/atlas-plugin.yml'
+      - 'atlas/data/**'
+permissions:
+  contents: read
+jobs:
+  release-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: .github/american-political-history
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm ci --prefix .wcag --ignore-scripts --no-audit --no-fund
+      - run: node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
+      - run: node test/release.mjs

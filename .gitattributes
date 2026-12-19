@@ -7,6 +7,9 @@
 /reading.css text eol=lf
 /interaction.css text eol=lf
 /.github/** text eol=lf
+/.github/american-political-history/package/assets/*.png binary
+/.github/american-political-history/review/*.webm binary
+/.agents/** text eol=lf
 /accessibility.css text eol=lf
 /discovery-access.css text eol=lf
 /source-labels.js text eol=lf

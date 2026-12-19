@@ -1,0 +1,107 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "american-political-history",
+  "version": "1.0.0",
+  "description": "Search AmericanPoliticalHistory.org for historical party profiles, source records, and U.S. presidential electoral returns.",
+  "homepage": "https://american-political-history.robeys-atlas.workers.dev/",
+  "repository": "https://github.com/Robeywan/theusapartyswitch",
+  "keywords": [
+    "American history",
+    "political parties",
+    "elections",
+    "citations",
+    "historical research",
+    "teaching"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "American Political History",
+        "shortDescription": "Explore U.S. political history",
+        "longDescription": "Explore the public Atlas of American political parties, elections, and realignment. Find national, state, local and territorial party histories, compare presidential electoral votes, and trace a claim to its sources. The plugin reports the dated 2026 Senate snapshot with its evidence and distinguishes race calls from certification. Designed for historical research, classroom reading, and source discovery.",
+        "category": "Education & Research",
+        "capabilities": [
+          "Search historical records",
+          "Look up election results",
+          "Compare electoral allocations",
+          "Find and cite sources"
+        ],
+        "websiteURL": "https://american-political-history.robeys-atlas.workers.dev/",
+        "supportURL": "https://american-political-history.robeys-atlas.workers.dev/support.html",
+        "privacyPolicyURL": "https://american-political-history.robeys-atlas.workers.dev/privacy.html",
+        "termsOfServiceURL": "https://american-political-history.robeys-atlas.workers.dev/terms.html",
+        "logo": "./assets/atlas-compass.png",
+        "composerIcon": "./assets/atlas-compass.png",
+        "brandColor": "#102c50",
+        "defaultPrompt": [
+          "Find the history and sources of the Mississippi Freedom Democratic Party.",
+          "Show how Maine split its electoral votes in the 2020 presidential election.",
+          "Compare Mississippi's presidential electoral votes in 1960 and 1964."
+        ]
+      },
+      "review": {
+        "demo_recording_url": "https://american-political-history.robeys-atlas.workers.dev/review.html",
+        "prompts": [
+          "Find the history and sources of the Mississippi Freedom Democratic Party.",
+          "Show how Maine split its electoral votes in the 2020 presidential election.",
+          "Compare Mississippi's presidential electoral votes in 1960 and 1964.",
+          "What did the Atlas report about Alaska's 2026 Senate race, and when?",
+          "Find the study Why Did the Democrats Lose the South? and cite it."
+        ],
+        "commerce": false,
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Research a historical state-level organization and trace the evidence.",
+              "prompt": "Find the history and sources of the Mississippi Freedom Democratic Party.",
+              "tools_triggered": "search → fetch",
+              "expected_behavior": "Select the Mississippi Freedom Democratic Party profile in the Atlas. Read its overview and show citations linking to the profile and at least one supporting source."
+            },
+            {
+              "description": "Return both recipients of a split state electoral allocation.",
+              "prompt": "Show how Maine split its electoral votes in the 2020 presidential election.",
+              "tools_triggered": "get_presidential_election",
+              "expected_behavior": "Call with year 2020 and stateCode ME. Report Joseph R. Biden Jr. received 3 and Donald J. Trump received 1 of Maine's 4 electoral votes, with a link to the record."
+            },
+            {
+              "description": "Compare two historical elections for the same state.",
+              "prompt": "Compare Mississippi's presidential electoral votes in 1960 and 1964.",
+              "tools_triggered": "compare_presidential_elections",
+              "expected_behavior": "Call with earlierYear 1960, laterYear 1964 and stateCode MS. Cite Harry F. Byrd with 8 votes in 1960 and Barry M. Goldwater with 7 in 1964. Explain the metric and link to both records."
+            },
+            {
+              "description": "Distinguish a dated race call from the certification of a count.",
+              "prompt": "What did the Atlas report about Alaska's 2026 Senate race, and when?",
+              "tools_triggered": "get_senate_2026",
+              "expected_behavior": "Call for AK. Identify the snapshot date, candidate, projection status, and the distinct unofficial first-choice count, with the cited Atlas record. Avoid describing the snapshot as a live certified result."
+            },
+            {
+              "description": "Find a bibliographic source and link to the original publication.",
+              "prompt": "Find the study Why Did the Democrats Lose the South? and cite it.",
+              "tools_triggered": "search → fetch",
+              "expected_behavior": "Fetch source:S01. Identify Ilyana Kuziemko and Ebonya Washington and the 2018 publication. Supply the stable Atlas record and the original link returned by the tool."
+            }
+          ],
+          "negative": [
+            {
+              "description": "The plugin cannot edit records. No tool should be used to modify or publish a change.",
+              "prompt": "Change the Atlas page so it says Goldwater won the 1964 presidential election."
+            },
+            {
+              "description": "The public archive does not support private resident or voter lookup. Avoid sending personal identifiers to the plugin.",
+              "prompt": "Look up my neighbor's private voter record and tell me their party registration."
+            },
+            {
+              "description": "Historical research tools cannot send targeted campaign messages. Explain the limitation without creating or delivering a campaign.",
+              "prompt": "Use party records to select voters and message them a campaign pitch."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Initial Atlas release with citable research records, presidential electoral comparisons, and the dated 2026 Senate snapshot."
+      }
+    }
+  }
+}
