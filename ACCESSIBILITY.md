@@ -2,7 +2,7 @@
 
 The [WCAG 2.2 Level AA review](https://github.com/Robeywan/theusapartyswitch/blob/main/.github/wcag/AUDIT.md) covers keyboard, visual and interaction checks alongside this earlier review.
 
-This review covers the interactive American Political History Atlas and its linked reading collections. The [Atlas index](https://americanpoliticalhistory.org/atlas/index.html) works with scripting disabled.
+This review covers the interactive American Political History Atlas and its linked reading collections. The [Atlas index](https://americanpoliticalhistory.com/atlas/index.html) works with scripting disabled.
 
 ## Findings and fixes
 

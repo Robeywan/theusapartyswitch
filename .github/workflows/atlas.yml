@@ -1,5 +1,5 @@
 name: Atlas accessibility and public data
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -16,3 +16,28 @@ jobs:
       - run: npm ci --prefix .github/wcag --ignore-scripts --no-audit --no-fund
       - run: npm run --prefix .github/wcag browser -- --with-deps
       - run: node tools/check.cjs
+      - name: Assemble public site
+        run: node tools/stage-pages.cjs "$RUNNER_TEMP/atlas-site"
+      - name: Upload checked site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/atlas-site
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    concurrency:
+      group: atlas-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the checked site
+        id: deployment
+        uses: actions/deploy-pages@v4

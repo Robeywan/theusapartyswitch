@@ -3,7 +3,7 @@ import {readFile, readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {normalize} from './text.mjs';
 
-export const atlasOrigin = 'https://americanpoliticalhistory.org';
+export const atlasOrigin = 'https://americanpoliticalhistory.com';
 
 function atlasUrl(value) {
   const url = new URL(value, atlasOrigin);

@@ -6,6 +6,7 @@ const {root,files,pages,origin,A,C,Q,sources,build,h} = require('../../tools/bui
 build(true);
 const read = p=>fs.readFileSync(path.join(root,p),'utf8');
 const home = read('index.html');
+assert.equal('https://' + read('CNAME').trim(), origin, 'The custom domain and published origin must match');
 const titles = new Set();
 const docs = new Map([['/',home],...[...pages.keys()].map(f=>[f,files.get(f)])]);
 const seen = new Set(['/']), queue = ['/'], fragments = new Map();

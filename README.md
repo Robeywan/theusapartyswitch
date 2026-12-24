@@ -1,6 +1,6 @@
 # American Political History
 
-Canonical site: [americanpoliticalhistory.org](https://americanpoliticalhistory.org/).
+Canonical site: [americanpoliticalhistory.com](https://americanpoliticalhistory.com/).
 
 An expanding atlas of American political party history, with party change and Democratic–Republican realignment at its center. The original October 29, 2026 study is joined by the November 11, 2026 national, state and territorial party-history companion.
 
@@ -12,7 +12,7 @@ The repository root contains the static website published through GitHub Pages. 
 
 See the [WCAG review and remaining manual checks](.github/wcag/AUDIT.md). Install the locked test dependencies with `npm ci --prefix .github/wcag --ignore-scripts` and the headless browser with `npm run --prefix .github/wcag browser`. On a Linux build agent, append `-- --with-deps` to the browser installation. No test dependency is loaded by the website.
 
-Follow [AGENTS.md](AGENTS.md) for accessibility, evidence, privacy, historical accuracy and testing. The [Atlas index](https://americanpoliticalhistory.org/atlas/index.html) connects the public HTML collections and [data catalog](https://americanpoliticalhistory.org/atlas/data/index.html). Links use permanent record IDs. The interactive view still supports the original hash routes.
+Follow [AGENTS.md](AGENTS.md) for accessibility, evidence, privacy, historical accuracy and testing. The [Atlas index](https://americanpoliticalhistory.com/atlas/index.html) connects the public HTML collections and [data catalog](https://americanpoliticalhistory.com/atlas/data/index.html). Links use permanent record IDs. The interactive view still supports the original hash routes.
 
 Use Node.js 24 from the project root. Run `node tools/build.cjs` to regenerate the reading pages, structured data, indexes, sitemap and robots file. Run `node tools/check.cjs` before publishing. It checks freshness, crawls links without executing client scripts, tests the data and exercises the keyboard, search and citation flows. It runs axe-core in Chromium at desktop and narrow widths, verifies script-disabled reading and fails on violations or test errors. Review incomplete rules and complete manual checks before publishing.
 
@@ -71,7 +71,7 @@ The visual design uses a navy masthead, crimson and gold details, a historical f
 
 ## Custom domain
 
-The root `CNAME` file specifies `americanpoliticalhistory.org` as the GitHub Pages custom domain. The root `.nojekyll` file disables Jekyll processing so GitHub Pages serves this static website directly. Keep both files in the published branch’s root. Repository publication, GitHub Pages settings, and domain DNS configuration are separate setup steps.
+The root `CNAME` file specifies `americanpoliticalhistory.com` as the GitHub Pages custom domain. The root `.nojekyll` file disables Jekyll processing so GitHub Pages serves this static website directly. Keep both files in the published branch’s root. Repository publication, GitHub Pages settings, and domain DNS configuration are separate setup steps.
 
 ## Ask the atlas
 

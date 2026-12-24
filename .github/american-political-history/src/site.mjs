@@ -1,6 +1,6 @@
 import {compareElections, fetchRecord, presidentialElection, searchRecords, senateSnapshot} from './research.mjs';
 
-const atlas = 'https://americanpoliticalhistory.org';
+const atlas = 'https://americanpoliticalhistory.com';
 const repository = 'https://github.com/Robeywan/theusapartyswitch';
 const publisher = 'American Political History';
 const menu = [

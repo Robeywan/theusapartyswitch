@@ -5,7 +5,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const labels = require('../source-labels.js');
 const root = path.resolve(__dirname, '..');
-const origin = 'https://americanpoliticalhistory.org';
+const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
 for (const name of ['data','updates-data','companion-data','profile-research','directory-additions',

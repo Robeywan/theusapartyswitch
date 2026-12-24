@@ -6,7 +6,7 @@ import {Client, StreamableHTTPClientTransport} from '@modelcontextprotocol/clien
 import worker from '../dist/worker.mjs';
 import manifest from '../package/plugin.json' with {type:'json'};
 
-const atlas = 'https://americanpoliticalhistory.org/';
+const atlas = 'https://americanpoliticalhistory.com/';
 const listing = manifest.extensions['com.openai'].interface;
 
 async function start() {

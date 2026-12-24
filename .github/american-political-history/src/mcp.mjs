@@ -111,7 +111,7 @@ export function createAtlasHandler(readCatalog, version) {
         } catch (error) {
           return {isError:true, content:[{
             type:'text', text:error instanceof ResearchError ? error.message :
-              'The Atlas could not prepare this result. Try again or use https://americanpoliticalhistory.org/atlas/index.html.'
+              'The Atlas could not prepare this result. Try again or use https://americanpoliticalhistory.com/atlas/index.html.'
           }]};
         }
       });
