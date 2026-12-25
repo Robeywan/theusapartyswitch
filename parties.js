@@ -111,9 +111,14 @@ function profileHTML(p) {
  const related=(p.relatedIds||[]).map(id=>byId.get(id)).filter(Boolean);
  const year=Number(p.timelineYear??p.indexedPeriod?.from??p.startYear);
  const canMap=Number.isFinite(year)&&year>=1789&&year<=2026;
- const sections=(p.sections||[]).map(section=>`<section${section.isEpisode?' class="profile-episode"':''}>
-   <h2>${esc(section.heading)}</h2>${paragraphs(section.paragraphs)}${window.ATLAS_PROFILE_EVIDENCE.renderFigure(section.image)}
- </section>`).join('');
+ const sections=(p.sections||[]).map(section=>{
+   const connection = section.connection;
+   const history = connection ? byId.get(connection.id) : null;
+   const context = history ? `<p><b>${esc(connection.kind)}</b> · <a data-party-open="${esc(history.id)}" data-party-connection href="/atlas/parties/${esc(history.id)}.html">${esc(history.title)}</a></p>` : '';
+   return `<section id="${esc(section.id)}"${section.isEpisode?' class="profile-episode"':''}>
+   <h2>${esc(section.heading)}</h2>${context}${paragraphs(section.paragraphs)}${window.ATLAS_PROFILE_EVIDENCE.renderFigure(section.image)}
+ </section>`;
+ }).join('');
  return `<div class="directory-profile-top"><button class="text-button" data-party-back>← Back to the directory</button><a id="party-permalink" href="/atlas/parties/${esc(p.id)}.html">Permanent reading page</a><button class="quiet-button" data-party-copy>Copy profile link ↗</button><span id="party-copy-status" role="status"></span></div><div class="directory-profile-layout"><article class="directory-reading">
  ${themeIllustration(p.sectionId)}
  <p class="eyebrow">${esc(themes.get(p.sectionId)?.title||'PARTY HISTORY')}</p><h1 id="party-profile-title" tabindex="-1">${esc(p.title)}</h1><div class="party-labels"><span>${esc(p.dateLabel)}</span><span>${esc(p.scopeLabel)}</span><button class="text-button" data-party-jump="sources-title" aria-controls="profile-sources">View ${p.sourceIds.length} sources →</button></div><p class="directory-lead">${esc(p.summary)}</p>${paragraphs((p.overviewParagraphs||[]).slice(1))}${sections}${canMap?`<div class="directory-map-link"><p class="eyebrow">RETURN TO THE MAP</p><p>Compare this history with the ${Math.max(1789,year)} timeline checkpoint. The map displays presidential electoral allocations, rather than the geographic membership of this organization.</p><button class="quiet-button" data-party-year="${year}">Explore ${year} on the timeline →</button></div>`:''}${related.length?`<section class="directory-related"><h2>Connected histories</h2>${related.map(r=>`<a data-party-open="${esc(r.id)}" href="/atlas/parties/${esc(r.id)}.html">${esc(r.title)} <span aria-hidden="true">→</span></a>`).join('')}</section>`:''}<p><button class="text-button" data-view="guide">Read about parties and repeated names →</button></p></article>${evidenceFor(p)}</div>`;

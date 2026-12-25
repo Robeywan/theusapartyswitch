@@ -121,6 +121,17 @@ const partyData = new Map([...files].filter(([file])=>/^\/atlas\/data\/parties-\
 for (const p of C.profiles) {
   const f = '/atlas/parties/'+p.id+'.html', ids = pages.get(f).ids;
   assert(p.sourceIds.length && p.sourceIds.every(id=>ids.includes(id)),'Evidence '+f);
+  for (const section of p.sections.filter(section=>section.connection)) {
+    const comparison = section.connection;
+    const other = partyData.get(comparison.id);
+    assert(other?.sections.some(candidate => candidate.connection?.id===p.id &&
+      candidate.connection.kind===comparison.kind && candidate.heading===section.heading),'Missing reciprocal party connection '+section.id);
+    assert(comparison.sourceIds.every(id=>ids.includes(id) &&
+      section.paragraphs.some(paragraph=>paragraph.includes(id))),'Uncited party connection '+section.id);
+    assert.deepEqual(partyData.get(p.id).sections.find(candidate=>candidate.id===section.id)?.connection,
+      comparison,'Missing structured party connection '+section.id);
+    assert(files.get(f).includes('href="/atlas/parties/'+other.id+'.html"'),'Missing related party link '+section.id);
+  }
   for (const section of p.sections.filter(section=>section.image)) {
     const image = section.image, credit = credits.get(image.src);
     assert(credit?.license && credit?.rightsSourceUrl && credit.sourceUrl===sources.get(image.sourceId).url,'Missing archival credit '+image.src);

@@ -4,6 +4,215 @@
 
   const additions = [
     {
+      "id": "ARCH_CLAY_DAGUERREOTYPE",
+      "title": "[Henry Clay, head-and-shoulders portrait, facing front]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2004663904/",
+      "description": "Mathew B. Brady made this portrait of Henry Clay in 1850, after Clay’s National Republican years.",
+      "profiles": [
+        "National Republican Party"
+      ]
+    },
+    {
+      "id": "ARCH_HARRISON_TYLER_EMBLEM",
+      "title": "[\"Harrison & Tyler\" campaign emblem]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2008661359/",
+      "description": "An emblem from the Whig campaign for William Henry Harrison and John Tyler in 1840.",
+      "profiles": [
+        "Whig Party"
+      ]
+    },
+    {
+      "id": "ARCH_JACKSON_COFFIN_HANDBILL",
+      "title": "Some account of some of the bloody deeds of General Jackson",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2008661734/",
+      "description": "John Binns’s 1828 anti-Jackson broadside is commonly called a coffin handbill.",
+      "profiles": [
+        "Democratic Party Institutional Origins"
+      ]
+    },
+    {
+      "id": "ARCH_FREMONT_REPUBLICAN_PRINT",
+      "title": "Col. John C. Fremont, Republican candidate for the President of the United States",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2003689275/",
+      "description": "Baker & Godwin promoted John C. Frémont as the Republican presidential candidate in 1856.",
+      "profiles": [
+        "Republican Party Institutional Origins"
+      ]
+    },
+    {
+      "id": "ARCH_CALHOUN_DICK_ENGRAVING",
+      "title": "J.C. Calhoun / from a miniature by Blanchard ; engraved by A.L. Dick.",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/91705240/",
+      "description": "Archibald L. Dick engraved this portrait of John C. Calhoun after a miniature by Blanchard.",
+      "profiles": [
+        "Nullifier Party and South Carolina Nullification Movement"
+      ]
+    },
+    {
+      "id": "ARCH_BIRNEY_CURRIER",
+      "title": "James G. Birney",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2002699741/",
+      "description": "N. Currier issued this portrait of abolitionist presidential candidate James G. Birney in 1844.",
+      "profiles": [
+        "Liberty Party"
+      ]
+    },
+    {
+      "id": "ARCH_CITIZEN_KNOW_NOTHING",
+      "title": "Uncle Sam's youngest son, Citizen Know Nothing / Sarony & Co., lith., 117 Fulton St., N.Y.",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2003689281/",
+      "description": "An 1854 lithograph personifies the movement as Uncle Sam’s youngest son.",
+      "profiles": [
+        "American Party or Know Nothings"
+      ]
+    },
+    {
+      "id": "ARCH_BELL_EVERETT_OHIO_TICKET",
+      "title": "Union electoral ticket. For President, John Bell, of Tennessee. For Vice-President, Edward Everett, of Massachusetts. [Ohio campaign ticket]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/scsm000841/",
+      "description": "This Ohio ticket lists the electors for John Bell and Edward Everett in 1860.",
+      "profiles": [
+        "Constitutional Union Party"
+      ]
+    },
+    {
+      "id": "ARCH_LOCOFOCO_TAMMANY_PRINT",
+      "title": "The death of old Tammany and his wife Loco Foco",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2008661301/",
+      "description": "This 1837 caricature uses the names Tammany and Loco Foco to ridicule Democratic divisions in New York.",
+      "profiles": [
+        "Equal Rights Party or Locofocos"
+      ]
+    },
+    {
+      "id": "ARCH_LINCOLN_JOHNSON_TICKET",
+      "title": "Lincoln and Johnson Union Ticket. One flag, one country, one government. [Massachusetts campaign ticket]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/scsm000292/",
+      "description": "A Massachusetts ticket carries the Union label and lists Abraham Lincoln and Andrew Johnson in 1864.",
+      "profiles": [
+        "National Union Ticket and Coalition of 1864"
+      ]
+    },
+    {
+      "id": "ARCH_RADICAL_DEMOCRACY_LOC_BANNER",
+      "title": "Grand banner of the radical democracy, for 1864",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2003656576/",
+      "description": "Currier & Ives issued this banner for Frémont and Cochrane’s Radical Democracy ticket in 1864.",
+      "profiles": [
+        "Radical Democracy Party of 1864"
+      ]
+    },
+    {
+      "id": "ARCH_GREELEY_BROWN_BANNER",
+      "title": "Grand National Liberal Republican banner for 1872",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2003656592/",
+      "description": "A Currier & Ives banner presents the Liberal Republican nominees in 1872.",
+      "profiles": [
+        "Liberal Republican Party"
+      ]
+    },
+    {
+      "id": "ARCH_PALMER_BUCKNER_PUCK",
+      "title": "True democracy is safe! / C.J. Taylor.",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2012648475/",
+      "description": "Charles Jay Taylor’s cartoon “True democracy is safe!” depicts the Palmer–Buckner ticket in September 1896.",
+      "profiles": [
+        "National Democratic Party or Gold Democrats"
+      ]
+    },
+    {
+      "id": "ARCH_ROOSEVELT_CHICAGO_CROWD",
+      "title": "Crowd listening to T.R. [Theodore Roosevelt] speak, Chicago",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2014690550/",
+      "description": "Bain News Service photographed a Chicago audience gathered to hear Theodore Roosevelt in 1912.",
+      "profiles": [
+        "Progressive Party of 1912 or Bull Moose Party"
+      ]
+    },
+    {
+      "id": "ARCH_JEFFERSON_SAINT_MEMIN",
+      "title": "[Thomas Jefferson, head-and-shoulders portrait, right profile]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2007675300/",
+      "description": "Saint-Mémin made this portrait of Thomas Jefferson in Washington in 1804.",
+      "profiles": [
+        "Democratic Republican Party or Jeffersonian Republicans"
+      ]
+    },
+    {
+      "id": "ARCH_ANTIMASONIC_CONVENTION_SATIRE",
+      "title": "AntiMasonic Convention in Valdimor [on the] corner-stone march",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2008661749/",
+      "description": "David Claypoole Johnston satirized the Anti-Masonic convention in an illustration published in Boston in 1832.",
+      "profiles": [
+        "Anti Masonic Party"
+      ]
+    },
+    {
+      "id": "ARCH_HENRY_WALLACE_DUST_BOWL",
+      "title": "Henry A. Wallace and the southwestern Dust Bowl program, 1937",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2016871774/",
+      "description": "Secretary of Agriculture Henry A. Wallace announced a southwestern rehabilitation program in June 1937.",
+      "profiles": [
+        "Progressive Party of Henry A Wallace"
+      ]
+    },
+    {
+      "id": "ARCH_HAWAII_LILIUOKALANI_PORTRAIT",
+      "title": "[Liliuokalani, the last sovereign of the Kalakaua dynasty that ruled the Hawaiian kingdom]",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2017658685/",
+      "description": "The Library of Congress dates the portrait of Queen Liliʻuokalani to about 1891. The print bears a later dedication.",
+      "profiles": [
+        "Reform National Reform and National Liberal parties in the Hawaiian Kingdom"
+      ]
+    },
+    {
+      "id": "ARCH_DORR_BAILLIE_CARTOON",
+      "title": "Tyrants prostrate liberty triumphant",
+      "publisher": "Library of Congress",
+      "kind": "Archival image",
+      "url": "https://www.loc.gov/item/2008661420/",
+      "description": "An 1844 campaign cartoon places Thomas Wilson Dorr at the center of a national political contest.",
+      "profiles": [
+        "Rhode Island People’s Party and the Dorr movement"
+      ]
+    },
+    {
       id: 'HIST_DORR_NIGER', title: 'Rhode Island’s pre-1900 civil rights history',
       publisher: 'Rhode Island Historical Preservation & Heritage Commission', kind: 'State historical survey',
       url: 'https://preservation.ri.gov/sites/g/files/xkgbur406/files/2025-01/RI%20Pre-1900%20Civil%20Rights%20Survey%20Report%20FINAL.pdf#page=13',
@@ -516,6 +725,496 @@
   ];
 
   const studies = [
+    {
+      "profileId": "aph-national-republican-party",
+      "after": "origins-in-the-disputed-succession",
+      "slug": "henry-clay-and-the-american-system",
+      "heading": "Henry Clay and the American System",
+      "sourceIds": [
+        "ARCH_CLAY_DAGUERREOTYPE",
+        "REF_007",
+        "APH_EAR05"
+      ],
+      "paragraphs": [
+        "Clay gave economic development a memorable name when he defended the American System. His proposals for a national bank, protective tariffs and transportation improvements connected his years in the National Republican opposition to the later Whig coalition. [ARCH_CLAY_DAGUERREOTYPE; REF_007; APH_EAR05]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-clay.jpg",
+        "width": 821,
+        "height": 1024,
+        "sourceId": "ARCH_CLAY_DAGUERREOTYPE",
+        "alt": "Henry Clay faces the camera in a dark coat in a daguerreotype with a worn image surface.",
+        "caption": "Mathew B. Brady made this portrait of Henry Clay in 1850, after Clay’s National Republican years.",
+        "credit": "Mathew B. Brady, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-whig-party",
+      "after": "a-coalition-against-executive-power",
+      "slug": "the-log-cabin-as-a-campaign-symbol",
+      "heading": "The log cabin as a campaign symbol",
+      "sourceIds": [
+        "ARCH_HARRISON_TYLER_EMBLEM",
+        "REF_010",
+        "REF_011"
+      ],
+      "paragraphs": [
+        "Whig organizers used log cabins and hard cider to give Harrison a recognizable public image. Supporters could carry symbols like these into rallies and print them on campaign material, making a national ticket visible far from Washington. [ARCH_HARRISON_TYLER_EMBLEM; REF_010; REF_011]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-whigharrison1840.jpg",
+        "width": 1024,
+        "height": 482,
+        "sourceId": "ARCH_HARRISON_TYLER_EMBLEM",
+        "alt": "A black-and-white emblem shows men beside a log cabin, a barrel marked Hard Cider and a flag for Harrison and Tyler.",
+        "caption": "An emblem from the Whig campaign for William Henry Harrison and John Tyler in 1840.",
+        "credit": "Creator uncredited, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-democratic-party-institutional-origins",
+      "after": "how-the-party-formed",
+      "slug": "an-attack-on-jackson-in-print",
+      "heading": "An attack on Jackson in print",
+      "sourceIds": [
+        "ARCH_JACKSON_COFFIN_HANDBILL",
+        "REF_014",
+        "APH_EAR05"
+      ],
+      "paragraphs": [
+        "Newspapers and handbills widened the contest over Jackson’s reputation in 1828. Binns used printed coffins to publicize allegations about Jackson’s military record. The broadside preserves an opponent’s charge and the way it was presented to voters. [ARCH_JACKSON_COFFIN_HANDBILL; REF_014; APH_EAR05]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-jackson-coffin.jpg",
+        "width": 459,
+        "height": 640,
+        "sourceId": "ARCH_JACKSON_COFFIN_HANDBILL",
+        "alt": "Rows of coffin silhouettes frame the text of an 1828 handbill condemning Andrew Jackson.",
+        "caption": "John Binns’s 1828 anti-Jackson broadside is commonly called a coffin handbill.",
+        "credit": "John Binns, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-republican-party-institutional-origins",
+      "after": "a-founding-process-across-states",
+      "slug": "the-first-republican-presidential-campaign",
+      "heading": "The first Republican presidential campaign",
+      "sourceIds": [
+        "ARCH_FREMONT_REPUBLICAN_PRINT",
+        "REF_016",
+        "APH_EAR11"
+      ],
+      "paragraphs": [
+        "The Republicans nominated Frémont in 1856, four years before Lincoln won the presidency. The artist cast Frémont as a western explorer. The convention and platform records explain the party’s position against the extension of slavery into federal territories. [ARCH_FREMONT_REPUBLICAN_PRINT; REF_016; APH_EAR11]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-fremont1856.jpg",
+        "width": 1024,
+        "height": 737,
+        "sourceId": "ARCH_FREMONT_REPUBLICAN_PRINT",
+        "alt": "A print shows Republican candidate John C. Frémont on a rearing horse in a rocky landscape.",
+        "caption": "Baker & Godwin promoted John C. Frémont as the Republican presidential candidate in 1856.",
+        "credit": "Baker & Godwin, publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-nullifier-party-and-south-carolina-nullification-movement",
+      "after": "the-constitutional-claim",
+      "slug": "calhoun-and-the-south-carolina-challenge",
+      "heading": "Calhoun and the South Carolina challenge",
+      "sourceIds": [
+        "ARCH_CALHOUN_DICK_ENGRAVING",
+        "DIR_008A",
+        "REF_022",
+        "APH_EAR15"
+      ],
+      "paragraphs": [
+        "Calhoun resigned as vice president in December 1832 and soon represented South Carolina in the Senate. The state ordinance and Jackson’s proclamation show how a disagreement over tariffs became a dispute over federal authority. [ARCH_CALHOUN_DICK_ENGRAVING; DIR_008A; REF_022; APH_EAR15]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-calhoun-lithograph.jpg",
+        "width": 763,
+        "height": 1024,
+        "sourceId": "ARCH_CALHOUN_DICK_ENGRAVING",
+        "alt": "An engraved half-length portrait shows John C. Calhoun in a dark coat, with his name beneath the portrait.",
+        "caption": "Archibald L. Dick engraved this portrait of John C. Calhoun after a miniature by Blanchard.",
+        "credit": "Archibald L. Dick, engraver, after Blanchard, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-liberty-party",
+      "after": "why-abolitionists-formed-a-party",
+      "slug": "birney-s-1844-campaign-portrait",
+      "heading": "Birney’s 1844 campaign portrait",
+      "sourceIds": [
+        "ARCH_BIRNEY_CURRIER",
+        "DIR_009A",
+        "DIR_009B",
+        "APH_EAR41"
+      ],
+      "paragraphs": [
+        "Birney ran for president on the Liberty ticket in 1840 and 1844. The party’s Buffalo platform and Birney’s campaign record help explain how political abolitionists made slavery an issue on a separate presidential ballot. [ARCH_BIRNEY_CURRIER; DIR_009A; DIR_009B; APH_EAR41]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-birney.jpg",
+        "width": 795,
+        "height": 1024,
+        "sourceId": "ARCH_BIRNEY_CURRIER",
+        "alt": "James G. Birney stands wearing a dark coat and red drape beside a green curtain, with his name printed below.",
+        "caption": "N. Currier issued this portrait of abolitionist presidential candidate James G. Birney in 1844.",
+        "credit": "N. Currier, publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-american-party-or-know-nothings",
+      "after": "from-secret-societies-to-open-politics",
+      "slug": "how-a-print-presented-know-nothing-identity",
+      "heading": "How a print presented Know-Nothing identity",
+      "sourceIds": [
+        "ARCH_CITIZEN_KNOW_NOTHING",
+        "APH_EAR37",
+        "APH_EAR21",
+        "APH_EAR22"
+      ],
+      "paragraphs": [
+        "The print uses patriotic imagery to give a public face to a movement known for secrecy. The party’s admission questions and its 1856 platform show how the appeal defined political belonging through birthplace, immigration and religion. [ARCH_CITIZEN_KNOW_NOTHING; APH_EAR37; APH_EAR21; APH_EAR22]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-citizen-know-nothing.jpg",
+        "width": 796,
+        "height": 1024,
+        "sourceId": "ARCH_CITIZEN_KNOW_NOTHING",
+        "alt": "A man in a broad hat appears within an ornamental frame with American symbols and the words Citizen Know Nothing.",
+        "caption": "An 1854 lithograph personifies the movement as Uncle Sam’s youngest son.",
+        "credit": "Sarony & Co., lithographers, Williams, Stevens, Williams & Co., publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-constitutional-union-party",
+      "after": "who-created-it",
+      "slug": "a-constitutional-union-ticket-in-ohio",
+      "heading": "A Constitutional Union ticket in Ohio",
+      "sourceIds": [
+        "ARCH_BELL_EVERETT_OHIO_TICKET",
+        "APH_EAR24",
+        "E1860"
+      ],
+      "paragraphs": [
+        "A presidential ticket also identified the people who would cast the state’s electoral votes. The Ohio print shows how the national Bell–Everett campaign appeared on a state ticket. The Electoral College totals identify the states that awarded Bell votes. [ARCH_BELL_EVERETT_OHIO_TICKET; APH_EAR24; E1860]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-bell-everett.jpg",
+        "width": 1072,
+        "height": 1912,
+        "sourceId": "ARCH_BELL_EVERETT_OHIO_TICKET",
+        "alt": "An Ohio Union electoral ticket names John Bell for president, Edward Everett for vice president and a slate of electors.",
+        "caption": "This Ohio ticket lists the electors for John Bell and Edward Everett in 1860.",
+        "credit": "Creator uncredited, Alfred Whital Stern Collection of Lincolniana, Library of Congress",
+        "rights": "No known restrictions on use or reproduction."
+      }
+    },
+    {
+      "profileId": "aph-equal-rights-party-or-locofocos",
+      "after": "the-party-and-the-match-story",
+      "slug": "the-locofocos-in-a-partisan-cartoon",
+      "heading": "The Locofocos in a partisan cartoon",
+      "sourceIds": [
+        "ARCH_LOCOFOCO_TAMMANY_PRINT",
+        "REF_040",
+        "APH_EAR40"
+      ],
+      "paragraphs": [
+        "The cartoon turns a struggle over city politics into a noisy scene around a ballot box. Its jokes are evidence of political rivalry. The Locofoco platform gives the group’s own explanation of what it opposed, including special privileges and monopolies. [ARCH_LOCOFOCO_TAMMANY_PRINT; REF_040; APH_EAR40]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-loco-foco-tammany.jpg",
+        "width": 640,
+        "height": 498,
+        "sourceId": "ARCH_LOCOFOCO_TAMMANY_PRINT",
+        "alt": "A political cartoon shows men tussling around a ballot box as others hold up papers and exchange words in speech bubbles.",
+        "caption": "This 1837 caricature uses the names Tammany and Loco Foco to ridicule Democratic divisions in New York.",
+        "credit": "Edward Williams Clay, artist, Henry R. Robinson, publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-national-union-ticket-and-coalition-of-1864",
+      "after": "the-purpose-of-the-name",
+      "slug": "a-massachusetts-national-union-ticket",
+      "heading": "A Massachusetts National Union ticket",
+      "sourceIds": [
+        "ARCH_LINCOLN_JOHNSON_TICKET",
+        "APH_EAR32",
+        "APH_EAR33"
+      ],
+      "paragraphs": [
+        "The ticket put a Republican president and a War Democrat on the same state slate. Its flag and Union slogan show how the campaign presented the wartime alliance to Massachusetts voters. [ARCH_LINCOLN_JOHNSON_TICKET; APH_EAR32; APH_EAR33]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-lincoln-johnson.jpg",
+        "width": 1647,
+        "height": 3668,
+        "sourceId": "ARCH_LINCOLN_JOHNSON_TICKET",
+        "alt": "A Massachusetts ticket names Lincoln and Johnson above a United States flag and lists the slate of electors.",
+        "caption": "A Massachusetts ticket carries the Union label and lists Abraham Lincoln and Andrew Johnson in 1864.",
+        "credit": "Creator uncredited, Alfred Whital Stern Collection of Lincolniana, Library of Congress",
+        "rights": "No known restrictions on use or reproduction."
+      }
+    },
+    {
+      "profileId": "aph-radical-democracy-party-of-1864",
+      "after": "why-dissidents-organized",
+      "slug": "the-rival-unionist-ticket-in-print",
+      "heading": "The rival Unionist ticket in print",
+      "sourceIds": [
+        "ARCH_RADICAL_DEMOCRACY_LOC_BANNER",
+        "APH_EAR47",
+        "DIR_017A"
+      ],
+      "paragraphs": [
+        "The banner used Union symbols familiar from other wartime campaigns. Frémont’s withdrawal letter shows how a ticket could have a convention, a platform and printed publicity even when its nominee left the contest before November. [ARCH_RADICAL_DEMOCRACY_LOC_BANNER; APH_EAR47; DIR_017A]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-radical-democracy-banner.jpg",
+        "width": 774,
+        "height": 1024,
+        "sourceId": "ARCH_RADICAL_DEMOCRACY_LOC_BANNER",
+        "alt": "A color campaign banner frames John C. Frémont and John Cochrane beneath an eagle and between United States flags.",
+        "caption": "Currier & Ives issued this banner for Frémont and Cochrane’s Radical Democracy ticket in 1864.",
+        "credit": "Currier & Ives, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-liberal-republican-party",
+      "after": "why-it-formed",
+      "slug": "greeley-and-brown-on-a-campaign-banner",
+      "heading": "Greeley and Brown on a campaign banner",
+      "sourceIds": [
+        "ARCH_GREELEY_BROWN_BANNER",
+        "APH_AGR01",
+        "APH_AGR02",
+        "APH_AGR47"
+      ],
+      "paragraphs": [
+        "Greeley and Brown began as the nominees of Republican dissidents and became the candidates of most Democrats as well. The lithograph records the ticket’s Liberal Republican identity, while the national returns document the outcome of the coalition. [ARCH_GREELEY_BROWN_BANNER; APH_AGR01; APH_AGR02; APH_AGR47]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-liberal-republican-banner.jpg",
+        "width": 800,
+        "height": 1024,
+        "sourceId": "ARCH_GREELEY_BROWN_BANNER",
+        "alt": "An ornamental banner holds portraits of Horace Greeley and B. Gratz Brown beneath flags, shields and a Liberty figure.",
+        "caption": "A Currier & Ives banner presents the Liberal Republican nominees in 1872.",
+        "credit": "Currier & Ives, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-national-democratic-party-or-gold-democrats",
+      "after": "a-dispute-over-the-meaning-of-democracy",
+      "slug": "how-puck-pictured-the-gold-democrats",
+      "heading": "How Puck pictured the gold Democrats",
+      "sourceIds": [
+        "ARCH_PALMER_BUCKNER_PUCK",
+        "DIR_028A",
+        "APH_AGR17"
+      ],
+      "paragraphs": [
+        "The cartoon’s title takes a side in a dispute over who represented Democratic principles. Gold Democrats had held a separate convention in Indianapolis after the Democratic nomination of Bryan, and their campaign textbook laid out the arguments behind the new ticket. [ARCH_PALMER_BUCKNER_PUCK; DIR_028A; APH_AGR17]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-gold-democrats-cartoon.jpg",
+        "width": 790,
+        "height": 1024,
+        "sourceId": "ARCH_PALMER_BUCKNER_PUCK",
+        "alt": "A Puck cartoon shows a man holding a blue banner bearing portraits and the names Palmer and Buckner.",
+        "caption": "Charles Jay Taylor’s cartoon “True democracy is safe!” depicts the Palmer–Buckner ticket in September 1896.",
+        "credit": "Charles Jay Taylor, Puck, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-progressive-party-of-1912-or-bull-moose-party",
+      "after": "a-breakaway-with-a-new-governing-program",
+      "slug": "the-progressive-campaign-s-public-audience",
+      "heading": "The Progressive campaign’s public audience",
+      "sourceIds": [
+        "ARCH_ROOSEVELT_CHICAGO_CROWD",
+        "DIR_031A",
+        "APH_AGR30"
+      ],
+      "paragraphs": [
+        "The Progressive campaign used large public appearances to build recognition for its new ticket. The photograph shows a campaign audience, and Jane Addams’s nomination speech records the case some reformers made inside the convention. [ARCH_ROOSEVELT_CHICAGO_CROWD; DIR_031A; APH_AGR30]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-roosevelt-chicago.jpg",
+        "width": 1024,
+        "height": 747,
+        "sourceId": "ARCH_ROOSEVELT_CHICAGO_CROWD",
+        "alt": "An elevated view shows a dense crowd of people gathered in a Chicago street to hear Theodore Roosevelt.",
+        "caption": "Bain News Service photographed a Chicago audience gathered to hear Theodore Roosevelt in 1912.",
+        "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-progressive-party-and-la-follette-campaign-of-1924",
+      "after": "an-independent-coalition-in-a-conservative-election",
+      "slug": "la-follette-s-name-on-the-national-campaign-s-poster",
+      "heading": "La Follette’s name on the national campaign’s poster",
+      "sourceIds": [
+        "LOCAL_CO_FL_LAFOLLETTE_POSTER",
+        "APH_AGR32",
+        "DIR_032A",
+        "LOCAL_CO_FL_1924_PRES"
+      ],
+      "paragraphs": [
+        "The national poster carried La Follette’s portrait and the Progressive label. State election documents could use more specific combinations, including Progressive, Farmer–Labor and La Follette designations. The national platform, state returns and campaign poster each record a different part of the coalition’s public identity. [LOCAL_CO_FL_LAFOLLETTE_POSTER; APH_AGR32; DIR_032A; LOCAL_CO_FL_1924_PRES]"
+      ],
+      "image": {
+        "src": "/assets/party-history/lafollette-progressive-campaign-poster-1924.jpg",
+        "width": 772,
+        "height": 1024,
+        "sourceId": "LOCAL_CO_FL_LAFOLLETTE_POSTER",
+        "alt": "A sepia campaign poster shows Robert M. La Follette surrounded by Liberty Bells and calls him the Progressive candidate for president.",
+        "caption": "The national Progressive poster for Robert M. La Follette in 1924. The portrait is credited to Underwood & Underwood.",
+        "credit": "Underwood & Underwood (portrait), Library of Congress",
+        "rights": "Public domain in the United States."
+      }
+    },
+    {
+      "profileId": "aph-democratic-republican-party-or-jeffersonian-republicans",
+      "after": "formation-and-program",
+      "slug": "jefferson-as-an-incumbent",
+      "heading": "Jefferson as an incumbent",
+      "sourceIds": [
+        "ARCH_JEFFERSON_SAINT_MEMIN",
+        "DIR_002A",
+        "DIR_002B",
+        "REF_006",
+        "APH_EAR02"
+      ],
+      "paragraphs": [
+        "This profile dates from Jefferson’s presidency and a different stage of party competition from the disputed election of 1800. Comparing the portrait’s date with the inauguration and election records places Jefferson in office during the period when Republican organizers began to consolidate national power. [ARCH_JEFFERSON_SAINT_MEMIN; DIR_002A; DIR_002B; REF_006; APH_EAR02]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-jefferson-profile.jpg",
+        "width": 875,
+        "height": 1024,
+        "sourceId": "ARCH_JEFFERSON_SAINT_MEMIN",
+        "alt": "Thomas Jefferson faces right in an oval profile portrait with his name printed beneath.",
+        "caption": "Saint-Mémin made this portrait of Thomas Jefferson in Washington in 1804.",
+        "credit": "Charles Balthazar Julien Févret de Saint-Mémin, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-anti-masonic-party",
+      "after": "from-the-morgan-affair-to-electoral-organization",
+      "slug": "a-convention-seen-by-its-critics",
+      "heading": "A convention seen by its critics",
+      "sourceIds": [
+        "ARCH_ANTIMASONIC_CONVENTION_SATIRE",
+        "APH_EAR13",
+        "APH_EAR14"
+      ],
+      "paragraphs": [
+        "The caricature depicts a convention that critics could recognize and ridicule. The published Baltimore proceedings give the delegates’ own account of the meeting and record the organization behind William Wirt’s presidential nomination. [ARCH_ANTIMASONIC_CONVENTION_SATIRE; APH_EAR13; APH_EAR14]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-anti-masonic-convention.jpg",
+        "width": 466,
+        "height": 640,
+        "sourceId": "ARCH_ANTIMASONIC_CONVENTION_SATIRE",
+        "alt": "A satirical illustration on a title page shows animal-headed delegates gathered around a long table at the Anti-Masonic convention.",
+        "caption": "David Claypoole Johnston satirized the Anti-Masonic convention in an illustration published in Boston in 1832.",
+        "credit": "David Claypoole Johnston, artist, Charles Bradlee, publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-progressive-party-of-henry-a-wallace",
+      "after": "origins-and-people",
+      "slug": "wallace-s-record-before-the-progressive-campaign",
+      "heading": "Wallace’s record before the Progressive campaign",
+      "sourceIds": [
+        "ARCH_HENRY_WALLACE_DUST_BOWL",
+        "APH_MOD44",
+        "APH_MOD06"
+      ],
+      "paragraphs": [
+        "Before his Progressive campaign, Wallace held office in the New Deal. This photograph records an announcement about soil conservation and resettlement in the Dust Bowl. His 1948 platform places that earlier experience alongside the different civil-rights and foreign-policy issues of his presidential campaign. [ARCH_HENRY_WALLACE_DUST_BOWL; APH_MOD44; APH_MOD06]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-wallace-soil.jpg",
+        "width": 1024,
+        "height": 818,
+        "sourceId": "ARCH_HENRY_WALLACE_DUST_BOWL",
+        "alt": "Henry A. Wallace stands at left beside Roy I. Kimmel and M. L. Wilson at the announcement of a federal soil program.",
+        "caption": "Secretary of Agriculture Henry A. Wallace announced a southwestern rehabilitation program in June 1937.",
+        "credit": "Harris & Ewing, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-reform-national-reform-and-national-liberal-parties-in-the-hawaiian-kingdom",
+      "after": "origins-and-political-base",
+      "slug": "lili-uokalani-as-sovereign",
+      "heading": "Liliʻuokalani as sovereign",
+      "sourceIds": [
+        "ARCH_HAWAII_LILIUOKALANI_PORTRAIT",
+        "DIR_101A",
+        "APH_TER02",
+        "REF_300"
+      ],
+      "paragraphs": [
+        "Liliʻuokalani became sovereign in 1891 while parties competed for influence under the kingdom’s 1887 constitution. Her own published account gives one perspective on the constitutional dispute. The election documents and legislative records show how Reform and Liberal factions organized around it. [ARCH_HAWAII_LILIUOKALANI_PORTRAIT; DIR_101A; APH_TER02; REF_300]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-hawaii-liliuokalani.jpg",
+        "width": 806,
+        "height": 1024,
+        "sourceId": "ARCH_HAWAII_LILIUOKALANI_PORTRAIT",
+        "alt": "Queen Liliʻuokalani sits in a dark dress with a sash and holds a fan. A handwritten dedication appears beside her.",
+        "caption": "The Library of Congress dates the portrait of Queen Liliʻuokalani to about 1891. The print bears a later dedication.",
+        "credit": "Photographer uncredited, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
+    {
+      "profileId": "aph-rhode-island-peoples-party-and-the-dorr-movement",
+      "after": "1",
+      "slug": "the-dorr-movement-in-an-1844-campaign-cartoon",
+      "heading": "The Dorr movement in an 1844 campaign cartoon",
+      "sourceIds": [
+        "ARCH_DORR_BAILLIE_CARTOON",
+        "REF_355",
+        "REF_356",
+        "REF_359",
+        "HIST_DORR_PRINT"
+      ],
+      "paragraphs": [
+        "The cartoon casts Dorr as a symbol of popular liberty and places him alongside candidates in the presidential campaign of 1844. Its political imagery offers one reading of the Rhode Island conflict. The competing constitutional texts and Dorr’s papers document the struggle behind the image. [ARCH_DORR_BAILLIE_CARTOON; REF_355; REF_356; REF_359; HIST_DORR_PRINT]"
+      ],
+      "image": {
+        "src": "/assets/party-history/archive-dorr-triumphant.jpg",
+        "width": 640,
+        "height": 429,
+        "sourceId": "ARCH_DORR_BAILLIE_CARTOON",
+        "alt": "Dorr lifts broken chains beneath an eagle in a cartoon with Polk and Dallas on one side and Clay and his allies on the other.",
+        "caption": "An 1844 campaign cartoon places Thomas Wilson Dorr at the center of a national political contest.",
+        "credit": "H. Bucholzer, artist, James S. Baillie, publisher, Library of Congress",
+        "rights": "No known restrictions on publication."
+      }
+    },
     {
       profileId: 'aph-rhode-island-peoples-party-and-the-dorr-movement', after: '3',
       slug: 'who-counted-as-a-voter', heading: 'Who counted as a voter?',

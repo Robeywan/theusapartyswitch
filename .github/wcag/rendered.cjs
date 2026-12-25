@@ -62,7 +62,10 @@ const archiveViews = new Map([
   ['Colorado La Follette poster', ['aph-farmer-labor-party-of-colorado', 'LOCAL_CO_FL_LAFOLLETTE_POSTER']],
   ['Schenectady strikers photograph', ['aph-socialist-party-of-schenectady', 'LOCAL_NY_SCH_STRIKERS_CITY_HALL']],
   ['Oklahoma Socialist ticket', ['aph-socialist-party-of-oklahoma', 'LOCAL_OK_SOC_TICKET_1914']],
-  ['Tijerina campaign poster', ['aph-peoples-constitutional-party-of-new-mexico', 'LOCAL_NM_PCP_POSTER_1968']]
+  ['Tijerina campaign poster', ['aph-peoples-constitutional-party-of-new-mexico', 'LOCAL_NM_PCP_POSTER_1968']],
+  ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
+  ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
+  ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -436,6 +439,11 @@ async function exercise(page, name, label) {
     const card = '#party-results h2 [data-party-open="aph-federalist-party"]';
     await press(page, card);
     await focusIs(page, '#party-profile-title');
+    const rival = '#party-profile [data-party-connection][data-party-open="aph-democratic-republican-party-or-jeffersonian-republicans"]';
+    assert.match(await (await visible(page, rival)).evaluate(link => link.closest('section').innerText), /first transfer of presidential power/i);
+    await press(page, rival);
+    await focusIs(page, '#party-profile-title');
+    assert.match(await page.locator('#party-profile-title').innerText(), /Jeffersonian Republicans/);
     await press(page, '[data-party-back]');
     await focusIs(page, card);
     await page.selectOption('#party-scope', 'all');
@@ -562,6 +570,13 @@ async function noScripts(page, origin, width) {
   await sourceLink.press('Enter');
   await page.waitForURL(origin + '/atlas/sources/HIST_FREE_SOIL_PRINT.html');
   await visible(page, 'main a[href="' + freeSoil + '"]');
+
+  const liberty = '/atlas/parties/aph-liberty-party.html';
+  await page.goto(origin + liberty);
+  const comparison = '#aph-liberty-party-connection-free-soil-party';
+  await (await visible(page, comparison + ' a[href="' + freeSoil + '"]')).press('Enter');
+  await page.waitForURL(origin + freeSoil);
+  await visible(page, '#aph-free-soil-party-connection-liberty-party a[href="' + liberty + '"]');
 
   await page.locator('header nav a[href="/atlas/parties/index.html"]').click();
   const fireproof = '/atlas/parties/aph-fireproof-party-of-chicago.html';

@@ -8,12 +8,17 @@ module.exports = function({A,C,page,data,h,link,originalLink,paras,source,origin
   const list = ps => '<ul>'+ps.sort(byName).map(p=>
     '<li>'+link(path(p.id),p.title)+' · '+h(p.dateLabel)+'</li>').join('')+'</ul>';
   const index = '/atlas/parties/index.html';
+  function sectionMarkup(section) {
+    const related = section.connection && records.get(section.connection.id);
+    const context = related ? '<p><b>'+h(section.connection.kind)+'</b> · ' + link(path(related.id),related.title) + '</p>' : '';
+    return '<section id="'+h(section.id)+'"><h2>'+h(section.heading)+'</h2>'+context+paras(section.paragraphs)+renderFigure(section.image)+'</section>';
+  }
   const entries = [];
   for (const p of C.profiles) {
     const year = p.timelineYear, theme = C.sections.find(t=>t.id===p.sectionId);
     const states = (p.coverage?.stateCodes || []).map(code=>A.states.states[code]);
     const otherNames = p.aliases.filter(a=>a!==p.title);
-    const sections = p.sections.map(({id,heading,paragraphs,image})=>({id,heading,paragraphs,image}));
+    const sections = p.sections.map(({id,heading,paragraphs,image,connection})=>({id,heading,paragraphs,image,connection}));
     const overview = [p.summary,...(p.overviewParagraphs||[]).slice(1)];
     const notes = new Map((p.referenceNotes||[]).map(r=>[r.id,r]));
     const reading = [...new Set(p.sourceIds)].map(id=>{
@@ -34,7 +39,7 @@ module.exports = function({A,C,page,data,h,link,originalLink,paras,source,origin
       '<p>'+links.filter(Boolean).join(' · ')+'</p>',
       paras(overview),
       otherNames.length?'<p><b>Names and search terms</b> · '+h(otherNames.join(' · '))+'</p>':'',
-      ...sections.map(s=>'<section id="'+h(s.id)+'"><h2>'+h(s.heading)+'</h2>'+paras(s.paragraphs)+renderFigure(s.image)+'</section>'),
+      ...sections.map(sectionMarkup),
       related.length?'<h2>Related histories</h2><p>These profiles offer comparisons across organizations and elections.</p>'+list(related):'',
       '<h2 id="evidence">Sources and further reading</h2><ol>'+reading.map(r=>
         '<li>'+source(r.id)+(r.note?paras(r.note,r.id):'')+originalLink(r.id,r.url,'Open original · '+r.id)+'</li>').join('')+'</ol>',

@@ -45,6 +45,7 @@ export async function buildCatalog(atlasData) {
   const records = Object.create(null);
   const search = [];
   const sourceIds = new Set(sources.map(source => source.id));
+  const partiesById = new Map(parties.map(party => [party.id,party]));
   const partyNames = Object.assign({}, ...electionFiles.map(file => file.parties));
   const stateNames = Object.fromEntries(states.map(state => [state.abbr, state.name]));
   const idSet = ids => [...new Set(ids || [])].filter(id => sourceIds.has(id));
@@ -63,12 +64,35 @@ export async function buildCatalog(atlasData) {
 
   for (const p of parties) {
     const places = (p.stateCodes || []).map(code => stateNames[code] || code);
+    const connections = p.sections.filter(section => section.connection).map(section => {
+      const {id,kind,sourceIds} = section.connection;
+      const other = partiesById.get(id);
+      assert(other, 'Unknown connected party ' + id);
+      return {
+        id:'party:' + id, title:other.title, url:atlasUrl(other.url), kind,
+        explanation:section.paragraphs.join(' '),
+        explanationUrl:atlasUrl(p.url + '#' + section.id),
+        citations:idSet(sourceIds).map(sourceId => atlasUrl('/atlas/sources/' + sourceId + '.html'))
+      };
+    });
+    const images = p.sections.filter(section => section.image).map(({image}) => {
+      const url = new URL(image.src);
+      assert.equal(url.origin, atlasOrigin);
+      assert.match(url.pathname, /^\/assets\/party-history\/[\w-]+\.(?:jpg|png|webp)$/);
+      assert(!url.username && !url.password && !url.search && !url.hash);
+      return {
+        url:url.href, caption:image.caption, alt:image.alt, credit:image.credit, rights:image.rights,
+        sourceUrl:atlasUrl('/atlas/sources/' + image.sourceId + '.html')
+      };
+    });
     add('party', p.id, p.title, p.url, present([
       p.scope, p.period, ...p.overview,
       ...p.sections.flatMap(section => [section.heading, ...section.paragraphs])
     ]), {
       scope:p.scope, period:p.period, places, sourceIds:idSet(p.sourceIds),
-      relatedIds:(p.relatedProfileIds || []).map(id => 'party:' + id).filter(id => id !== 'party:' + p.id)
+      relatedIds:(p.relatedProfileIds || []).map(id => 'party:' + id).filter(id => id !== 'party:' + p.id),
+      ...(connections.length > 0 && {connections}),
+      ...(images.length > 0 && {images})
     }, [p.theme, ...places, ...(p.searchTerms || [])]);
   }
 

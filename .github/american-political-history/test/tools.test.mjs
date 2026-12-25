@@ -76,6 +76,11 @@ test('public plugin tools and transport', async t => {
       assert.match(party.text,/Freedom|delegation/i);
       assert(party.metadata.sources.length >= 3);
       assert(party.metadata.sources.every(source => source.url.startsWith(atlas + 'atlas/sources/')));
+      const connection = party.metadata.connections.find(record => record.id === 'party:aph-freedom-now-party');
+      assert.equal(connection.kind, 'Historical comparison');
+      assert.match(connection.explanation, /Michigan.*Mississippi/);
+      assert(connection.citations.every(url => url.startsWith(atlas + 'atlas/sources/')));
+      assert(party.metadata.images.some(image => /Fannie Lou Hamer/.test(image.alt) && image.credit && image.rights));
     });
     await t.test('sitting presidents, vice presidents and vacancies by year', async () => {
       const found = await call('search',{query:'President and vice president in 1974'});
