@@ -2482,6 +2482,238 @@
       "kind": "Archival book portrait",
       "url": "https://commons.wikimedia.org/wiki/File:John_Bailey_Gage_(1887%E2%80%931970).png",
       "description": "The 1921 portrait appeared in volume IV, page 695, nineteen years before Gage was elected mayor."
+    },
+    {
+      "id": "LOCAL_OR_1874_TICKET_PRINT",
+      "title": "The Independent Ticket in The Democratic Times, April 18, 1874",
+      "publisher": "The Democratic Times, digitized by University of Oregon Libraries with the Jacksonville Boosters Foundation",
+      "kind": "Contemporary newspaper page",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn84022655/1874-04-18/ed-1/seq-2/",
+      "description": "The third column near the foot of the page reports the Independent nominations, including Thomas F. Campbell for governor and T. W. Davenport for Congress."
+    },
+    {
+      "id": "LOCAL_OR_1874_CANVASS",
+      "title": "Political History of Oregon from 1865 to 1876, part two",
+      "publisher": "Oregon Historical Quarterly, via Wikisource",
+      "kind": "Historical account, published 1902",
+      "url": "https://en.wikisource.org/wiki/Oregon_Historical_Quarterly/Volume_3/Political_History_of_Oregon_from_1865_to_1876_(part_2)",
+      "description": "Summarizes the party conventions and transcribes the legislature’s joint canvass for governor in September 1874."
+    },
+    {
+      "id": "LOCAL_OR_1874_DAVENPORT",
+      "title": "Timothy Woodbridge Davenport",
+      "publisher": "The Oregon Encyclopedia, Oregon Historical Society",
+      "kind": "Historical biography",
+      "url": "https://www.oregonencyclopedia.org/articles/davenport_timothy_woodbridge_/",
+      "description": "Describes Davenport’s Republican legislative background, Grange activity and 1874 Independent congressional candidacy."
+    },
+    {
+      "id": "LOCAL_OR_1874_CAMPBELL",
+      "title": "Thomas Franklin Campbell, president of Christian College",
+      "publisher": "Western Oregon University Repository",
+      "kind": "Institutional biography",
+      "url": "https://wou.omeka.net/s/repository/page/Thomas-Franklin-Campbell-1869",
+      "description": "Accounts for Campbell’s family and educational background and his leadership of Christian College in Monmouth."
+    },
+    {
+      "id": "LOCAL_OR_1874_CANVASSING",
+      "title": "A defense of the Independent nominees, May 21, 1874",
+      "publisher": "The Independent, Historic Oregon Newspapers, University of Oregon Libraries",
+      "kind": "Contemporary newspaper page",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn93051619/1874-05-21/ed-1/seq-2/",
+      "description": "The Forest Grove paper discusses the nomination process and the objections raised against the Independent ticket."
+    },
+    {
+      "id": "LOCAL_OR_1874_HOUSE_VOTE",
+      "title": "Oregon at-large congressional election, June 1, 1874",
+      "publisher": "Elections Archive",
+      "kind": "Historical election return transcription",
+      "url": "https://electionsarchive.com/us/or/1874-06-general/house-at-large",
+      "description": "Lists George A. La Dow, Richard Williams and Timothy W. Davenport in the 1874 race for Oregon’s seat in the U.S. House."
+    },
+    {
+      "id": "LOCAL_OR_1874_LEGISLATURE",
+      "title": "Oregon’s Eighth Legislative Assembly, 1874",
+      "publisher": "Oregon Legislative Policy and Research Office",
+      "kind": "Official legislative roster",
+      "url": "https://www.oregonlegislature.gov/citizen_engagement/Reports/Chronological.pdf#page=100",
+      "description": "The roster identifies Independent members in both chambers and lists the party totals for the 1874 regular session."
+    },
+    {
+      "id": "LOCAL_AL_JD_KOLB",
+      "title": "Reuben F. Kolb",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Historical biography",
+      "url": "https://encyclopediaofalabama.org/article/reuben-f-kolb/",
+      "description": "Traces Kolb’s work in agricultural organizations and his contested campaigns for governor in 1890, 1892 and 1894."
+    },
+    {
+      "id": "LOCAL_AL_JD_1892",
+      "title": "Governor’s Election of 1892",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Historical encyclopedia",
+      "url": "https://encyclopediaofalabama.org/article/governors-election-of-1892/",
+      "description": "Describes the Jeffersonian Democratic coalition, its appeals to voters and the reported county and statewide results."
+    },
+    {
+      "id": "LOCAL_AL_JD_JONES",
+      "title": "Thomas Goode Jones and the Democratic split",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Officeholder biography",
+      "url": "https://encyclopediaofalabama.org/article/thomas-goode-jones-1890-94/",
+      "description": "Provides the regular Democratic governor’s background and describes the struggle over the party’s 1892 nomination."
+    },
+    {
+      "id": "LOCAL_AL_JD_OATES",
+      "title": "William Calvin Oates and the 1894 gubernatorial election",
+      "publisher": "Encyclopedia of Alabama",
+      "kind": "Officeholder biography",
+      "url": "https://encyclopediaofalabama.org/article/william-calvin-oates-1894-96/",
+      "description": "Follows the campaign, the official result and the separate oaths taken by Oates and Kolb on December 1, 1894."
+    },
+    {
+      "id": "LOCAL_AL_JD_SAYRE",
+      "title": "Alabama’s Shame: The Historical Origins of the 1901 Constitution",
+      "publisher": "Wayne Flynt, Alabama Law Review",
+      "kind": "Historical scholarship",
+      "url": "https://law.ua.edu/wp-content/uploads/archive/law-review-articles/Volume%2053/Issue%201/Flynt.pdf#page=3",
+      "description": "Places the 1893 Sayre Election Law and the disputed gubernatorial contests in the longer history of Black disfranchisement and one-party rule."
+    },
+    {
+      "id": "LOCAL_AL_JD_SENATE_INQUIRY",
+      "title": "Senate report on a proposed inquiry into Alabama’s 1894 election",
+      "publisher": "U.S. Senate Committee on Privileges and Elections, via GovInfo",
+      "kind": "Congressional report, 1896",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-03363_00_00-173-0447-0000/pdf/SERIALSET-03363_00_00-173-0447-0000.pdf#page=1",
+      "description": "The committee printed the opposition’s allegations and recommended a resolution proposing an investigation."
+    },
+    {
+      "id": "LOCAL_AL_JD_KOLB_PORTRAIT",
+      "title": "Portrait of Reuben F. Kolb",
+      "publisher": "Encyclopedia of Alabama, via Wikimedia Commons",
+      "kind": "Archival portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Reuben_F._Kolb.png",
+      "description": "An early portrait of Kolb, an agricultural organizer who headed the Jeffersonian coalition’s statewide ticket."
+    },
+    {
+      "id": "LOCAL_NY_CD_ORGANIZATION",
+      "title": "The County Democracy in New York City",
+      "publisher": "Frederick William Dallinger, Nominations for Elective Office in the United States",
+      "kind": "Study of party organization, published 1897",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nominations_for_elective_office_in_the_United_States%3B_%28IA_nominationsforel00dallrich%29.pdf#page=127",
+      "description": "Describes the coalition of anti-Tammany Democrats, its original plan of organization and the role of election-district associations in nominations."
+    },
+    {
+      "id": "LOCAL_NY_CD_MYERS",
+      "title": "The New York County Democracy in The History of Tammany Hall",
+      "publisher": "Gustavus Myers, transcribed by Project Gutenberg",
+      "kind": "Historical account, second edition, 1917",
+      "url": "https://www.gutenberg.org/files/53115/53115-h/53115-h.htm#CHAPTER_XXVII",
+      "description": "Follows the formation of County Democracy and the changing alliances among New York Democratic organizations during the 1880s."
+    },
+    {
+      "id": "LOCAL_NY_CD_MARTINE",
+      "title": "Randolph B. Martine",
+      "publisher": "Historical Society of the New York Courts",
+      "kind": "Historical biography",
+      "url": "https://history.nycourts.gov/figure/randolph-martine/",
+      "description": "Identifies the County Democracy ticket that elected Martine as New York County’s district attorney in 1884."
+    },
+    {
+      "id": "LOCAL_NY_CD_GRANT_1884",
+      "title": "Hugh John Grant and the 1884 and 1888 mayoral campaigns",
+      "publisher": "National Museum of American History, Smithsonian Institution",
+      "kind": "Historical diary annotation",
+      "url": "https://americanhistory.si.edu/steinwaydiary/annotations/?id=855",
+      "description": "Traces Grant’s first mayoral defeat and his later election with the backing of the Tammany organization."
+    },
+    {
+      "id": "LOCAL_NY_CD_1886_RACE",
+      "title": "1886: The Men Who Would Be Mayor",
+      "publisher": "City Journal",
+      "kind": "Historical essay",
+      "url": "https://www.city-journal.org/article/1886-the-men-who-would-be-mayor",
+      "description": "Describes the agreement to nominate Hewitt and the three-way campaign with Henry George and Theodore Roosevelt."
+    },
+    {
+      "id": "LOCAL_NY_CD_MAYORAL_CARTOON",
+      "title": "The Mayoralty Contest—They Had Their Little Booms",
+      "publisher": "Walt McDougall, New York World, October 17, 1886. Reproduced by Albert Shaw, via the Internet Archive",
+      "kind": "Archival political cartoon",
+      "url": "https://archive.org/details/cartoonhistoryof00shaw/page/n30/mode/1up",
+      "description": "The cartoon depicts the campaigns and prospective candidates discussed in October 1886, including a George campaign plant beside a watering can marked Labor Vote."
+    },
+    {
+      "id": "LOCAL_NY_CD_RETURN_1888",
+      "title": "New York’s 1888 mayoral result in The Iconography of Manhattan Island",
+      "publisher": "I. N. Phelps Stokes, Columbia University Libraries",
+      "kind": "Historical chronology and newspaper citations",
+      "url": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5800727_005/pages/ldpd_5800727_005_00001114.html",
+      "description": "The November 6, 1888 entry describes the County Democracy’s renomination of Hewitt and Grant’s victory on the Tammany ticket."
+    },
+    {
+      "id": "LOCAL_NY_CD_HEWITT_PORTRAIT",
+      "title": "Abram Stevens Hewitt of New York",
+      "publisher": "Brady-Handy Collection, Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Hewitt,_Hon._Abram_S._of_New_York_Trim.jpg",
+      "description": "This portrait from Hewitt’s congressional years predates his New York mayoral campaigns."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_SEIDEL",
+      "title": "Milwaukee Socialism and the Emil Seidel era",
+      "publisher": "University of Wisconsin–Milwaukee Libraries",
+      "kind": "Archival exhibit",
+      "url": "https://uwm.edu/lib-collections/mke-socialism/",
+      "description": "Introduces the Socialist administration elected in 1910, its program and the 1912 election."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_TIMELINE",
+      "title": "Milwaukee History Timeline, the Socialist and fusion administrations",
+      "publisher": "Milwaukee County Historical Society",
+      "kind": "Local historical chronology",
+      "url": "https://milwaukeehistory.net/resources/milwaukee-history-timeline/",
+      "description": "Chronicles the 1912 alliance, Bading’s rematch with Seidel in 1914 and Hoan’s victory in 1916."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_RETURNS",
+      "title": "Milwaukee’s 1912 election in The Graphic",
+      "publisher": "The Graphic, via California Revealed",
+      "kind": "Contemporary weekly newspaper, April 6, 1912",
+      "url": "https://californiarevealed.org/do/355082/iiif/3c6cd359-891c-4934-8bd3-26bafd860c6e/full/full/0/cl_000607_access.pdf#page=4",
+      "description": "The Los Angeles weekly reports Bading’s victory over Seidel and gives the margin as about 12,000 votes."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_1914_PRIMARY",
+      "title": "Milwaukee’s nonpartisan primary explained in the Buffalo Socialist",
+      "publisher": "Buffalo Socialist, digitized by Marxists Internet Archive",
+      "kind": "Contemporary newspaper, March 21, 1914",
+      "url": "https://www.marxists.org/history/usa/pubs/buffalo-socialist/v2n94-mar-21-1914-Buf-Soc.pdf#page=2",
+      "description": "The Socialist newspaper explains the two-candidate rule for the general election and reports on the four candidates seeking to advance from the primary."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_1914_RETURNS",
+      "title": "Milwaukee’s mayor and city attorney in the 1914 returns",
+      "publisher": "Port Gibson Reveille, via the Library of Congress",
+      "kind": "Contemporary newspaper, April 16, 1914",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/msar/batch_msar_jacard_ver01/data/sn86090233/00199917481/1914041601/0516.pdf#page=1",
+      "description": "Reports Bading’s reelection over Seidel and Socialist Daniel Hoan’s victory for city attorney."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_HOAN",
+      "title": "Daniel Hoan and the Golden Age of Socialist Government in Milwaukee",
+      "publisher": "Todd Fulda, American Journal of Economics and Sociology",
+      "kind": "Historical scholarship, published 2016",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ajes.12136",
+      "description": "Discusses Bading’s joint campaign, changes to city election rules and Hoan’s later citywide support."
+    },
+    {
+      "id": "LOCAL_WI_MKE_FUSION_BADING_PHOTO",
+      "title": "Dr. Gerhard A. Bading, March 26, 1912",
+      "publisher": "Bain News Service, Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg",
+      "description": "The glass-negative portrait is dated March 26, 1912, a week before Bading won the mayoral election."
     }
   ];
   const additions = [
@@ -5271,6 +5503,298 @@
       "coverage": {
         "stateCodes": [
           "MO"
+        ]
+      }
+    },
+    {
+      "id": "aph-oregon-independent-ticket-of-1874",
+      "title": "Oregon Independent Ticket of 1874",
+      "aliases": [
+        "1874 Oregon Independent Party",
+        "Oregon Independent state ticket of 1874",
+        "Campbell and Davenport ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The 1874 state and congressional campaigns",
+      "scopeLabel": "Oregon · Statewide Independent ticket",
+      "summary": "Oregon’s 1874 Independents put a college president and a Grange organizer on a statewide ticket. They took more than a quarter of the vote for governor and won seats in the legislature.",
+      "sections": [
+        {
+          "id": "aph-oregon-independent-ticket-of-1874-a-statewide-ticket-takes-shape",
+          "heading": "A statewide ticket takes shape",
+          "paragraphs": [
+            "Delegates from thirteen counties met in Salem on April 15, 1874, to nominate a statewide Independent ticket. They named Thomas Franklin Campbell of Polk County for governor and Timothy Woodbridge Davenport of Marion County for Congress. Campbell was president of Christian College in Monmouth. Davenport, a former Republican state legislator, managed the Grange store in Silverton. The Democratic Times printed the Independent nominees on the same page as its own party’s slate. [LOCAL_OR_1874_CANVASS; LOCAL_OR_1874_TICKET_PRINT; LOCAL_OR_1874_CANVASSING; LOCAL_OR_1874_CAMPBELL; LOCAL_OR_1874_DAVENPORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oregon-independent-ticket-1874.jpg",
+            "width": 1000,
+            "height": 1429,
+            "sourceId": "LOCAL_OR_1874_TICKET_PRINT",
+            "alt": "Page of the April 18, 1874 Democratic Times. Below the third column, an item titled The Independent Ticket lists Thomas F. Campbell and Timothy W. Davenport.",
+            "caption": "The Democratic Times of Jacksonville, Oregon, reports the Independent slate in the third column on April 18, 1874. The Democratic slate appears beneath the masthead.",
+            "credit": "University of Oregon Libraries and Jacksonville Boosters Foundation",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-oregon-independent-ticket-of-1874-the-june-canvass",
+          "heading": "The June vote and September canvass",
+          "paragraphs": [
+            "At the June 1 election, Democrat La Fayette Grover won another term as governor. The legislature’s September canvass recorded 9,713 votes for Grover, 9,163 for Republican James C. Tolman and 6,532 for Campbell. Davenport came in third in the separate race for Oregon’s at-large U.S. House seat, which Democrat George A. La Dow won. [LOCAL_OR_1874_CANVASS; LOCAL_OR_1874_HOUSE_VOTE; LOCAL_OR_1874_DAVENPORT]"
+          ]
+        },
+        {
+          "id": "aph-oregon-independent-ticket-of-1874-independents-in-the-legislature",
+          "heading": "Independents in the legislature",
+          "paragraphs": [
+            "The state roster lists six Independent senators alongside thirteen Democrats and eleven Republicans in the 30-seat chamber, where a majority required sixteen. The roster also records Independent representatives in the House, including James Bruce of Benton County. Those seats gave the Independents a foothold in state government after the losses for governor and Congress. [LOCAL_OR_1874_LEGISLATURE]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OR_1874_CANVASS",
+        "LOCAL_OR_1874_TICKET_PRINT",
+        "LOCAL_OR_1874_CANVASSING",
+        "LOCAL_OR_1874_CAMPBELL",
+        "LOCAL_OR_1874_DAVENPORT",
+        "LOCAL_OR_1874_HOUSE_VOTE",
+        "LOCAL_OR_1874_LEGISLATURE"
+      ],
+      "relatedIds": [
+        "aph-independent-party-of-oregon",
+        "aph-anti-monopoly-party",
+        "aph-reform-party-of-wisconsin"
+      ],
+      "timelineYear": 1874,
+      "indexedPeriod": {
+        "from": 1874,
+        "to": 1874
+      },
+      "coverage": {
+        "stateCodes": [
+          "OR"
+        ]
+      }
+    },
+    {
+      "id": "aph-jeffersonian-democrats-of-alabama",
+      "title": "Jeffersonian Democrats of Alabama",
+      "aliases": [
+        "Alabama Jeffersonian Democrats",
+        "Jeffersonian Democratic Party of Alabama",
+        "Kolb Democrats",
+        "Kolb ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The disputed gubernatorial elections of 1892 and 1894",
+      "scopeLabel": "Alabama · Statewide agrarian breakaway and fusion ticket",
+      "summary": "Agricultural organizer Reuben F. Kolb broke with Alabama’s Democratic leadership and became the Jeffersonian Democrats’ candidate for governor. His campaigns joined a wider opposition coalition and disputed how Alabama counted votes.",
+      "sections": [
+        {
+          "id": "aph-jeffersonian-democrats-of-alabama-a-split-in-the-democratic-party",
+          "heading": "A split in the Democratic Party",
+          "paragraphs": [
+            "Reuben F. Kolb, a former state commissioner of agriculture active in the Farmers’ Alliance, sought the Democratic nomination for governor. In 1892 a fight over convention delegates split the party. Supporters of incumbent Thomas Goode Jones stayed with the regular organization, and Kolb’s supporters ran him as a Jeffersonian Democrat. Populists and some Republicans joined the opposition, and Kolb’s campaign sought votes from Black farmers as well as white farmers. [LOCAL_AL_JD_KOLB; LOCAL_AL_JD_JONES; LOCAL_AL_JD_1892; LOCAL_AL_JD_KOLB_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/reuben-f-kolb.png",
+            "width": 320,
+            "height": 475,
+            "sourceId": "LOCAL_AL_JD_KOLB_PORTRAIT",
+            "alt": "Sepia portrait of Reuben F. Kolb with a white mustache and bow tie, wearing a dark suit.",
+            "caption": "Reuben F. Kolb, the Jeffersonian Democratic candidate for Alabama governor in 1892 and 1894.",
+            "credit": "Encyclopedia of Alabama, via Wikimedia Commons",
+            "rights": "Public domain dedication (CC0)."
+          }
+        },
+        {
+          "id": "aph-jeffersonian-democrats-of-alabama-the-1892-count-and-the-sayre-law",
+          "heading": "The 1892 count and the Sayre law",
+          "paragraphs": [
+            "The reported count gave Jones 126,959 votes to Kolb’s 115,524. Historians have documented fraud and coercion, especially in areas of the Black Belt where official totals gave the regular Democrats a decisive margin. The legislature passed the Sayre Election Law in 1893, adding voter registration requirements and expanding officials’ control over how voting was administered. That law shaped the next contest. [LOCAL_AL_JD_1892; LOCAL_AL_JD_SAYRE]"
+          ]
+        },
+        {
+          "id": "aph-jeffersonian-democrats-of-alabama-two-oaths-in-1894",
+          "heading": "Two oaths in 1894",
+          "paragraphs": [
+            "In 1894 Kolb headed another fusion campaign, this time against Democrat William Calvin Oates. After the official result went to Oates, Kolb claimed victory and took a separate oath of office before a justice of the peace on December 1. Oates took the official oath and governed. In 1896 a U.S. Senate committee published the opposition’s allegations and recommended an inquiry into the earlier election. [LOCAL_AL_JD_KOLB; LOCAL_AL_JD_OATES; LOCAL_AL_JD_SENATE_INQUIRY]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_AL_JD_KOLB",
+        "LOCAL_AL_JD_JONES",
+        "LOCAL_AL_JD_1892",
+        "LOCAL_AL_JD_KOLB_PORTRAIT",
+        "LOCAL_AL_JD_SAYRE",
+        "LOCAL_AL_JD_OATES",
+        "LOCAL_AL_JD_SENATE_INQUIRY"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-union-labor-party-of-arkansas",
+        "aph-populist-republican-fusion-in-north-carolina"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1894
+      },
+      "coverage": {
+        "stateCodes": [
+          "AL"
+        ]
+      }
+    },
+    {
+      "id": "aph-new-york-county-democracy",
+      "title": "New York County Democracy",
+      "aliases": [
+        "County Democracy of New York City",
+        "New York City County Democracy",
+        "County Democracy ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "Organized in 1880–1881, with mayoral campaigns through 1888",
+      "scopeLabel": "New York · New York City Democratic organization",
+      "summary": "New York’s County Democracy organized Democrats who opposed Tammany Hall. Its candidates won county offices, and its mayoral campaigns show how rivals in the same party could share one ticket and divide again in the next election.",
+      "sections": [
+        {
+          "id": "aph-new-york-county-democracy-an-anti-tammany-democratic-organization",
+          "heading": "An anti-Tammany Democratic organization",
+          "paragraphs": [
+            "The County Democracy grew out of a coalition of New York Democrats dissatisfied with the city’s party organizations as the 1880s opened. Its plan used election-district associations to organize Democratic voters and choose delegates. The organization gained offices of its own. In 1884, for example, voters elected Randolph B. Martine as New York County district attorney on the County Democracy ticket. That year William Russell Grace also won the mayoralty over Hugh J. Grant. [LOCAL_NY_CD_ORGANIZATION; LOCAL_NY_CD_MYERS; LOCAL_NY_CD_MARTINE; LOCAL_NY_CD_GRANT_1884]"
+          ]
+        },
+        {
+          "id": "aph-new-york-county-democracy-one-democratic-ticket-in-1886",
+          "heading": "One Democratic ticket in 1886",
+          "paragraphs": [
+            "In 1886 the labor campaign of Henry George changed the contest for mayor. Tammany and the County Democracy united behind Congressman Abram Stevens Hewitt. Hewitt won, George ran second on the United Labor ticket, and Republican Theodore Roosevelt finished third. Walt McDougall’s campaign cartoon shows the wider field of names and political backers being discussed that October. It pictures balloons for Grace and Roosevelt and a plant for George beside a watering can marked ‘Labor Vote.’ [LOCAL_NY_CD_MYERS; LOCAL_NY_CD_1886_RACE; LOCAL_NY_CD_MAYORAL_CARTOON]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-mayoral-booms-1886.jpg",
+            "width": 1020,
+            "height": 1514,
+            "sourceId": "LOCAL_NY_CD_MAYORAL_CARTOON",
+            "alt": "Cartoon showing several New York mayoral campaign booms as balloons and signs. A plant stands for Henry George’s campaign beside a watering can marked Labor Vote.",
+            "caption": "Walt McDougall pictured New York’s mayoral hopefuls in the New York World on October 17, 1886. This page reproduces the cartoon in Albert Shaw’s 1910 book A Cartoon History of Roosevelt’s Career.",
+            "credit": "New York World and Albert Shaw, via the Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-new-york-county-democracy-two-democratic-tickets-in-1888",
+          "heading": "Two Democratic tickets in 1888",
+          "paragraphs": [
+            "In 1888 the County Democracy renominated Hewitt, Tammany chose Hugh J. Grant, and Republicans nominated Joel B. Erhardt. Grant won the mayoralty. The 1888 result put Tammany’s own candidate into City Hall after the organization had shared a candidate with the County Democracy in 1886. [LOCAL_NY_CD_RETURN_1888; LOCAL_NY_CD_GRANT_1884; LOCAL_NY_CD_HEWITT_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/abram-stevens-hewitt.jpg",
+            "width": 960,
+            "height": 1286,
+            "sourceId": "LOCAL_NY_CD_HEWITT_PORTRAIT",
+            "alt": "Black-and-white portrait of Abram Stevens Hewitt seated in a three-piece suit, with a full beard and bow tie.",
+            "caption": "Abram Stevens Hewitt, in a portrait from his congressional years before the mayoral campaigns of 1886 and 1888.",
+            "credit": "Brady-Handy Collection, Library of Congress, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_CD_ORGANIZATION",
+        "LOCAL_NY_CD_MYERS",
+        "LOCAL_NY_CD_MARTINE",
+        "LOCAL_NY_CD_GRANT_1884",
+        "LOCAL_NY_CD_1886_RACE",
+        "LOCAL_NY_CD_MAYORAL_CARTOON",
+        "LOCAL_NY_CD_RETURN_1888",
+        "LOCAL_NY_CD_HEWITT_PORTRAIT"
+      ],
+      "relatedIds": [
+        "aph-united-labor-party-and-the-henry-george-coalition",
+        "aph-citizens-union-of-new-york-city",
+        "aph-city-fusion-party-of-new-york"
+      ],
+      "timelineYear": 1886,
+      "indexedPeriod": {
+        "from": 1880,
+        "to": 1888
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-milwaukee-fusion-ticket",
+      "title": "Milwaukee Fusion Ticket",
+      "aliases": [
+        "Milwaukee Republican–Democratic fusion ticket",
+        "Bading fusion ticket",
+        "Milwaukee anti-Socialist fusion ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The 1912 fusion campaign and the elections of 1914 and 1916",
+      "scopeLabel": "Wisconsin · Milwaukee municipal electoral coalition",
+      "summary": "Milwaukee Republicans and Democrats joined behind Gerhard Bading in 1912 to defeat Socialist mayor Emil Seidel. Later nonpartisan ballots changed the terms of the contest, and Socialist Daniel Hoan won the mayoralty in 1916.",
+      "sections": [
+        {
+          "id": "aph-milwaukee-fusion-ticket-why-the-parties-fused",
+          "heading": "Why the parties fused",
+          "paragraphs": [
+            "Milwaukee elected Socialist mayor Emil Seidel and a Socialist council majority in 1910. His administration promoted measures such as an eight-hour day and higher minimum pay for city employees. For the 1912 city election, Democratic and Republican organizations joined behind Dr. Gerhard Bading, a former health commissioner. The joint municipal campaign gave opponents of Seidel one mayoral candidate. [LOCAL_WI_MKE_FUSION_SEIDEL; LOCAL_WI_MKE_FUSION_TIMELINE; LOCAL_WI_MKE_FUSION_HOAN]"
+          ]
+        },
+        {
+          "id": "aph-milwaukee-fusion-ticket-bading-wins-city-hall",
+          "heading": "Bading wins City Hall",
+          "paragraphs": [
+            "Bading defeated Seidel on April 2, 1912. The Graphic’s April 6 report put his margin at about 12,000 votes. The Bain News Service portrait of Bading is dated March 26, one week before the vote. [LOCAL_WI_MKE_FUSION_RETURNS; LOCAL_WI_MKE_FUSION_TIMELINE; LOCAL_WI_MKE_FUSION_BADING_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/gerhard-bading-march-1912.jpg",
+            "width": 960,
+            "height": 1280,
+            "sourceId": "LOCAL_WI_MKE_FUSION_BADING_PHOTO",
+            "alt": "Black-and-white portrait of Dr. Gerhard A. Bading, in a dark suit with a high white collar and tie.",
+            "caption": "Gerhard A. Bading in a Bain News Service portrait dated March 26, 1912, a week before Milwaukee elected him mayor.",
+            "credit": "Bain News Service, Library of Congress, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-milwaukee-fusion-ticket-from-fusion-to-nonpartisan-ballots",
+          "heading": "From fusion to nonpartisan ballots",
+          "paragraphs": [
+            "In 1914 a nonpartisan primary narrowed each city contest to two candidates for the regular election. Bading beat Seidel again, taking 37,761 votes to Seidel’s 29,147 in one published report of complete returns. Socialist Daniel Hoan won the city attorney’s race on the same ballot. Two years later Hoan defeated Bading for mayor, beginning a long period of Socialist leadership in Milwaukee. [LOCAL_WI_MKE_FUSION_1914_PRIMARY; LOCAL_WI_MKE_FUSION_1914_RETURNS; LOCAL_WI_MKE_FUSION_TIMELINE; LOCAL_WI_MKE_FUSION_HOAN]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WI_MKE_FUSION_SEIDEL",
+        "LOCAL_WI_MKE_FUSION_TIMELINE",
+        "LOCAL_WI_MKE_FUSION_HOAN",
+        "LOCAL_WI_MKE_FUSION_RETURNS",
+        "LOCAL_WI_MKE_FUSION_BADING_PHOTO",
+        "LOCAL_WI_MKE_FUSION_1914_PRIMARY",
+        "LOCAL_WI_MKE_FUSION_1914_RETURNS"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-butte",
+        "aph-progressive-party-of-wisconsin"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
         ]
       }
     }

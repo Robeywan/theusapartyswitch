@@ -52,7 +52,8 @@ const archiveViews = new Map([
   ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']],
   ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']],
   ['Morrison campaign letterhead', ['aph-crescent-city-democratic-association-of-new-orleans', 'LOCAL_LA_CRESCENT_LETTERHEAD']],
-  ['Taylor’s 1907 portrait', ['aph-good-government-league-of-san-francisco', 'LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT']]
+  ['Taylor’s 1907 portrait', ['aph-good-government-league-of-san-francisco', 'LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT']],
+  ['New York mayoral cartoon', ['aph-new-york-county-democracy', 'LOCAL_NY_CD_MAYORAL_CARTOON']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -108,7 +109,11 @@ const historySections = [
   ['aph-union-labor-party-of-arkansas', 'the-disputed-1888-returns'],
   ['aph-silver-republican-party-of-idaho', 'the-fusion-ticket-of-1898'],
   ['aph-good-government-league-of-san-francisco', 'one-ticket-with-separate-campaigns'],
-  ['aph-citizens-association-of-kansas-city', 'the-clean-sweep-slate-at-city-hall']
+  ['aph-citizens-association-of-kansas-city', 'the-clean-sweep-slate-at-city-hall'],
+  ['aph-oregon-independent-ticket-of-1874', 'the-june-canvass'],
+  ['aph-jeffersonian-democrats-of-alabama', 'two-oaths-in-1894'],
+  ['aph-new-york-county-democracy', 'one-democratic-ticket-in-1886'],
+  ['aph-milwaukee-fusion-ticket', 'from-fusion-to-nonpartisan-ballots']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -569,6 +574,20 @@ async function noScripts(page, origin, width) {
   const kansasCityBacklink = await visible(page, 'main a[href="' + kansasCity + '"]');
   await kansasCityBacklink.press('Enter');
   await page.waitForURL(origin + kansasCity);
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').press('Enter');
+  const oregon1874 = '/atlas/parties/aph-oregon-independent-ticket-of-1874.html';
+  const oregon1874Entry = await visible(page, 'main a[href="' + oregon1874 + '"]');
+  await oregon1874Entry.press('Enter');
+  await page.waitForURL(origin + oregon1874);
+  await visible(page, 'main .profile-archive img', 1);
+  await checkArchiveImages(page);
+  const oregonTicketCredit = '/atlas/sources/LOCAL_OR_1874_TICKET_PRINT.html';
+  await page.locator('main .profile-archive a[href="' + oregonTicketCredit + '"]').press('Enter');
+  await page.waitForURL(origin + oregonTicketCredit);
+  const oregon1874Backlink = await visible(page, 'main a[href="' + oregon1874 + '"]');
+  await oregon1874Backlink.press('Enter');
+  await page.waitForURL(origin + oregon1874);
 
   await page.locator('header nav a[href="/atlas/years/index.html"]').press('Enter');
   const evolution = '/atlas/years/evolution.html';

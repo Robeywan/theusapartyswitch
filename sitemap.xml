@@ -73,6 +73,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-party-of-oregon.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-voters-association-of-north-dakota.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-jaybird-democratic-association.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-jeffersonian-democrats-of-alabama.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-john-anderson-s-national-unity-campaign.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-justice-for-all-party-of-north-carolina.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-keystone-party-of-pennsylvania.html</loc></url>
@@ -88,6 +89,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-liberty-union-green-mountain-peace-and-justice-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-lincoln-party-of-pennsylvania.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-lowndes-county-freedom-organization.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-milwaukee-fusion-ticket.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-minnesota-farmer-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-minnesota-grassroots-grassroots-legalize-cannabis.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-mississippi-freedom-democratic-party-mfdp.html</loc></url>
@@ -106,10 +108,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-natural-law-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-new-alliance-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-new-progressive-party-of-puerto-rico-pnp.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-new-york-county-democracy.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-no-labels-and-the-2024-unity-ticket-project.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-nonpartisan-league-and-north-dakota-democratic-npl.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-northern-mariana-islands-covenant-party-local-parties-and-national-affiliation.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-nullifier-party-and-south-carolina-nullification-movement.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-oregon-independent-ticket-of-1874.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-oregon-progressive-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-party-for-socialism-and-liberation.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peace-and-freedom-party.html</loc></url>
@@ -1279,6 +1283,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_145.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_146.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_147.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_1892.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_JONES.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_KOLB.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_KOLB_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_OATES.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_SAYRE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AL_JD_SENATE_INQUIRY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_BALLOT_LAWS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_DISPUTE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_DOLLISON.html</loc></url>
@@ -1353,6 +1364,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_GAGE_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_ORAL_HISTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_WOMEN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_1886_RACE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_GRANT_1884.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_HEWITT_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_MARTINE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_MAYORAL_CARTOON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_MYERS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_ORGANIZATION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_RETURN_1888.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_HISTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_PHOTO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_DEMOCRATIC_PLANKS.html</loc></url>
@@ -1363,6 +1382,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_PRIMARY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_WALTON_RECORD.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_WALTON_STUDY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_CAMPBELL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_CANVASS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_CANVASSING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_DAVENPORT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_HOUSE_VOTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_LEGISLATURE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_1874_TICKET_PRINT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_BERRY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_COST.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_PHOTO.html</loc></url>
@@ -1380,6 +1406,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_RETURNS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_TICKET.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_WILLIAMS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_1914_PRIMARY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_1914_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_BADING_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_HOAN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_SEIDEL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_TIMELINE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_COLUMBIA.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_COURT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_GRANGE.html</loc></url>
@@ -2186,6 +2219,9 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-18.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-180.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-181.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-182.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-183.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-184.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-19.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-2.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-20.html</loc></url>

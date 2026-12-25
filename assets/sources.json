@@ -868,5 +868,59 @@
     "license": "Public domain in the United States.",
     "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:John_Bailey_Gage_(1887%E2%80%931970).png#Licensing",
     "description": "The 1921 portrait appeared in volume IV, page 695, nineteen years before Gage was elected mayor."
+  },
+  {
+    "file": "party-history/reuben-f-kolb.png",
+    "title": "Portrait of Reuben F. Kolb",
+    "creator": "Photographer unidentified",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reuben_F._Kolb.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Reuben_F._Kolb.png",
+    "license": "Public domain dedication (CC0).",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Reuben_F._Kolb.png#Licensing",
+    "description": "An early portrait of Kolb, an agricultural organizer who headed the Jeffersonian coalition’s statewide ticket."
+  },
+  {
+    "file": "party-history/gerhard-bading-march-1912.jpg",
+    "title": "Dr. Gerhard A. Bading, March 26, 1912",
+    "creator": "Bain News Service",
+    "date": "March 26, 1912",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg/960px-Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg#Licensing",
+    "description": "The glass-negative portrait is dated March 26, 1912, a week before Bading won the mayoral election."
+  },
+  {
+    "file": "party-history/abram-stevens-hewitt.jpg",
+    "title": "Abram Stevens Hewitt of New York",
+    "creator": "Brady-Handy Collection",
+    "date": "Circa 1875–1879",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hewitt,_Hon._Abram_S._of_New_York_Trim.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Hewitt%2C_Hon._Abram_S._of_New_York_Trim.jpg/960px-Hewitt%2C_Hon._Abram_S._of_New_York_Trim.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Hewitt,_Hon._Abram_S._of_New_York_Trim.jpg#Licensing",
+    "description": "This portrait from Hewitt’s congressional years predates his New York mayoral campaigns."
+  },
+  {
+    "file": "party-history/oregon-independent-ticket-1874.jpg",
+    "title": "The Independent Ticket in The Democratic Times, April 18, 1874",
+    "creator": "The Democratic Times of Jacksonville, Oregon",
+    "date": "April 18, 1874",
+    "sourceUrl": "https://oregonnews.uoregon.edu/lccn/sn84022655/1874-04-18/ed-1/seq-2/",
+    "imageUrl": "https://oregonnews.uoregon.edu/images/iiif/batch_jacksonvilleboosters_20210525DiamondUnicornTramplingKelp_ver01%2Fdata%2Fsn84022655%2Fprint%2F1874041801%2F0002.jp2/full/1000,/0/default.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://oregonnews.uoregon.edu/lccn/sn84022655/1874-04-18/ed-1/seq-2/",
+    "description": "The third column near the foot of the page reports the Independent nominations, including Thomas F. Campbell for governor and T. W. Davenport for Congress."
+  },
+  {
+    "file": "party-history/new-york-mayoral-booms-1886.jpg",
+    "title": "The Mayoralty Contest—They Had Their Little Booms",
+    "creator": "Walt McDougall",
+    "date": "October 17, 1886",
+    "sourceUrl": "https://archive.org/details/cartoonhistoryof00shaw/page/n30/mode/1up",
+    "imageUrl": "https://archive.org/download/cartoonhistoryof00shaw/page/n30_w1000.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://archive.org/details/cartoonhistoryof00shaw",
+    "description": "The cartoon depicts the campaigns and prospective candidates discussed in October 1886, including a George campaign plant beside a watering can marked Labor Vote."
   }
 ]
