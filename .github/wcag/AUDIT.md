@@ -113,3 +113,11 @@ Eight additional sections and 25 citations were added to the party directory. Fi
 The release checks verified 2,346 HTML pages, 24 public datasets and 1,621 sources. There were 104 rendered axe scans at 1,366 and 320 CSS pixels with zero automated violations, plus two script-disabled reading journeys. The browser suite covered all eight new sections and followed the Lockwood image credit by keyboard in the interactive directory. Axe reported 49 rule results for manual review across the site, including shared contrast and label checks.
 
 The five image alternatives were checked against the archival files and catalog descriptions. The rendered Lockwood figure was reviewed on desktop. The Puerto Rico section was reviewed at 320 CSS pixels, where keyboard activation followed the image credit to its source and backlink with JavaScript disabled. Native screen-reader and physical-device checks remain open. Narrator stayed off.
+
+## State, territorial and municipal party histories
+
+This expansion covers eight party sections, 27 source records and four archival figures. The initial HTML and corresponding public data include the new text, captions, alternative text and citations. The Utah figure links to its archival exhibit, with the act’s transcript cited in the section.
+
+The release checks verified 2,375 HTML pages, 24 public datasets and 1,648 sources. The rendered suite covered all eight sections at 1,366 and 320 CSS pixels. It ran 122 axe scans with zero violations, plus both script-disabled reading journeys. The interactive test followed the Utah document credit to its record and backlink with the keyboard. Axe reported 51 rule results for manual review across the site, including shared contrast and label checks.
+
+All four image alternatives were compared with the archival images and their catalog information. The Seattle figure and credit were reviewed on desktop. The Utah reading layout, image and focused credit were reviewed at 320 CSS pixels, and the image credit and backlink worked with scripting disabled. Native screen-reader and physical-device checks remain open. Narrator stayed off.

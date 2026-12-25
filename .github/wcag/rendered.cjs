@@ -47,7 +47,8 @@ function serve(request, response) {
 
 const archiveViews = new Map([
   ['archive', ['aph-hawaiian-independent-home-rule-party', 'DIR_102C']],
-  ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']]
+  ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']],
+  ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -75,7 +76,15 @@ const historySections = [
   ['aph-socialist-party-of-america', 'milwaukee-elected-victor-berger-again'],
   ['aph-national-democratic-party-of-alabama', 'two-rules-that-kept-candidates-off-the-ballot'],
   ['aph-d-c-statehood-party', 'two-routes-to-representation'],
-  ['aph-popular-democratic-party-of-puerto-rico-ppd', 'when-the-governor-went-on-the-ballot']
+  ['aph-popular-democratic-party-of-puerto-rico-ppd', 'when-the-governor-went-on-the-ballot'],
+  ['aph-relief-and-anti-relief-parties-of-kentucky', 'the-bank-behind-the-relief-program'],
+  ['aph-law-and-order-party-of-rhode-island', 'a-trespass-suit-over-two-governments'],
+  ['aph-people-s-party-of-utah-territory', 'who-could-cast-a-territorial-ballot'],
+  ['aph-citizens-league-of-new-orleans', 'who-could-vote-to-pay-for-clean-water'],
+  ['aph-citizens-union-of-new-york-city', 'inspecting-the-city-s-tenements'],
+  ['aph-city-party-of-philadelphia', 'two-reform-tickets-in-one-election'],
+  ['aph-municipal-ownership-party-of-seattle', 'when-city-power-lit-the-streets'],
+  ['aph-socialist-party-of-butte', 'the-court-removes-an-elected-mayor']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],

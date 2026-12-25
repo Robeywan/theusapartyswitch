@@ -266,6 +266,168 @@
       publisher: 'Harry S. Truman Presidential Library & Museum', kind: 'Archival photograph',
       url: 'https://www.trumanlibrary.gov/photograph-records/73-2547',
       description: 'Abbie Rowe photographed Truman signing H.R. 3309 in the Oval Office. The archive identifies appointed governor Jesús T. Piñero and Resident Commissioner Antonio Fernós-Isern among those present. Accession 73-2547, public domain.'
+    },
+    {
+      id: 'HIST_KY_RELIEF_BANK', title: 'Chartering the Bank of the Commonwealth of Kentucky', date: '1820-11-29',
+      publisher: 'Kentucky Legislative Research Commission', kind: 'Legislative history',
+      url: 'https://apps.legislature.ky.gov/LegislativeMoments/moments06RS/12_web_leg_moments.htm',
+      description: 'The legislative history records when Kentucky chartered the bank and explains its lending and note-issuing powers.'
+    },
+    {
+      id: 'HIST_KY_FIRST_BANK', title: 'Chartering the Bank of Kentucky in 1806',
+      publisher: 'Kentucky Legislative Research Commission', kind: 'Legislative history',
+      url: 'https://apps.legislature.ky.gov/LegislativeMoments/moments06RS/05_web_leg_moments.htm',
+      description: 'Background on the earlier, separately chartered Bank of Kentucky and how its board was selected.'
+    },
+    {
+      id: 'HIST_KY_BRISCOE', title: 'Briscoe v. Bank of the Commonwealth of Kentucky, 36 U.S. 257 (1837)',
+      publisher: 'U.S. Reports via the Library of Congress', kind: 'Supreme Court opinion',
+      url: 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep036/usrep036257/usrep036257.pdf#page=1',
+      description: 'The Court considers who was legally responsible for the bank’s notes and whether they amounted to state-issued bills of credit.'
+    },
+    {
+      id: 'HIST_RI_LUTHER', title: 'Luther v. Borden, 48 U.S. 1 (1849)',
+      publisher: 'U.S. Reports via the Library of Congress', kind: 'Supreme Court opinion',
+      url: 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep048/usrep048001/usrep048001.pdf#page=1',
+      description: 'The trespass litigation arising from Rhode Island’s rival governments. Pages 34 to 44 give Chief Justice Roger B. Taney’s account of which institutions could recognize a state government.'
+    },
+    {
+      id: 'HIST_RI_RIVAL_CONSTITUTIONS', title: 'Rhode Island’s competing constitutions and the end of charter government',
+      publisher: 'Providence College, Dorr Rebellion project', kind: 'Document collection',
+      url: 'https://library.providence.edu/dorr/constitutions/',
+      description: 'The exhibit compares the People’s Constitution and the Law and Order constitution and dates the replacement of charter government to 1843.'
+    },
+    {
+      id: 'HIST_UT_FRANCHISE_ACT', title: 'Utah’s Act Conferring upon Women the Elective Franchise', date: '1870-02-12',
+      publisher: 'Utah Division of Archives and Records Service', kind: 'Territorial statute and transcript',
+      url: 'https://www.fromthepage.com/utaharchives/utah-women-suffrage/1870-acts-and-bills-women-the-elective-franchise',
+      description: 'The territorial bill and transcription set out the age, residency, citizenship and family qualifications for women to vote.'
+    },
+    {
+      id: 'HIST_UT_FIRST_BALLOTS', title: 'Utah Archives on the first Salt Lake City ballots cast by women',
+      publisher: 'Utah Division of Archives and Records Service', kind: 'Archival exhibit',
+      url: 'https://archives.utah.gov/2020/02/14/150-years-of-utah-suffrage-stories-of-utah-women/',
+      description: 'An archival scan of the signed 1870 act accompanies the history of Seraph Young’s municipal ballot and the revocation of territorial voting rights for women. Utah Territorial Legislative Records, series 3150.'
+    },
+    {
+      id: 'HIST_UT_EDMUNDS_TUCKER', title: 'Edmunds-Tucker Act, 24 Stat. 635 (1887), section 20',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Federal statute',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-24/pdf/STATUTE-24-Pg635.pdf#page=5',
+      description: 'Section 20 bars women from voting in Utah territorial elections and annuls the territorial statute that enfranchised them.'
+    },
+    {
+      id: 'HIST_UT_EQUAL_RIGHTS', title: 'Utah Constitution, Article IV, Section 1',
+      publisher: 'Utah State Legislature', kind: 'State constitution',
+      url: 'https://le.utah.gov/xcode/ArticleIV/UC_AIV_S1_1800010118000101.pdf',
+      description: 'The equal political rights provision adopted in the state constitution protects voting and officeholding irrespective of sex.'
+    },
+    {
+      id: 'HIST_UT_SUFFRAGE_ORGANIZING', title: 'The campaign to restore woman suffrage in Utah',
+      publisher: 'Utah Historical Society, History to Go', kind: 'Historical essay',
+      url: 'https://historytogo.utah.gov/post/woman-sufrage/',
+      description: 'Yvette D. Ison traces the creation of the Woman Suffrage Association of Utah and women’s organizing around the 1895 constitutional convention.'
+    },
+    {
+      id: 'HIST_NOLA_WATER_ACTS', title: 'New Orleans sewerage and water acts of 1899',
+      publisher: 'Law Library of Louisiana', kind: 'Legislative source guide',
+      url: 'https://lasc.libguides.com/c.php?g=1327588&p=9774127',
+      description: 'The 1899 acts establish a Sewerage and Water Board and authorize bonds payable from the special property tax.'
+    },
+    {
+      id: 'HIST_NOLA_TAX_ACT', title: 'Louisiana Act No. 6, 1899 extra session, on the New Orleans utility tax',
+      publisher: 'Louisiana General Assembly, digitized by Water Works History', kind: 'State statute',
+      url: 'https://www.waterworkshistory.us/LA/New_Orleans/1899LAact6.pdf#page=3',
+      description: 'The act records the June 6 vote and explains how the special tax backed bonds for sewerage, water and drainage.'
+    },
+    {
+      id: 'HIST_NOLA_TAX_SUFFRAGE', title: 'Women’s tax suffrage and the 1899 New Orleans referendum',
+      publisher: 'Louisiana Law Review, via LSU Law Digital Commons', kind: 'Historical legal scholarship',
+      url: 'https://digitalcommons.law.lsu.edu/lalrev/vol62/iss2/5/',
+      description: 'Armantine M. Smith explains the 1898 property-tax franchise and Kate Gordon’s organizing around the first city utility tax vote under it.'
+    },
+    {
+      id: 'HIST_NOLA_ERA_CLUB', title: 'Kate Gordon and the Equal Rights Association of New Orleans',
+      publisher: 'Historic New Orleans Collection', kind: 'Museum exhibit',
+      url: 'https://hnoc.org/virtual-exhibitions/voices-progress/advocating-all-nineteenth-century-women',
+      description: 'The exhibit discusses the club’s public health and suffrage work and Gordon’s opposition to extending voting rights to Black Americans.'
+    },
+    {
+      id: 'HIST_CU_TENEMENT_REPORT', title: 'First Report of the Tenement House Department of the City of New York, 1902–1903',
+      publisher: 'New York City Tenement House Department, digitized by Google Books', kind: 'Municipal report',
+      url: 'https://books.google.com/books?id=V2wAAAAAYAAJ',
+      description: 'The department’s first report documents inspections, citizen complaints and repairs with photographs and examples from the city.'
+    },
+    {
+      id: 'HIST_CU_TENEMENT_CERTIFICATE', title: 'New York City Tenement House Department circular on certificates of occupancy', date: '1902-07-31',
+      publisher: 'New York City Tenement House Department, preserved by Village Preservation', kind: 'Municipal circular',
+      url: 'https://buildingblocks.villagepreservation.org/wp-content/uploads/2012/07/469_23_HISTORICPERMITS_Part2-1.pdf#page=1',
+      description: 'Commissioner Robert W. de Forest’s circular explains when a newly built tenement needed a certificate before tenants could move in.'
+    },
+    {
+      id: 'HIST_CU_TENEMENT_ORIGINS', title: 'Origins of New York City’s Tenement House Department',
+      publisher: 'Jane Addams Digital Edition, Ramapo College of New Jersey', kind: 'Research entry',
+      url: 'https://digital.janeaddams.ramapo.edu/items/show/399',
+      description: 'An overview of the state commission, the 1901 law and the city department responsible for enforcing it.'
+    },
+    {
+      id: 'HIST_CU_LOW_PORTRAIT', title: 'Bain News Service photograph of Seth Low', date: '1908-05',
+      publisher: 'Library of Congress, via Wikimedia Commons', kind: 'Archival photograph',
+      url: 'https://commons.wikimedia.org/wiki/File:Seth_Low.jpg',
+      description: 'A portrait of the former mayor of Brooklyn and New York City from the George Grantham Bain Collection, dated May 1908.'
+    },
+    {
+      id: 'HIST_PHILA_REFORM_ELECTION', title: 'Lloyd M. Abernethy on the Philadelphia and Pennsylvania elections of 1905',
+      publisher: 'The Pennsylvania Magazine of History and Biography', kind: 'Historical scholarship',
+      url: 'https://journals.psu.edu/pmhb/article/download/41832/41553#page=17',
+      description: 'The study describes the City Party coalition and the Lincoln Party nomination. The results on page 19 cite the official totals on page 362 of the 1906 Smull legislative handbook.'
+    },
+    {
+      id: 'HIST_PHILA_ELECTION_DAY', title: 'The Morning Oregonian reports the City Party’s 1905 victory', date: '1905-11-08',
+      publisher: 'The Morning Oregonian, via Historic Oregon Newspapers', kind: 'Contemporary newspaper',
+      url: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1905-11-08/ed-1/seq-1/ocr/',
+      description: 'The morning-after paper reports early returns for the City Party’s Philadelphia slate and William H. Berry’s statewide campaign.'
+    },
+    {
+      id: 'HIST_PHILA_WEAVER', title: 'Gutekunst’s portrait of Philadelphia Mayor John Weaver',
+      publisher: 'The World’s Work, via Wikimedia Commons', kind: 'Archival photograph',
+      url: 'https://commons.wikimedia.org/wiki/File:Portrait_of_John_Weaver,_Mayor_of_Philadelphia.jpg',
+      description: 'A seated portrait published in 1905 of the mayor who broke with the city’s Republican organization over the proposed gas lease.'
+    },
+    {
+      id: 'HIST_SEATTLE_ELECTRIC_ARCHIVE', title: 'Seattle Municipal Archives on the city’s first power system',
+      publisher: 'Seattle Municipal Archives', kind: 'Municipal exhibit',
+      url: 'https://www.seattle.gov/city-archives/exhibits-and-education/online-exhibits/a-city-at-work/electric-power',
+      description: 'The exhibit traces public power from the Cedar River generating facility to the later creation of the separate Lighting Department.'
+    },
+    {
+      id: 'HIST_SEATTLE_CITY_LIGHT_START', title: 'City Light’s birth and Seattle’s early power struggles',
+      publisher: 'HistoryLink', kind: 'Historical essay',
+      url: 'https://www.historylink.org/File/2318',
+      description: 'The essay follows the 1902 bond election, the Cedar Falls plant, the purchase of street-lighting equipment and early competition for customers.'
+    },
+    {
+      id: 'HIST_SEATTLE_CEDAR_ENGINEERING', title: 'Cedar Falls Hydroelectric Works, Historic American Engineering Record',
+      publisher: 'Historic American Engineering Record via the Library of Congress', kind: 'Engineering history',
+      url: 'https://cdn.loc.gov/master/pnp/habshaer/wa/wa0200/wa0217/data/wa0217data.pdf#page=3',
+      description: 'The federal record documents the use of Seattle’s water supply to generate electricity and the private utility’s position in the local market.'
+    },
+    {
+      id: 'HIST_SEATTLE_CEDAR_PHOTO', title: 'Seattle City Light’s first powerhouse at Cedar Falls', date: '1912',
+      publisher: 'Museum of History and Industry, via Wikimedia Commons', kind: 'Archival photograph',
+      url: 'https://commons.wikimedia.org/wiki/File:Seattle_City_Light%27s_first_plant_at_Cedar_Falls,_1912_(MOHAI_547).jpg',
+      description: 'The Cedar River runs past the powerhouse in this 1912 photograph. Museum of History and Industry accession 547.'
+    },
+    {
+      id: 'HIST_BUTTE_DISTRICT_REPORT', title: 'Butte–Anaconda Historic District account of the 1914 labor crisis',
+      publisher: 'National Park Service, National Historic Landmarks Program', kind: 'Historic district documentation',
+      url: 'https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000438.pdf#page=140',
+      description: 'The report follows the break within organized labor in Butte, Governor Samuel Stewart’s intervention and the grand jury proceedings against the local officials.'
+    },
+    {
+      id: 'HIST_BUTTE_MAYOR_CHRONOLOGY', title: 'Lewis J. Duncan in the chronology of Butte mayors',
+      publisher: 'Silver Bow County MTGenWeb', kind: 'Local historical reference',
+      url: 'https://mtgenweb.com/silverbow/mayors_of_butte.htm',
+      description: 'The chronology identifies District Judge Roy E. Ayers and dates Duncan’s removal to October 6, 1914.'
     }
   ];
 
@@ -474,6 +636,102 @@
         caption: 'President Truman signs the Elective Governor Act on August 5, 1947. Jesús T. Piñero is second from right.',
         credit: 'Abbie Rowe, National Park Service, Harry S. Truman Presidential Library & Museum', rights: 'Public domain.'
       }
+    },
+    {
+      profileId: 'aph-relief-and-anti-relief-parties-of-kentucky', after: '1',
+      slug: 'the-bank-behind-the-relief-program', heading: 'The bank behind the relief program',
+      sourceIds: ['HIST_KY_RELIEF_BANK', 'HIST_KY_FIRST_BANK', 'HIST_KY_BRISCOE', 'LOCAL_006'],
+      paragraphs: [
+        'In November 1820, Kentucky’s legislature chartered the Bank of the Commonwealth to make loans and put more money into circulation. The state owned the bank, and the bank issued notes in its own name. Those notes could be used for payments to the state. Kentucky already had a similarly named institution, the Bank of Kentucky, with a separate charter dating to 1806. It was the newer bank that supplied paper for the Relief program. [HIST_KY_RELIEF_BANK; HIST_KY_FIRST_BANK; HIST_KY_BRISCOE]',
+        'Years after the parties’ dispute over the Kentucky Court of Appeals, a Kentucky debt case put the bank itself before the U.S. Supreme Court. In 1837 the justices distinguished notes issued by the bank from money issued directly on the credit of the state. The bank’s promise to pay was enforceable against the bank, even though the state owned it. The ruling upheld the notes and addressed a different question from Kentucky’s earlier disputes over how long debtors could postpone collection. [HIST_KY_BRISCOE; LOCAL_006]'
+      ]
+    },
+    {
+      profileId: 'aph-law-and-order-party-of-rhode-island', after: '3',
+      slug: 'a-trespass-suit-over-two-governments', heading: 'A trespass suit over two governments',
+      sourceIds: ['HIST_RI_LUTHER', 'HIST_RI_RIVAL_CONSTITUTIONS', 'REF_359'],
+      paragraphs: [
+        'During the 1842 conflict, men acting under Rhode Island’s charter government entered the Warren home of Martin Luther, a supporter of Thomas Dorr. Luther sued for trespass. Luther M. Borden, one of the defendants, claimed authority from the charter government. The plaintiff argued that the People’s Constitution had already put a different government in power. To rule on the entry, the federal court had to decide whose authority it would recognize. [HIST_RI_LUTHER; HIST_RI_RIVAL_CONSTITUTIONS]',
+        'In 1849 the Supreme Court said that under the Constitution’s guarantee of republican government, recognition of a state government was a decision for Congress. The justices also discussed the president’s role when federal aid was requested. The Court accepted the charter government as lawful at the time of the incident. Rhode Island was already operating under the constitution promoted by the Law and Order coalition, adopted in 1842 and put into effect in 1843. [HIST_RI_LUTHER; HIST_RI_RIVAL_CONSTITUTIONS; REF_359]'
+      ]
+    },
+    {
+      profileId: 'aph-people-s-party-of-utah-territory', after: 'religion-participation-and-opposition',
+      slug: 'who-could-cast-a-territorial-ballot', heading: 'Who could cast a territorial ballot?',
+      sourceIds: ['HIST_UT_FRANCHISE_ACT', 'HIST_UT_FIRST_BALLOTS', 'HIST_UT_EDMUNDS_TUCKER', 'HIST_UT_SUFFRAGE_ORGANIZING', 'HIST_UT_EQUAL_RIGHTS', 'APH_REG35'],
+      paragraphs: [
+        'On February 12, 1870, Utah Territory opened its elections to women aged 21 or older who had lived there for six months and met the law’s citizenship or family qualifications. The act covered women born or naturalized in the United States and the wives, widows and daughters of citizens. Schoolteacher Seraph Young cast a ballot two days later in Salt Lake City’s municipal election. The new law widened the electorate in the city where the People’s Party was taking shape. [HIST_UT_FRANCHISE_ACT; HIST_UT_FIRST_BALLOTS; APH_REG35]',
+        'Congress took the territorial vote away from women in 1887 under the Edmunds-Tucker Act. Utah suffragists organized to restore it, forming a territorial association in 1889. Their campaign continued after the People’s Party dissolved. The 1895 state constitution included a provision protecting citizens’ rights to vote and hold office without regard to sex. That provision took effect with statehood in 1896. [HIST_UT_EDMUNDS_TUCKER; HIST_UT_SUFFRAGE_ORGANIZING; HIST_UT_EQUAL_RIGHTS]'
+      ],
+      image: {
+        src: '/assets/party-history/utah-elective-franchise-act.jpg', width: 625, height: 1024, sourceId: 'HIST_UT_FIRST_BALLOTS',
+        alt: 'Handwritten 1870 Utah suffrage act with a red ribbon at the top and officials’ signatures below the two sections.',
+        caption: 'The signed Utah territorial act extending the vote to women who met its qualifications, February 12, 1870.',
+        credit: 'Utah Division of Archives and Records Service, territorial legislative records', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-citizens-league-of-new-orleans', after: '2',
+      slug: 'who-could-vote-to-pay-for-clean-water', heading: 'Who could vote to pay for clean water?',
+      sourceIds: ['HIST_NOLA_TAX_ACT', 'HIST_NOLA_WATER_ACTS', 'HIST_NOLA_TAX_SUFFRAGE', 'HIST_NOLA_ERA_CLUB', 'LOCAL_045'],
+      paragraphs: [
+        'While the Citizens’ League’s mayor Walter C. Flower was in office, New Orleans property taxpayers approved a special tax on June 6, 1899. The tax was two dollars for every thousand dollars of assessed property value. Louisiana lawmakers authorized the city to issue bonds backed by that revenue and created the Sewerage and Water Board. The arrangement let the city pay for water, sewerage and drainage work over many years. [LOCAL_045; HIST_NOLA_TAX_ACT; HIST_NOLA_WATER_ACTS]',
+        'The state constitution had given women who owned taxable property a vote on taxes that affected it. Kate Gordon and the Equal Rights Association organized for the utility proposal, collecting authorizations from women who wanted another person to cast a ballot for them. This was a limited right in a special election. The property qualification excluded residents without taxable property. Gordon later opposed a federal women’s suffrage amendment in part because she opposed enfranchising Black women. [HIST_NOLA_TAX_SUFFRAGE; HIST_NOLA_ERA_CLUB]'
+      ]
+    },
+    {
+      profileId: 'aph-citizens-union-of-new-york-city', after: '2',
+      slug: 'inspecting-the-city-s-tenements', heading: 'Inspecting the city’s tenements',
+      sourceIds: ['HIST_CU_TENEMENT_ORIGINS', 'HIST_CU_TENEMENT_REPORT', 'HIST_CU_TENEMENT_CERTIFICATE', 'HIST_CU_LOW_PORTRAIT', 'LOCAL_049'],
+      paragraphs: [
+        'The state passed New York’s new tenement law in 1901. When the Citizens Union–backed mayor Seth Low took office in January 1902, the city’s new Tenement House Department began enforcing it. Robert W. de Forest led the department. Its first report put tenant complaints, inspectors’ findings and conditions such as cellar dwellings and shared outdoor toilets into a public record. [HIST_CU_TENEMENT_ORIGINS; HIST_CU_TENEMENT_REPORT; LOCAL_049]',
+        'One rule connected inspections to whether a landlord could rent a new tenement. A July 1902 circular warned that owners had to obtain an occupancy certificate before moving tenants into covered buildings. It documented cases where owners had already rented homes before finding out that work was still needed to bring them up to code. The reports show what enforcing a state housing law required of the city under Low. [HIST_CU_TENEMENT_CERTIFICATE; HIST_CU_TENEMENT_REPORT; HIST_CU_LOW_PORTRAIT]'
+      ],
+      image: {
+        src: '/assets/party-history/seth-low.jpg', width: 290, height: 396, sourceId: 'HIST_CU_LOW_PORTRAIT',
+        alt: 'Seth Low stands outdoors in a bowler hat and a double-breasted coat.',
+        caption: 'Former New York City mayor Seth Low, photographed in May 1908.',
+        credit: 'Bain News Service, Library of Congress', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-city-party-of-philadelphia', after: '2',
+      slug: 'two-reform-tickets-in-one-election', heading: 'Two reform tickets in one election',
+      sourceIds: ['HIST_PHILA_REFORM_ELECTION', 'HIST_PHILA_ELECTION_DAY', 'HIST_PHILA_WEAVER', 'LOCAL_052'],
+      paragraphs: [
+        'On November 7, 1905, the reform campaign faced separate tests in Philadelphia County and across Pennsylvania. The City Party’s county slate drew support from Democrats and Republicans who had broken with the organization. The Morning Oregonian reported a strong City Party lead as the returns came in. The City Party went on to win its entire county ticket. [HIST_PHILA_ELECTION_DAY; HIST_PHILA_REFORM_ELECTION; LOCAL_052]',
+        'In the statewide race for treasurer, insurgent Republicans formed the Lincoln Party and joined the Democrats in backing William H. Berry. Berry defeated Republican J. Lee Plummer by 546,892 votes to 458,698. Of Berry’s total, 127,512 came from the Lincoln Party line. The returns show how the same reform movement could use a county ticket in Philadelphia and a different ballot line for a statewide office. Mayor John Weaver remained a prominent ally of the city campaign. [HIST_PHILA_REFORM_ELECTION; HIST_PHILA_WEAVER; LOCAL_052]'
+      ],
+      image: {
+        src: '/assets/party-history/john-weaver-philadelphia.jpg', width: 1045, height: 1563, sourceId: 'HIST_PHILA_WEAVER',
+        alt: 'John Weaver sits in an armchair in profile, holding a paper.',
+        caption: 'Philadelphia Mayor John Weaver in a portrait published during the 1905 reform campaign.',
+        credit: 'Gutekunst, The World’s Work', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-municipal-ownership-party-of-seattle', after: '1',
+      slug: 'when-city-power-lit-the-streets', heading: 'When city power lit the streets',
+      sourceIds: ['HIST_SEATTLE_ELECTRIC_ARCHIVE', 'HIST_SEATTLE_CITY_LIGHT_START', 'HIST_SEATTLE_CEDAR_ENGINEERING', 'HIST_SEATTLE_CEDAR_PHOTO', 'LOCAL_059'],
+      paragraphs: [
+        'Seattle voters approved public power bonds in 1902, four years before the Municipal Ownership Party ran its mayoral ticket. The city could use the Cedar River water system to generate electricity. In January 1905 electricity from the Cedar Falls plant began lighting city streets. That year Seattle also bought the private utility’s street-lighting equipment. The generating plant and the equipment serving the streets became parts of the same municipal system. [HIST_SEATTLE_ELECTRIC_ARCHIVE; HIST_SEATTLE_CITY_LIGHT_START; HIST_SEATTLE_CEDAR_ENGINEERING]',
+        'Supporters of municipal ownership could therefore point to a working utility during the 1906 campaign. The private company continued to sell electricity in the city, and the public system began serving private customers too. The campaign took place while Seattle was deciding how widely to extend an operation already supplying public lights. The photograph shows the original powerhouse as it stood in 1912. [HIST_SEATTLE_CITY_LIGHT_START; HIST_SEATTLE_CEDAR_PHOTO; LOCAL_059]'
+      ],
+      image: {
+        src: '/assets/party-history/cedar-falls-powerhouse-1912.jpg', width: 640, height: 502, sourceId: 'HIST_SEATTLE_CEDAR_PHOTO',
+        alt: 'Seattle’s first municipal powerhouse stands beside the rocky Cedar River below a wooded hillside.',
+        caption: 'The Cedar Falls powerhouse in 1912. Its electricity first lit Seattle’s streets in 1905.',
+        credit: 'Museum of History and Industry', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-socialist-party-of-butte', after: '2',
+      slug: 'the-court-removes-an-elected-mayor', heading: 'The court removes an elected mayor',
+      sourceIds: ['HIST_BUTTE_DISTRICT_REPORT', 'HIST_BUTTE_MAYOR_CHRONOLOGY', 'LOCAL_141', 'LOCAL_142', 'LOCAL_143'],
+      paragraphs: [
+        'Lewis Duncan’s second term put an elected Socialist mayor between rival groups of miners, the mining company and state officials. A split in the miners’ union led to months of unrest in 1914. Governor Samuel V. Stewart declared martial law and sent the Montana National Guard to Butte. An investigation then turned to how Duncan and Silver Bow County Sheriff Timothy Driscoll had performed their duties during the conflict. [HIST_BUTTE_DISTRICT_REPORT; LOCAL_141]',
+        'On October 6, District Judge Roy E. Ayers removed both officials after proceedings over neglect of duty. The judgment ended Duncan’s mayoralty while the local Socialist organization continued to operate. In 1916 the party opened the hall on Harrison Avenue, where the local and state organizations shared space with the party’s publishing company. Holding city office and sustaining a local party proved to be different kinds of work. [HIST_BUTTE_MAYOR_CHRONOLOGY; LOCAL_141; LOCAL_142; LOCAL_143]'
+      ]
     }
   ];
 
