@@ -57,7 +57,12 @@ const archiveViews = new Map([
   ['Washington railroad map', ['aph-farmer-labor-party-of-washington', 'LOCAL_WA_FL_RAIL_MAP_1922']],
   ['South Dakota official returns', ['aph-farmer-labor-party-of-south-dakota', 'LOCAL_SD_FL_1922_CANVASS']],
   ['Reading newspaper', ['aph-socialist-party-of-reading', 'LOCAL_PA_RD_STUMP_1927']],
-  ['Gregory and Lane brochure', ['aph-freedom-and-peace-party-of-new-york', 'LOCAL_NY_FPE_BROCHURE_FRONT']]
+  ['Gregory and Lane brochure', ['aph-freedom-and-peace-party-of-new-york', 'LOCAL_NY_FPE_BROCHURE_FRONT']],
+  ['Bloomington Labor Party handbill', ['aph-farmer-labor-party-of-illinois', 'LOCAL_IL_FL_BLOOMINGTON']],
+  ['Colorado La Follette poster', ['aph-farmer-labor-party-of-colorado', 'LOCAL_CO_FL_LAFOLLETTE_POSTER']],
+  ['Schenectady strikers photograph', ['aph-socialist-party-of-schenectady', 'LOCAL_NY_SCH_STRIKERS_CITY_HALL']],
+  ['Oklahoma Socialist ticket', ['aph-socialist-party-of-oklahoma', 'LOCAL_OK_SOC_TICKET_1914']],
+  ['Tijerina campaign poster', ['aph-peoples-constitutional-party-of-new-mexico', 'LOCAL_NM_PCP_POSTER_1968']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -121,7 +126,12 @@ const historySections = [
   ['aph-farmer-labor-party-of-washington', 'the-trade-routes-behind-the-coalition'],
   ['aph-farmer-labor-party-of-south-dakota', 'reading-the-ballot-labels'],
   ['aph-socialist-party-of-reading', 'stump-and-the-1927-ticket'],
-  ['aph-freedom-and-peace-party-of-new-york', 'what-new-york-counted']
+  ['aph-freedom-and-peace-party-of-new-york', 'what-new-york-counted'],
+  ['aph-farmer-labor-party-of-illinois', 'bloomington-tests-a-local-ticket'],
+  ['aph-farmer-labor-party-of-colorado', 'two-senate-contests'],
+  ['aph-socialist-party-of-schenectady', 'the-little-falls-textile-strike'],
+  ['aph-socialist-party-of-oklahoma', 'a-statewide-ticket-in-1914'],
+  ['aph-peoples-constitutional-party-of-new-mexico', 'what-the-court-certified']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -609,6 +619,19 @@ async function noScripts(page, origin, width) {
   const oregon1874Backlink = await visible(page, 'main a[href="' + oregon1874 + '"]');
   await oregon1874Backlink.press('Enter');
   await page.waitForURL(origin + oregon1874);
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').press('Enter');
+  const newMexico = '/atlas/parties/aph-peoples-constitutional-party-of-new-mexico.html';
+  await (await visible(page, 'main a[href="' + newMexico + '"]')).press('Enter');
+  await page.waitForURL(origin + newMexico);
+  await visible(page, 'main .profile-archive img', 2);
+  await checkArchiveImages(page);
+  const tijerinaPoster = '/atlas/sources/LOCAL_NM_PCP_POSTER_1968.html';
+  await (await visible(page, 'main .profile-archive a[href="' + tijerinaPoster + '"]')).press('Enter');
+  await page.waitForURL(origin + tijerinaPoster);
+  await visible(page, 'main a[href^="https://lemoorecollege.edu/oer/documents/"]');
+  await (await visible(page, 'main a[href="' + newMexico + '"]')).press('Enter');
+  await page.waitForURL(origin + newMexico);
 
   await page.locator('header nav a[href="/atlas/years/index.html"]').press('Enter');
   const evolution = '/atlas/years/evolution.html';

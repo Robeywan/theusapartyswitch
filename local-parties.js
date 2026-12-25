@@ -3055,6 +3055,479 @@
       "profiles": [
         "Freedom and Peace Party of New York"
       ]
+    },
+    {
+      "id": "LOCAL_IL_FL_BLOOMINGTON",
+      "title": "Bloomington Labor Party of 1919 and its Labor’s Choice handbill",
+      "publisher": "Bloomington–Normal Trades and Labor Assembly",
+      "kind": "Campaign handbill and local history",
+      "url": "https://unionhall.aflcio.org/bntlabor/mclean-county-labor-history/mclean-county-labor-national-leaders-emerge-community",
+      "description": "The local labor history reproduces the five-candidate handbill from the Illinois State University Archives and traces the Bloomington election and Springfield convention.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_FITZ_PORTRAIT",
+      "title": "John Fitzpatrick, President of the Chicago Federation of Labor",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/pictures/item/2016843711/",
+      "description": "A National Photo Company glass negative, dated about 1929, shows the Chicago labor leader who ran for mayor in 1919.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_WALKER_PORTRAIT",
+      "title": "John H. Walker in the Illinois State Council of Defense group photograph",
+      "publisher": "National Archives, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:John_H._Walker_(NARA_-_26432775)_(cropped).jpg",
+      "description": "A labeled detail from the International Film Service group photograph in National Archives record 26432775.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_RURAL",
+      "title": "Rural Radicals: Illinois and the Farmer-Labor Party",
+      "publisher": "Eastern Illinois University, Historia",
+      "kind": "Historical research",
+      "url": "https://www.eiu.edu/historia/Barford.pdf",
+      "description": "Traces the Cook County and statewide organizations and compares the party’s support in Chicago and in downstate mining counties.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_MAJORITY",
+      "title": "Chicago Labor Press and The New Majority",
+      "publisher": "University of Washington Civil Rights and Labor History Consortium",
+      "kind": "Newspaper history",
+      "url": "https://depts.washington.edu/labhist/laborpress/Mitchell.htm",
+      "description": "Explains how the Chicago Federation of Labor’s newspaper supported independent labor politics and addressed readers outside the unions.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_WALKER_BIO",
+      "title": "John H. Walker, Union Hall of Honor",
+      "publisher": "Illinois Labor History Society",
+      "kind": "Historical biography",
+      "url": "https://www.illinoislaborhistory.org/hall-of-honor-articles/2011",
+      "description": "Follows Walker’s career in the mines, the United Mine Workers and the Illinois State Federation of Labor.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_GOV_RETURNS",
+      "title": "Illinois election for governor, November 2, 1920",
+      "publisher": "Elections Archive",
+      "kind": "Election returns",
+      "url": "https://electionsarchive.com/us/il/1920-11-02-general/governor",
+      "description": "The statewide tabulation identifies Walker and the distinct Socialist candidacy of Andrew Lafin.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_FL_FITZ_BIO",
+      "title": "John Fitzpatrick, biographical entry",
+      "publisher": "Jane Addams Digital Edition, Ramapo College of New Jersey",
+      "kind": "Historical biography",
+      "url": "https://digital.janeaddams.ramapo.edu/items/show/12461",
+      "description": "Identifies Fitzpatrick’s Chicago Federation of Labor leadership and places his electoral campaigns in his organizing career.",
+      "profiles": [
+        "Farmer–Labor Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1920_GOV",
+      "title": "Colorado general election of 1920, governor",
+      "publisher": "Colorado Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://historicalelectiondata.coloradosos.gov/contest/21678",
+      "description": "Combines W. P. Collins’s Farmer–Labor and Socialist affiliation in the display and links to the original statewide abstract.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1920_COUNTS",
+      "title": "Colorado election for governor, November 2, 1920",
+      "publisher": "Elections Archive",
+      "kind": "Election returns",
+      "url": "https://electionsarchive.com/us/co/1920-11-02-general/governor",
+      "description": "Shows the statewide vote for W. P. Collins separately from Democratic nominee James M. Collins.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_DENVER_1924",
+      "title": "Denver organizing report, The Daily Worker, June 13, 1924",
+      "publisher": "The Daily Worker, via Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/dailyworker/1924/v02a-n074-jun-13-1924-DW-LOC.pdf#page=5",
+      "description": "The Workers Party newspaper reports a meeting of Denver unionists and political groups that set up an Independent Labor Party.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1924_PRES",
+      "title": "Colorado general election of 1924, president",
+      "publisher": "Colorado Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://historicalelectiondata.coloradosos.gov/contest/25263",
+      "description": "Identifies Robert M. La Follette as the Farmer–Labor and La Follette presidential candidate in Colorado.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1924_GOV",
+      "title": "Colorado general election of 1924, governor",
+      "publisher": "Colorado Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://historicalelectiondata.coloradosos.gov/contest/21914",
+      "description": "Lists J. Frank Coss on the Farmer–Labor and La Follette line and Louis E. Leeder as the Socialist candidate.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1924_GOV_COUNTS",
+      "title": "Colorado election for governor, November 4, 1924",
+      "publisher": "Elections Archive",
+      "kind": "Election returns",
+      "url": "https://electionsarchive.com/us/co/1924-11-04-general/governor",
+      "description": "Transcribes the statewide total for Coss and the results of the other candidates.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1924_SEN_SHORT",
+      "title": "Colorado general election of 1924, U.S. Senate short term",
+      "publisher": "Colorado Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://historicalelectiondata.coloradosos.gov/contest/21913",
+      "description": "Identifies Charles T. Philp as the Farmer–Labor candidate for the unexpired term.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_1924_SEN_LONG",
+      "title": "Colorado election for the full U.S. Senate term, November 4, 1924",
+      "publisher": "Elections Archive",
+      "kind": "Election returns",
+      "url": "https://electionsarchive.com/us/co/1924-11-04-general/senate",
+      "description": "Lists Morton Alexander and his votes in the separate contest for the regular term.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_LAFOLLETTE_POSTER",
+      "title": "Progressive for President Robert M. La Follette",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Campaign poster",
+      "url": "https://www.loc.gov/item/2011647874/",
+      "description": "A 1924 Progressive campaign poster centers an Underwood & Underwood portrait of La Follette between Liberty Bells.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_FL_LAFOLLETTE_RADIO",
+      "title": "Robert M. La Follette at his first radio campaign speech",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/pictures/item/2016849480/",
+      "description": "The National Photo Company record dates the image to September 1, 1924.",
+      "profiles": [
+        "Farmer–Labor Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_LUNN_PORTRAIT",
+      "title": "George R. Lunn, Bain News Service portrait",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/pictures/item/ggb2006006064/",
+      "description": "Portrait of the Schenectady mayor, preserved in the George Grantham Bain Collection.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_STRIKERS_CITY_HALL",
+      "title": "Schenectady welcomes Little Falls textile strikers at City Hall",
+      "publisher": "International Socialist Review, via Wikimedia Commons",
+      "kind": "Contemporary photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Schenectady_Socialists_Welcoming_Little_Falls_Strikers_at_City_Hall.png",
+      "description": "A February 1913 Socialist periodical published this photograph of the strikers’ visit to Schenectady.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_COUNTY_HISTORY",
+      "title": "George Lunn and the Socialist victory in Schenectady",
+      "publisher": "Schenectady County Historical Society",
+      "kind": "Local historical research",
+      "url": "https://schenectadyhistorical.org/wp-content/uploads/2020/04/2020-2.pdf#page=4",
+      "description": "Reviews the election, city services and George Lunn’s role at Little Falls using the local history by Bill Buell.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_GE_LABOR",
+      "title": "The Old GE, chapter 6, Pragmatists, 1911–1920",
+      "publisher": "Schenectady Digital History Archive",
+      "kind": "Historical monograph",
+      "url": "https://www.schenectadyhistory.org/ge/oldge/06.html",
+      "description": "Connects General Electric’s growth in Schenectady with organized labor and the local Socialist Party.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_ELECTED",
+      "title": "Officials of the City of Schenectady",
+      "publisher": "Schenectady County Public Library",
+      "kind": "Municipal officeholder register",
+      "url": "https://www.schenectadyhistory.org/schenectady/officials.html",
+      "description": "Lists mayors and other elected officials by term, allowing the two Lunn administrations to be distinguished.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_LITTLE_FALLS",
+      "title": "1912 Little Falls Textile Strike",
+      "publisher": "Little Falls Historical Society Museum",
+      "kind": "Historical exhibit",
+      "url": "https://littlefallshistoricalsociety.org/museum-exhibit/1912-little-falls-textile-strike/",
+      "description": "Follows the immigrant mill workers, organizers and the public-speaking case that brought Lunn into the conflict.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_LUNN_TELEGRAM",
+      "title": "Lunn in jail sends protest to the Tribune",
+      "publisher": "New-York Tribune, via Library of Congress",
+      "kind": "Contemporary newspaper and first-person statement",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_naismith_ver01/data/sn83030214/00206531599/1912111601/0343.pdf#page=1",
+      "description": "Prints Lunn’s November 1912 telegram about the arrest and the right to speak publicly in Little Falls.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_SCH_LUNN_HOUSE",
+      "title": "George Richard Lunn, congressional biography",
+      "publisher": "U.S. House of Representatives, History, Art & Archives",
+      "kind": "Legislative biography",
+      "url": "https://history.house.gov/People/Listing/L/LUNN%2C-George-Richard-%28L000518%29/",
+      "description": "Identifies Lunn’s mayoral terms and his later service in Congress as a Democrat.",
+      "profiles": [
+        "Socialist Party of Schenectady"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_CAMP_1910",
+      "title": "Socialist Encampment, September 1910",
+      "publisher": "Oklahoma Historical Society, via The Gateway to Oklahoma History",
+      "kind": "Archival photograph",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc1618019/",
+      "description": "Tom M. Greenwood photographed a group at the September 2–5 gathering. The date is written on the print.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_FARM_PAMPHLET",
+      "title": "Socialism for the Farmer Who Farms the Farm",
+      "publisher": "National Rip-Saw Publishing Co., University of Illinois Library, via Internet Archive",
+      "kind": "Contemporary pamphlet",
+      "url": "https://archive.org/download/socialismforfarm00amer/socialismforfarm00amer.pdf#page=5",
+      "description": "The cover of Oscar Ameringer’s 1912 pamphlet identifies its intended audience and the ten-cent selling price. The digitized copy includes the full pamphlet.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_TICKET_1914",
+      "title": "Oklahoma State Register lists the 1914 Socialist nominees",
+      "publisher": "The Gateway to Oklahoma History",
+      "kind": "Contemporary newspaper",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc169449/m1/1/",
+      "description": "The front page names gubernatorial nominee Fred W. Holt and the statewide and district nominees.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_OVERVIEW",
+      "title": "Socialist Party",
+      "publisher": "Oklahoma Historical Society, Encyclopedia of Oklahoma History and Culture",
+      "kind": "Historical research",
+      "url": "https://www.okhistory.org/publications/enc/entry.php?entry=SO001",
+      "description": "Follows the territorial locals, regional farm program, election successes and decline during the First World War.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_BRA",
+      "title": "Winnie Estelle Shirley Branstetter",
+      "publisher": "Oklahoma Historical Society, Encyclopedia of Oklahoma History and Culture",
+      "kind": "Historical biography",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=BR007",
+      "description": "Describes Branstetter’s Socialist Party roles, organizing among women, and work for suffrage.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_WOMEN",
+      "title": "Capitalizing on the Woman Question",
+      "publisher": "Oklahoma Politics, Oklahoma State University Library",
+      "kind": "Historical research",
+      "url": "https://ojs.library.okstate.edu/osu/index.php/OKPolitics/article/view/471",
+      "description": "Studies the work of Branstetter, Kate Richards O’Hare and Caroline Lowe in organizing women into the Oklahoma party.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_AMERINGER",
+      "title": "Oscar Ameringer",
+      "publisher": "Oklahoma Historical Society, Encyclopedia of Oklahoma History and Culture",
+      "kind": "Historical biography",
+      "url": "https://www.okhistory.org/publications/enc/entry.php?entry=AM014",
+      "description": "Connects the Socialist editor and organizer with the Oklahoma Renters’ Union and the campaign for tenant farmers.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_CANVASS_1914",
+      "title": "Oklahoma general election results, 1914–1916",
+      "publisher": "Oklahoma State Election Board",
+      "kind": "Official election returns",
+      "url": "https://oklahoma.gov/content/dam/ok/en/elections/election-results/results-prior-to-1980/1914-1916-results.pdf#page=19",
+      "description": "The 1914 gubernatorial table records Holt’s 52,703 votes and identifies the other statewide candidates.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_SOC_REBELLION",
+      "title": "Green Corn Rebellion",
+      "publisher": "Oklahoma Historical Society, Encyclopedia of Oklahoma History and Culture",
+      "kind": "Historical research",
+      "url": "https://www.okhistory.org/publications/enc/entry?entryname=GREEN+CORN+REBELLION",
+      "description": "Identifies the Working Class Union and the 1917 anti-draft rising, providing organizational context for the separate decline of the state Socialist Party.",
+      "profiles": [
+        "Socialist Party of Oklahoma"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_EL_PASO",
+      "title": "Reies López Tijerina and Rodolfo Gonzales at a march in El Paso",
+      "publisher": "U.S. Commission on Civil Rights, Civil Rights Digest",
+      "kind": "Archival photograph and contemporary report",
+      "url": "https://www.usccr.gov/files/historical/1968/68-008.pdf#page=16",
+      "description": "The spring 1968 issue reproduces the march photograph on printed page 14 and identifies participants and the conference in the caption on the following page.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_POSTER_1968",
+      "title": "Elect Tijerina for Governor of New Mexico, 1968",
+      "publisher": "Tijerina for Governor Committee, reproduced in A History of Chicanos and Latinos in the United States",
+      "kind": "Campaign poster",
+      "url": "https://lemoorecollege.edu/oer/documents/a-history-of-chicanos-and-latinos-in-the-united-states-1778082864.pdf#page=112",
+      "description": "The reproduction credits the People’s Constitutional Party and identifies the original campaign poster as public domain.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_TREATY",
+      "title": "Treaty of Guadalupe Hidalgo, 1848",
+      "publisher": "National Archives",
+      "kind": "Treaty",
+      "url": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo",
+      "description": "The treaty text supplies the property provisions that later land-grant organizers invoked.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_LAND",
+      "title": "Treaty of Guadalupe Hidalgo and New Mexico community land-grant claims",
+      "publisher": "U.S. Government Accountability Office",
+      "kind": "Government research",
+      "url": "https://www.gao.gov/assets/a157551.html",
+      "description": "Explains the distinction between community land grants and other property claims, and summarizes the subsequent history of federal adjudication.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_CONVENTION",
+      "title": "La Raza reports the founding of the People’s Constitutional Party",
+      "publisher": "La Raza, August 15, 1968, in the Raza Unida Convention newspaper archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.razaunidaconvention.com/uploads/7/3/0/0/73006281/vol_1__no_15___08-15-68.pdf#page=14",
+      "description": "Reports the Alianza-backed convention, the gubernatorial nomination and the organizers’ efforts to obtain a place on the ballot.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_COURT_1968",
+      "title": "State ex rel. Chavez v. Evans, 446 P.2d 445 (1968)",
+      "publisher": "New Mexico Supreme Court, via Justia",
+      "kind": "Court decision",
+      "url": "https://law.justia.com/cases/new-mexico/supreme-court/1968/8746-0.html",
+      "description": "Records the eligibility and certification challenges raised by eight nominees and distinguishes the ruling for each candidate.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_ABSENTEE",
+      "title": "People’s Constitutional Party challenges New Mexico election",
+      "publisher": "Gallup Independent, November 1, 1968, via NewspaperArchive",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperarchive.com/new-mexico-gallup-independent-nov-01-1968-p-1/",
+      "description": "Reports a later federal complaint alleging that party nominees had been omitted from absentee ballots.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
+    },
+    {
+      "id": "LOCAL_NM_PCP_POSTER_RECORD",
+      "title": "Elect Tijerina Advertisement",
+      "publisher": "University of New Mexico Center for Southwest Research",
+      "kind": "Archival catalog record",
+      "url": "https://nmdigital.unm.edu/digital/collection/kkpc/id/150/",
+      "description": "Catalogs the Tijerina gubernatorial advertisement in the Karl Kernberger Pictorial Collection.",
+      "profiles": [
+        "People’s Constitutional Party of New Mexico"
+      ]
     }
   ];
   const additions = [
@@ -6511,6 +6984,472 @@
       "coverage": {
         "stateCodes": [
           "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-party-of-illinois",
+      "title": "Farmer–Labor Party of Illinois",
+      "aliases": [
+        "Illinois Farmer Labor Party",
+        "Labor Party of Illinois",
+        "Illinois State Labor Party",
+        "John H. Walker for governor"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1918 organizing · 1919 municipal campaigns · 1920 statewide ticket",
+      "scopeLabel": "Illinois · state and municipal campaigns",
+      "summary": "Chicago unionists, Bloomington labor activists and downstate miners tried independent tickets after World War I. The Illinois Labor Party broadened into Farmer–Labor and nominated John H. Walker for governor in 1920.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-party-of-illinois-chicago-unions-enter-city-politics",
+          "heading": "Chicago unions enter city politics",
+          "paragraphs": [
+            "Chicago Federation of Labor leaders backed independent political action in late 1918. In the 1919 mayoral race, the Cook County Labor Party nominated federation president John Fitzpatrick. The platform called for collective bargaining, an eight-hour day, equal treatment for women and men in industry, and public ownership of utilities. Fitzpatrick received about eight percent of the vote. The federation’s newspaper, The New Majority, introduced labor’s proposals to readers beyond the unions. [LOCAL_IL_FL_RURAL; LOCAL_IL_FL_MAJORITY; LOCAL_IL_FL_FITZ_BIO; LOCAL_IL_FL_FITZ_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/john-fitzpatrick-national-photo-company.jpg",
+            "width": 835,
+            "height": 1024,
+            "sourceId": "LOCAL_IL_FL_FITZ_PORTRAIT",
+            "alt": "John Fitzpatrick stands in a doorway in a dark three-piece suit and bow tie.",
+            "caption": "A later portrait of John Fitzpatrick, the Chicago Federation of Labor leader who ran for mayor on the 1919 labor ticket.",
+            "credit": "National Photo Company, Library of Congress",
+            "rights": "No known restrictions on publication."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-illinois-bloomington-tests-a-local-ticket",
+          "heading": "Bloomington tests a local ticket",
+          "paragraphs": [
+            "On April 1, 1919, Bloomington’s Labor Party ran tailor-union leader John B. Lennon for mayor and four union members for city commissioner. Their campaign asked for municipal ownership of utilities, better sanitation and free school textbooks. The slate lost. In Springfield on April 10, delegates formed the Labor Party of Illinois and elected Bloomington candidate Louis Salch to its executive board. The two April events show how a local slate fed into a statewide organization. [LOCAL_IL_FL_BLOOMINGTON; LOCAL_IL_FL_RURAL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/bloomington-labors-choice-1919.webp",
+            "width": 400,
+            "height": 231,
+            "sourceId": "LOCAL_IL_FL_BLOOMINGTON",
+            "alt": "The Labor’s Choice handbill places John B. Lennon’s portrait between four candidates for Bloomington city commissioner.",
+            "caption": "The Bloomington labor slate nominated John B. Lennon for mayor and James Nevin, Louis Salch, Frank Morgan and George Meyers for commissioner.",
+            "credit": "Bloomington Labor Party (designer and photographers uncredited), Illinois State University Archives, via Bloomington–Normal Trades and Labor Assembly",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-illinois-building-a-statewide-farmer-labor-ticket",
+          "heading": "Building a statewide Farmer–Labor ticket",
+          "paragraphs": [
+            "The state movement sought farm support as it took the Farmer–Labor name. In 1920, the ticket ran John H. Walker for governor, Lennon for state treasurer and Fitzpatrick for the U.S. Senate. Walker had organized coal miners and led the state labor federation. A published statewide tabulation gives him 56,480 votes, about 2.7 percent. The Socialist Party fielded Andrew Lafin on a separate line. [LOCAL_IL_FL_WALKER_BIO; LOCAL_IL_FL_GOV_RETURNS; LOCAL_IL_FL_BLOOMINGTON; LOCAL_IL_FL_RURAL; LOCAL_IL_FL_WALKER_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/john-h-walker-illinois-council-defense.jpg",
+            "width": 406,
+            "height": 590,
+            "sourceId": "LOCAL_IL_FL_WALKER_PORTRAIT",
+            "alt": "A cropped photograph shows John H. Walker in a dark coat and tie in front of a stone wall.",
+            "caption": "This detail from the wartime Illinois State Council of Defense photograph shows Walker before his 1920 campaign for governor.",
+            "credit": "International Film Service, National Archives, cropped from the group photograph via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-illinois-where-the-ticket-drew-support",
+          "heading": "Where the ticket drew support",
+          "paragraphs": [
+            "Returns from mining counties gave the statewide slate a different base from its Chicago origins. Historian Mary Barford’s county comparisons show appreciable support in Macoupin, Williamson and Saline counties, where labor organizing among coal miners gave the ticket a foothold. The city newspaper, the Bloomington handbill and those county results document three different ways labor organizers tried to reach voters. [LOCAL_IL_FL_RURAL; LOCAL_IL_FL_MAJORITY; LOCAL_IL_FL_BLOOMINGTON]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IL_FL_BLOOMINGTON",
+        "LOCAL_IL_FL_FITZ_PORTRAIT",
+        "LOCAL_IL_FL_WALKER_PORTRAIT",
+        "LOCAL_IL_FL_RURAL",
+        "LOCAL_IL_FL_MAJORITY",
+        "LOCAL_IL_FL_WALKER_BIO",
+        "LOCAL_IL_FL_GOV_RETURNS",
+        "LOCAL_IL_FL_FITZ_BIO"
+      ],
+      "relatedIds": [
+        "aph-farmer-labor-party-of-the-united-states-1920",
+        "aph-farmer-labor-party-of-colorado",
+        "aph-farmer-labor-party-of-washington"
+      ],
+      "timelineYear": 1920,
+      "indexedPeriod": {
+        "from": 1918,
+        "to": 1920
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-party-of-colorado",
+      "title": "Farmer–Labor Party of Colorado",
+      "aliases": [
+        "Colorado Farmer Labor Party",
+        "Colorado Farmer-Labor and La Follette",
+        "W. P. Collins Farmer-Labor Socialist",
+        "J. Frank Coss Colorado",
+        "Colorado La Follette ticket 1924"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "State tickets in 1920 and 1924",
+      "scopeLabel": "Colorado · statewide coalition campaigns",
+      "summary": "Colorado returns record a Farmer–Labor and Socialist candidacy in 1920 and a Farmer–Labor and La Follette line in 1924. Separate Senate races show how the coalition used different ballot names in the same election.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-party-of-colorado-two-candidates-named-collins",
+          "heading": "Two candidates named Collins in 1920",
+          "paragraphs": [
+            "Colorado’s 1920 governor returns list W. P. Collins under Farmer–Labor and Socialist affiliations. A published tabulation counts 9,802 votes for him. James M. Collins was the Democratic nominee, and Republican incumbent Oliver H. Shoup won the election. Reading the candidate names with their party labels prevents a short reference to “Collins” from combining the two campaigns. [LOCAL_CO_FL_1920_GOV; LOCAL_CO_FL_1920_COUNTS]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-party-of-colorado-the-1924-coalition-ballot",
+          "heading": "The 1924 coalition ballot",
+          "paragraphs": [
+            "A June 1924 report in The Daily Worker described Denver unionists, Socialists and Workers Party organizers meeting to launch an Independent Labor Party. By November, the state returns show a Farmer–Labor and La Follette line for both Robert M. La Follette for president and J. Frank Coss for governor. Coss received 10,843 votes, about 3.2 percent statewide. The state recorded Louis E. Leeder’s Socialist candidacy separately. [LOCAL_CO_FL_DENVER_1924; LOCAL_CO_FL_1924_PRES; LOCAL_CO_FL_1924_GOV; LOCAL_CO_FL_1924_GOV_COUNTS; LOCAL_CO_FL_LAFOLLETTE_POSTER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/lafollette-progressive-campaign-poster-1924.jpg",
+            "width": 772,
+            "height": 1024,
+            "sourceId": "LOCAL_CO_FL_LAFOLLETTE_POSTER",
+            "alt": "A sepia campaign poster shows Robert M. La Follette surrounded by Liberty Bells and calls him the Progressive candidate for president.",
+            "caption": "The national campaign used the Progressive name on this poster. Colorado’s official totals list La Follette under Farmer–Labor and La Follette.",
+            "credit": "Underwood & Underwood (portrait), Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-colorado-two-senate-contests",
+          "heading": "Two Senate contests in one election",
+          "paragraphs": [
+            "Colorado voted separately for a full U.S. Senate term and for a short term in 1924. Morton Alexander was the Farmer–Labor nominee for the full term and drew 16,039 votes. Charles T. Philp was the party’s nominee for the short term. The two contests give separate measures of the state coalition’s support and explain why the returns record two Farmer–Labor candidates for the Senate. [LOCAL_CO_FL_1924_SEN_LONG; LOCAL_CO_FL_1924_SEN_SHORT]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-party-of-colorado-state-and-national-campaigns",
+          "heading": "State and national campaigns",
+          "paragraphs": [
+            "The national Progressive campaign gave the Colorado ticket a familiar presidential name. The state’s governor and Senate choices still appeared in separate contests with their own party labels. Comparing the poster, the photograph of La Follette at the microphone and the state returns shows how a national campaign and a state ballot could present the same coalition differently. [LOCAL_CO_FL_LAFOLLETTE_RADIO; LOCAL_CO_FL_LAFOLLETTE_POSTER; LOCAL_CO_FL_1924_PRES; LOCAL_CO_FL_1924_SEN_SHORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/lafollette-first-radio-campaign-speech-1924.jpg",
+            "width": 746,
+            "height": 1024,
+            "sourceId": "LOCAL_CO_FL_LAFOLLETTE_RADIO",
+            "alt": "Robert M. La Follette gestures with both hands beside a round radio microphone.",
+            "caption": "The Library of Congress identifies this photograph as La Follette’s first radio campaign speech in September 1924.",
+            "credit": "National Photo Company, Library of Congress",
+            "rights": "No known restrictions on publication."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CO_FL_1920_GOV",
+        "LOCAL_CO_FL_1920_COUNTS",
+        "LOCAL_CO_FL_DENVER_1924",
+        "LOCAL_CO_FL_1924_PRES",
+        "LOCAL_CO_FL_1924_GOV",
+        "LOCAL_CO_FL_1924_GOV_COUNTS",
+        "LOCAL_CO_FL_1924_SEN_SHORT",
+        "LOCAL_CO_FL_1924_SEN_LONG",
+        "LOCAL_CO_FL_LAFOLLETTE_POSTER",
+        "LOCAL_CO_FL_LAFOLLETTE_RADIO"
+      ],
+      "relatedIds": [
+        "aph-farmer-labor-party-of-the-united-states-1920",
+        "aph-progressive-party-and-la-follette-campaign-of-1924",
+        "aph-farmer-labor-party-of-illinois",
+        "aph-farmer-labor-party-of-washington"
+      ],
+      "timelineYear": 1924,
+      "indexedPeriod": {
+        "from": 1920,
+        "to": 1924
+      },
+      "coverage": {
+        "stateCodes": [
+          "CO"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-schenectady",
+      "title": "Socialist Party of Schenectady",
+      "aliases": [
+        "Schenectady Socialists",
+        "Schenectady Socialist Party",
+        "George R. Lunn Socialist mayor",
+        "Socialist Party of America in Schenectady",
+        "Electric City Socialists"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "Municipal campaigns of 1911–1915 and the 1912 textile strike",
+      "scopeLabel": "New York · Schenectady municipal politics",
+      "summary": "Schenectady Socialists elected minister George R. Lunn mayor in 1911 and won city council seats. City services and the Little Falls textile strike tested what a local Socialist administration could do.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-schenectady-an-industrial-city-elects-a-socialist",
+          "heading": "An industrial city elects a Socialist",
+          "paragraphs": [
+            "General Electric dominated the industrial landscape of Schenectady. Local Socialists organized through some of the city’s unions and drew in Protestant minister George R. Lunn, who had founded the United People’s Church. In 1911 the party won the mayoralty and several council seats. The victory gave local organizers control of municipal offices even as General Electric remained the city’s largest industrial employer. [LOCAL_NY_SCH_GE_LABOR; LOCAL_NY_SCH_COUNTY_HISTORY; LOCAL_NY_SCH_LUNN_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/george-lunn-bain-news-service.jpg",
+            "width": 416,
+            "height": 550,
+            "sourceId": "LOCAL_NY_SCH_LUNN_PORTRAIT",
+            "alt": "George R. Lunn faces the camera in a dark jacket and stiff white collar.",
+            "caption": "George R. Lunn led Schenectady’s Socialist ticket to victory in 1911 and returned to the mayoralty after the 1915 election.",
+            "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress",
+            "rights": "No known restrictions on publication."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-schenectady-city-services-as-political-work",
+          "heading": "City services as political work",
+          "paragraphs": [
+            "The administration raised the minimum daily pay for municipal employees working an eight-hour day. It also pursued free garbage collection, a disposal plant, new school buildings, parks and a city planning commission. The program made city employees’ wages and the delivery of everyday services part of the same political experiment. [LOCAL_NY_SCH_COUNTY_HISTORY; LOCAL_NY_SCH_ELECTED]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-schenectady-the-little-falls-textile-strike",
+          "heading": "The Little Falls textile strike",
+          "paragraphs": [
+            "In 1912, textile workers in nearby Little Falls struck over pay. The Industrial Workers of the World helped organize a workforce that included many immigrant women. Lunn spoke in support of the workers and was jailed after his refusal to pay a fine for violating a local ordinance. His published telegram defended the right to speak in the streets. In Schenectady, the party welcomed a delegation of strikers at City Hall. [LOCAL_NY_SCH_LITTLE_FALLS; LOCAL_NY_SCH_LUNN_TELEGRAM; LOCAL_NY_SCH_STRIKERS_CITY_HALL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/schenectady-city-hall-welcomes-little-falls-strikers.png",
+            "width": 1016,
+            "height": 839,
+            "sourceId": "LOCAL_NY_SCH_STRIKERS_CITY_HALL",
+            "alt": "Strikers and supporters gather on City Hall steps in Schenectady, some holding signs and wearing sashes.",
+            "caption": "International Socialist Review published this photograph of Schenectady Socialists welcoming Little Falls textile strikers.",
+            "credit": "International Socialist Review (photographer uncredited), via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-schenectady-a-second-term-and-a-party-change",
+          "heading": "A second term and a party change",
+          "paragraphs": [
+            "The municipal register records Lunn’s first term in 1912–1913 and his return after the 1915 election. He later ran for Congress as a Democrat and entered the U.S. House in 1917. The local ticket, his city administrations and his later congressional affiliation each belong to a specific election and office. [LOCAL_NY_SCH_ELECTED; LOCAL_NY_SCH_LUNN_HOUSE; LOCAL_NY_SCH_COUNTY_HISTORY]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_SCH_LUNN_PORTRAIT",
+        "LOCAL_NY_SCH_STRIKERS_CITY_HALL",
+        "LOCAL_NY_SCH_COUNTY_HISTORY",
+        "LOCAL_NY_SCH_GE_LABOR",
+        "LOCAL_NY_SCH_ELECTED",
+        "LOCAL_NY_SCH_LITTLE_FALLS",
+        "LOCAL_NY_SCH_LUNN_TELEGRAM",
+        "LOCAL_NY_SCH_LUNN_HOUSE"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-reading",
+        "aph-milwaukee-fusion-ticket"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1911,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-oklahoma",
+      "title": "Socialist Party of Oklahoma",
+      "aliases": [
+        "Oklahoma Socialists",
+        "Oklahoma Socialist Party",
+        "Socialist Party of America in Oklahoma",
+        "Fred W. Holt Socialist ticket",
+        "Oklahoma territorial Socialists"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "Territorial organizing through the 1910s",
+      "scopeLabel": "Oklahoma · rural locals, county offices and statewide campaigns",
+      "summary": "Oklahoma Socialists organized among tenants and small farmers before statehood and developed a strong rural following. Fred W. Holt won about one vote in five for governor in 1914.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-oklahoma-socialist-organizing-before-statehood",
+          "heading": "Socialist organizing before statehood",
+          "paragraphs": [
+            "Organizing began in the territorial period, with early branches in Grant and Kay counties near Kansas. By statehood in 1907 the party had established bases in southern and western Oklahoma. Rural encampments brought supporters and families together for speeches, discussion and social events. Organizers used the language of farm independence, cooperation and Christian moral obligation to explain their program. [LOCAL_OK_SOC_OVERVIEW; LOCAL_OK_SOC_CAMP_1910]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-oklahoma-tenancy-wages-and-suffrage",
+          "heading": "Tenancy, wages and suffrage",
+          "paragraphs": [
+            "The Oklahoma party argued that people who farmed the land for a living had a place in a working-class party. Its organizers attacked high rents, interest and the crop-lien system that let creditors claim the next harvest. Oscar Ameringer helped found the Oklahoma Renters’ Union in 1909 and addressed working farmers directly in a 1912 pamphlet. Winnie Branstetter, a party officer, recruited women and advocated for suffrage so they could participate directly in elections. [LOCAL_OK_SOC_OVERVIEW; LOCAL_OK_SOC_AMERINGER; LOCAL_OK_SOC_FARM_PAMPHLET; LOCAL_OK_SOC_BRA; LOCAL_OK_SOC_WOMEN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oscar-ameringer-socialism-for-the-farmer-1912.jpg",
+            "width": 621,
+            "height": 1120,
+            "sourceId": "LOCAL_OK_SOC_FARM_PAMPHLET",
+            "alt": "The cover of Oscar Ameringer’s 1912 pamphlet reads “Socialism for the Farmer Who Farms the Farm” and lists a price of ten cents.",
+            "caption": "Oscar Ameringer’s ten-cent pamphlet of 1912 took the Socialist case directly to working farmers.",
+            "credit": "Oscar Ameringer, National Rip-Saw Publishing Co., University of Illinois Library, via Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-oklahoma-a-statewide-ticket-in-1914",
+          "heading": "A statewide ticket in 1914",
+          "paragraphs": [
+            "The Socialist slate covered state and district offices in 1914. The Oklahoma State Register named Fred W. Holt of McAlester for governor and George G. Hamilton for lieutenant governor. The official statewide returns counted 52,703 votes for Holt, about one in five gubernatorial votes. Socialists also won numerous county and local offices, making the success broader than the statewide vote for governor. [LOCAL_OK_SOC_TICKET_1914; LOCAL_OK_SOC_CANVASS_1914; LOCAL_OK_SOC_OVERVIEW]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oklahoma-state-register-socialist-slate-1914.jpg",
+            "width": 1500,
+            "height": 1861,
+            "sourceId": "LOCAL_OK_SOC_TICKET_1914",
+            "alt": "The far-right column of this Oklahoma State Register front page lists the 1914 Socialist nominees, including Fred W. Holt.",
+            "caption": "The Socialist ticket appears in the far-right column alongside reports on the major-party nominations.",
+            "credit": "Oklahoma State Register, via The Gateway to Oklahoma History",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-oklahoma-war-and-the-decline-of-the-party",
+          "heading": "War and the decline of the party",
+          "paragraphs": [
+            "The First World War and the repression of antiwar activism weakened the party. The Working Class Union organized the 1917 Green Corn Rebellion, a separate episode from the Socialists’ statewide campaigns. Later farm and labor organizers worked through other organizations, including the Farmer–Labor Reconstruction League. These records describe different ways rural Oklahomans tried to gain political power. [LOCAL_OK_SOC_OVERVIEW; LOCAL_OK_SOC_REBELLION]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OK_SOC_CAMP_1910",
+        "LOCAL_OK_SOC_FARM_PAMPHLET",
+        "LOCAL_OK_SOC_TICKET_1914",
+        "LOCAL_OK_SOC_OVERVIEW",
+        "LOCAL_OK_SOC_BRA",
+        "LOCAL_OK_SOC_WOMEN",
+        "LOCAL_OK_SOC_AMERINGER",
+        "LOCAL_OK_SOC_CANVASS_1914",
+        "LOCAL_OK_SOC_REBELLION"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-farmer-labor-reconstruction-league-of-oklahoma",
+        "aph-socialist-party-of-butte",
+        "aph-socialist-party-of-reading"
+      ],
+      "timelineYear": 1914,
+      "indexedPeriod": {
+        "from": 1902,
+        "to": 1917
+      },
+      "coverage": {
+        "stateCodes": [
+          "OK"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-constitutional-party-of-new-mexico",
+      "title": "People’s Constitutional Party of New Mexico",
+      "aliases": [
+        "People’s Constitutional Party",
+        "People’s Constitutional Party 1968",
+        "New Mexico People’s Constitutional Party",
+        "Reies López Tijerina for governor",
+        "Alianza electoral campaign"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1968 organizing convention and election challenges",
+      "scopeLabel": "New Mexico · state and district ballot organization",
+      "summary": "The land-grant movement around Reies López Tijerina organized a statewide slate in 1968. A New Mexico Supreme Court ruling kept its gubernatorial ticket off the ballot while requiring certification of five other nominees.",
+      "sections": [
+        {
+          "id": "aph-peoples-constitutional-party-of-new-mexico-land-grants-and-the-alianza",
+          "heading": "Land grants and the Alianza",
+          "paragraphs": [
+            "In northern New Mexico, descendants of communities established under Spanish and Mexican rule pressed claims to land once held or used in common. The Alianza Federal de Mercedes, led by Reies López Tijerina, invoked the property protections of the 1848 Treaty of Guadalupe Hidalgo. A federal review traces how later surveys and adjudication shaped those disputes. The Alianza’s organizing brought land-grant issues into a wider movement for Mexican American civil rights. [LOCAL_NM_PCP_TREATY; LOCAL_NM_PCP_LAND; LOCAL_NM_PCP_EL_PASO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/tijerina-and-gonzales-el-paso-civil-rights-digest.jpg",
+            "width": 1071,
+            "height": 949,
+            "sourceId": "LOCAL_NM_PCP_EL_PASO",
+            "alt": "Marchers in El Paso walk beneath a sign reading Justice, Not War. The federal publication identifies Reies López Tijerina and Rodolfo Gonzales in the group.",
+            "caption": "The Civil Rights Digest identified Tijerina and Rodolfo “Corky” Gonzales in a march to a La Raza Unida conference in El Paso.",
+            "credit": "U.S. Commission on Civil Rights, Civil Rights Digest (photographer uncredited)",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-constitutional-party-of-new-mexico-the-1968-convention-and-campaign",
+          "heading": "The 1968 convention and campaign",
+          "paragraphs": [
+            "In August 1968, La Raza reported that the Alianza had formed a political arm, the People’s Constitutional Party, and nominated Tijerina for governor. The account described more than a hundred convention participants from five counties. The campaign poster appealed to poor voters, invoked the state constitution and advertised the November 5 election. The print gives a firsthand view of what the campaign hoped to put before voters. [LOCAL_NM_PCP_CONVENTION; LOCAL_NM_PCP_POSTER_1968; LOCAL_NM_PCP_POSTER_RECORD]"
+          ],
+          "image": {
+            "src": "/assets/party-history/reies-tijerina-for-governor-poster-1968.jpg",
+            "width": 830,
+            "height": 1309,
+            "sourceId": "LOCAL_NM_PCP_POSTER_1968",
+            "alt": "Reies López Tijerina’s portrait fills a campaign poster asking New Mexicans to elect him governor on the People’s Constitutional Party line.",
+            "caption": "The campaign asked voters to elect Tijerina on November 5, 1968. His nomination was later denied certification.",
+            "credit": "Tijerina for Governor Committee, People’s Constitutional Party (designer and photographer uncredited)",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-constitutional-party-of-new-mexico-what-the-court-certified",
+          "heading": "What the court certified",
+          "paragraphs": [
+            "In State ex rel. Chavez v. Evans, eight nominees asked the New Mexico Supreme Court to order certification. The court held that the federal felony conviction on appeal made Tijerina ineligible under the state rules then in force. The joint ballot for governor and lieutenant governor also kept his running mate José Alfredo Maestas off the ticket. The court ordered certification of five of the other nominees and declined to order certification of Preston Monongye. [LOCAL_NM_PCP_COURT_1968]",
+            "Near election day the Gallup Independent reported a separate federal complaint alleging that some party candidates were left off absentee ballots. The court opinion and the November report document different stages of certification and ballot access. [LOCAL_NM_PCP_COURT_1968; LOCAL_NM_PCP_ABSENTEE]"
+          ]
+        },
+        {
+          "id": "aph-peoples-constitutional-party-of-new-mexico-links-beyond-new-mexico",
+          "heading": "Links beyond New Mexico",
+          "paragraphs": [
+            "The land-grant campaign had allies beyond the state. New York’s Freedom and Peace Party listed Tijerina among Dick Gregory’s sponsors in its presidential brochure and identified him by his New Mexico gubernatorial candidacy. The two organizations used separate ballots. The brochure preserves a connection between them during the 1968 election. [LOCAL_NY_FPE_BROCHURE_PLATFORM; LOCAL_NM_PCP_CONVENTION]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NM_PCP_EL_PASO",
+        "LOCAL_NM_PCP_POSTER_1968",
+        "LOCAL_NM_PCP_TREATY",
+        "LOCAL_NM_PCP_LAND",
+        "LOCAL_NM_PCP_CONVENTION",
+        "LOCAL_NM_PCP_COURT_1968",
+        "LOCAL_NM_PCP_ABSENTEE",
+        "LOCAL_NM_PCP_POSTER_RECORD",
+        "LOCAL_NY_FPE_BROCHURE_PLATFORM"
+      ],
+      "relatedIds": [
+        "aph-raza-unida-party",
+        "aph-freedom-and-peace-party-of-new-york",
+        "aph-freedom-now-party"
+      ],
+      "timelineYear": 1968,
+      "indexedPeriod": {
+        "from": 1968,
+        "to": 1968
+      },
+      "coverage": {
+        "stateCodes": [
+          "NM"
         ]
       }
     }
