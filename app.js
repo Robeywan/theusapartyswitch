@@ -46,7 +46,6 @@ $('#flag-info-toggle').setAttribute('aria-describedby', 'flag-description');
 $('#flag-info-toggle').insertAdjacentHTML('afterend', '<span class="sr-only" id="flag-description"></span>');
 $('#next-year').setAttribute('aria-label', 'Next year, forward 1 yr');
 for (const [view, path, label] of [
-  ['evolution', 'years', 'Browse the timeline by year'],
   ['library', 'sources', 'Browse the complete source index'],
   ['guide', 'guide', 'Open the full reading guide']
 ]) {
@@ -534,7 +533,45 @@ function renderState(panel, e) {
    heading.scrollIntoView({block: 'start', behavior: 'instant'});
  };
 }
-function renderEvolution(){let sel=$('#evolution-select'),c=C.find(x=>x.id===sel.value);if(!c||model.view!=='evolution')c=chapter();if(!sel.dataset.userSelected)c=chapter();sel.value=c.id;let d=c.democrats||'',r=c.republicans||'';$('#evolution-content').innerHTML=`<div class="evolution-period-intro"><p class="eyebrow">${esc(c.year)}${c.endYear?'—'+esc(c.endYear):''} · ${esc(c.era||era(c.year))}</p><h2>${esc(c.title)}</h2><p class="lead">${citationText(c.summary)}</p></div><div class="evolution-grid"><article class="evolution-card"><p class="eyebrow">${c.year<1828?'ORIGINS AND PREDECESSORS':'DEMOCRATIC COALITION'}</p><h2>${c.year<1828?'Before the modern Democrats':'Democratic Party'}</h2>${paragraphs(d||'Read the period narrative below for the organizations and factions operating at this date.')}</article><article class="evolution-card"><p class="eyebrow">${c.year<1854?'EARLIER RIVALS':'REPUBLICAN COALITION'}</p><h2>${c.year<1854?'Before the modern Republicans':'Republican Party'}</h2>${paragraphs(r||'The modern Republican Party formed in the 1850s. Earlier organizations used different party identities.')}</article></div><article class="full-narrative"><p class="eyebrow">HOW CHANGE HAPPENED</p><h2>Coalitions in context</h2>${paragraphs(c.coalition||c.summary)}${paragraphs(c.body)}<h3>Explore the evidence</h3>${chapterSources(c).map(s=>sourceCard(s,true)).join('')}<button class="quiet-button" data-return-year="${c.year}">Explore ${c.year} on the map →</button></article>`;}
+function renderEvolution() {
+  const select = $('#evolution-select');
+  const selected = select.dataset.userSelected && C.find(entry => entry.id === select.value);
+  const c = selected || chapter();
+  select.value = c.id;
+  const democraticHeading = c.year < 1828 ? 'Before the modern Democrats' : 'Democratic Party';
+  const republicanHeading = c.year < 1854 ? 'Before the modern Republicans' : 'Republican Party';
+  $('#evolution-content').innerHTML = `
+    <section class="evolution-period-intro" aria-labelledby="evolution-period-title">
+      <p class="eyebrow">${esc(c.year)}${c.endYear ? '—' + esc(c.endYear) : ''} · ${esc(c.era || era(c.year))}</p>
+      <h2 id="evolution-period-title">${esc(c.title)}</h2>
+      ${window.ATLAS_EVOLUTION.render(c.year,esc,'eager')}
+      <p class="lead">${citationText(c.summary)}</p>
+      <div class="evolution-reading-links">
+        <a class="reading-link" href="/atlas/years/evolution.html#year-${c.year}">Permanent link to this period</a>
+        <a class="reading-link" href="/atlas/years/evolution.html">Browse all historical periods</a>
+      </div>
+    </section>
+    <div class="evolution-grid">
+      <article class="evolution-card">
+        <p class="eyebrow">${c.year < 1828 ? 'ORIGINS AND PREDECESSORS' : 'DEMOCRATIC COALITION'}</p>
+        <h2>${democraticHeading}</h2>
+        ${paragraphs(c.democrats || 'Read the period narrative below for the organizations and factions operating at this date.')}
+      </article>
+      <article class="evolution-card">
+        <p class="eyebrow">${c.year < 1854 ? 'EARLIER RIVALS' : 'REPUBLICAN COALITION'}</p>
+        <h2>${republicanHeading}</h2>
+        ${paragraphs(c.republicans || 'The modern Republican Party formed in the 1850s. Earlier organizations used different party identities.')}
+      </article>
+    </div>
+    <article class="full-narrative">
+      <p class="eyebrow">HOW CHANGE HAPPENED</p>
+      <h2>Coalitions in context</h2>
+      ${c.year < 1860 ? '<p>Jefferson’s Republican organization took shape in the 1790s. The modern Republican Party formed in the 1850s.</p>' : ''}
+      ${paragraphs(c.coalition || c.summary)}${paragraphs(c.body)}
+      <h3>Explore the evidence</h3>${chapterSources(c).map(s=>sourceCard(s,true)).join('')}
+      <button class="quiet-button" data-return-year="${c.year}">Explore ${c.year} on the map →</button>
+    </article>`;
+}
 const sourcesPerPage = 10;
 $('#source-results').setAttribute('role', 'region');
 $('#source-results').setAttribute('aria-label', 'Source search results');
@@ -708,7 +745,13 @@ $('#download-sources').onclick = () => {
 };
 $('#source-search').oninput = () => renderLibrary();
 $('#source-kind').onchange = () => renderLibrary();
-$('#evolution-select').onchange=()=>{$('#evolution-select').dataset.userSelected='true';renderEvolution();$('#evolution-status').textContent='Updated party comparison for '+$('#evolution-select').selectedOptions[0].textContent+'.'};$('#share-link').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#share-status').textContent='Link copied.'}catch{$('#share-status').textContent='Copy the URL from your address bar.'}};
+$('#evolution-select').onchange = () => {
+  const select = $('#evolution-select');
+  select.dataset.userSelected = 'true';
+  renderEvolution();
+  $('#evolution-status').textContent = 'Updated party comparison and archival images for ' + select.selectedOptions[0].textContent + '.';
+};
+$('#share-link').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#share-status').textContent='Link copied.'}catch{$('#share-status').textContent='Copy the URL from your address bar.'}};
 $('#flag-info-toggle').onclick=()=>{let open=$('#flag-details').hidden;$('#flag-details').hidden=!open;$('#flag-info-toggle').setAttribute('aria-expanded',String(open))};$('#photo-credits-toggle').onclick=()=>{let open=$('#visual-credits').hidden;$('#visual-credits').hidden=!open;$('#photo-credits-toggle').setAttribute('aria-expanded',String(open))};
 $('#print-view').onclick=()=>window.print();document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
 // Let the browser handle new-tab gestures and external links normally.

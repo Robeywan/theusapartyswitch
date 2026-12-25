@@ -1757,11 +1757,11 @@
     },
     {
       "id": "LOCAL_PA_LINCOLN_VOTE",
-      "title": "Pennsylvania Manual returns for the 1906 governor’s election",
+      "title": "Pennsylvania Manual returns for the 1906 and 1910 governor’s elections",
       "publisher": "Commonwealth of Pennsylvania, via the Lincoln Institute of Land Policy",
       "kind": "Official election statistics",
       "url": "https://www.lincolninst.edu/app/uploads/legacy-files/gwipp/upload/sources/Pennsylvania/2007/PAmanual2007.pdf#page=841",
-      "description": "The state manual records candidate totals and the separate ballot-line votes, including the Lincoln line for Lewis Emery Jr."
+      "description": "The state manual records Lewis Emery Jr.’s votes on the Lincoln line in 1906 and William H. Berry’s votes on the Keystone line in 1910."
     },
     {
       "id": "LOCAL_PA_BERRY",
@@ -1786,6 +1786,254 @@
       "kind": "Archival stereograph",
       "url": "https://www.loc.gov/resource/stereo.1s02343/",
       "description": "A stereograph taken during the dedication shows Roosevelt speaking before the crowd. Library of Congress digital ID stereo.1s02343."
+    },
+    {
+      "id": "LOCAL_BAL_REFORM_CONTEXT",
+      "title": "Baltimore’s Antebellum Politics and the Reform Election of 1860",
+      "publisher": "Maryland State Archives",
+      "kind": "Municipal history",
+      "url": "https://msa.maryland.gov/megafile/ecp/26/040/html/0300.html",
+      "description": "Traces Know-Nothing rule, the formation of the City Reform Association and George William Brown’s victory over Samuel Hindes."
+    },
+    {
+      "id": "LOCAL_BAL_REFORM_HALL",
+      "title": "William Carvel Hall and Baltimore’s City Reform Association",
+      "publisher": "Herring Run Archaeology Project",
+      "kind": "Local historical research",
+      "url": "https://herringrunarchaeology.org/william-carvel-hall-1858-1879/",
+      "description": "Connects a local organizer to the association’s 1860 slate and describes the coalition’s ties to former Whigs and Democrats."
+    },
+    {
+      "id": "LOCAL_BAL_REFORM_POLICE_ACT",
+      "title": "Maryland Session Laws, 1860, Chapter 7",
+      "publisher": "Archives of Maryland",
+      "kind": "Primary legislation",
+      "url": "https://www.msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000588/html/am588--7.html",
+      "description": "The opening page of the statute amending Baltimore’s local laws on city powers and policing. The archive links to the succeeding pages of the act."
+    },
+    {
+      "id": "LOCAL_BAL_REFORM_VOTING",
+      "title": "Baltimore City Voting Records and the 1868 Census",
+      "publisher": "Maryland State Archives, Guide to Government Records",
+      "kind": "Election records guide",
+      "url": "https://guide.msa.maryland.gov/pages/series.aspx?ID=BRG11",
+      "description": "Describes the transfer of election administration to the state-controlled police board and its duties at the polls."
+    },
+    {
+      "id": "LOCAL_BAL_REFORM_POLICE_CASE",
+      "title": "Baltimore v. State and the New Police Board",
+      "publisher": "Maryland State Archives",
+      "kind": "Court history and primary legal extracts",
+      "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2200/sc2221/000024/000000/html/ctapplay.html",
+      "description": "Summarizes the city’s legal challenge and reproduces the lawyers’ arguments about the board’s appointments and the exclusion of Republicans from police employment."
+    },
+    {
+      "id": "LOCAL_BAL_BROWN_PORTRAIT",
+      "title": "George William Brown in The Mayors of Baltimore",
+      "publisher": "Maryland State Archives, James F. Schneider Collection",
+      "kind": "Archival portrait",
+      "url": "https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/002800/002830/html/2830images.html",
+      "description": "The first image is reproduced from Wilbur F. Coyle’s The Mayors of Baltimore, compiled from the Baltimore Municipal Journal in 1919, page 101."
+    },
+    {
+      "id": "LOCAL_BAL_BROWN_ACCOUNT",
+      "title": "Baltimore and the Nineteenth of April, 1861",
+      "publisher": "George William Brown, via Project Gutenberg",
+      "kind": "Primary retrospective account",
+      "url": "https://www.gutenberg.org/cache/epub/39346/pg39346-images.html#page42",
+      "description": "Brown’s 1887 account recounts the April riot from the perspective of the mayor who was present."
+    },
+    {
+      "id": "LOCAL_BAL_BROWN_TERM",
+      "title": "Baltimore City History of Mayors, George William Brown",
+      "publisher": "Maryland State Archives",
+      "kind": "Municipal officeholder biography",
+      "url": "https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/002800/002830/html/g-brown.html",
+      "description": "Records Brown’s term, municipal ordinances, federal detention and replacement by the first branch council president."
+    },
+    {
+      "id": "LOCAL_LA_GGO_RECALL",
+      "title": "George Alexander and the 1909 Los Angeles Recall",
+      "publisher": "Los Angeles County Board of Supervisors",
+      "kind": "County officeholder biography",
+      "url": "https://file.lacounty.gov/SDSInter/lac/112666_galexander.pdf#page=1",
+      "description": "Dates the recall provision to the 1903 charter and records Alexander’s March and December 1909 elections."
+    },
+    {
+      "id": "LOCAL_LA_GGO_RECALL_NEWS",
+      "title": "Socialists Poll Surprising Vote in Los Angeles, March 27, 1909",
+      "publisher": "The Morning Oregonian, Historic Oregon Newspapers",
+      "kind": "Contemporary newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1909-03-27/ed-1/seq-3/",
+      "description": "Reports the recall contest the next morning, including Alexander’s victory and the strength of Fred Wheeler’s Socialist campaign."
+    },
+    {
+      "id": "LOCAL_LA_GGO_ALEXANDER_PORTRAIT",
+      "title": "George Alexander, Mayor of Los Angeles, in Out West, 1909",
+      "publisher": "Out West, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Alexander%2C_Mayor_of_Los_Angeles%3B_photo_by_Steckel_%28Out_West%2C_1909%29.png",
+      "description": "Steckel’s published profile portrait shows Alexander in the year of the Los Angeles recall election."
+    },
+    {
+      "id": "LOCAL_LA_GGO_CAMPAIGN_CARD",
+      "title": "A Campaign Card for Mayor George Alexander, 1911",
+      "publisher": "Workman and Temple Family Homestead Museum",
+      "kind": "Campaign artifact and historical interpretation",
+      "url": "https://homesteadmuseum.blog/2020/12/05/the-last-hope-of-socialism-is-gone-a-campaign-card-for-mayor-george-alexander-los-angeles-1911/",
+      "description": "Shows a surviving campaign card and describes the Good Government Organization’s attacks on the Socialist ticket."
+    },
+    {
+      "id": "LOCAL_LA_GGO_HARRIMAN",
+      "title": "Red Flags Over Los Angeles, Part 2, the Election of 1911",
+      "publisher": "PBS SoCal, Lost LA",
+      "kind": "Historical analysis",
+      "url": "https://www.pbssocal.org/shows/lost-la/red-flags-over-los-angeles-part-2-bombs-betrayal-and-the-election-of-1911",
+      "description": "Describes Harriman’s platform, his lead in the primary and the events before the December runoff, including the campaign to register newly enfranchised women."
+    },
+    {
+      "id": "LOCAL_LA_GGO_WOMEN_VOTERS",
+      "title": "Women’s Rights in Los Angeles, the 1911 Mayoral Election",
+      "publisher": "Los Angeles Department of City Planning, SurveyLA",
+      "kind": "Municipal historic context study",
+      "url": "https://planning.lacity.gov/odocument/5782cf57-db18-4097-88c8-94571f241051/WomensRightsinLosAngeles_1850-1980.pdf#page=36",
+      "description": "Explains California’s suffrage amendment and the first Los Angeles mayoral election in which women voted."
+    },
+    {
+      "id": "LOCAL_LA_GGO_ELECTION_ROSTER",
+      "title": "Los Angeles City Officials, December 5, 1911 General Election",
+      "publisher": "Los Angeles City Clerk",
+      "kind": "Municipal officeholder record",
+      "url": "https://cityclerk.lacity.org/chronola/index.cfm?ElectionID=54&OfficeID=1&fuseaction=app.Faculties&organizationid=187",
+      "description": "The city clerk’s chronology identifies Alexander as mayor after the December 1911 election and lists the end of his term."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_CONVENTION",
+      "title": "Pennsylvania’s Independent Convention, July 28, 1910",
+      "publisher": "The Oregon Daily Journal, Historic Oregon Newspapers",
+      "kind": "Contemporary newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042444/1910-07-28/ed-1/seq-12/ocr/",
+      "description": "The dispatch from the Philadelphia convention describes the independents’ platform and their criticism of the established party organizations."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_TENER",
+      "title": "Governor John Kinley Tener and the 1910 Election",
+      "publisher": "Pennsylvania Historical and Museum Commission",
+      "kind": "State officeholder biography",
+      "url": "https://www.phmc.state.pa.us/portal/communities/governors/1876-1951/john-tener.html",
+      "description": "Explains the contest among Tener, Berry and Grim and the Republican organization’s response to the state Capitol scandal."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_PHILA_ELECTION",
+      "title": "Keystone and Democratic Fusion in Philadelphia, November 8, 1911",
+      "publisher": "The Oregon Daily Journal, Historic Oregon Newspapers",
+      "kind": "Contemporary newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042444/1911-11-08/ed-1/seq-1/ocr/",
+      "description": "An early election dispatch identifies the coalition behind the winning mayoral candidate. Its preliminary margin differs from the final tally tabulated in Disbrow’s study."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_PHILA_REFORM",
+      "title": "Reform in Philadelphia Under Mayor Blankenburg, 1912–1916",
+      "publisher": "Donald W. Disbrow, Pennsylvania History",
+      "kind": "Historical scholarship",
+      "url": "https://journals.psu.edu/phj/article/download/22761/22530/22600",
+      "description": "Traces the Keystone Party’s formation, the 1911 mayoral returns, open bidding for city contracts and Gibboney’s separate Keystone candidacy in 1913."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_BLANKENBURG_PORTRAIT",
+      "title": "Rudolph Blankenburg in The World’s Work, 1914",
+      "publisher": "The World’s Work, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rudolph_Blankenburg_(1).jpg",
+      "description": "A portrait published while Blankenburg was mayor. The image record links to the digitized volume of the magazine."
+    },
+    {
+      "id": "LOCAL_PA_KEYSTONE_PUBLIC_WORKS",
+      "title": "Breaking Ground with Blankenburg",
+      "publisher": "Ken Finkel, PhillyHistory, City of Philadelphia",
+      "kind": "Municipal history with archival photographs",
+      "url": "https://blog.phillyhistory.org/index.php/2025/05/breaking-ground-with-blankenburg/",
+      "description": "The city archive’s photographs document Blankenburg’s administration and public works, including the first ceremonial excavation for the Broad Street Subway."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_ORGANIZING",
+      "title": "A Farmer-Labor Meeting Planned for Shawnee, September 9, 1921",
+      "publisher": "Harlow’s Weekly, The Gateway to Oklahoma History",
+      "kind": "Contemporary newspaper report",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc1600339/m1/4/",
+      "description": "A report before the Shawnee meeting identifies the Farmers’ Union and labor organizations and discusses their proposed joint program."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_PLATFORM",
+      "title": "The Oklahoma Farmer-Labor Convention, April 1922",
+      "publisher": "Labor Age, via the Marxists Internet Archive",
+      "kind": "Contemporary labor press",
+      "url": "https://www.marxists.org/history/usa/pubs/laborage/v11n04-apr-1922-LA.pdf#page=28",
+      "description": "A labor magazine reports on participation at Shawnee and summarizes the proposals that became known as the Shawnee platform."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_PRECEDENT",
+      "title": "The Nonpartisan League in Oklahoma",
+      "publisher": "Gilbert C. Fite, The Chronicles of Oklahoma",
+      "kind": "Historical scholarship",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc2192370/",
+      "description": "Traces Oklahoma’s earlier branch of the Nonpartisan League and the farm organizing that preceded the Reconstruction League."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_DEMOCRATIC_PLANKS",
+      "title": "Democrats Revise the Shawnee Planks, August 17, 1922",
+      "publisher": "Pauls Valley Democrat, The Gateway to Oklahoma History",
+      "kind": "Contemporary newspaper report",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc118802/m1/1/",
+      "description": "Reports which parts of the league’s program survived the Democratic convention and which were changed or dropped."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_PRIMARY",
+      "title": "Oklahoma Democratic Primary Returns, August 1, 1922",
+      "publisher": "Oklahoma State Election Board",
+      "kind": "Official election statistics",
+      "url": "https://oklahoma.gov/content/dam/ok/en/elections/election-results/results-prior-to-1980/1922-1926-results.pdf#page=1",
+      "description": "The first table gives the vote for Walton, Wilson, Owen and the other candidates for the Democratic gubernatorial nomination."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_GENERAL",
+      "title": "Oklahoma General Election Returns, November 7, 1922",
+      "publisher": "Oklahoma State Election Board",
+      "kind": "Official election statistics",
+      "url": "https://oklahoma.gov/content/dam/ok/en/elections/election-results/results-prior-to-1980/1922-1926-results.pdf#page=15",
+      "description": "The governor’s table lists Walton as the Democratic nominee and gives the general-election totals."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_WALTON_STUDY",
+      "title": "‘Klanspiracy’ or Despotism? The Rise and Fall of Governor Jack Walton",
+      "publisher": "The Chronicles of Oklahoma, The Gateway to Oklahoma History",
+      "kind": "Historical scholarship",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc2016876/",
+      "description": "Follows the league’s candidate through the primary, gubernatorial administration, conflict with the Ku Klux Klan and impeachment."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_WALTON_RECORD",
+      "title": "Governor Jack C. Walton, 1923",
+      "publisher": "Oklahoma Department of Libraries, Oklahoma Digital Prairie",
+      "kind": "State archive officeholder biography",
+      "url": "https://digitalprairie.ok.gov/digital/api/collection/governors/id/238/download#page=1",
+      "description": "Summarizes legislation from Walton’s term and gives the dates and outcome of his impeachment."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_BARBECUE_HISTORY",
+      "title": "‘I Want You All to Come’: John C. Walton and America’s Greatest Barbecue",
+      "publisher": "William Warren Rogers, The Chronicles of Oklahoma",
+      "kind": "Historical scholarship",
+      "url": "https://gateway.okhistory.org/ark:/67531/metadc2031806/",
+      "description": "Describes the invitation, organizers and public attendance at Walton’s inaugural celebration."
+    },
+    {
+      "id": "LOCAL_OK_FLRL_BARBECUE_PHOTO",
+      "title": "Crowd at Jack Walton’s Inaugural Barbecue, January 1923",
+      "publisher": "Oklahoma Historical Society, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:1923_BBQ_to_celebrate_the_inauguration_of_Oklahoma_Governor_Jack_Walton.jpg",
+      "description": "The archived photograph shows a crowd at the barbecue and a stand marked ‘COFFEE.’ The item record credits the original to the state of Oklahoma."
     }
   ];
   const additions = [
@@ -3720,6 +3968,291 @@
       },
       "coverage": {
         "stateCodes": ["PA"]
+      }
+    },
+    {
+      "id": "aph-city-reform-association-of-baltimore",
+      "title": "City Reform Association of Baltimore",
+      "aliases": [
+        "Baltimore Reform ticket",
+        "Baltimore City Reform Association",
+        "George William Brown’s Reform ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1859 organizing, 1860 municipal victory and the Civil War crisis",
+      "scopeLabel": "Maryland · Baltimore municipal ticket",
+      "summary": "Baltimore’s City Reform Association brought former Whigs and Democrats together against the Know-Nothing organization. After Maryland changed who supervised city elections, the reformers won City Hall in 1860.",
+      "sections": [
+        {
+          "id": "aph-city-reform-association-of-baltimore-why-the-polls-became-the-issue",
+          "heading": "Why the polls became the issue",
+          "paragraphs": [
+            "Baltimore’s American Party, also known as the Know-Nothings, held the mayor’s office in the late 1850s. Intimidation and violence at polling places helped turn merchants, lawyers and other civic leaders against the administration. By 1859 they had organized through the City Reform Association. Voters had reason to question whether they could cast a ballot safely when the mayor appointed both the police and the election judges. [LOCAL_BAL_REFORM_CONTEXT; LOCAL_BAL_REFORM_HALL; LOCAL_BAL_REFORM_VOTING]"
+          ]
+        },
+        {
+          "id": "aph-city-reform-association-of-baltimore-a-new-board-and-a-reform-slate",
+          "heading": "A new board and a reform slate",
+          "paragraphs": [
+            "In 1860 Maryland moved control of the city police and elections to a state-controlled board. The board could divide wards into precincts and appoint their election judges. The act also excluded people it called ‘Black Republicans’ from offices under the board, a partisan restriction in the legislation presented as election reform. Baltimore challenged the transfer of police authority in court. [LOCAL_BAL_REFORM_POLICE_ACT; LOCAL_BAL_REFORM_POLICE_CASE; LOCAL_BAL_REFORM_VOTING]",
+            "The association ran candidates for City Council and backed lawyer George William Brown for mayor. In October, Brown defeated Samuel Hindes of the Know-Nothing organization by a wide margin. Reformers also won control of the council. Brown took office in November. [LOCAL_BAL_REFORM_CONTEXT; LOCAL_BAL_REFORM_HALL; LOCAL_BAL_BROWN_TERM; LOCAL_BAL_BROWN_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/george-william-brown-baltimore.jpg",
+            "width": 159,
+            "height": 229,
+            "sourceId": "LOCAL_BAL_BROWN_PORTRAIT",
+            "alt": "George William Brown in a three-piece suit, with a mustache and a white collar.",
+            "caption": "Reform mayor George William Brown in a portrait reproduced in The Mayors of Baltimore in 1919.",
+            "credit": "Maryland State Archives, James F. Schneider Collection",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-city-reform-association-of-baltimore-an-election-cut-short-by-war",
+          "heading": "A mayoralty cut short by war",
+          "paragraphs": [
+            "On April 19, 1861, a fight broke out in Pratt Street as Massachusetts soldiers passed through Baltimore on their way to Washington. Brown went to the scene and later wrote his own account of the clash. Federal authorities detained him that September, and the president of the council’s First Branch took over as acting mayor. The reform ticket had changed who ran the city, but its mayor lost the chance to serve out his elected term. [LOCAL_BAL_BROWN_ACCOUNT; LOCAL_BAL_BROWN_TERM]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_BAL_REFORM_CONTEXT",
+        "LOCAL_BAL_REFORM_HALL",
+        "LOCAL_BAL_REFORM_POLICE_ACT",
+        "LOCAL_BAL_REFORM_VOTING",
+        "LOCAL_BAL_REFORM_POLICE_CASE",
+        "LOCAL_BAL_BROWN_PORTRAIT",
+        "LOCAL_BAL_BROWN_ACCOUNT",
+        "LOCAL_BAL_BROWN_TERM"
+      ],
+      "relatedIds": [
+        "aph-american-party-or-know-nothings",
+        "aph-fireproof-party-of-chicago"
+      ],
+      "timelineYear": 1860,
+      "indexedPeriod": {
+        "from": 1859,
+        "to": 1861
+      },
+      "coverage": {
+        "stateCodes": ["MD"]
+      }
+    },
+    {
+      "id": "aph-good-government-organization-of-los-angeles",
+      "title": "Good Government Organization of Los Angeles",
+      "aliases": [
+        "Los Angeles Good Government League",
+        "Los Angeles Good Government ticket",
+        "George Alexander’s Good Government ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1909 recall and municipal campaigns through 1911",
+      "scopeLabel": "California · Los Angeles mayoral coalition",
+      "summary": "Reformers helped George Alexander win Los Angeles’s 1909 recall election. By 1911 the Good Government Organization backed him against a strong Socialist campaign in the first city mayoral election in which women voted.",
+      "sections": [
+        {
+          "id": "aph-good-government-organization-of-los-angeles-a-recall-puts-alexander-in-office",
+          "heading": "A recall puts Alexander in office",
+          "paragraphs": [
+            "Los Angeles added the recall to its city charter in 1903, giving voters a way to force an election before an official’s term ended. Reformers used it against Mayor Arthur Harper in 1909. Harper resigned before the March 26 vote. Former county supervisor George Alexander won the election over Socialist Fred C. Wheeler and won again at the regular election that December. Wheeler’s close showing gave an early indication of the Socialists’ municipal strength. [LOCAL_LA_GGO_RECALL; LOCAL_LA_GGO_RECALL_NEWS; LOCAL_LA_GGO_ALEXANDER_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/george-alexander-los-angeles.png",
+            "width": 291,
+            "height": 442,
+            "sourceId": "LOCAL_LA_GGO_ALEXANDER_PORTRAIT",
+            "alt": "George Alexander in profile, with a white chin beard, dark bow tie and lapel pin.",
+            "caption": "Steckel’s portrait of George Alexander, published in Out West in 1909 after Alexander became mayor.",
+            "credit": "Steckel, Out West, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-good-government-organization-of-los-angeles-a-challenge-from-the-socialists",
+          "heading": "A challenge from the Socialists",
+          "paragraphs": [
+            "In 1911 oilman Samuel C. Graham led the Good Government Organization in backing Alexander’s reelection. Socialist candidate Job Harriman proposed putting private utilities under public ownership and reserving Owens Valley water for city customers. He placed first in the October primary, short of an outright majority. The Good Government campaign linked Harriman to the defense of the McNamara brothers in the Los Angeles Times bombing case. The brothers pleaded guilty between the primary and runoff, changing the final days of the contest. [LOCAL_LA_GGO_CAMPAIGN_CARD; LOCAL_LA_GGO_HARRIMAN]"
+          ]
+        },
+        {
+          "id": "aph-good-government-organization-of-los-angeles-the-first-mayoral-vote-for-women",
+          "heading": "The first mayoral vote for women",
+          "paragraphs": [
+            "California adopted woman suffrage in October 1911. Alexander’s backers and the Socialists both worked to register newly eligible women before the December 5 runoff. Alexander won and remained mayor until July 1913. The election paired a contest over who should run the city’s utilities with an immediate change in who could vote on the city’s leadership. [LOCAL_LA_GGO_WOMEN_VOTERS; LOCAL_LA_GGO_HARRIMAN; LOCAL_LA_GGO_ELECTION_ROSTER]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_LA_GGO_RECALL",
+        "LOCAL_LA_GGO_RECALL_NEWS",
+        "LOCAL_LA_GGO_ALEXANDER_PORTRAIT",
+        "LOCAL_LA_GGO_CAMPAIGN_CARD",
+        "LOCAL_LA_GGO_HARRIMAN",
+        "LOCAL_LA_GGO_WOMEN_VOTERS",
+        "LOCAL_LA_GGO_ELECTION_ROSTER"
+      ],
+      "relatedIds": [
+        "aph-good-government-league-of-san-antonio",
+        "aph-socialist-party-of-america",
+        "aph-municipal-ownership-party-of-seattle"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1909,
+        "to": 1911
+      },
+      "coverage": {
+        "stateCodes": ["CA"]
+      }
+    },
+    {
+      "id": "aph-keystone-party-of-pennsylvania",
+      "title": "Keystone Party of Pennsylvania",
+      "aliases": [
+        "Pennsylvania Keystone Party of 1910",
+        "Keystone ticket of 1910",
+        "Philadelphia Keystone-Democratic fusion ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1910 statewide ticket and Philadelphia campaigns through 1913",
+      "scopeLabel": "Pennsylvania · State and municipal reform tickets",
+      "summary": "The Keystone Party brought insurgent Republicans and Democrats together in 1910. It placed second in the governor’s race and helped elect Philadelphia’s mayor the next year.",
+      "sections": [
+        {
+          "id": "aph-keystone-party-of-pennsylvania-nominating-a-state-ticket",
+          "heading": "An independent ticket for governor",
+          "paragraphs": [
+            "Delegates meeting in Philadelphia in July 1910 adopted the Keystone name and nominated William H. Berry for governor. Berry had won the state treasury five years earlier with Democratic and Lincoln Party support. As treasurer he had exposed spending on furnishings for the new state Capitol. This time Democrats nominated state senator Webster Grim, and Berry carried the new party’s own ticket. [LOCAL_PA_KEYSTONE_CONVENTION; LOCAL_PA_BERRY; LOCAL_PA_KEYSTONE_PHILA_REFORM]",
+            "Republican John K. Tener won with 415,614 votes. Berry received 382,127 on the Keystone line, while Grim drew 129,395 on the Democratic line. Those returns put a new party ahead of one of the two established parties and just 33,487 votes short of the winner. [LOCAL_PA_LINCOLN_VOTE; LOCAL_PA_KEYSTONE_TENER]"
+          ]
+        },
+        {
+          "id": "aph-keystone-party-of-pennsylvania-the-fusion-that-won-philadelphia",
+          "heading": "The fusion that won Philadelphia",
+          "paragraphs": [
+            "Keystone organizers nominated Rudolph Blankenburg for mayor in 1911. Democrats supported him too. That arrangement, called fusion, meant that voters from separate parties could support the same candidate. Blankenburg defeated Republican George H. Earle Jr. by 4,495 votes. His public works director, Morris L. Cooke, used standard specifications and open bidding for city contracts. Later in the term, Blankenburg presided over the 1915 groundbreaking for the Broad Street Subway. [LOCAL_PA_KEYSTONE_PHILA_ELECTION; LOCAL_PA_KEYSTONE_PHILA_REFORM; LOCAL_PA_KEYSTONE_PUBLIC_WORKS; LOCAL_PA_KEYSTONE_BLANKENBURG_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/rudolph-blankenburg-philadelphia.jpg",
+            "width": 960,
+            "height": 1280,
+            "sourceId": "LOCAL_PA_KEYSTONE_BLANKENBURG_PORTRAIT",
+            "alt": "Rudolph Blankenburg wearing a white bow tie, with a full white beard and swept-back hair.",
+            "caption": "Philadelphia mayor Rudolph Blankenburg in The World’s Work, 1914.",
+            "credit": "The World’s Work, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-keystone-party-of-pennsylvania-a-separate-ticket-in-1913",
+          "heading": "A separate ticket in 1913",
+          "paragraphs": [
+            "The reform alliance split in the next city election. In 1913 the Keystone Party ran D. Clarence Gibboney for Philadelphia district attorney. The Washington Party carried the main fusion candidate, George W. Carr. Both lost to Republican incumbent Samuel T. Rotan. [LOCAL_PA_KEYSTONE_PHILA_REFORM]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_PA_KEYSTONE_CONVENTION",
+        "LOCAL_PA_BERRY",
+        "LOCAL_PA_LINCOLN_VOTE",
+        "LOCAL_PA_KEYSTONE_TENER",
+        "LOCAL_PA_KEYSTONE_PHILA_ELECTION",
+        "LOCAL_PA_KEYSTONE_PHILA_REFORM",
+        "LOCAL_PA_KEYSTONE_BLANKENBURG_PORTRAIT",
+        "LOCAL_PA_KEYSTONE_PUBLIC_WORKS"
+      ],
+      "relatedIds": [
+        "aph-lincoln-party-of-pennsylvania",
+        "aph-city-party-of-philadelphia",
+        "aph-progressive-party-of-1912-or-bull-moose-party"
+      ],
+      "timelineYear": 1910,
+      "indexedPeriod": {
+        "from": 1910,
+        "to": 1913
+      },
+      "coverage": {
+        "stateCodes": ["PA"]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-reconstruction-league-of-oklahoma",
+      "title": "Farmer-Labor Reconstruction League of Oklahoma",
+      "aliases": [
+        "Oklahoma Farmer-Labor Reconstruction League",
+        "Shawnee platform coalition",
+        "Oklahoma Reconstruction League"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1921 organizing, the 1922 election and the Walton administration",
+      "scopeLabel": "Oklahoma · Statewide coalition active in Democratic primaries",
+      "summary": "Oklahoma farm and labor organizations wrote a common platform and backed Jack Walton through the Democratic primary. They won the governor’s office in 1922 and lost their strongest foothold when Walton was removed the next year.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-reconstruction-league-of-oklahoma-a-common-program-at-shawnee",
+          "heading": "A common program at Shawnee",
+          "paragraphs": [
+            "In 1921 Oklahoma Farmers’ Union leaders and organized labor met at Shawnee. The alliance included people who had worked in the state’s Nonpartisan League and Socialist movement. The platform developed at Shawnee called for measures such as cooperative marketing, cheaper farm credit and stronger protections for workers. Public grain facilities would give producers another place to store and market crops. The league brought farmers and wage workers into the same statewide campaign. [LOCAL_OK_FLRL_ORGANIZING; LOCAL_OK_FLRL_PLATFORM; LOCAL_OK_FLRL_PRECEDENT; LOCAL_OK_FLRL_WALTON_STUDY]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-reconstruction-league-of-oklahoma-winning-the-democratic-primary",
+          "heading": "Winning the Democratic primary",
+          "paragraphs": [
+            "The league endorsed Oklahoma City mayor John C. ‘Jack’ Walton in the 1922 Democratic primary for governor. On August 1 he took 119,248 votes, ahead of Robert H. Wilson and Thomas H. Owen. After the primary, Democratic convention delegates rewrote or removed parts of the Shawnee program before adopting their own platform. The election returns list Walton as a Democrat. He won the general election with 280,206 votes to Republican John Fields’s 230,469. [LOCAL_OK_FLRL_PRIMARY; LOCAL_OK_FLRL_DEMOCRATIC_PLANKS; LOCAL_OK_FLRL_GENERAL; LOCAL_OK_FLRL_WALTON_STUDY]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-reconstruction-league-of-oklahoma-a-public-inauguration",
+          "heading": "A public inauguration",
+          "paragraphs": [
+            "Walton invited the public to a barbecue at the Oklahoma City fairgrounds during his January 1923 inaugural celebrations. The invitation took his campaign’s appeal to farmers and workers into a statewide celebration. The photograph shows people filling the grounds around the food and drink stands. [LOCAL_OK_FLRL_BARBECUE_HISTORY; LOCAL_OK_FLRL_BARBECUE_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/jack-walton-inaugural-barbecue.jpg",
+            "width": 509,
+            "height": 253,
+            "sourceId": "LOCAL_OK_FLRL_BARBECUE_PHOTO",
+            "alt": "A crowd fills the fairgrounds around a stand marked ‘COFFEE.’ Tents and buildings are visible behind it.",
+            "caption": "Crowds at Jack Walton’s inaugural barbecue in Oklahoma City, January 1923.",
+            "credit": "Oklahoma Historical Society, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-reconstruction-league-of-oklahoma-the-coalition-loses-its-governor",
+          "heading": "The coalition loses its governor",
+          "paragraphs": [
+            "Walton fell out with league supporters over appointments. He used martial law during a confrontation with the Ku Klux Klan, and legislators challenged his use of executive power. The House brought articles of impeachment and the Senate removed him from office in November 1923. Lieutenant Governor Martin E. Trapp succeeded him. The campaign had shown that the league could help nominate and elect a governor, and its influence weakened once that alliance in office broke apart. [LOCAL_OK_FLRL_WALTON_STUDY; LOCAL_OK_FLRL_WALTON_RECORD]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OK_FLRL_ORGANIZING",
+        "LOCAL_OK_FLRL_PLATFORM",
+        "LOCAL_OK_FLRL_PRECEDENT",
+        "LOCAL_OK_FLRL_DEMOCRATIC_PLANKS",
+        "LOCAL_OK_FLRL_PRIMARY",
+        "LOCAL_OK_FLRL_GENERAL",
+        "LOCAL_OK_FLRL_WALTON_STUDY",
+        "LOCAL_OK_FLRL_WALTON_RECORD",
+        "LOCAL_OK_FLRL_BARBECUE_HISTORY",
+        "LOCAL_OK_FLRL_BARBECUE_PHOTO"
+      ],
+      "relatedIds": [
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-minnesota-farmer-labor-party",
+        "aph-socialist-party-of-america"
+      ],
+      "timelineYear": 1922,
+      "indexedPeriod": {
+        "from": 1921,
+        "to": 1923
+      },
+      "coverage": {
+        "stateCodes": ["OK"]
       }
     }
   ];

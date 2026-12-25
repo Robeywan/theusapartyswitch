@@ -2,7 +2,7 @@
 
 // Build a text-first atlas. Election and chapter records are shared by year
 // through keys so off-year pages never imply a fresh presidential vote.
-module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, refs, table, source, slug }) {
+module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras, refs, table, source, slug, origin }) {
   const C = A.content;
   const E = A.elections;
   const pick = (o, fields) => Object.fromEntries(fields.split(' ').filter(k => o[k] !== undefined).map(k => [k, o[k]]));
@@ -123,6 +123,7 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
   const chapters = C.chapters.map(c => ({
     ...pick(c,'year endYear title summary democrats republicans coalition question sourceIds primarySourceIds'),
     body:c.body.filter(t => !/starting manuscript|archive’s previous review|The review also verifies|November 16 snapshot|November 13 review|November 13 archive|not a new November 16 result|previous archive|should remain visually distinct/i.test(t)),
+    images:G.byYear[c.year].map(image=>({...image,src:origin+image.src})),
     path:yearPath(c.year) + '#chapter'
   }));
   const midterms = C.midterms.map(m => ({...pick(m,'year title summary body sourceIds'),path:yearPath(m.year) + '#midterm'}));
@@ -240,12 +241,17 @@ module.exports = function ({ A, C:companion, U, F, page, data, h, link, paras, r
 
   const decades = distinct(annual.map(a => Math.floor(a.year / 10)*10));
   const yearNav = nav(...decades.map(d => link('#decade-' + d,d + 's')));
+  const evolutionImages = [...new Map(chapters.flatMap(c=>c.images.map(image=>[image.src,image]))).values()];
   page({path:evolutionPath,title:'Party evolution, 1789–2026',section:'Elections',
     description:'Compare how the Democratic and Republican coalitions changed over time, beginning with the political factions that preceded them.',
+    stylesheet:'/evolution.css?v=1',
+    image:evolutionImages.map(image=>({'@type':'ImageObject',contentUrl:image.src,caption:image.caption,
+      description:image.alt,creditText:image.credit,width:image.width,height:image.height})),
     body:'<p>Compare party coalitions at each turning point. Follow a chapter title for the full account, electoral map and sources.</p>'
       + nav(link(yearsPath,'Year index'),link('/atlas/parties/index.html','Party directory'),link(yearJSON,'Chapters and years (JSON)'))
       + nav(...chapters.map(c => link('#year-' + c.year,String(c.year))))
       + chapters.map(c => heading('year-' + c.year,String(c.year)) + '<p>' + link(c.path,c.title) + '</p>'
+        + G.render(c.year,h)
         + (c.year === 2026 ? paras(warning) : '')
         + table('Parties and coalitions in ' + c.year,['Perspective','Historical context'],[
           [c.year < 1828 ? 'Before the modern Democrats' : 'Democratic Party',paras(c.democrats)],

@@ -9,8 +9,8 @@ const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
 for (const name of ['data','updates-data','companion-data','profile-research','directory-additions',
-                    'local-parties','profile-evidence','flags','questions-data','updates-questions']) require('../'+name+'.js');
-const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q } = window;
+                    'local-parties','profile-evidence','evolution-images','flags','questions-data','updates-questions']) require('../'+name+'.js');
+const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q, ATLAS_EVOLUTION:G } = window;
 const passages = new Map();
 const sources = new Map(A.content.sources.map(s => {
   const title = labels.title(s.id, s.title);
@@ -92,7 +92,7 @@ function data(key, records, title, description) {
 const nav = [['/atlas/index.html','All collections'],['/atlas/years/index.html','Timeline'],
   ['/atlas/states/index.html','States & D.C.'],['/atlas/parties/index.html','Party directory'],
   ['/atlas/sources/index.html','Sources'],['/atlas/guide/index.html','Guide'],['/atlas/data/index.html','Public data']];
-function page({path:file, title, section, body, description, type, about, mainEntity, image, citation = [], sourceId}) {
+function page({path:file, title, section, body, description, type, about, mainEntity, image, citation = [], sourceId, stylesheet}) {
   assert(file && title && section && body, 'Incomplete '+file);
   const url = origin+file;
   const ids = [...new Set([...body.matchAll(/href="\/atlas\/sources\/([\w-]+)\.html"/g)].map(m=>m[1]).filter(id=>sources.has(id)))];
@@ -115,7 +115,7 @@ function page({path:file, title, section, body, description, type, about, mainEn
 ${description?'<meta name="description" content="'+h(description)+'">':''}
 <link rel="canonical" href="${h(url)}">
 <link rel="stylesheet" href="/reading.css?v=3">
-<link rel="icon" href="/flags/us-50.svg">
+${stylesheet ? '<link rel="stylesheet" href="'+h(stylesheet)+'">\n' : ''}<link rel="icon" href="/flags/us-50.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script type="application/ld+json">${json(ld)}</script>
 </head>
@@ -131,7 +131,7 @@ ${body}
 <footer><p>${anchor(url,'Permanent link to '+sourceText(title,sourceId))}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
 </body></html>`);
 }
-const api = {A,C,U,F,Q,page,data,h,link,originalLink,paras,refs,table,source,slug,origin};
+const api = {A,C,U,F,Q,G,page,data,h,link,originalLink,paras,refs,table,source,slug,origin};
 require('./directory.cjs')(api);
 require('./maps.cjs')(api);
 require('./studies.cjs')(api);

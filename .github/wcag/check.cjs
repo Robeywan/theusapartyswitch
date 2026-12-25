@@ -2,7 +2,7 @@
 // Run against the same reviewed data as the generator and the files actually on disk.
 const assert = require('node:assert/strict');
 const fs = require('node:fs'), path = require('node:path');
-const {root,files,pages,origin,A,C,Q,sources,build,h} = require('../../tools/build.cjs');
+const {root,files,pages,origin,A,C,Q,G,sources,build,h} = require('../../tools/build.cjs');
 build(true);
 const read = p=>fs.readFileSync(path.join(root,p),'utf8');
 const home = read('index.html');
@@ -95,6 +95,27 @@ while(queue.length) {
 }
 for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
 const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
+const evolutionPath = '/atlas/years/evolution.html';
+const evolutionPage = files.get(evolutionPath);
+const evolutionSchema = JSON.parse(repeated(evolutionPage,/<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+const evolutionChapters = JSON.parse(files.get('/atlas/data/years.json')).chapters;
+assert.deepEqual(Object.keys(G.byYear).map(Number),A.content.chapters.map(chapter=>chapter.year).sort((a,b)=>a-b));
+for (const chapter of evolutionChapters) {
+  const images = G.byYear[chapter.year];
+  assert.equal(new Set(images.map(image=>image.src)).size,3,'Three distinct archival images for '+chapter.year);
+  assert.deepEqual(chapter.images,images.map(image=>({...image,src:origin+image.src})));
+  const period = evolutionPage.split('id="year-'+chapter.year+'"')[1]?.split(/<h2 id="year-\d+"/)[0];
+  for (const image of images) {
+    const credit = credits.get(image.src);
+    assert(credit?.license && credit?.rightsSourceUrl && credit.sourceUrl===sources.get(image.sourceId)?.url,
+      'Missing gallery provenance for '+image.src);
+    assert(image.alt && fs.statSync(path.join(root,image.src)).isFile(),'Missing gallery asset or alternative '+image.src);
+    assert(period?.includes('src="'+h(image.src)+'"') && period.includes('alt="'+h(image.alt)+'"') &&
+      period.includes('href="/atlas/sources/'+image.sourceId+'.html"'),'Missing image or record in '+chapter.year);
+    assert(evolutionSchema.image.some(item=>item['@type']==='ImageObject' && item.contentUrl===origin+image.src &&
+      item.caption===image.caption && item.creditText===image.credit),'Gallery metadata for '+image.src);
+  }
+}
 const partyData = new Map([...files].filter(([file])=>/^\/atlas\/data\/parties-\d+\.json$/.test(file))
   .flatMap(([,text])=>JSON.parse(text)).map(record=>[record.id,record]));
 for (const p of C.profiles) {

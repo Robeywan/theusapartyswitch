@@ -49,7 +49,8 @@ const archiveViews = new Map([
   ['archive', ['aph-hawaiian-independent-home-rule-party', 'DIR_102C']],
   ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']],
   ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']],
-  ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']]
+  ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']],
+  ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -93,7 +94,11 @@ const historySections = [
   ['aph-union-labor-party-of-san-francisco', 'a-relief-committee-after-the-earthquake'],
   ['aph-harold-washington-party', 'how-special-elections-changed-the-council'],
   ['aph-minnesota-farmer-labor-party', 'more-time-to-redeem-a-mortgage'],
-  ['aph-citizens-charter-association-of-dallas', 'from-eight-districts-to-fourteen']
+  ['aph-citizens-charter-association-of-dallas', 'from-eight-districts-to-fourteen'],
+  ['aph-city-reform-association-of-baltimore', 'a-new-board-and-a-reform-slate'],
+  ['aph-good-government-organization-of-los-angeles', 'the-first-mayoral-vote-for-women'],
+  ['aph-keystone-party-of-pennsylvania', 'the-fusion-that-won-philadelphia'],
+  ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'winning-the-democratic-primary']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -396,6 +401,13 @@ async function exercise(page, name, label) {
     assert.equal(await page.locator('#party-profile-title').textContent(), 'Fireproof Party of Chicago');
     await press(page, '[data-party-back]');
     await focusIs(page, newCard);
+    await page.fill('#party-search', 'Shawnee platform coalition');
+    const oklahoma = '#party-results h2 [data-party-open="aph-farmer-labor-reconstruction-league-of-oklahoma"]';
+    await press(page, oklahoma);
+    await focusIs(page, '#party-profile-title');
+    assert.equal(await page.locator('#party-profile-title').textContent(), 'Farmer-Labor Reconstruction League of Oklahoma');
+    await press(page, '[data-party-back]');
+    await focusIs(page, oklahoma);
   } else if (name === 'profile') {
     await press(page, '[data-party-jump="sources-title"]');
     await focusIs(page, '#sources-title');
@@ -416,6 +428,33 @@ async function exercise(page, name, label) {
     await press(page, '#evolution-select', 'Home');
     await focusIs(page, '#evolution-select');
     assert.match(await page.locator('#evolution-status').textContent(), /1789/, '#evolution-status did not update');
+    const select = page.locator('#evolution-select');
+    const periods = await select.locator('option').evaluateAll(options=>options.map(option=>({
+      id:option.value, year:option.textContent.slice(0,4)
+    })));
+    let previous;
+    for (const {id,year} of periods) {
+      await select.selectOption(id);
+      const gallery = '#evolution-images-' + year;
+      const images = gallery + ' .evolution-archive img';
+      await visible(page,images,3);
+      const current = await page.locator(images).evaluateAll(nodes=>nodes.map(node=>node.getAttribute('src')).join(' '));
+      assert.notEqual(current,previous,'Gallery did not update for '+year);
+      previous = current;
+      await checkArchiveImages(page,images);
+      if (['1789','1959','2026'].includes(year)) {
+        await layout(page,label+' period '+year);
+        await audit(page,label+' period '+year);
+      }
+    }
+    await select.selectOption(periods.find(period=>period.year==='1959').id);
+    const source = '/atlas/sources/EVOLUTION_ALASKA.html';
+    const credit = '#evolution-images-1959 a[href="' + source + '"]';
+    await page.locator(credit).focus();
+    await focusIs(page,credit);
+    await page.keyboard.press('Enter');
+    await page.waitForURL(url=>url.pathname===source);
+    await visible(page,'main a[href="/atlas/years/evolution.html"]');
   } else throw new Error('No keyboard scenario for ' + name);
 }
 
@@ -483,10 +522,34 @@ async function noScripts(page, origin, width) {
   await electionRecord.press('Enter');
   await page.waitForURL(origin + '/atlas/sources/LOCAL_FIRE_ELECTION.html');
   await visible(page, 'main a[href="' + fireproof + '"]');
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').click();
+  const baltimore = '/atlas/parties/aph-city-reform-association-of-baltimore.html';
+  const baltimoreEntry = await visible(page, 'main a[href="' + baltimore + '"]');
+  await baltimoreEntry.press('Enter');
+  await page.waitForURL(origin + baltimore);
+  await visible(page, '#aph-city-reform-association-of-baltimore-a-new-board-and-a-reform-slate h2');
+  await checkArchiveImages(page);
+  await page.locator('main .profile-archive a[href="/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html"]').press('Enter');
+  await page.waitForURL(origin + '/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html');
+  await visible(page, 'main a[href="' + baltimore + '"]');
+
+  await page.locator('header nav a[href="/atlas/years/index.html"]').press('Enter');
+  const evolution = '/atlas/years/evolution.html';
+  await page.locator('main a[href="' + evolution + '"]').press('Enter');
+  await page.waitForURL(origin + evolution);
+  await page.locator('main a[href="#year-1959"]').press('Enter');
+  await page.waitForURL(origin + evolution + '#year-1959');
+  const gallery = '#evolution-images-1959';
+  await visible(page, gallery + ' img', 3);
+  await checkArchiveImages(page, gallery + ' img');
+  await page.locator(gallery + ' a[href="/atlas/sources/EVOLUTION_ALASKA.html"]').press('Enter');
+  await page.waitForURL(origin + '/atlas/sources/EVOLUTION_ALASKA.html');
+  await visible(page,'main a[href="' + evolution + '"]');
 }
 
-async function checkArchiveImages(page) {
-  const images = await page.locator('figure.profile-archive img:visible').all();
+async function checkArchiveImages(page, selector = 'figure.profile-archive img:visible') {
+  const images = await page.locator(selector).all();
   for (const image of images) {
     await image.scrollIntoViewIfNeeded();
     const result = await image.evaluate(async node => {
@@ -584,8 +647,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Two expanded maps, flag details, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 6);
+    // Two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 9);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

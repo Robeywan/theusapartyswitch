@@ -35,6 +35,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-citizens-victory-movement-mvc-project-dignity-and-the-politics-of-alliance.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-city-fusion-party-of-new-york.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-city-party-of-philadelphia.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-city-reform-association-of-baltimore.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-communist-party-usa.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-conservative-party-of-new-york-state.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-conservative-party-of-virginia.html</loc></url>
@@ -46,6 +47,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-equal-rights-and-national-equal-rights-presidential-tickets.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-equal-rights-party-or-locofocos.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-the-united-states-1920.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-reconstruction-league-of-oklahoma.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-federalist-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-fireproof-party-of-chicago.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-forward-party.html</loc></url>
@@ -54,6 +56,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-freedom-now-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-freedom-socialist-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-good-government-league-of-san-antonio.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-good-government-organization-of-los-angeles.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-green-parties-and-the-green-party-of-the-united-states.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-greenback-independent-and-greenback-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-guam-commercial-and-popular-parties-to-the-democratic-party.html</loc></url>
@@ -69,6 +72,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-jaybird-democratic-association.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-john-anderson-s-national-unity-campaign.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-justice-for-all-party-of-north-carolina.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-keystone-party-of-pennsylvania.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-labor-party-of-the-1996-founding-convention.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-law-and-order-party-of-kansas-territory.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-law-and-order-party-of-rhode-island.html</loc></url>
@@ -950,6 +954,45 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/E2016.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/E2020.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/E2024.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_ALASKA.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_BETHUNE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_BIDEN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_BUSH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_CAPITOL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_CARTER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_CLINTON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_COMMISSION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_COOLIDGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_EISENHOWER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_EMANCIPATION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_FERRARO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_GINGRICH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_GOLDWATER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_HARRIS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_HARRISON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_HAWAII.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_HILLARY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_HOUSE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_JACKSON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_JANUARY_2025.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_LANGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_LINCOLN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_MARCH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_MCKINLEY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_NIXON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_OBAMA.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_REAGAN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_RECONSTRUCTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_ROOSEVELT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_SENATE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_SMITH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_TRUMAN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_TRUMBULL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_TRUMP.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_VOTING_RIGHTS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_WALLACE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_WAR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/EVOLUTION_WASHINGTON.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/F2012.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/F2016.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/F2020.html</loc></url>
@@ -1228,6 +1271,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_145.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_146.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_147.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_ACCOUNT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_TERM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_CONTEXT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_HALL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_ACT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_CASE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_VOTING.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ADDICKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_BALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_PORTRAIT.html</loc></url>
@@ -1245,9 +1296,32 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_TEXT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CONSTITUTIONS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_ALEXANDER_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_CAMPAIGN_CARD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_ELECTION_ROSTER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_HARRIMAN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_RECALL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_RECALL_NEWS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_WOMEN_VOTERS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_HISTORY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_DEMOCRATIC_PLANKS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_GENERAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_ORGANIZING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_PLATFORM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_PRECEDENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_PRIMARY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_WALTON_RECORD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_WALTON_STUDY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_BERRY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_COST.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_BLANKENBURG_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_CONVENTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_PHILA_ELECTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_PHILA_REFORM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_PUBLIC_WORKS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_TENER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_LINCOLN_VOTE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_adams.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_bharrison.html</loc></url>
@@ -2035,6 +2109,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-168.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-169.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-17.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-170.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-171.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-172.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-173.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-174.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-175.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-176.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-18.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-19.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-2.html</loc></url>
