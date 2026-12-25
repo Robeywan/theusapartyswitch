@@ -51,7 +51,8 @@ const archiveViews = new Map([
   ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']],
   ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']],
   ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']],
-  ['Morrison campaign letterhead', ['aph-crescent-city-democratic-association-of-new-orleans', 'LOCAL_LA_CRESCENT_LETTERHEAD']]
+  ['Morrison campaign letterhead', ['aph-crescent-city-democratic-association-of-new-orleans', 'LOCAL_LA_CRESCENT_LETTERHEAD']],
+  ['Taylor’s 1907 portrait', ['aph-good-government-league-of-san-francisco', 'LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -103,7 +104,11 @@ const historySections = [
   ['aph-peoples-party-of-chicago', 'sunday-closing-and-the-1873-election'],
   ['aph-reform-party-of-wisconsin', 'railroad-rates-and-the-potter-law'],
   ['aph-union-reform-party-of-south-carolina', 'the-returns-and-butler-s-later-career'],
-  ['aph-crescent-city-democratic-association-of-new-orleans', 'the-entire-ticket-on-one-letterhead']
+  ['aph-crescent-city-democratic-association-of-new-orleans', 'the-entire-ticket-on-one-letterhead'],
+  ['aph-union-labor-party-of-arkansas', 'the-disputed-1888-returns'],
+  ['aph-silver-republican-party-of-idaho', 'the-fusion-ticket-of-1898'],
+  ['aph-good-government-league-of-san-francisco', 'one-ticket-with-separate-campaigns'],
+  ['aph-citizens-association-of-kansas-city', 'the-clean-sweep-slate-at-city-hall']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -550,6 +555,20 @@ async function noScripts(page, origin, width) {
   const crescentCityBacklink = await visible(page, 'main a[href="' + crescentCity + '"]');
   await crescentCityBacklink.press('Enter');
   await page.waitForURL(origin + crescentCity);
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').press('Enter');
+  const kansasCity = '/atlas/parties/aph-citizens-association-of-kansas-city.html';
+  const kansasCityEntry = await visible(page, 'main a[href="' + kansasCity + '"]');
+  await kansasCityEntry.press('Enter');
+  await page.waitForURL(origin + kansasCity);
+  await visible(page, 'main .profile-archive img', 1);
+  await checkArchiveImages(page);
+  const gagePortrait = '/atlas/sources/LOCAL_MO_KC_CA_GAGE_PORTRAIT.html';
+  await page.locator('main .profile-archive a[href="' + gagePortrait + '"]').press('Enter');
+  await page.waitForURL(origin + gagePortrait);
+  const kansasCityBacklink = await visible(page, 'main a[href="' + kansasCity + '"]');
+  await kansasCityBacklink.press('Enter');
+  await page.waitForURL(origin + kansasCity);
 
   await page.locator('header nav a[href="/atlas/years/index.html"]').press('Enter');
   const evolution = '/atlas/years/evolution.html';

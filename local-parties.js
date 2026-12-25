@@ -2250,6 +2250,238 @@
       "kind": "Official White House photograph",
       "url": "https://commons.wikimedia.org/wiki/File:Chep_Morrison_1961.jpg",
       "description": "White House photograph KN-C18060 identifies Morrison as mayor and ambassador-designate to the Organization of American States."
+    },
+    {
+      "id": "LOCAL_AR_UL_PARTY",
+      "title": "Union Labor Party in Arkansas",
+      "publisher": "Encyclopedia of Arkansas, Central Arkansas Library System",
+      "kind": "Historical encyclopedia",
+      "url": "https://encyclopediaofarkansas.net/entries/union-labor-party-595/",
+      "description": "Describes the state organization of Union Labor, the coalition behind its 1888 and 1890 campaigns and the party’s decline."
+    },
+    {
+      "id": "LOCAL_AR_UL_RETURNS",
+      "title": "Arkansas gubernatorial returns for 1888 and 1890",
+      "publisher": "Arkansas Secretary of State, 2018 Historical Report",
+      "kind": "Official statistical reference",
+      "url": "https://www.sos.arkansas.gov/uploads/education/2018_Historical_Report.pdf#page=412",
+      "description": "The state’s table gives the published vote totals, including the 1888 Eagle–Norwood contest and the 1890 gubernatorial election."
+    },
+    {
+      "id": "LOCAL_AR_UL_DISPUTE",
+      "title": "Election fraud and the contested 1888 Arkansas vote",
+      "publisher": "Encyclopedia of Arkansas",
+      "kind": "Historical encyclopedia",
+      "url": "https://encyclopediaofarkansas.net/entries/Election-Fraud-4477/",
+      "description": "Discusses accusations and documented irregularities in the 1888 election and distinguishes them from the question of whether the gubernatorial outcome would have changed."
+    },
+    {
+      "id": "LOCAL_AR_UL_LEGISLATURE",
+      "title": "The Agricultural Wheel, the Union Labor Party, and the 1889 Arkansas Legislature",
+      "publisher": "Jason McCollom, Arkansas Historical Quarterly",
+      "kind": "Historical scholarship, vol. 68, no. 2, pp. 157–175",
+      "url": "https://www.academia.edu/10493540/The_Agricultural_Wheel_the_Union_Labor_Party_and_the_1889_Arkansas_Legislature",
+      "description": "Examines the alliance as it worked in the legislature and describes how Union Labor members pursued an inquiry into the 1888 elections."
+    },
+    {
+      "id": "LOCAL_AR_UL_DOLLISON",
+      "title": "Jasper William Dollison",
+      "publisher": "Encyclopedia of Arkansas",
+      "kind": "Historical biography",
+      "url": "https://encyclopediaofarkansas.net/entries/Jasper-William-Dollison-20506/",
+      "description": "The profile follows the Clay County Agricultural Wheel leader into the 1889 legislature and describes his presentation of Norwood’s petition about the election."
+    },
+    {
+      "id": "LOCAL_AR_UL_BALLOT_LAWS",
+      "title": "The poll tax and Arkansas voting restrictions",
+      "publisher": "Encyclopedia of Arkansas",
+      "kind": "Historical encyclopedia",
+      "url": "https://encyclopediaofarkansas.net/entries/poll-tax-5045/",
+      "description": "Explains the relationship between the insurgent coalitions, the 1891 election law and the adoption of a poll tax requirement in the early 1890s."
+    },
+    {
+      "id": "LOCAL_AR_UL_EAGLE_PORTRAIT",
+      "title": "Sepia photograph of James P. Eagle",
+      "publisher": "Old State House Museum, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Photograph,_Sepia_-_James_P._Eagle_(cropped).jpg",
+      "description": "The photograph shows the Democratic candidate who defeated Charles M. Norwood in the official count. The catalog gives no date for the photograph."
+    },
+    {
+      "id": "LOCAL_ID_SR_ALIGNMENT",
+      "title": "Idaho party alignments and the free-silver split",
+      "publisher": "Idaho State Historical Society Reference Series, no. 460",
+      "kind": "State historical reference",
+      "url": "https://idahodocs.contentdm.oclc.org/digital/api/collection/p16293coll3/id/5765/download#page=3",
+      "description": "Follows the Idaho branches of the Republican, Democratic and Populist parties through competing presidential tickets and statewide fusion arrangements."
+    },
+    {
+      "id": "LOCAL_ID_SR_ROLL",
+      "title": "Idaho’s United States senators",
+      "publisher": "United States Senate Historical Office",
+      "kind": "Official congressional chronology",
+      "url": "https://www.senate.gov/states/ID/senators.shtml",
+      "description": "The Senate’s table records the end of Dubois’s first term and the beginning of Populist Henry Heitfeld’s service in 1897."
+    },
+    {
+      "id": "LOCAL_ID_SR_REES",
+      "title": "Idaho Chronology, Nomenclature, Bibliography, the 1898 election",
+      "publisher": "John E. Rees, digitized by the Internet Archive",
+      "kind": "Historical chronology, published 1918",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Idaho_chronology%2C_nomenclature%2C_bibliography_%28IA_idaho00chronologynreesrich%29.pdf#page=37",
+      "description": "Records the 1898 gubernatorial totals and identifies Edgar Wilson as a Silver Republican and Frank Steunenberg as a fusion candidate."
+    },
+    {
+      "id": "LOCAL_ID_SR_WILSON",
+      "title": "Edgar Wilson in the Biographical Directory of the United States Congress",
+      "publisher": "U.S. House of Representatives, History, Art & Archives",
+      "kind": "Officeholder biography",
+      "url": "https://history.house.gov/People/Detail/23896",
+      "description": "Identifies Wilson’s first election to the House as a Republican and his return as a Silver Republican."
+    },
+    {
+      "id": "LOCAL_ID_SR_DUBOIS",
+      "title": "Idaho in the Senate, Fred T. Dubois and the Silver Republican alliance",
+      "publisher": "United States Senate Historical Office",
+      "kind": "Official congressional chronology",
+      "url": "https://www.senate.gov/states/ID/timeline.shtml",
+      "description": "Describes Dubois’s leadership of the Idaho Silver Republicans and his change to Democratic affiliation before taking his Senate seat in 1901."
+    },
+    {
+      "id": "LOCAL_ID_SR_MORRISON",
+      "title": "John T. Morrison and the Republican reunion",
+      "publisher": "Idaho State Historical Society Reference Series, no. 404",
+      "kind": "State historical reference",
+      "url": "https://history.idaho.gov/wp-content/uploads/2018/08/0404.pdf#page=2",
+      "description": "Describes reorganizing efforts among McKinley Republicans in Idaho and names Silver Republican figures who returned to that organization."
+    },
+    {
+      "id": "LOCAL_ID_SR_DUBOIS_PORTRAIT",
+      "title": "Fred T. Dubois of Idaho",
+      "publisher": "National Photo Company Collection, Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Sen._Fred_T._Dubois_of_Idaho_LCCN2016821673_(cropped).jpg",
+      "description": "The reproduction is a cropped view of the Library of Congress glass negative, cataloged between 1909 and 1920, after Dubois’s Senate service."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_GRAFT",
+      "title": "Report on the Causes of Municipal Corruption in San Francisco, 1909",
+      "publisher": "Committee on Municipal Corruption, Virtual Museum of the City of San Francisco",
+      "kind": "Contemporary investigative report",
+      "url": "https://sfmuseum.org/hist5/graft1.html",
+      "description": "The committee examined conditions behind the graft prosecutions, including relations among organized labor, business interests, and the Ruef–Schmitz administration."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_TAYLOR",
+      "title": "The appointment and mayoralty of Edward Robeson Taylor",
+      "publisher": "San Francisco Chronicle, via SFGATE",
+      "kind": "Historical reporting",
+      "url": "https://www.sfgate.com/bayarea/article/Exhibition-spotlights-career-of-totally-3237073.php",
+      "description": "A retrospective on Taylor’s appointment after the 1907 crisis, his role in reconstituting the Board of Supervisors and his years in City Hall."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_FUSION",
+      "title": "San Francisco Democrats and the Good Government League agree on a ticket",
+      "publisher": "Arizona Republican, via the Library of Congress",
+      "kind": "Contemporary newspaper, October 2, 1907",
+      "url": "https://www.loc.gov/resource/sn84020558/1907-10-02/ed-1/?st=text",
+      "description": "The dispatch reports the Democratic convention’s agreement with the Good Government League and lists candidates on the joint slate."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_CAMPAIGN",
+      "title": "The Good Government League plans its separate campaign",
+      "publisher": "San Francisco Call, via the Library of Congress",
+      "kind": "Contemporary newspaper, October 8, 1907",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_indio_ver01/data/sn85066387/00175047785/1907100801/0156.pdf#page=1",
+      "description": "Describes the league’s plans for public meetings and campaigning for the joint ticket through its own organization."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_LISSNER",
+      "title": "Letter from Meyer Lissner to Daniel A. Ryan",
+      "publisher": "Theodore Roosevelt Center, Dickinson State University",
+      "kind": "Archival correspondence, 1907",
+      "url": "https://www.theodorerooseveltcenter.org/digital-library/o57220/",
+      "description": "Lissner asks Ryan to withdraw and support Taylor, illustrating the effort to unite voters who opposed the Union Labor ticket."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_RETURNS",
+      "title": "San Francisco election reporting on Taylor and Langdon",
+      "publisher": "Morning Oregonian, University of Oregon Libraries",
+      "kind": "Contemporary newspaper, November 7, 1907",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1907-11-07/ed-1/seq-1/",
+      "description": "Reports the victories of Taylor and Langdon and the success of much of the Good Government slate in 1907."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_1909",
+      "title": "The City That Knows How: San Francisco, the Great War, and Urban Identity",
+      "publisher": "SHAREOK institutional repository",
+      "kind": "Historical dissertation",
+      "url": "https://shareok.org/items/436f20d1-05b5-4257-9f03-4c31c199e40d/full",
+      "description": "A study of San Francisco’s civic identity after the 1906 earthquake includes the 1909 defeats of the reform coalition."
+    },
+    {
+      "id": "LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT",
+      "title": "Edward Robeson Taylor as mayor of San Francisco",
+      "publisher": "Overland Monthly, via Wikimedia Commons",
+      "kind": "Archival magazine portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Hon._Edward_Robeson_Taylor,_Mayor_of_San_Francisco.jpg",
+      "description": "The December 1907 issue reproduces Taylor’s portrait and identifies him as mayor following that year’s election."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_DECLINE",
+      "title": "The decline of the Pendergast machine and the 1940 Clean-Sweep campaign",
+      "publisher": "Kansas City Public Library, The Pendergast Years",
+      "kind": "Historical exhibit essay",
+      "url": "https://www.pendergastkc.org/articles/decline-and-fall-pendergast-machine",
+      "description": "Describes the earlier reform efforts, the charter vote, the Citizens Association coalition, the 1940 election and the selection of a city manager."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_WOMEN",
+      "title": "Civic Housekeepers: Women’s Organizations, Civic Reform, and the 1940 Elections",
+      "publisher": "Kansas City Public Library, The Pendergast Years",
+      "kind": "Historical exhibit essay",
+      "url": "https://pendergastkc.org/articles/civic-housekeepers-womens-organizations-civic-reform-and-1940-elections",
+      "description": "Documents the Women’s Charter Committee, coalition organizing and the practical work of registering voters."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_ORAL_HISTORY",
+      "title": "Kansas City Reform Movement Oral History Collection, K0266",
+      "publisher": "State Historical Society of Missouri",
+      "kind": "Archive finding aid",
+      "url": "https://files.shsmo.org/manuscripts/kansas-city/K0266.pdf#page=1",
+      "description": "Describes interviews with participants in reform organizations, the charter campaign and the election that ended the Pendergast coalition’s hold on City Hall."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_GAGE_PAPERS",
+      "title": "John Bailey Gage papers, K0254",
+      "publisher": "State Historical Society of Missouri",
+      "kind": "Archive finding aid",
+      "url": "https://files.shsmo.org/manuscripts/kansas-city/K0254.pdf#page=2",
+      "description": "Records Gage’s nonpartisan Citizens Association nomination and his three mayoral terms, with notes on the city’s finances and administration."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_1942_RADIO",
+      "title": "John B. Gage’s Citizens’ Association campaign broadcast, March 27, 1942",
+      "publisher": "KMBC, cataloged by WorldCat",
+      "kind": "Archival radio catalog record",
+      "url": "https://search.worldcat.org/title/752955502",
+      "description": "Lists the Citizens’ Association candidate’s broadcast and a separate program in support of the Democratic ticket. The link identifies the recording in the archive catalog."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_COOKINGHAM",
+      "title": "L. P. Cookingham and Kansas City’s first professional city manager",
+      "publisher": "Kansas City Public Library, The Pendergast Years",
+      "kind": "Historical exhibit essay",
+      "url": "https://pendergastkc.org/articles/lp-cookingham",
+      "description": "Explains how Cookingham was recruited and describes his changes to employment and budgeting in the early post-Pendergast administration."
+    },
+    {
+      "id": "LOCAL_MO_KC_CA_GAGE_PORTRAIT",
+      "title": "John Bailey Gage in the Centennial History of Missouri",
+      "publisher": "Centennial History of Missouri, via Wikimedia Commons",
+      "kind": "Archival book portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Bailey_Gage_(1887%E2%80%931970).png",
+      "description": "The 1921 portrait appeared in volume IV, page 695, nineteen years before Gage was elected mayor."
     }
   ];
   const additions = [
@@ -4755,6 +4987,290 @@
       "coverage": {
         "stateCodes": [
           "LA"
+        ]
+      }
+    },
+    {
+      "id": "aph-union-labor-party-of-arkansas",
+      "title": "Union Labor Party of Arkansas",
+      "aliases": [
+        "Arkansas Union Labor Party",
+        "Arkansas Union Labor ticket",
+        "Norwood’s Union Labor ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "State campaigns of 1888 and 1890",
+      "scopeLabel": "Arkansas · Statewide farmer–labor party and fusion ticket",
+      "summary": "Arkansas farmers and workers built a Union Labor ticket that drew Black and white voters into a statewide challenge to Democratic rule. Its strongest race, the 1888 governor’s election, put both the coalition and the way votes were counted to the test.",
+      "sections": [
+        {
+          "id": "aph-union-labor-party-of-arkansas-a-farmer-labor-ticket",
+          "heading": "A farmer–labor ticket",
+          "paragraphs": [
+            "The Arkansas Union Labor Party held its first state convention in Little Rock on April 30, 1888. Delegates came from the Agricultural Wheel, the Knights of Labor and the Farmers’ Alliance. The new party nominated physician and farmer Charles M. Norwood for governor. The Wheel’s state convention withheld a formal endorsement, even as many Wheel members supported the coalition. The Republican Party endorsed Norwood, giving voters from several organizations a common statewide candidate. [LOCAL_AR_UL_PARTY; DIR_022A; DIR_022B]"
+          ]
+        },
+        {
+          "id": "aph-union-labor-party-of-arkansas-the-disputed-1888-returns",
+          "heading": "The disputed 1888 returns",
+          "paragraphs": [
+            "The secretary of state’s historical table records 99,229 votes for Democrat James P. Eagle and roughly 84,000 for Norwood. Union Labor supporters challenged the count. Pulaski County election returns disappeared before they could be included. The irregularities are documented, while the surviving evidence leaves the effect on the statewide outcome uncertain. Eagle took office in 1889. [LOCAL_AR_UL_RETURNS; LOCAL_AR_UL_DISPUTE; LOCAL_AR_UL_EAGLE_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/james-p-eagle.jpg",
+            "width": 395,
+            "height": 467,
+            "sourceId": "LOCAL_AR_UL_EAGLE_PORTRAIT",
+            "alt": "Sepia portrait of James P. Eagle in a dark coat, with a long beard and a button on his lapel.",
+            "caption": "James P. Eagle, the Democratic candidate declared the winner of the 1888 Arkansas governor’s election.",
+            "credit": "Old State House Museum, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-union-labor-party-of-arkansas-the-fight-over-election-law",
+          "heading": "The fight over election law",
+          "paragraphs": [
+            "In the 1889 legislature, Jasper William Dollison of Clay County presented Norwood’s appeal for an inquiry. The contest also brought calls for changes in how elections were administered. Union Labor competed again in 1890, and many of its organizers moved into the People’s Party in the early 1890s. Arkansas passed a new election law in 1891, and voters approved a poll-tax requirement in 1892. These measures made voting harder for many Black and poor white Arkansans whose participation had helped sustain the coalition. [LOCAL_AR_UL_DOLLISON; LOCAL_AR_UL_LEGISLATURE; LOCAL_AR_UL_PARTY; LOCAL_AR_UL_BALLOT_LAWS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_AR_UL_PARTY",
+        "DIR_022A",
+        "DIR_022B",
+        "LOCAL_AR_UL_RETURNS",
+        "LOCAL_AR_UL_DISPUTE",
+        "LOCAL_AR_UL_EAGLE_PORTRAIT",
+        "LOCAL_AR_UL_DOLLISON",
+        "LOCAL_AR_UL_LEGISLATURE",
+        "LOCAL_AR_UL_BALLOT_LAWS"
+      ],
+      "relatedIds": [
+        "aph-union-labor-party",
+        "aph-peoples-party-or-populist-party",
+        "aph-greenback-independent-and-greenback-labor-party"
+      ],
+      "timelineYear": 1888,
+      "indexedPeriod": {
+        "from": 1888,
+        "to": 1890
+      },
+      "coverage": {
+        "stateCodes": [
+          "AR"
+        ]
+      }
+    },
+    {
+      "id": "aph-silver-republican-party-of-idaho",
+      "title": "Silver Republican Party of Idaho",
+      "aliases": [
+        "Idaho Silver Republicans",
+        "Idaho Silver Republican Party",
+        "Idaho Silver Republican fusion ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The 1896 split and the fusion elections through 1900",
+      "scopeLabel": "Idaho · Statewide free-silver party and electoral coalition",
+      "summary": "Idaho Silver Republicans broke with their national party over the gold standard. They backed William Jennings Bryan and formed statewide alliances that helped elect candidates from several parties.",
+      "sections": [
+        {
+          "id": "aph-silver-republican-party-of-idaho-the-silver-split-in-idaho",
+          "heading": "The silver split in Idaho",
+          "paragraphs": [
+            "In 1896 the national Republican Party backed the gold standard. Idaho Republicans who favored expanding the money supply by coining silver rallied behind William Jennings Bryan. U.S. senator Fred T. Dubois was a leader of the Silver Republicans. They sought alliances with Idaho Democrats and Populists, while disagreements over other offices complicated their shared campaign. In 1897 the Idaho legislature sent Populist Henry Heitfeld to the Senate as Dubois’s first term ended. [LOCAL_ID_SR_ALIGNMENT; LOCAL_ID_SR_ROLL; LOCAL_ID_SR_DUBOIS; LOCAL_ID_SR_DUBOIS_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/fred-dubois-idaho.jpg",
+            "width": 960,
+            "height": 1279,
+            "sourceId": "LOCAL_ID_SR_DUBOIS_PORTRAIT",
+            "alt": "Fred T. Dubois with a dark mustache and a high white collar, looking to one side.",
+            "caption": "Fred T. Dubois, a leader of Idaho’s Silver Republicans. The Library of Congress dates this negative to between 1909 and 1920.",
+            "credit": "National Photo Company Collection, Library of Congress, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-silver-republican-party-of-idaho-the-fusion-ticket-of-1898",
+          "heading": "The fusion ticket of 1898",
+          "paragraphs": [
+            "The arrangement surfaced on the ballot in different ways. In 1898 Frank Steunenberg won reelection as governor on a fusion ticket with 19,407 votes to the Republican candidate’s 13,794. In the same election, Edgar Wilson won Idaho’s seat in the U.S. House as a Silver Republican. Wilson had served an earlier term as a Republican. Those results show how one broader coalition could put candidates from distinct parties into office. [LOCAL_ID_SR_ALIGNMENT; LOCAL_ID_SR_REES; LOCAL_ID_SR_WILSON]"
+          ]
+        },
+        {
+          "id": "aph-silver-republican-party-of-idaho-dubois-returns-to-the-senate",
+          "heading": "Dubois returns to the Senate",
+          "paragraphs": [
+            "Some prominent Idaho Silver Republicans, including William Borah, returned to the McKinley Republican organization. Others worked more closely with Democrats. The Senate Historical Office records Dubois winning election to return to the Senate as a Silver Republican and changing his affiliation to Democratic before taking his seat in 1901. The differing paths of Borah and Dubois show how the alliance divided over time. [LOCAL_ID_SR_ALIGNMENT; LOCAL_ID_SR_MORRISON; LOCAL_ID_SR_DUBOIS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_ID_SR_ALIGNMENT",
+        "LOCAL_ID_SR_ROLL",
+        "LOCAL_ID_SR_DUBOIS",
+        "LOCAL_ID_SR_DUBOIS_PORTRAIT",
+        "LOCAL_ID_SR_REES",
+        "LOCAL_ID_SR_WILSON",
+        "LOCAL_ID_SR_MORRISON"
+      ],
+      "relatedIds": [
+        "aph-silver-republican-party-and-movement",
+        "aph-silver-party-and-silver-democrats-of-nevada",
+        "aph-peoples-party-or-populist-party"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1896,
+        "to": 1901
+      },
+      "coverage": {
+        "stateCodes": [
+          "ID"
+        ]
+      }
+    },
+    {
+      "id": "aph-good-government-league-of-san-francisco",
+      "title": "Good Government League of San Francisco",
+      "aliases": [
+        "San Francisco Good Government League",
+        "San Francisco Good Government ticket",
+        "Taylor–Langdon ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The 1907 and 1909 municipal elections",
+      "scopeLabel": "California · San Francisco reform slate and Democratic fusion",
+      "summary": "San Francisco’s Good Government League helped turn the graft prosecutions into an electoral campaign. It backed Edward Robeson Taylor for mayor and William H. Langdon for district attorney in the 1907 election.",
+      "sections": [
+        {
+          "id": "aph-good-government-league-of-san-francisco-city-hall-after-the-graft-crisis",
+          "heading": "City Hall after the graft crisis",
+          "paragraphs": [
+            "San Francisco was still rebuilding after the 1906 earthquake and fire when graft investigations upended City Hall. The supervisors chose physician and lawyer Edward Robeson Taylor as mayor in July 1907. The temporary appointment set up a city election in which voters could decide whether to keep Taylor and the officials associated with the prosecutions. [LOCAL_CA_SF_GGL_GRAFT; LOCAL_CA_SF_GGL_TAYLOR; LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/edward-robeson-taylor-1907.jpg",
+            "width": 960,
+            "height": 1540,
+            "sourceId": "LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT",
+            "alt": "Edward Robeson Taylor rests his cheek on his hand in a magazine portrait identifying him as mayor of San Francisco.",
+            "caption": "Edward Robeson Taylor as pictured in the December 1907 issue of Overland Monthly, the month after he won election as mayor.",
+            "credit": "Overland Monthly, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-good-government-league-of-san-francisco-one-ticket-with-separate-campaigns",
+          "heading": "One ticket with separate campaigns",
+          "paragraphs": [
+            "The Good Government League and the local Democratic convention backed Taylor and incumbent district attorney William H. Langdon on a joint ticket. The league organized its own meetings and district appearances for Taylor. A letter from Los Angeles reformer Meyer Lissner urged Republican nominee Daniel A. Ryan to withdraw and back Taylor, an example of the pressure on rival reform candidates to unite. Taylor and Langdon won that November, along with much of the joint slate. [LOCAL_CA_SF_GGL_FUSION; LOCAL_CA_SF_GGL_CAMPAIGN; LOCAL_CA_SF_GGL_LISSNER; LOCAL_CA_SF_GGL_RETURNS]"
+          ]
+        },
+        {
+          "id": "aph-good-government-league-of-san-francisco-the-reversal-in-1909",
+          "heading": "The reversal in 1909",
+          "paragraphs": [
+            "The reform coalition faced a changed race two years later. Union Labor candidate Patrick H. McCarthy, a leader of the Building Trades Council, won the mayoralty. Charles Fickert defeated graft prosecutor Francis J. Heney for district attorney. The change in both offices showed that the alliances that had elected Taylor and Langdon in 1907 were difficult to carry forward. [LOCAL_CA_SF_GGL_1909]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CA_SF_GGL_GRAFT",
+        "LOCAL_CA_SF_GGL_TAYLOR",
+        "LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT",
+        "LOCAL_CA_SF_GGL_FUSION",
+        "LOCAL_CA_SF_GGL_CAMPAIGN",
+        "LOCAL_CA_SF_GGL_LISSNER",
+        "LOCAL_CA_SF_GGL_RETURNS",
+        "LOCAL_CA_SF_GGL_1909"
+      ],
+      "relatedIds": [
+        "aph-union-labor-party-of-san-francisco",
+        "aph-good-government-organization-of-los-angeles",
+        "aph-city-party-of-philadelphia"
+      ],
+      "timelineYear": 1907,
+      "indexedPeriod": {
+        "from": 1907,
+        "to": 1909
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-citizens-association-of-kansas-city",
+      "title": "Citizens Association of Kansas City",
+      "aliases": [
+        "Kansas City Citizens Association",
+        "Kansas City Citizens’ Association",
+        "Citizens’ Association ticket",
+        "Kansas City Clean-Sweep ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1940 Clean-Sweep campaign and the Gage mayoralty through 1946",
+      "scopeLabel": "Missouri · Kansas City nonpartisan reform slate",
+      "summary": "Kansas City’s Citizens Association brought reformers, Republicans and dissident Democrats onto one municipal ticket. Its 1940 victory put John B. Gage in the mayor’s office and gave the incoming council a chance to change how City Hall operated.",
+      "sections": [
+        {
+          "id": "aph-citizens-association-of-kansas-city-a-charter-vote-sets-up-early-elections",
+          "heading": "A charter vote sets up early elections",
+          "paragraphs": [
+            "After Tom Pendergast’s 1939 conviction for income tax evasion, Kansas City reformers still faced a mayor and council elected under his organization. They won a charter change that shortened terms and brought the next city election forward to 1940. Women’s organizations helped canvass, locate voters whose names were missing from the rolls and arrange registration. The Citizens Association’s Clean-Sweep slate brought several strands of the city’s reform campaign into the same municipal contest. [LOCAL_MO_KC_CA_DECLINE; LOCAL_MO_KC_CA_WOMEN; LOCAL_MO_KC_CA_ORAL_HISTORY]"
+          ]
+        },
+        {
+          "id": "aph-citizens-association-of-kansas-city-the-clean-sweep-slate-at-city-hall",
+          "heading": "The Clean-Sweep slate at City Hall",
+          "paragraphs": [
+            "Attorney John Bailey Gage headed the Citizens Association ticket in 1940. He won the mayoralty, and seven other candidates on the slate won council seats. The new council hired L. P. Cookingham as city manager. Cookingham reduced patronage hiring and reviewed the city’s accounts. Gage’s papers document how the association’s electoral victory opened a period of changes in city administration. [LOCAL_MO_KC_CA_GAGE_PAPERS; LOCAL_MO_KC_CA_DECLINE; LOCAL_MO_KC_CA_COOKINGHAM; LOCAL_MO_KC_CA_GAGE_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/john-bailey-gage.png",
+            "width": 493,
+            "height": 703,
+            "sourceId": "LOCAL_MO_KC_CA_GAGE_PORTRAIT",
+            "alt": "Black-and-white portrait of John Bailey Gage in round glasses, a suit and tie.",
+            "caption": "John Bailey Gage in the Centennial History of Missouri, published in 1921, nineteen years before his election as mayor.",
+            "credit": "Centennial History of Missouri, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-citizens-association-of-kansas-city-the-citizens-ticket-after-1940",
+          "heading": "The Citizens ticket after 1940",
+          "paragraphs": [
+            "A catalog record for a 1942 radio broadcast identifies Gage as the Citizens’ Association candidate again and lists a separate program for the Democratic ticket. Gage stayed in office for three terms through 1946. The later campaign record shows that the association remained an electoral organization beyond the first contest that brought it into City Hall. [LOCAL_MO_KC_CA_1942_RADIO; LOCAL_MO_KC_CA_GAGE_PAPERS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MO_KC_CA_DECLINE",
+        "LOCAL_MO_KC_CA_WOMEN",
+        "LOCAL_MO_KC_CA_ORAL_HISTORY",
+        "LOCAL_MO_KC_CA_GAGE_PAPERS",
+        "LOCAL_MO_KC_CA_COOKINGHAM",
+        "LOCAL_MO_KC_CA_GAGE_PORTRAIT",
+        "LOCAL_MO_KC_CA_1942_RADIO"
+      ],
+      "relatedIds": [
+        "aph-citizens-charter-association-of-dallas",
+        "aph-charter-committee-of-cincinnati",
+        "aph-crescent-city-democratic-association-of-new-orleans"
+      ],
+      "timelineYear": 1940,
+      "indexedPeriod": {
+        "from": 1940,
+        "to": 1946
+      },
+      "coverage": {
+        "stateCodes": [
+          "MO"
         ]
       }
     }

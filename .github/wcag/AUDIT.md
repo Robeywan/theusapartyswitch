@@ -145,3 +145,11 @@ Four new directory profiles have seven citations apiece, drawing on 27 additiona
 Chromium and axe ran 166 scans across the 1,366 and 320 CSS pixel viewports with zero reported violations. The suite decoded all five figures, checked the Morrison campaign credit by keyboard in the interactive directory, and followed its credit and backlink with JavaScript disabled. Axe returned 63 incomplete rule results for human review, including shared contrast and label checks. The public plugin passed nine protocol tests and 21 browser accessibility cases.
 
 All five alternatives were checked against the images and archival records. Visual review covered the Morrison letterhead at both widths and the Taylor and Butler portraits at 320 CSS pixels. All four new profiles reflowed with increased text spacing at 320 CSS pixels and with 200 percent text sizing at 683 CSS pixels. Native screen-reader and physical-device checks remain open. Narrator stayed off.
+
+## Arkansas, Idaho, San Francisco and Kansas City party profiles
+
+The four profiles use 29 new source records and two existing records. Each page includes an archival portrait with contextual alternative text, a caption, a credit and provenance. The site checks verified 2,566 HTML pages, 25 datasets, 1,807 source records and 185 profiles.
+
+Chromium and axe ran 176 scans across the 1,366 and 320 CSS pixel viewports with zero reported violations. The rendered checks decoded the four portraits, followed the Taylor portrait credit by keyboard in the interactive directory, and followed the Gage portrait citation and backlink with JavaScript disabled. Axe reported 65 incomplete rule results for human review, including shared contrast and label checks. The public plugin passed nine protocol tests and 21 browser accessibility cases.
+
+The portraits and image alternatives were reviewed against the archival records. Visual review covered the Taylor portrait on desktop and the Gage and Dubois portraits at 320 CSS pixels. All four pages reflowed with increased text spacing at 320 CSS pixels and with 200 percent text sizing at 683 CSS pixels. Several original archive hosts restricted direct automated requests. The cited records were identified through archive catalogs and indexed copies. Native screen-reader and physical-device checks remain open. Narrator stayed off.

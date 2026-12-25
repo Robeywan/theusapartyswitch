@@ -28,6 +28,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-black-panther-party-for-self-defense.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-cambridge-civic-association.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-charter-committee-of-cincinnati.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-citizens-association-of-kansas-city.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-citizens-charter-association-of-dallas.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-citizens-league-of-new-orleans.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-citizens-party-of-the-commoner-era.html</loc></url>
@@ -57,6 +58,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-freedom-now-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-freedom-socialist-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-good-government-league-of-san-antonio.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-good-government-league-of-san-francisco.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-good-government-organization-of-los-angeles.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-green-parties-and-the-green-party-of-the-united-states.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-greenback-independent-and-greenback-labor-party.html</loc></url>
@@ -148,6 +150,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-santa-monicans-for-renters-rights.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-party-and-silver-democrats-of-nevada.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-republican-party-and-movement.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-republican-party-of-idaho.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-equality-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-america.html</loc></url>
@@ -166,6 +169,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-u-s-labor-party-and-the-larouche-campaign.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-u-s-taxpayers-party-and-constitution-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-u-s-transhumanist-party.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-labor-party-of-arkansas.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-labor-party-of-san-francisco.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-party-of-1936.html</loc></url>
@@ -1275,6 +1279,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_145.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_146.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_147.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_BALLOT_LAWS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_DISPUTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_DOLLISON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_EAGLE_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_LEGISLATURE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_PARTY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_AR_UL_RETURNS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_ACCOUNT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_BROWN_TERM.html</loc></url>
@@ -1283,6 +1294,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_ACT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_CASE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_VOTING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_1909.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_CAMPAIGN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_FUSION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_GRAFT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_LISSNER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_TAYLOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_ADDRESS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_CHARTER_HISTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT.html</loc></url>
@@ -1300,6 +1319,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_LIMITS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_PETITION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_POLITICS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_ALIGNMENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_DUBOIS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_DUBOIS_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_MORRISON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_REES.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_ROLL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_WILSON.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_ENGLISH_ACT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_BALLOTS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_RETURNS.html</loc></url>
@@ -1320,6 +1346,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_RECALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_RECALL_NEWS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_WOMEN_VOTERS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_1942_RADIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_COOKINGHAM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_DECLINE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_GAGE_PAPERS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_GAGE_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_ORAL_HISTORY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_WOMEN.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_HISTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_BARBECUE_PHOTO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OK_FLRL_DEMOCRATIC_PLANKS.html</loc></url>
@@ -2149,7 +2182,10 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-176.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-177.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-178.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-179.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-18.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-180.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-181.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-19.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-2.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-20.html</loc></url>

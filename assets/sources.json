@@ -825,5 +825,48 @@
     "license": "Public domain in the United States.",
     "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Chep_Morrison_1961.jpg",
     "description": "White House photograph KN-C18060 identifies Morrison as mayor and ambassador-designate to the Organization of American States."
+  },
+  {
+    "file": "party-history/james-p-eagle.jpg",
+    "title": "Sepia photograph of James P. Eagle",
+    "creator": "Photographer unidentified",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photograph,_Sepia_-_James_P._Eagle_(cropped).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Photograph%2C_Sepia_-_James_P._Eagle_%28cropped%29.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Photograph,_Sepia_-_James_P._Eagle_(cropped).jpg#Licensing",
+    "description": "The photograph shows the Democratic candidate who defeated Charles M. Norwood in the official count. The catalog gives no date for the photograph."
+  },
+  {
+    "file": "party-history/fred-dubois-idaho.jpg",
+    "title": "Fred T. Dubois of Idaho",
+    "creator": "National Photo Company Collection",
+    "date": "Negative cataloged between 1909 and 1920",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sen._Fred_T._Dubois_of_Idaho_LCCN2016821673_(cropped).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sen._Fred_T._Dubois_of_Idaho_LCCN2016821673_%28cropped%29.jpg/960px-Sen._Fred_T._Dubois_of_Idaho_LCCN2016821673_%28cropped%29.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Sen._Fred_T._Dubois_of_Idaho_LCCN2016821673_(cropped).jpg#Licensing",
+    "description": "The reproduction is a cropped view of the Library of Congress glass negative, cataloged between 1909 and 1920, after Dubois’s Senate service."
+  },
+  {
+    "file": "party-history/edward-robeson-taylor-1907.jpg",
+    "title": "Edward Robeson Taylor as mayor of San Francisco",
+    "creator": "Overland Monthly",
+    "date": "December 1907",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hon._Edward_Robeson_Taylor,_Mayor_of_San_Francisco.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Hon._Edward_Robeson_Taylor%2C_Mayor_of_San_Francisco.jpg/960px-Hon._Edward_Robeson_Taylor%2C_Mayor_of_San_Francisco.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Hon._Edward_Robeson_Taylor,_Mayor_of_San_Francisco.jpg#Licensing",
+    "description": "The December 1907 issue reproduces Taylor’s portrait and identifies him as mayor following that year’s election."
+  },
+  {
+    "file": "party-history/john-bailey-gage.png",
+    "title": "John Bailey Gage in the Centennial History of Missouri",
+    "creator": "Photographer unidentified",
+    "date": "Published in 1921",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Bailey_Gage_(1887%E2%80%931970).png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/John_Bailey_Gage_%281887%E2%80%931970%29.png",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:John_Bailey_Gage_(1887%E2%80%931970).png#Licensing",
+    "description": "The 1921 portrait appeared in volume IV, page 695, nineteen years before Gage was elected mayor."
   }
 ]
