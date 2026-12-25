@@ -36,17 +36,6 @@
   color: #fff7e9;
   overflow-wrap: anywhere;
 }
-.timeline-officeholders {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
-  gap: .4rem 1rem;
-  min-width: 0;
-  margin: 0;
-}
-.timeline-officeholders dt { color: #f5d99a; font-size: .82rem; font-weight: 700; }
-.timeline-officeholders dd { margin: .12em 0 0; font-size: 1rem; line-height: 1.4; }
-.timeline-officeholders ul { margin: 0; padding-inline-start: 1.2em; }
-.timeline-officeholders small { font-size: .875em; }
 .timeline-leadership a {
   display: inline-block;
   min-height: 24px;

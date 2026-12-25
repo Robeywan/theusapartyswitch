@@ -89,7 +89,25 @@ test('public plugin tools and transport', async t => {
       assert.equal(year.url,atlas + 'atlas/years/1974.html#officeholders');
       assert.match(year.text,/Richard Nixon.*Gerald R\. Ford from August 1974/);
       assert.match(year.text,/Vice president: Gerald R\. Ford; Vacant from August 1974; Nelson A\. Rockefeller from December 1974/);
-      assert.deepEqual(year.metadata.sources.map(source=>source.id), ['OFFICE_PRESIDENTS','OFFICE_VICE_PRESIDENTS']);
+      assert.deepEqual(year.metadata.sources.map(source=>source.id), [
+        'OFFICE_PRESIDENTS', 'OFFICE_VICE_PRESIDENTS', 'OFFICE_PRESIDENT_PARTIES',
+        'OFFICE_STATE', 'OFFICE_TREASURY', 'OFFICE_AG', 'OFFICE_DEFENSE'
+      ]);
+      assert.match(year.text, /Secretary of State: Henry Kissinger \(Republican\)/);
+      const cabinet = await call('search',{query:'Secretary of War 1789'});
+      assert.equal(cabinet.results[0].id,'year:1789');
+      const founding = await call('fetch',{id:'year:1789'});
+      assert.match(founding.text, /Henry Knox \(Federalist\)/);
+      assert.match(founding.text, /John Jay \(Federalist, Interim\)/);
+      const current = await call('fetch',{id:'year:2026'});
+      assert.match(current.text,/Pam Bondi.*Todd Blanche/);
+      assert.match(current.text,/JD Vance \(Republican\)/);
+      for (const group of current.metadata.officeholders.cabinet) {
+        for (const {portrait, party} of group.members) {
+          assert(party && portrait.credit && portrait.rights && portrait.src.startsWith(atlas+'assets/officeholders/'));
+          assert(portrait.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:'));
+        }
+      }
     });
     await t.test('source library and territorial results', async () => {
       const results = await call('search',{query:'Why Did the Democrats Lose the South?'});

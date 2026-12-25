@@ -20,6 +20,8 @@ const published = new Set(['/index.html', '/reading.css', '/sitemap.xml', '/robo
 for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
   published.add('/' + file);
 }
+published.add('/assets/officeholders/terms.js');
+published.add('/assets/officeholders/roster.css');
 const types = {
   html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
   svg: 'image/svg+xml', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf',
@@ -155,6 +157,9 @@ const reading = [
   ['sources/page-157', 'main a[href*="/atlas/sources/"]'],
   ['people/index', 'main a'],
   ['years/1789', '#allocation-table'],
+  ['years/1841', '#officeholders'],
+  ['years/1947', '#officeholders'],
+  ['years/1974', '#officeholders'],
   ['parties/aph-puerto-rican-autonomist-party-and-its-divided-successors', '#evidence'],
   ['sources/index', 'main a[href*="/atlas/sources/"]'],
   ['data/index', 'main a[href$=".json"]'],
@@ -331,12 +336,35 @@ async function layout(page, label, ticks = false) {
   }
 }
 
+async function checkOffices(page, grid) {
+  const roster = page.locator(grid);
+  const [president, vicePresident] = await Promise.all([
+    roster.locator('.office-president').boundingBox(),
+    roster.locator('.office-vice-president').boundingBox()
+  ]);
+  assert(president && vicePresident && Math.abs(president.y - vicePresident.y) < 2 &&
+    president.x + president.width <= vicePresident.x + 1, 'President and vice president must sit side by side');
+  const photos = roster.locator('img');
+  assert(await photos.count() >= 5, 'Missing officeholder portraits');
+  assert.equal(await photos.count(), await roster.locator('.officer-party').count());
+  assert(await photos.evaluateAll(async images => {
+    await Promise.all(images.map(img => img.decode()));
+    return images.every(img => img.naturalWidth && img.getBoundingClientRect().width >= 30);
+  }), 'Portrait did not load');
+  if (grid === '.year-officeholders') {
+    await visible(page, '.office-credits');
+    assert(await page.locator('.office-credits a[href^="https://commons.wikimedia.org/wiki/File:"]').count() >= 5);
+  }
+}
+
 async function exercise(page, name, label) {
   const table = '#map-results-table tbody th[scope="row"]';
   if (name === 'timeline' || name === 'midterms') {
     assert.equal(await page.inputValue('#year-range'), name === 'timeline' ? '1964' : '2026');
+    await checkOffices(page, '#timeline-officeholders');
     if (name === 'midterms') {
       assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
+      assert.match(await page.locator('.office-justice').innerText(), /Pam Bondi.*Todd Blanche.*August/s);
       assert.match(await page.locator('#timeline-officeholders').innerText(), /President.*Donald J\. Trump.*Vice president.*JD Vance/s);
     }
     if (name === 'timeline') {
@@ -344,6 +372,8 @@ async function exercise(page, name, label) {
       await press(page, '#year-range', 'ArrowLeft');
       assert.equal(await slider.inputValue(), '1963');
       const offices = page.locator('#timeline-officeholders');
+      await checkOffices(page, '#timeline-officeholders');
+      assert.match(await offices.locator('.office-treasury').innerText(), /C\. Douglas Dillon.*Republican/s);
       assert.match(await offices.innerText(), /John F\. Kennedy.*Lyndon B\. Johnson.*November.*Vice president.*Lyndon B\. Johnson.*Vacant/s);
       assert.equal(await page.locator('#timeline-officeholders-source').getAttribute('href'), '/atlas/years/1963.html#officeholders');
       assert.match(await page.locator('#checkpoint-select option:checked').innerText(), /Choose a checkpoint/);
@@ -537,6 +567,7 @@ async function noScripts(page, origin, width) {
   await page.locator('.reading-start a[href="/atlas/years/2026.html#senate"]').press('Enter');
   await page.waitForURL(origin + '/atlas/years/2026.html#senate');
   await visible(page, '#officeholders');
+  await checkOffices(page, '.year-officeholders');
   assert.match(await page.locator('.year-officeholders').innerText(), /Donald J\. Trump.*JD Vance/s);
   await visible(page, '#senate-count-AK');
   assert.match(await page.locator('#senate-AK').locator('xpath=ancestor::tr').innerText(), /Mary Peltola.*certified/s);
@@ -735,6 +766,7 @@ async function visit(context, origin, width, route, selector, name) {
     await visible(page, 'main h1:visible', 1);
     await layout(page, label, name === 'timeline' || name === 'midterms');
     await checkArchiveImages(page);
+    if (await page.locator('.year-officeholders').count()) await checkOffices(page, '.year-officeholders');
     await audit(page, label);
     if (name !== 'reading') await exercise(page, name, label);
   } catch (error) {

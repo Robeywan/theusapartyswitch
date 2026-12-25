@@ -143,7 +143,7 @@ const context = vm.createContext({
 });
 for (const file of [
   'data.js', 'updates-data.js', 'election-review.js', 'companion-data.js', 'profile-research.js',
-  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'officeholders.js', 'updates.js', 'app.js'
+  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'assets/officeholders/terms.js', 'officeholders.js', 'updates.js', 'app.js'
 ]) vm.runInContext(read(file), context, {filename: file});
 
 function states() {
@@ -441,7 +441,11 @@ for (let year = first; year <= last; year++) {
   states();
   tableRows();
   hasTable('years/' + year);
-  assert.equal(get('#timeline-officeholders').innerHTML, officeholders.render(year, value => value));
+  assert.equal(get('#timeline-officeholders').innerHTML,
+    officeholders.render(year, value => value.replaceAll("'", '&#39;')));
+  const {cabinet} = officeholders.forYear(year);
+  assert.equal(cabinet.length, year === 1947 ? 5 : 4);
+  assert(cabinet.every(group => group.members.length > 0), 'Uncovered office in ' + year);
   assert.equal(get('#timeline-officeholders-source').getAttribute('href'), '/atlas/years/' + year + '.html#officeholders');
   assert(read('atlas/years/' + year + '.html').includes('id="officeholders"'));
   assert.equal(get('#previous-year').disabled, year === first);
@@ -455,6 +459,20 @@ assert.deepEqual(namesIn(1945,'vicePresident'), ['Henry A. Wallace','Harry S. Tr
 assert.deepEqual(namesIn(1974,'vicePresident'), ['Gerald R. Ford',null,'Nelson A. Rockefeller']);
 assert.deepEqual(namesIn(2024,'president'), ['Joe Biden']);
 assert.deepEqual(namesIn(2026,'vicePresident'), ['JD Vance']);
+const cabinetIn = (year, office) => officeholders.forYear(year).cabinet.find(group => group.office === office).members;
+assert.equal(cabinetIn(1789, 'state')[0].name, 'John Jay');
+assert.equal(cabinetIn(1789, 'state')[0].service, 'Interim');
+assert.equal(cabinetIn(1790, 'state')[1].name, 'Thomas Jefferson');
+assert.equal(cabinetIn(1798, 'state')[0].name, 'Timothy Pickering');
+assert.equal(cabinetIn(1816, 'state')[0].name, 'James Monroe');
+assert.equal(officeholders.forYear(1842).president[0].party, 'Unaffiliated');
+assert.equal(cabinetIn(1861, 'war')[0].party, 'Democratic');
+assert.equal(cabinetIn(1947, 'war').at(-1).name, 'Kenneth Royall');
+assert.equal(cabinetIn(1947, 'defense')[0].name, 'James Forrestal');
+assert.equal(cabinetIn(1963, 'treasury')[0].party, 'Republican');
+assert.equal(cabinetIn(2009, 'defense')[0].party, 'Republican');
+assert.equal(cabinetIn(2019, 'defense')[0].name, 'Mark Esper');
+assert.deepEqual(Array.from(cabinetIn(2026, 'justice'), r => r.name), ['Pam Bondi', 'Todd Blanche']);
 
 // Between elections the table must identify the year of the actual allocation.
 for (const contest of window.ATLAS_DATA.elections.elections) {

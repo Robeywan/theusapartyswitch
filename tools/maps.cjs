@@ -130,19 +130,92 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   }));
   const midterms = C.midterms.map(m => ({...pick(m,'year title summary body sourceIds'),path:yearPath(m.year) + '#midterm'}));
   const midterm = byYear(midterms);
+  const portraitCredits = new Map(require('../assets/sources.json')
+    .filter(item => item.file.startsWith('officeholders/'))
+    .map(item => ['/assets/' + item.file, item]));
+  const partyHistories = {
+    Democratic: 'democratic-party-institutional-origins',
+    Republican: 'republican-party-institutional-origins',
+    Federalist: 'federalist-party',
+    Whig: 'whig-party',
+    'Democratic-Republican': 'democratic-republican-party-or-jeffersonian-republicans',
+    'National Republican': 'national-republican-party',
+    'Jacksonian Democrat': 'democratic-party-institutional-origins'
+  };
+  function publicMember(member) {
+    if (!member.name) return member;
+    const credit = portraitCredits.get(member.portrait);
+    if (!credit || !credit.creator || !credit.license || !credit.sourceUrl) {
+      throw new Error('Missing portrait credit for ' + member.name);
+    }
+    const partySlug = partyHistories[member.party];
+    const portrait = {
+      src: origin + member.portrait, alt: credit.description, credit: credit.creator,
+      sourceUrl: credit.sourceUrl, rights: credit.license, rightsUrl: credit.rightsSourceUrl
+    };
+    if (credit.collectionUrl) portrait.collectionUrl = credit.collectionUrl;
+    return {
+      ...member, portrait,
+      ...(partySlug ? {partyUrl: origin + '/atlas/parties/aph-' + partySlug + '.html'} : {})
+    };
+  }
+  function annualOffices(year) {
+    const record = offices.forYear(year);
+    return {
+      ...record,
+      president: record.president.map(publicMember),
+      vicePresident: record.vicePresident.map(publicMember),
+      cabinet: record.cabinet.map(group => ({...group, members: group.members.map(publicMember)})),
+      coverage: 'The cabinet list covers principal officeholders who served during the year. It omits temporary appointments except where indicated.'
+    };
+  }
+  function portraitList(record) {
+    const people = [...record.president, ...record.vicePresident, ...record.cabinet.flatMap(group => group.members)];
+    return Array.from(new Map(people.filter(p => p.name).map(p => [p.portrait.src, p])).values());
+  }
+  function officeSection(year, record) {
+    const people = portraitList(record);
+    const partyLinks = new Map();
+    for (const p of people) {
+      if (p.partyUrl) partyLinks.set(p.partyUrl, p.party);
+    }
+    const histories = Array.from(partyLinks, ([url,name]) => link(url, name + ' history'));
+    const credits = people.map(p => {
+      const pic = p.portrait;
+      const license = pic.rightsUrl === pic.sourceUrl ? h(pic.rights) : link(pic.rightsUrl, pic.rights);
+      const recordLinks = [
+        link(p.biographyUrl, p.name + ' biography'),
+        p.departmentUrl && link(p.departmentUrl, 'State Department record for ' + p.name)
+      ];
+      const imageLinks = [
+        link(pic.sourceUrl, 'Portrait of ' + p.name) + ' · ' + h(pic.credit),
+        pic.collectionUrl && link(pic.collectionUrl, 'Treasury collection entry for ' + p.name), license
+      ];
+      return '<li>' + join(recordLinks) + '<br>' + join(imageLinks) + '</li>';
+    }).join('');
+    return '<section aria-labelledby="officeholders">' + heading('officeholders', 'President, vice president and cabinet in ' + year)
+      + '<dl class="year-officeholders officer-grid">' + offices.render(year, h, true) + '</dl>'
+      + paras(record.coverage + ' The president and vice president are listed in order of service. Party labels describe individual affiliations or historical alliances.')
+      + paras(record.notes)
+      + (histories.length ? nav(...histories) : '')
+      + '<h3>Biographies and portrait credits</h3>'
+      + '<p>Portraits come from Wikimedia Commons and may show the person at a different point in life. The links below lead to file records and rights information.</p>'
+      + '<ul class="office-credits">' + credits + '</ul>'
+      + '<h3>Officeholder sources</h3>' + refs(record.sourceIds) + '</section>';
+  }
   const annual = Array.from({length:2026-1789+1}, (_,i) => {
     const year = 1789+i;
     const chapter = at(chapters.filter(c => c.year !== 1959 || year === 1959),year);
     const election = at(elections,year);
     const flag = F.versions.filter(f => f.fromYear <= year).at(-1);
-    const officeholders = offices.forYear(year);
+    const officeholders = annualOffices(year);
     return {
       year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year,
       midterm:midterm.has(year), flag:{...pick(flag,'label stars stripes fromYear effectiveFrom'),path:flagsPath},
       officeholders, sourceIds:ids(chapter,midterm.get(year),election,officeholders)
     };
   });
-  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president and vice president, and most recent presidential election. Midterm entries cover congressional elections.');
+  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president, vice president, cabinet members, portraits, party affiliations and most recent presidential election. Midterm entries cover congressional elections.');
   const chapterByYear = byYear(chapters);
   const electionByYear = byYear(elections);
   const partyResult = (s, previous = false) => !s ? missing(previous ? 'No previous allocation' : 'No party allocation')
@@ -290,18 +363,21 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const title = topic.includes(String(y)) ? topic : y + ' · ' + topic;
     const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
     const body = '<p class="jump-links" id="year-' + y + '">' + join([
-        link('#officeholders','President and vice president'),link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
+        link('#officeholders','President, vice president and cabinet'),link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
         link('#president',e.year + ' presidential election'),link('#map','State allocations'),link('#allocation-table','State results table'),
         link(flagsPath + '#flag-' + a.flag.stars,'U.S. flag · ' + a.flag.label)
       ]) + '</p>' + navigation
-      + '<section aria-labelledby="officeholders">' + heading('officeholders','President and vice president in ' + y)
-      + '<dl class="year-officeholders">' + offices.render(y,h) + '</dl>'
-      + '<p>Changes in permanent officeholders are shown by month. ' + join(a.officeholders.sourceIds.map(source)) + '</p></section>'
+      + officeSection(y, a.officeholders)
       + (y === 2026 ? paras(warning) : '')
       + (m ? heading('midterm','Midterm elections of ' + y) + paras(m.body) + citations(m.sourceIds,'the ' + y + ' midterms') : '')
       + (y === 2026 ? senateTable() : '')
       + chapterText(c,m) + presidentialText(e,y) + navigation;
-    page({path:a.path,title,section:'Elections',description:'Political history in ' + y + ' with ' + (m ? 'midterm coverage, ' : '') + 'party coalitions and the ' + e.year + ' presidential electoral map.',body});
+    const images = portraitList(a.officeholders).map(({portrait}) => ({
+      '@type': 'ImageObject', contentUrl: portrait.src, caption: portrait.alt,
+      creditText: portrait.credit, url: portrait.sourceUrl, license: portrait.rightsUrl
+    }));
+    page({path:a.path,title,section:'Elections',stylesheet:'/assets/officeholders/roster.css?v=1',image:images,
+      description:'Political history in ' + y + ' with ' + (m ? 'midterm coverage, ' : '') + 'party coalitions and the ' + e.year + ' presidential electoral map.',body});
   }
 
   const admission = s => s.abbr === 'DC' ? h(s.note) : h(s.admissionDate || s.admissionYear);

@@ -164,10 +164,23 @@ export async function buildCatalog(atlasData) {
     const describe = terms => terms.map(({name,from}) =>
       (name ?? 'Vacant') + (from && terms.length > 1 ? ' from ' + monthLabel.format(new Date(from + '-01T00:00:00Z')) : '')
     ).join('; ');
-    add('year', year, 'President and vice president in ' + year, path + '#officeholders', [
-      'President: ' + describe(officeholders.president) + '.',
-      'Vice president: ' + describe(officeholders.vicePresident) + '.'
-    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds)}, ['officeholders', 'served', 'United States', 'succession']);
+    const {president, vicePresident, cabinet, notes, coverage} = officeholders;
+    assert(cabinet.length >= 4 && cabinet.every(group => group.members.length), 'Missing cabinet for ' + year);
+    const affiliations = [...president, ...vicePresident].filter(term => term.name)
+      .map(term => term.name + ' (' + term.party + ')');
+    const describeMember = member => {
+      const details = [member.party, member.service, member.transition].filter(Boolean);
+      return member.name + ' (' + details.join(', ') + ')';
+    };
+    const labels = cabinet.map(group => group.label);
+    add('year', year, 'President and vice president in ' + year + ' · Cabinet and parties', path + '#officeholders', [
+      'President: ' + describe(president) + '.',
+      'Vice president: ' + describe(vicePresident) + '.',
+      'Affiliations: ' + [...new Set(affiliations)].join(', ') + '.',
+      ...cabinet.map(group => group.label + ': ' + group.members.map(describeMember).join(', ') + '.'),
+      ...notes, coverage
+    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds)},
+      ['officeholders', 'served', 'United States', 'succession', ...labels]);
   }
 
   for (const ch of years.chapters) {

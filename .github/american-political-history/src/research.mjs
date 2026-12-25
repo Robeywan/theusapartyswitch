@@ -24,6 +24,10 @@ export function searchRecords(catalog, query) {
       matches++;
     }
     if (matches < Math.ceil(tokens.length * .65)) continue;
+    if (id.startsWith('year:') && tokens.includes(id.slice(5)) &&
+        tokens.some(word => ['president', 'cabinet', 'secretary', 'attorney', 'officeholders'].includes(word))) {
+      score += 40;
+    }
     if (title === full) score += 120;
     else if (labels.includes(meaningful)) score += 45;
     if (id.startsWith('source:') && normalize(id.slice(7)) === full) score += 140;

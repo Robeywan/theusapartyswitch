@@ -46,10 +46,6 @@ figcaption,footer{font-size:.95rem}
 .profile-archive figcaption{margin-top:.55rem}
 .profile-archive-credit{display:block;margin-top:.35rem}
 .profile-archive a{display:inline-block;min-height:24px}
-.year-officeholders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.65rem 1.3rem}
-.year-officeholders dd{margin-inline-start:0}
-.year-officeholders ul{margin-block:0;padding-inline-start:1.2em}
-.year-officeholders li{margin-block:.15em}
 .scroll{position:relative;max-width:100%;overflow-x:auto;scroll-padding-inline:.6rem;margin:1.5rem 0 2rem}
 .electoral-grid{display:grid;grid-template-columns:repeat(12,minmax(7ch,max-content));gap:.35rem .5rem;width:max-content;padding:.55rem;font-family:ui-monospace,Consolas,monospace}
 .electoral-grid a{justify-self:start;min-width:24px;min-height:24px;white-space:nowrap}

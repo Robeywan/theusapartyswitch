@@ -1,127 +1,6 @@
-/* Permanent U.S. officeholders, by the month each tenure or vacancy began. */
+/* Annual officeholders for the interactive timeline and the year guide. */
 (() => {
   'use strict';
-
-  const presidents = [
-    ['1789-04', 'George Washington'],
-    ['1797-03', 'John Adams'],
-    ['1801-03', 'Thomas Jefferson'],
-    ['1809-03', 'James Madison'],
-    ['1817-03', 'James Monroe'],
-    ['1825-03', 'John Quincy Adams'],
-    ['1829-03', 'Andrew Jackson'],
-    ['1837-03', 'Martin Van Buren'],
-    ['1841-03', 'William Henry Harrison'],
-    ['1841-04', 'John Tyler'],
-    ['1845-03', 'James K. Polk'],
-    ['1849-03', 'Zachary Taylor'],
-    ['1850-07', 'Millard Fillmore'],
-    ['1853-03', 'Franklin Pierce'],
-    ['1857-03', 'James Buchanan'],
-    ['1861-03', 'Abraham Lincoln'],
-    ['1865-04', 'Andrew Johnson'],
-    ['1869-03', 'Ulysses S. Grant'],
-    ['1877-03', 'Rutherford B. Hayes'],
-    ['1881-03', 'James A. Garfield'],
-    ['1881-09', 'Chester A. Arthur'],
-    ['1885-03', 'Grover Cleveland'],
-    ['1889-03', 'Benjamin Harrison'],
-    ['1893-03', 'Grover Cleveland'],
-    ['1897-03', 'William McKinley'],
-    ['1901-09', 'Theodore Roosevelt'],
-    ['1909-03', 'William Howard Taft'],
-    ['1913-03', 'Woodrow Wilson'],
-    ['1921-03', 'Warren G. Harding'],
-    ['1923-08', 'Calvin Coolidge'],
-    ['1929-03', 'Herbert Hoover'],
-    ['1933-03', 'Franklin D. Roosevelt'],
-    ['1945-04', 'Harry S. Truman'],
-    ['1953-01', 'Dwight D. Eisenhower'],
-    ['1961-01', 'John F. Kennedy'],
-    ['1963-11', 'Lyndon B. Johnson'],
-    ['1969-01', 'Richard Nixon'],
-    ['1974-08', 'Gerald R. Ford'],
-    ['1977-01', 'Jimmy Carter'],
-    ['1981-01', 'Ronald Reagan'],
-    ['1989-01', 'George H. W. Bush'],
-    ['1993-01', 'Bill Clinton'],
-    ['2001-01', 'George W. Bush'],
-    ['2009-01', 'Barack Obama'],
-    ['2017-01', 'Donald J. Trump'],
-    ['2021-01', 'Joe Biden'],
-    ['2025-01', 'Donald J. Trump']
-  ];
-
-  const vicePresidents = [
-    ['1789-04', 'John Adams'],
-    ['1797-03', 'Thomas Jefferson'],
-    ['1801-03', 'Aaron Burr'],
-    ['1805-03', 'George Clinton'],
-    ['1812-04', null],
-    ['1813-03', 'Elbridge Gerry'],
-    ['1814-11', null],
-    ['1817-03', 'Daniel D. Tompkins'],
-    ['1825-03', 'John C. Calhoun'],
-    ['1832-12', null],
-    ['1833-03', 'Martin Van Buren'],
-    ['1837-03', 'Richard M. Johnson'],
-    ['1841-03', 'John Tyler'],
-    ['1841-04', null],
-    ['1845-03', 'George M. Dallas'],
-    ['1849-03', 'Millard Fillmore'],
-    ['1850-07', null],
-    ['1853-03', 'William Rufus King'],
-    ['1853-04', null],
-    ['1857-03', 'John C. Breckinridge'],
-    ['1861-03', 'Hannibal Hamlin'],
-    ['1865-03', 'Andrew Johnson'],
-    ['1865-04', null],
-    ['1869-03', 'Schuyler Colfax'],
-    ['1873-03', 'Henry Wilson'],
-    ['1875-11', null],
-    ['1877-03', 'William A. Wheeler'],
-    ['1881-03', 'Chester A. Arthur'],
-    ['1881-09', null],
-    ['1885-03', 'Thomas A. Hendricks'],
-    ['1885-11', null],
-    ['1889-03', 'Levi P. Morton'],
-    ['1893-03', 'Adlai E. Stevenson'],
-    ['1897-03', 'Garret A. Hobart'],
-    ['1899-11', null],
-    ['1901-03', 'Theodore Roosevelt'],
-    ['1901-09', null],
-    ['1905-03', 'Charles W. Fairbanks'],
-    ['1909-03', 'James S. Sherman'],
-    ['1912-10', null],
-    ['1913-03', 'Thomas R. Marshall'],
-    ['1921-03', 'Calvin Coolidge'],
-    ['1923-08', null],
-    ['1925-03', 'Charles G. Dawes'],
-    ['1929-03', 'Charles Curtis'],
-    ['1933-03', 'John Nance Garner'],
-    ['1941-01', 'Henry A. Wallace'],
-    ['1945-01', 'Harry S. Truman'],
-    ['1945-04', null],
-    ['1949-01', 'Alben W. Barkley'],
-    ['1953-01', 'Richard Nixon'],
-    ['1961-01', 'Lyndon B. Johnson'],
-    ['1963-11', null],
-    ['1965-01', 'Hubert H. Humphrey'],
-    ['1969-01', 'Spiro T. Agnew'],
-    ['1973-10', null],
-    ['1973-12', 'Gerald R. Ford'],
-    ['1974-08', null],
-    ['1974-12', 'Nelson A. Rockefeller'],
-    ['1977-01', 'Walter F. Mondale'],
-    ['1981-01', 'George H. W. Bush'],
-    ['1989-01', 'Dan Quayle'],
-    ['1993-01', 'Al Gore'],
-    ['2001-01', 'Dick Cheney'],
-    ['2009-01', 'Joe Biden'],
-    ['2017-01', 'Mike Pence'],
-    ['2021-01', 'Kamala Harris'],
-    ['2025-01', 'JD Vance']
-  ];
 
   const sources = [
     {
@@ -139,6 +18,150 @@
       kind: 'Official historical record',
       url: 'https://www.senate.gov/about/officers-staff/vice-presidents.htm',
       description: 'Lists vice presidents, their years of service, and vacancies caused by succession, death or resignation.'
+    },
+    {
+      id: 'OFFICE_PRESIDENT_PARTIES',
+      title: 'Presidents, terms and party affiliations',
+      publisher: 'Wikipedia contributors',
+      kind: 'Reference table',
+      url: 'https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States',
+      description: 'A term-by-term chronology. The party columns and notes record changes of affiliation, tickets and successions.'
+    },
+    {
+      id: 'OFFICE_STATE',
+      title: 'Secretaries of State',
+      publisher: 'Office of the Historian, U.S. Department of State',
+      kind: 'Official historical record',
+      url: 'https://history.state.gov/departmenthistory/people/principalofficers/secretary',
+      description: 'Chronological register of principal secretaries with individual records of appointment, entry on duty and departure.'
+    },
+    {
+      id: 'OFFICE_JAY',
+      title: 'John Jay and the transition to the State Department',
+      publisher: 'Office of the Historian, U.S. Department of State',
+      kind: 'Official historical record',
+      url: 'https://history.state.gov/departmenthistory/people/jay-john',
+      description: 'Describes Jay’s interim supervision of foreign affairs before Jefferson entered office on March 22, 1790.'
+    },
+    {
+      id: 'OFFICE_TREASURY',
+      title: 'Prior Secretaries of the Treasury',
+      publisher: 'U.S. Department of the Treasury',
+      kind: 'Official historical record',
+      url: 'https://home.treasury.gov/about/history/prior-secretaries/',
+      description: 'Dates of service, biographies, portraits and collection notes, beginning with Alexander Hamilton.'
+    },
+    {
+      id: 'OFFICE_WAR',
+      title: 'Secretaries of War and Secretaries of the Army',
+      publisher: 'U.S. Army Center of Military History',
+      kind: 'Biographical register',
+      url: 'https://history.army.mil/Publications/Publications-Catalog/Secretaries-of-War-and-Secretaries-of-the-Army/',
+      description: 'William Gardner Bell’s biographical register and portrait collection covers the War Department and the subsequent Army office.'
+    },
+    {
+      id: 'OFFICE_DEFENSE',
+      title: 'Secretaries of Defense',
+      publisher: 'Office of the Secretary of Defense, Historical Office',
+      kind: 'Official historical record',
+      url: 'https://history.defense.gov/DOD-DOW-History/Secretaries-of-Defense/',
+      description: 'Tenures and biographies of the secretaries beginning with James Forrestal in September 1947.'
+    },
+    {
+      id: 'OFFICE_REORGANIZATION',
+      title: 'Records of the Office of the Secretary of War',
+      publisher: 'National Archives',
+      kind: 'Federal records guide',
+      url: 'https://www.archives.gov/research/guide-fed-records/groups/107.html',
+      description: 'Explains the War Department’s functions and the transfer of responsibilities under the National Security Act of 1947.'
+    },
+    {
+      id: 'OFFICE_AG',
+      title: 'Attorneys General of the United States',
+      publisher: 'U.S. Department of Justice',
+      kind: 'Official historical record',
+      url: 'https://www.justice.gov/ag/historical-bios',
+      description: 'Service years and biographies for the office created by the Judiciary Act of 1789.'
+    },
+    {
+      id: 'OFFICE_CABINET',
+      title: 'The Cabinet',
+      publisher: 'The White House',
+      kind: 'Official roster',
+      url: 'https://www.whitehouse.gov/administration/cabinet/',
+      description: 'Profiles of the cabinet in the second Trump administration. The roster changes as appointments change.'
+    },
+    {
+      id: 'OFFICE_WAR_TITLE',
+      title: 'Restoring the United States Department of War',
+      publisher: 'The White House',
+      kind: 'Executive order',
+      url: 'https://www.whitehouse.gov/presidential-actions/2025/09/restoring-the-united-states-department-of-war/',
+      description: 'The September 5, 2025 order authorizes Secretary of War as a secondary title for the Secretary of Defense.'
+    },
+    {
+      id: 'OFFICE_BLANCHE',
+      title: 'Todd Blanche, 88th attorney general',
+      publisher: 'U.S. Department of Justice',
+      kind: 'Official biography',
+      url: 'https://www.justice.gov/ag/staff-profile/meet-attorney-general',
+      description: 'Records Blanche’s acting service and his swearing-in as attorney general on August 10, 2026.'
+    },
+    {
+      id: 'OFFICE_BONDI',
+      title: 'Trump fires Pam Bondi as US attorney general',
+      publisher: 'Reuters via Investing.com',
+      kind: 'Contemporary reporting',
+      url: 'https://www.investing.com/news/economy-news/trump-fires-pam-bondi-as-us-attorney-general-white-house-official-says-4596138',
+      description: 'Reports the April 2026 transition from Pam Bondi to Acting Attorney General Todd Blanche.'
+    },
+    {
+      id: 'OFFICE_FIRST_PARTIES',
+      title: 'Formation of Political Parties',
+      publisher: 'Library of Congress',
+      kind: 'Historical exhibition',
+      url: 'https://www.loc.gov/exhibits/creating-the-united-states/formation-of-political-parties.html',
+      description: 'Documents the formation of the Federalist and Jeffersonian Republican camps during Washington’s administration.'
+    },
+    {
+      id: 'OFFICE_ADAMS',
+      title: '1828 Presidential Election of Andrew Jackson',
+      publisher: 'Library of Congress',
+      kind: 'Newspaper research guide',
+      url: 'https://guides.loc.gov/chronicling-america-1828-presidential-election',
+      description: 'Explains the split between Jackson’s Democrats and the National Republicans led by John Quincy Adams.'
+    },
+    {
+      id: 'OFFICE_TYLER',
+      title: 'John Tyler and the Whig break',
+      publisher: 'Miller Center, University of Virginia',
+      kind: 'Presidential history',
+      url: 'https://millercenter.org/president/tyler/domestic-affairs',
+      description: 'Traces the vetoes, cabinet resignations and expulsion of Tyler from the Whig Party in 1841.'
+    },
+    {
+      id: 'OFFICE_HOLT',
+      title: 'Joseph Holt, secretary of war in 1861',
+      publisher: 'Miller Center, University of Virginia',
+      kind: 'Cabinet biography',
+      url: 'https://millercenter.org/president/buchanan/essays/holt-1861-secretary-of-war',
+      description: 'Documents Holt’s Democratic affiliation during his service in Buchanan’s cabinet.'
+    },
+    {
+      id: 'OFFICE_DILLON',
+      title: 'C. Douglas Dillon oral history',
+      publisher: 'John F. Kennedy Presidential Library and Museum',
+      kind: 'Oral history',
+      url: 'https://static.jfklibrary.org/vs5k2522rt2114e7lp8b2cnyrhn2j487.pdf?odc=20231115182055-0500',
+      description: 'Dillon discusses serving as a Republican secretary of the treasury under President Kennedy.'
+    },
+    {
+      id: 'OFFICE_RICHARDSON',
+      title: 'William A. Richardson, secretary of the treasury',
+      publisher: 'Miller Center, University of Virginia',
+      kind: 'Cabinet biography',
+      url: 'https://millercenter.org/president/grant/essays/richardson-1873-secretary-of-the-treasury',
+      description: 'Traces Richardson’s path from the Whigs to the Republicans and into Grant’s Treasury Department.'
     }
   ];
   const registered = new Set(window.ATLAS_DATA.content.sources.map(source => source.id));
@@ -152,37 +175,143 @@
     'July', 'August', 'September', 'October', 'November', 'December'
   ];
 
-  function during(year, terms) {
-    const firstMonth = year + '-01';
-    const carried = terms.findLast(([from]) => from < firstMonth);
-    const changes = terms.filter(([from]) => from.startsWith(year + '-'));
-    return [
-      ...(carried ? [{name: carried[1], from: null}] : []),
-      ...changes.map(([from, name]) => ({name, from}))
-    ];
+  const terms = window.ATLAS_EXECUTIVE_TERMS;
+  const cabinetLabels = {
+    state: 'Secretary of State',
+    treasury: 'Secretary of the Treasury',
+    war: 'Secretary of War',
+    defense: 'Secretary of Defense',
+    justice: 'Attorney general'
+  };
+
+  // A change of party during a term does not create another term in office.
+  function affiliation(record, year) {
+    if (record.name === 'John Tyler' && record.from === '1841-04' && year === 1841) {
+      return 'Whig, then unaffiliated';
+    }
+    if (record.name === 'John Quincy Adams' && record.from === '1825-03' && year === 1825) {
+      return 'Democratic-Republican';
+    }
+    return record.party;
   }
 
-  function forYear(year) {
+  function person(record, year) {
+    const entry = {
+      name: record.name,
+      party: affiliation(record, year),
+      portrait: '/assets/officeholders/' + record.portrait,
+      biographyUrl: 'https://en.wikipedia.org/wiki/' + encodeURI(record.biography)
+    };
+    if (record.department) entry.departmentUrl = 'https://history.state.gov/departmenthistory/people/' + record.department;
+    return entry;
+  }
+
+  function elected(year, records) {
+    const previous = records.findLast(term => term.from < year + '-01');
+    const changes = records.filter(term => term.from.startsWith(year + '-'));
+    const serving = previous ? [previous, ...changes] : changes;
+    return serving.map(record => ({
+      ...(record.name ? person(record, year) : {name: null}),
+      from: record === previous ? null : record.from
+    }));
+  }
+
+  function cabinetOffice(year, office) {
+    const members = terms[office]
+      .filter(term => term.from <= year && (term.to === null || term.to >= year))
+      .map(term => {
+        const member = {...person(term, year), startYear: term.from, endYear: term.to};
+        if (term.service) member.service = term.service;
+        if (term.transition && year === 2026) member.transition = term.transition;
+        return member;
+      });
+    return {office, label: cabinetLabels[office], members};
+  }
+
+  function forYear(value) {
+    const year = Number(value);
+    const cabinet = [cabinetOffice(year, 'state'), cabinetOffice(year, 'treasury')];
+    const sourceIds = ['OFFICE_PRESIDENTS', 'OFFICE_VICE_PRESIDENTS', 'OFFICE_PRESIDENT_PARTIES',
+      'OFFICE_STATE', 'OFFICE_TREASURY', 'OFFICE_AG'];
+    if (year <= 1947) {
+      cabinet.push(cabinetOffice(year, 'war'));
+      sourceIds.push('OFFICE_WAR');
+    }
+    if (year >= 1947) {
+      cabinet.push(cabinetOffice(year, 'defense'));
+      sourceIds.push('OFFICE_DEFENSE');
+    }
+    cabinet.push(cabinetOffice(year, 'justice'));
+    const notes = [];
+    if (year <= 1790) {
+      sourceIds.push('OFFICE_JAY');
+      notes.push('John Jay oversaw foreign affairs until Thomas Jefferson began work as the first secretary of state on March 22, 1790.');
+    }
+    if (year <= 1797) {
+      sourceIds.push('OFFICE_FIRST_PARTIES');
+      notes.push('Early party labels describe the camps that formed around Hamilton and Jefferson during Washington’s presidency.');
+    }
+    if (year >= 1825 && year <= 1832) {
+      sourceIds.push('OFFICE_ADAMS');
+      notes.push('The Democratic-Republican coalition split in the 1820s. The Senate lists John C. Calhoun as a National Republican for both vice-presidential terms, including his years with Andrew Jackson.');
+    }
+    if (year >= 1841 && year <= 1845) {
+      sourceIds.push('OFFICE_TYLER');
+      notes.push('John Tyler won the vice presidency on the Whig ticket. The Whigs expelled him in September 1841, five months after he became president.');
+    }
+    if (year === 1861) sourceIds.push('OFFICE_HOLT');
+    if (year >= 1864 && year <= 1869) {
+      notes.push('Republican Abraham Lincoln and Democrat Andrew Johnson ran together on the National Union ticket in 1864.');
+    }
+    if (year === 1873 || year === 1874) sourceIds.push('OFFICE_RICHARDSON');
+    if (year === 1947) {
+      sourceIds.push('OFFICE_REORGANIZATION');
+      notes.push('In September, the War Department became the Department of the Army. James Forrestal took up the new cabinet post of secretary of defense, overseeing the military departments.');
+    }
+    if (year >= 1961 && year <= 1965) sourceIds.push('OFFICE_DILLON');
+    if (year >= 2025) {
+      sourceIds.push('OFFICE_CABINET', 'OFFICE_WAR_TITLE');
+      notes.push('Since September 2025 the secretary of defense has also been authorized to use the title Secretary of War.');
+    }
+    if (year === 2026) {
+      sourceIds.push('OFFICE_BONDI', 'OFFICE_BLANCHE');
+      notes.push('Todd Blanche served as acting attorney general after Pam Bondi left in April. He was sworn in as attorney general on August 10.');
+    }
     return {
-      president: during(year, presidents),
-      vicePresident: during(year, vicePresidents),
-      sourceIds: sources.map(source => source.id)
+      president: elected(year, terms.president),
+      vicePresident: elected(year, terms.vicePresident),
+      cabinet, notes, sourceIds
     };
   }
 
-  function render(year, escape) {
-    const {president, vicePresident} = forYear(year);
-    const office = (label, terms) => {
-      if (terms.length === 1) {
-        return '<div><dt>' + label + '</dt><dd>' + escape(terms[0].name ?? 'Vacant') + '</dd></div>';
-      }
-      const list = terms.map(({name, from}) => {
-        const start = from ? ' <small>(from <time datetime="' + from + '">' + months[Number(from.slice(5)) - 1] + '</time>)</small>' : '';
-        return '<li>' + escape(name ?? 'Vacant') + start + '</li>';
+  function termLabel(member, multiple) {
+    if (member.transition) return member.transition;
+    if (member.service) return member.service;
+    if (!multiple) return '';
+    if (member.from) return 'From ' + months[Number(member.from.slice(5)) - 1];
+    if (!member.startYear) return '';
+    if (member.startYear === member.endYear) return String(member.startYear);
+    return member.startYear + '–' + (member.endYear ?? 'present');
+  }
+
+  function render(year, escape, reading = false) {
+    const {president, vicePresident, cabinet} = forYear(year);
+    function office(key, label, members) {
+      const rows = members.map(member => {
+        const when = termLabel(member, members.length > 1);
+        const portrait = member.portrait ? '<img width="44" height="54" alt="' +
+          (reading ? escape('Portrait of ' + member.name) : '') + '" src="' + escape(member.portrait) + '">' : '';
+        const party = member.party ? '<span class="officer-party">' + escape(member.party) + '</span>' : '';
+        const date = when ? '<small>' + escape(when) + '</small>' : '';
+        return '<li>' + portrait + '<span><span class="officer-name">' + escape(member.name ?? 'Vacant')
+          + '</span>' + party + date + '</span></li>';
       }).join('');
-      return '<div><dt>' + label + '</dt><dd><ul>' + list + '</ul></dd></div>';
-    };
-    return office('President', president) + office('Vice president', vicePresident);
+      return '<div class="office-' + key + '"><dt>' + label + '</dt><dd><ul role="list">'
+        + rows + '</ul></dd></div>';
+    }
+    return office('president', 'President', president)
+      + office('vice-president', 'Vice president', vicePresident)
+      + cabinet.map(group => office(group.office, group.label, group.members)).join('');
   }
 
   window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render});

@@ -95,6 +95,25 @@ while(queue.length) {
 }
 for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
 const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
+const rosterPortraits = new Set();
+for (const {year, officeholders: record} of JSON.parse(files.get('/atlas/data/years.json')).years) {
+  const html = files.get('/atlas/years/' + year + '.html');
+  const meta = JSON.parse(repeated(html, /<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+  const members = [...record.president, ...record.vicePresident, ...record.cabinet.flatMap(group => group.members)];
+  for (const member of members.filter(member => member.name)) {
+    const {portrait, party, biographyUrl} = member;
+    const asset = new URL(portrait.src).pathname;
+    const credit = credits.get(asset);
+    assert(asset.startsWith('/assets/officeholders/') && fs.statSync(path.join(root, asset)).isFile());
+    assert(party && html.includes(h(party)) && html.includes(h(biographyUrl)), 'Missing biography in ' + year);
+    assert(credit && credit.license && credit.sourceUrl === portrait.sourceUrl && credit.creator === portrait.credit);
+    assert(html.includes('alt="' + h(portrait.alt) + '" src="' + asset + '"') &&
+      html.includes(h(credit.creator)) && html.includes(h(credit.sourceUrl)) && html.includes(h(credit.rightsSourceUrl)));
+    assert(meta.image.some(img => img.contentUrl === portrait.src && img.creditText === portrait.credit));
+    rosterPortraits.add(asset);
+  }
+}
+assert.equal(rosterPortraits.size, Array.from(credits.keys()).filter(key => key.startsWith('/assets/officeholders/')).length);
 const evolutionPath = '/atlas/years/evolution.html';
 const evolutionPage = files.get(evolutionPath);
 const evolutionSchema = JSON.parse(repeated(evolutionPage,/<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
