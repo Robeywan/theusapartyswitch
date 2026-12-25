@@ -95,6 +95,40 @@ while(queue.length) {
 }
 for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
 const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
+// Both the quick view and the reading edition must identify the right
+// appointment, including service in two offices during the same year.
+const bios = JSON.parse(files.get('/atlas/data/officeholders.json'));
+const bioIndex = files.get('/atlas/officeholders/index.html');
+const appointments = new Set();
+const narratives = new Set();
+assert.equal(bios.length, new Set(Object.values(window.ATLAS_EXECUTIVE_TERMS).flat().map(o=>o.personId).filter(Boolean)).size);
+for (const profile of bios) {
+  const html = files.get(profile.path);
+  const ld = JSON.parse(repeated(html,/<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+  assert(bioIndex.includes('href="'+profile.path+'"') && profile.terms.length > 0);
+  assert.equal(ld['@type'],'ProfilePage');
+  assert.equal(ld.mainEntity['@type'],'Person');
+  assert.equal(ld.mainEntity.name,profile.name);
+  for (const term of profile.terms) {
+    const address = profile.path + '#' + term.fragment;
+    const record = window.ATLAS_OFFICEHOLDERS.profiles.get(address);
+    assert.equal(record.record.name,profile.name);
+    assert.equal(term.path,address);
+    assert.equal(term.history,record.account.history);
+    assert(term.references.length >= 2 && term.sourceIds.length);
+    const section = html.split('id="'+term.fragment+'"')[1]?.split('</section>')[0];
+    assert(section && section.includes(h(term.history)) && section.includes(h(term.dates)));
+    assert(section.includes(h(term.portrait.credit)) && section.includes(h(term.portrait.sourceUrl)));
+    for (const ref of term.references) {
+      assert(ld.citation.includes(ref.url) && section.includes('href="'+h(ref.url)+'"'),address);
+    }
+    assert(!narratives.has(term.history) && !appointments.has(address),'Repeated history '+address);
+    appointments.add(address);
+    narratives.add(term.history);
+  }
+}
+assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
+const linkedAppointments = new Set();
 const rosterPortraits = new Set();
 for (const {year, officeholders: record} of JSON.parse(files.get('/atlas/data/years.json')).years) {
   const html = files.get('/atlas/years/' + year + '.html');
@@ -110,9 +144,13 @@ for (const {year, officeholders: record} of JSON.parse(files.get('/atlas/data/ye
     assert(html.includes('alt="' + h(portrait.alt) + '" src="' + asset + '"') &&
       html.includes(h(credit.creator)) && html.includes(h(credit.sourceUrl)) && html.includes(h(credit.rightsSourceUrl)));
     assert(meta.image.some(img => img.contentUrl === portrait.src && img.creditText === portrait.credit));
+    assert(appointments.has(member.profilePath), 'Missing profile in ' + year);
+    assert(html.includes('href="' + member.profilePath + '"'), 'Missing biography link in ' + year);
+    linkedAppointments.add(member.profilePath);
     rosterPortraits.add(asset);
   }
 }
+assert.deepEqual(linkedAppointments,appointments);
 assert.equal(rosterPortraits.size, Array.from(credits.keys()).filter(key => key.startsWith('/assets/officeholders/')).length);
 const evolutionPath = '/atlas/years/evolution.html';
 const evolutionPage = files.get(evolutionPath);

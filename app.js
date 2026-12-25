@@ -711,6 +711,43 @@ function stop() {
   }
 }
 
+// Leave the real page link intact for modified clicks, older browsers and
+// direct citations. The quick view uses the same term and sources offline.
+const bio = $('#office-bio');
+const roster = $('#timeline-officeholders');
+let opener;
+roster.addEventListener('focusin', stop);
+roster.addEventListener('pointerdown', stop);
+roster.addEventListener('click', ev => {
+  const link = ev.target.closest('a.officer-link');
+  if (!link || !plainClick(ev) || !bio?.showModal) return;
+  const entry = window.ATLAS_OFFICEHOLDERS.profiles.get(link.getAttribute('href'));
+  if (!entry?.account) return;
+  const {record, label, dates, account, path, sourceId} = entry;
+  const citations = [...account.references, {
+    label: sourceMap.get(sourceId).title, url: '/atlas/sources/' + sourceId + '.html'
+  }];
+  const note = [record.service, record.transition].filter(Boolean).join(' · ');
+  const portrait = '/assets/officeholders/' + record.portrait;
+  ev.preventDefault();
+  stop();
+  opener = link;
+  $('#office-bio-body').innerHTML =
+    '<div class="bio-intro"><img src="' + esc(portrait) + '" alt="" width="92" height="114">'
+    + '<div><h2 id="office-bio-title">' + esc(record.name) + '</h2><p class="bio-role">' + esc(label) + '</p>'
+    + '<p>' + esc(dates) + '</p><p>' + esc(link.querySelector('.officer-party').textContent) + '</p></div></div>'
+    + (note ? '<p class="bio-note">' + esc(note) + '</p>' : '')
+    + '<p class="bio-account">' + esc(account.history) + '</p>'
+    + '<h3>Sources</h3><ul>' + citations.map(ref => '<li><a href="' + esc(ref.url) + '">' + esc(ref.label) + '</a></li>').join('') + '</ul>'
+    + '<a class="bio-more" href="' + esc(path) + '">Full profile and portrait credits</a>';
+  bio.showModal();
+  bio.scrollTop = 0;
+});
+bio.addEventListener('close', () => {
+  if (opener?.isConnected && document.activeElement !== opener) opener.focus({preventScroll:true});
+  opener = null;
+});
+
 function advanceElection() {
   const next = electionStops.find(year => year > model.year);
   if (next !== undefined) setYear(next);

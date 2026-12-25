@@ -9,7 +9,7 @@ const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
 for (const name of ['data','updates-data','election-review','companion-data','profile-research','directory-additions',
-                    'local-parties','profile-evidence','party-connections','evolution-images','flags','assets/officeholders/terms','officeholders','questions-data','updates-questions']) require('../'+name+'.js');
+                    'local-parties','profile-evidence','party-connections','evolution-images','flags','assets/officeholders/terms','assets/officeholders/history','officeholders','questions-data','updates-questions']) require('../'+name+'.js');
 const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q, ATLAS_EVOLUTION:G } = window;
 const passages = new Map();
 const sources = new Map(A.content.sources.map(s => {
@@ -100,7 +100,8 @@ function page({path:file, title, section, body, description, type, about, mainEn
     if (!backlinks.has(id)) backlinks.set(id, []);
     backlinks.get(id).push({file,title});
   }
-  const citations = file.startsWith('/atlas/sources/') ? citation : ids.map(id=>origin+sourcePath(id));
+  const citations = file.startsWith('/atlas/sources/') ? citation
+    : [...new Set([...ids.map(id=>origin+sourcePath(id)), ...citation])];
   const ld = {'@context':'https://schema.org','@type':type || (file.endsWith('index.html')?'CollectionPage':'WebPage'),
     '@id':url, url, name:title, inLanguage:'en', description, about, mainEntity, image,
     isPartOf:{'@type':'WebSite','@id':origin+'/#site',url:origin+'/',name:'American Political History'},

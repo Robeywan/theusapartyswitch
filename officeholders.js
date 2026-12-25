@@ -184,6 +184,35 @@
     justice: 'Attorney general'
   };
 
+  // Permanent person IDs survive changes to spelling, portrait and party.
+  // A second appointment gets a distinct fragment, even for the same office.
+  const profiles = new Map();
+  const appointments = new WeakMap();
+  const rosterSource = {
+    president: 'OFFICE_PRESIDENTS', vicePresident: 'OFFICE_VICE_PRESIDENTS',
+    state: 'OFFICE_STATE', treasury: 'OFFICE_TREASURY', war: 'OFFICE_WAR',
+    defense: 'OFFICE_DEFENSE', justice: 'OFFICE_AG'
+  };
+  const formatDate = month => typeof month === 'number' ? String(month)
+    : month ? months[Number(month.slice(5)) - 1] + ' ' + month.slice(0, 4) : 'present';
+  for (const [office, series] of Object.entries(terms)) {
+    series.forEach((record, index) => {
+      if (!record.name) return;
+      const id = record.personId;
+      const year = parseInt(record.from, 10);
+      const fragment = (office === 'vicePresident' ? 'vice-president' : office) + '-' + year;
+      const path = '/atlas/officeholders/' + id + '.html#' + fragment;
+      const account = window.ATLAS_EXECUTIVE_HISTORY?.[id + '#' + fragment];
+      const end = typeof record.from === 'number' ? record.to : series[index + 1]?.from;
+      const dates = end === record.from ? formatDate(end) : formatDate(record.from) + ' – ' + formatDate(end);
+      const label = cabinetLabels[office] || (office === 'president' ? 'President' : 'Vice president');
+      const entry = {office, label, dates, year, fragment, path, record,
+        sourceId: rosterSource[office], account};
+      appointments.set(record, entry);
+      profiles.set(path, entry);
+    });
+  }
+
   // A change of party during a term does not create another term in office.
   function affiliation(record, year) {
     if (record.name === 'John Tyler' && record.from === '1841-04' && year === 1841) {
@@ -198,6 +227,7 @@
   function person(record, year) {
     const entry = {
       name: record.name,
+      profilePath: appointments.get(record).path,
       party: affiliation(record, year),
       portrait: '/assets/officeholders/' + record.portrait,
       biographyUrl: 'https://en.wikipedia.org/wiki/' + encodeURI(record.biography)
@@ -299,12 +329,16 @@
     function office(key, label, members) {
       const rows = members.map(member => {
         const when = termLabel(member, members.length > 1);
-        const portrait = member.portrait ? '<img width="44" height="54" alt="' +
+        const portrait = member.portrait ? '<img width="44" height="54" aria-hidden="true" alt="' +
           (reading ? escape('Portrait of ' + member.name) : '') + '" src="' + escape(member.portrait) + '">' : '';
         const party = member.party ? '<span class="officer-party">' + escape(member.party) + '</span>' : '';
         const date = when ? '<small>' + escape(when) + '</small>' : '';
-        return '<li>' + portrait + '<span><span class="officer-name">' + escape(member.name ?? 'Vacant')
-          + '</span>' + party + date + '</span></li>';
+        const content = portrait + '<span><span class="officer-name">' + escape(member.name ?? 'Vacant')
+          + '</span>' + party + date + '</span>';
+        if (!member.name) return '<li>' + content + '</li>';
+        const purpose = '<span class="sr-only"> · ' + escape(label) + ' · Biography and sources</span>';
+        return '<li><a class="officer-link" href="' + escape(member.profilePath)
+          + (reading ? '">' : '" aria-haspopup="dialog">') + content + purpose + '</a></li>';
       }).join('');
       return '<div class="office-' + key + '"><dt>' + label + '</dt><dd><ul role="list">'
         + rows + '</ul></dd></div>';
@@ -314,5 +348,5 @@
       + cabinet.map(group => office(group.office, group.label, group.members)).join('');
   }
 
-  window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render});
+  window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render, profiles, person});
 })();

@@ -132,6 +132,19 @@ test('public plugin tools and transport', async t => {
       assert.equal(mostRecent.states.length,51);
       assert(mostRecent.states.every(row => row.url.startsWith(atlas)));
     });
+    await t.test('officeholder histories and sources distinguish service in multiple offices', async () => {
+      const results = await call('search',{query:'Thomas Jefferson'});
+      assert.equal(results.results[0].id,'officeholder:thomas-jefferson');
+      const item = await call('fetch',{id:results.results[0].id});
+      assert.equal(item.metadata.service.length,3);
+      assert.match(item.text,/Genêt.*Louisiana Purchase/s);
+      assert(item.metadata.service.every(t=>t.references.length >= 2 && t.portrait.credit));
+      const year = await call('fetch',{id:'year:1963'});
+      const both = [year.metadata.officeholders.president.at(-1), year.metadata.officeholders.vicePresident[0]];
+      assert.deepEqual(both.map(p=>p.profilePath.split('#')[1]),['president-1963','vice-president-1961']);
+      assert(year.metadata.related.some(ref=>ref.url.endsWith(both[0].profilePath)));
+    });
+
     await t.test('Mississippi comparison and two historical counting systems', async () => {
       const result = await call('compare_presidential_elections',{earlierYear:1960,laterYear:1964,stateCode:'MS'});
       assert.equal(result.states[0].status,'changed');

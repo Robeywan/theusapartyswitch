@@ -159,6 +159,8 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       ...(partySlug ? {partyUrl: origin + '/atlas/parties/aph-' + partySlug + '.html'} : {})
     };
   }
+  const bioIndex = '/atlas/officeholders/index.html';
+  require('./officeholders.cjs')({offices, publicMember, bioIndex, page, data, h, link, refs, origin, yearPath});
   function annualOffices(year) {
     const record = offices.forYear(year);
     return {
@@ -194,6 +196,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       return '<li>' + join(recordLinks) + '<br>' + join(imageLinks) + '</li>';
     }).join('');
     return '<section aria-labelledby="officeholders">' + heading('officeholders', 'President, vice president and cabinet in ' + year)
+      + '<p>Choose a name or portrait for a biography and sources, or ' + link(bioIndex, 'browse all officeholders') + '.</p>'
       + '<dl class="year-officeholders officer-grid">' + offices.render(year, h, true) + '</dl>'
       + paras(record.coverage + ' The president and vice president are listed in order of service. Party labels describe individual affiliations or historical alliances.')
       + paras(record.notes)
@@ -351,7 +354,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   page({ path:yearsPath, title:'Year by year, 1789–2026', section:'Elections',
     description:'Browse every year from 1789 through 2026 by chapter, presidential election and midterm.',
     body:'<p>Each year includes the most recent presidential map. Congressional midterms and the applicable historical flag appear separately.</p>'
-      + nav(link(evolutionPath,'Party evolution'),link(statesPath,'State histories'),link(peoplePath,'Candidates'),link(flagsPath,'U.S. flags'),link(yearJSON,'Year guide (JSON)'))
+      + nav(link(evolutionPath,'Party evolution'),link(bioIndex,'Officeholder biographies'),link(statesPath,'State histories'),link(peoplePath,'Candidates'),link(flagsPath,'U.S. flags'),link(yearJSON,'Year guide (JSON)'))
       + yearNav + decades.map(d => heading('decade-' + d,d + 's')
         + table('Years in the ' + d + 's',['Year','Chapter','Election covered'],annual.filter(a => a.year>=d && a.year<d+10).map(a => [
           tag('year-' + a.year,link(a.path,String(a.year))),h(chapterByYear.get(a.chapterYear).title),annualLink(a)
@@ -376,7 +379,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       '@type': 'ImageObject', contentUrl: portrait.src, caption: portrait.alt,
       creditText: portrait.credit, url: portrait.sourceUrl, license: portrait.rightsUrl
     }));
-    page({path:a.path,title,section:'Elections',stylesheet:'/assets/officeholders/roster.css?v=1',image:images,
+    page({path:a.path,title,section:'Elections',stylesheet:'/assets/officeholders/roster.css?v=2',image:images,
       description:'Political history in ' + y + ' with ' + (m ? 'midterm coverage, ' : '') + 'party coalitions and the ' + e.year + ' presidential electoral map.',body});
   }
 
@@ -415,7 +418,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   page({path:peoplePath,title:'Candidate index',section:'Elections',
     description:'Find names in presidential electoral votes and the 2026 Senate snapshot, with links to each election.',
     body:'<p>Names appear alphabetically by first name. This index covers recipients of electoral votes and candidates named in the 2026 Senate snapshot. It is a partial list of candidates who ran for office.</p>'
-      + paras(warning) + nav(link(yearsPath,'Year index'),link(statesPath,'State histories'),link(candidateJSON,'Candidate index (JSON)'))
+      + paras(warning) + nav(link(yearsPath,'Year index'),link(statesPath,'State histories'),link(bioIndex,'Officeholder biographies'),link(candidateJSON,'Candidate index (JSON)'))
       + nav(...letters.map(l => link('#letter-' + l,l,'Names beginning with ' + l)))
       + letters.map(l => heading('letter-' + l,l) + table('Names beginning with ' + l,['Name','Election and office'],people.filter(p => p.name[0].toUpperCase() === l).map(p => [
         tag(personId(p.name),h(p.name)),p.appearances.map(a => {

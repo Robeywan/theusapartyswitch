@@ -61,6 +61,7 @@ ${n===1?'<h2 id="ranges">All source ranges</h2><nav aria-label="Source record ra
     ['years','Year-by-year timeline','Follow national developments from 1789 to 2026, including presidential allocations and midterms.'],
     ['years/evolution.html','Party evolution','Compare positions and coalitions across periods.'],
     ['states','States and the District of Columbia','Trace the electoral history of one jurisdiction.'],
+    ['officeholders','Presidents, vice presidents and cabinet members','Read about their time in office and follow the historical sources.'],
     ['people','People','Find candidates and the elections in which they appeared.'],
     ['parties','Party directory','Explore organizations, local tickets and political movements by theme.'],
     ['events','Election updates','Read the dated accounts and check their sources.'],

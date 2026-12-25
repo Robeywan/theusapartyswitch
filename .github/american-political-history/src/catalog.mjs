@@ -115,6 +115,24 @@ export async function buildCatalog(atlasData) {
     ], {related:[...related, ...studies], sourceIds:idSet(state.results.slice(-4).flatMap(row => row.sourceIds))}, [state.abbr]);
   }
 
+  const biographies = await load('officeholders.json');
+  for (const profile of biographies) {
+    const {name, id, path, terms} = profile;
+    assert(terms.length && path === '/atlas/officeholders/' + id + '.html');
+    const service = terms.map(({label, dates, party, note, path, history, references, portrait}) => ({
+      label, dates, party, ...(note ? {note} : {}), url:atlasUrl(path), history,
+      references:references.map(r=>({label:r.label, url:originalUrl(r.url)})),
+      portrait:{url:portrait.src, credit:portrait.credit, rights:portrait.rights, sourceUrl:portrait.sourceUrl}
+    }));
+    add('officeholder', id, name, path, service.flatMap(t => [
+      present([t.label, t.dates, t.party, t.note]).join(' · '), t.history,
+      ...t.references.map(r=>r.label+' · '+r.url)
+    ]), {
+      service, sourceIds:idSet(terms.flatMap(t=>t.sourceIds)),
+      related:terms.map(t=>linkFor(t.label+' · '+t.dates, t.path))
+    }, ['biography', 'in office', ...terms.flatMap(t=>[t.label, t.party])]);
+  }
+
   for (const item of candidates) {
     const personId = new URL(item.path, atlasOrigin).hash.slice(1);
     assert.match(personId, /^person-[\w-]+$/);
@@ -179,7 +197,9 @@ export async function buildCatalog(atlasData) {
       'Affiliations: ' + [...new Set(affiliations)].join(', ') + '.',
       ...cabinet.map(group => group.label + ': ' + group.members.map(describeMember).join(', ') + '.'),
       ...notes, coverage
-    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds)},
+    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds),
+      related:[...president,...vicePresident,...cabinet.flatMap(group=>group.members)]
+        .filter(m=>m.name).map(m=>linkFor(m.name+' · Biography',m.profilePath))},
       ['officeholders', 'served', 'United States', 'succession', ...labels]);
   }
 

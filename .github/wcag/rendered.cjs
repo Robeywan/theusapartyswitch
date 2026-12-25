@@ -21,6 +21,7 @@ for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?
   published.add('/' + file);
 }
 published.add('/assets/officeholders/terms.js');
+published.add('/assets/officeholders/history.js');
 published.add('/assets/officeholders/roster.css');
 const types = {
   html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
@@ -156,6 +157,11 @@ const reading = [
   ['sources/REF_304', 'main h1 [lang="haw"]'],
   ['sources/page-157', 'main a[href*="/atlas/sources/"]'],
   ['people/index', 'main a'],
+  ['officeholders/index', '.officeholder-index a'],
+  ['officeholders/thomas-jefferson', '#state-1790'],
+  ['officeholders/john-jay', '#state-1789'],
+  ['officeholders/todd-blanche', '#justice-2026'],
+  ['officeholders/grover-cleveland', '#president-1893'],
   ['years/1789', '#allocation-table'],
   ['years/1841', '#officeholders'],
   ['years/1947', '#officeholders'],
@@ -309,6 +315,8 @@ async function layout(page, label, ticks = false) {
           art.forEach((img,i) => { img.style.cssText = saved[i]; });
         }
       }
+      const bio = document.querySelector('#office-bio[open]');
+      if (bio && bio.scrollWidth > bio.clientWidth + 1) problems.push('#office-bio has horizontal overflow');
       const modal = document.querySelector('#ask-dialog[open] #ask-scroll');
       if (modal && modal.scrollWidth > modal.clientWidth + 1) problems.push('#ask-scroll has horizontal overflow');
       if (ticks) {
@@ -376,6 +384,35 @@ async function exercise(page, name, label) {
       assert.match(await offices.locator('.office-treasury').innerText(), /C\. Douglas Dillon.*Republican/s);
       assert.match(await offices.innerText(), /John F\. Kennedy.*Lyndon B\. Johnson.*November.*Vice president.*Lyndon B\. Johnson.*Vacant/s);
       assert.equal(await page.locator('#timeline-officeholders-source').getAttribute('href'), '/atlas/years/1963.html#officeholders');
+      const vp = offices.locator('.office-vice-president a.officer-link');
+      const dialog = page.getByRole('dialog', {name:'Lyndon B. Johnson'});
+      assert.equal(await offices.getByRole('link', {name:/Vacant/}).count(),0);
+      await vp.press('Enter');
+      await dialog.waitFor();
+      assert.match(await dialog.innerText(),/Vice president.*Space Council.*Sources/s);
+      assert.equal(await dialog.locator('a.bio-more').getAttribute('href'),'/atlas/officeholders/lyndon-b-johnson.html#vice-president-1961');
+      assert(await dialog.getByRole('button', {name:'Close biography'}).evaluate(b=>b===document.activeElement));
+      await layout(page,label + ' vice president biography');
+      await audit(page,label + ' vice president biography');
+      await page.keyboard.press('Escape');
+      await dialog.waitFor({state:'hidden'});
+      assert(await vp.evaluate(a=>a===document.activeElement),'Restore the portrait link');
+      const president = offices.locator('.office-president a.officer-link').last();
+      await president.locator('img').click();
+      await dialog.waitFor();
+      assert.match(await dialog.innerText(),/Civil Rights Act of 1964/);
+      await dialog.getByRole('button').click();
+      await dialog.waitFor({state:'hidden'});
+      assert(await president.evaluate(a=>a===document.activeElement));
+      await offices.locator('.office-treasury .officer-name').click();
+      const cabinetBio = page.getByRole('dialog', {name:'C. Douglas Dillon'});
+      await cabinetBio.waitFor();
+      assert.match(await cabinetBio.innerText(),/Revenue Act/);
+      assert(await cabinetBio.locator('a[href^="https://"]').count() >= 2);
+      await audit(page,label + ' cabinet biography');
+      await page.keyboard.press('Escape');
+      await cabinetBio.waitFor({state:'hidden'});
+      await slider.focus();
       assert.match(await page.locator('#checkpoint-select option:checked').innerText(), /Choose a checkpoint/);
       await page.keyboard.press('ArrowRight');
       assert.equal(await slider.inputValue(), '1964');
@@ -569,6 +606,15 @@ async function noScripts(page, origin, width) {
   await visible(page, '#officeholders');
   await checkOffices(page, '.year-officeholders');
   assert.match(await page.locator('.year-officeholders').innerText(), /Donald J\. Trump.*JD Vance/s);
+  await page.locator('.year-officeholders .office-state a').press('Enter');
+  await page.waitForURL(origin+'/atlas/officeholders/marco-rubio.html#state-2025');
+  await visible(page, '#state-2025 .bio-account');
+  assert.match(await page.locator('main').innerText(),/Marco Rubio.*Panama.*Sources/s);
+  assert(await page.locator('.service-entry li a[href^="https://"]').count() >= 2);
+  await page.locator('.service-entry a[href="/atlas/years/2025.html#officeholders"]').press('Enter');
+  await page.waitForURL(origin + '/atlas/years/2025.html#officeholders');
+  await checkOffices(page,'.year-officeholders');
+  await page.goto(origin + '/atlas/years/2026.html#senate');
   await visible(page, '#senate-count-AK');
   assert.match(await page.locator('#senate-AK').locator('xpath=ancestor::tr').innerText(), /Mary Peltola.*certified/s);
   await page.goto(origin + '/');
@@ -766,6 +812,14 @@ async function visit(context, origin, width, route, selector, name) {
     await visible(page, 'main h1:visible', 1);
     await layout(page, label, name === 'timeline' || name === 'midterms');
     await checkArchiveImages(page);
+    if (await page.locator('.service-entry').count()) {
+      const portraits = page.locator('.service-entry img');
+      assert.equal(await portraits.count(), await page.locator('.service-entry').count());
+      assert(await portraits.evaluateAll(async images => {
+        await Promise.all(images.map(img=>img.decode()));
+        return images.every(img=>img.alt && img.naturalWidth && new URL(img.src).origin===location.origin);
+      }));
+    }
     if (await page.locator('.year-officeholders').count()) await checkOffices(page, '.year-officeholders');
     await audit(page, label);
     if (name !== 'reading') await exercise(page, name, label);
@@ -801,8 +855,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 9);
+    // Two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 11);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));
