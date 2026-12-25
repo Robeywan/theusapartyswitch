@@ -177,3 +177,9 @@ This update adds five permanent profiles, 43 source records and 11 archival figu
 The rendered suite covers all five profiles in the interactive directory and in the reading edition. It checks image loading and dimensions and follows archive credits to their source records. The script-disabled keyboard journey opens the New Mexico profile from the directory, follows the Tijerina poster credit and returns along the source backlink.
 
 The archival review compared all 11 alternatives and captions against the images and records. The browser review covers keyboard focus on credits, desktop and narrow layouts, increased text spacing at 320 CSS pixels and simulated 200 percent text resizing at 683 CSS pixels. Native screen-reader testing, physical-device testing, and the human follow-up to incomplete axe contrast and label results remain open. Narrator stayed off.
+
+## Presidential and vice-presidential officeholders on the timeline
+
+The timeline shows who served in each calendar year from 1789 through 2026. The year pages and public year dataset carry the same names, month of a transition and source citations. This includes non-election successions and vice-presidential vacancies. The research plugin can find and cite these year records through its existing search and fetch tools.
+
+The release checks exercise the 2026 homepage, moving backward by keyboard from 1964 to the 1963 succession, and reading the current year with scripts disabled. The keyboard suite checks the source link and rendered officeholder entries for all 238 years. Visual review covers the 1974 succession and vice-presidential vacancy at 1,366 and 320 CSS pixels, including following the officeholder source link by keyboard. Native screen-reader and physical-device checks remain open. Narrator stayed off.

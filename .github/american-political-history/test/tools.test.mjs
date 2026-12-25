@@ -77,6 +77,15 @@ test('public plugin tools and transport', async t => {
       assert(party.metadata.sources.length >= 3);
       assert(party.metadata.sources.every(source => source.url.startsWith(atlas + 'atlas/sources/')));
     });
+    await t.test('sitting presidents, vice presidents and vacancies by year', async () => {
+      const found = await call('search',{query:'President and vice president in 1974'});
+      assert.equal(found.results[0].id,'year:1974');
+      const year = await call('fetch',{id:found.results[0].id});
+      assert.equal(year.url,atlas + 'atlas/years/1974.html#officeholders');
+      assert.match(year.text,/Richard Nixon.*Gerald R\. Ford from August 1974/);
+      assert.match(year.text,/Vice president: Gerald R\. Ford; Vacant from August 1974; Nelson A\. Rockefeller from December 1974/);
+      assert.deepEqual(year.metadata.sources.map(source=>source.id), ['OFFICE_PRESIDENTS','OFFICE_VICE_PRESIDENTS']);
+    });
     await t.test('source library and territorial results', async () => {
       const results = await call('search',{query:'Why Did the Democrats Lose the South?'});
       assert.equal(results.results[0].id,'source:S01');

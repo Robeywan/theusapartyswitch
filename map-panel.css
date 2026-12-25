@@ -27,6 +27,42 @@
 .map-panel .timeline-heading { flex-wrap: nowrap; }
 .map-panel .timeline-actions { width: auto; min-width: 0; }
 .map-panel .select-label select { width: clamp(188px, 24vw, 340px); font-size: 12px; }
+.timeline-leadership {
+  margin-top: .75rem;
+  padding: .65rem .85rem;
+  border: 1px solid #b6a37e;
+  border-radius: 4px;
+  background: #122d48;
+  color: #fff7e9;
+  overflow-wrap: anywhere;
+}
+.timeline-officeholders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .4rem 1rem;
+  min-width: 0;
+  margin: 0;
+}
+.timeline-officeholders dt { color: #f5d99a; font-size: .82rem; font-weight: 700; }
+.timeline-officeholders dd { margin: .12em 0 0; font-size: 1rem; line-height: 1.4; }
+.timeline-officeholders ul { margin: 0; padding-inline-start: 1.2em; }
+.timeline-officeholders small { font-size: .875em; }
+.timeline-leadership a {
+  display: inline-block;
+  min-height: 24px;
+  margin-top: .3rem;
+  color: #fff0c9;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.timeline-leadership a:hover { color: #fff; }
+.timeline-leadership a:focus-visible { outline: 3px solid #fff0c9; outline-offset: 2px; }
+@media print {
+  .timeline-leadership, .timeline-leadership dt, .timeline-leadership a {
+    color: #111;
+    background: #fff;
+  }
+}
 .map-transport {
   display: flex;
   gap: 22px;

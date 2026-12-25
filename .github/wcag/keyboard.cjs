@@ -143,7 +143,7 @@ const context = vm.createContext({
 });
 for (const file of [
   'data.js', 'updates-data.js', 'election-review.js', 'companion-data.js', 'profile-research.js',
-  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'updates.js', 'app.js'
+  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'officeholders.js', 'updates.js', 'app.js'
 ]) vm.runInContext(read(file), context, {filename: file});
 
 function states() {
@@ -435,14 +435,26 @@ const years = index.match(/id="year-range"[^>]*min="(\d+)"[^>]*max="(\d+)"/);
 assert(years, 'Missing timeline bounds');
 const first = Number(years[1]), last = Number(years[2]);
 assert(last > first);
+const officeholders = window.ATLAS_OFFICEHOLDERS;
 for (let year = first; year <= last; year++) {
   setYear(year);
   states();
   tableRows();
   hasTable('years/' + year);
+  assert.equal(get('#timeline-officeholders').innerHTML, officeholders.render(year, value => value));
+  assert.equal(get('#timeline-officeholders-source').getAttribute('href'), '/atlas/years/' + year + '.html#officeholders');
+  assert(read('atlas/years/' + year + '.html').includes('id="officeholders"'));
   assert.equal(get('#previous-year').disabled, year === first);
   assert.equal(get('#next-year').disabled, year === last);
 }
+const namesIn = (year, office) => Array.from(officeholders.forYear(year)[office], term => term.name);
+assert.deepEqual(namesIn(1789,'president'), ['George Washington']);
+assert.deepEqual(namesIn(1815,'vicePresident'), [null]);
+assert.deepEqual(namesIn(1841,'president'), ['Martin Van Buren','William Henry Harrison','John Tyler']);
+assert.deepEqual(namesIn(1945,'vicePresident'), ['Henry A. Wallace','Harry S. Truman',null]);
+assert.deepEqual(namesIn(1974,'vicePresident'), ['Gerald R. Ford',null,'Nelson A. Rockefeller']);
+assert.deepEqual(namesIn(2024,'president'), ['Joe Biden']);
+assert.deepEqual(namesIn(2026,'vicePresident'), ['JD Vance']);
 
 // Between elections the table must identify the year of the actual allocation.
 for (const contest of window.ATLAS_DATA.elections.elections) {

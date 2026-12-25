@@ -332,11 +332,17 @@ async function exercise(page, name, label) {
   const table = '#map-results-table tbody th[scope="row"]';
   if (name === 'timeline' || name === 'midterms') {
     assert.equal(await page.inputValue('#year-range'), name === 'timeline' ? '1964' : '2026');
-    if (name === 'midterms') assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
+    if (name === 'midterms') {
+      assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
+      assert.match(await page.locator('#timeline-officeholders').innerText(), /President.*Donald J\. Trump.*Vice president.*JD Vance/s);
+    }
     if (name === 'timeline') {
       const slider = page.locator('#year-range');
       await press(page, '#year-range', 'ArrowLeft');
       assert.equal(await slider.inputValue(), '1963');
+      const offices = page.locator('#timeline-officeholders');
+      assert.match(await offices.innerText(), /John F\. Kennedy.*Lyndon B\. Johnson.*November.*Vice president.*Lyndon B\. Johnson.*Vacant/s);
+      assert.equal(await page.locator('#timeline-officeholders-source').getAttribute('href'), '/atlas/years/1963.html#officeholders');
       assert.match(await page.locator('#checkpoint-select option:checked').innerText(), /Choose a checkpoint/);
       await page.keyboard.press('ArrowRight');
       assert.equal(await slider.inputValue(), '1964');
@@ -522,6 +528,8 @@ async function noScripts(page, origin, width) {
   assert(!await page.locator('.atlas-grid').isVisible(), '.atlas-grid should be hidden without scripts');
   await page.locator('.reading-start a[href="/atlas/years/2026.html#senate"]').press('Enter');
   await page.waitForURL(origin + '/atlas/years/2026.html#senate');
+  await visible(page, '#officeholders');
+  assert.match(await page.locator('.year-officeholders').innerText(), /Donald J\. Trump.*JD Vance/s);
   await visible(page, '#senate-count-AK');
   assert.match(await page.locator('#senate-AK').locator('xpath=ancestor::tr').innerText(), /Mary Peltola.*certified/s);
   await page.goto(origin + '/');

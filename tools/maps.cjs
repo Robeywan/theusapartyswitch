@@ -5,6 +5,7 @@
 module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras, refs, table, source, slug, origin }) {
   const C = A.content;
   const E = A.elections;
+  const offices = window.ATLAS_OFFICEHOLDERS;
   const pick = (o, fields) => Object.fromEntries(fields.split(' ').filter(k => o[k] !== undefined).map(k => [k, o[k]]));
   const distinct = list => [...new Set(list.filter(Boolean))];
   const ids = (...items) => distinct(items.flatMap(x => [...(x?.sourceIds || []), ...(x?.primarySourceIds || [])]));
@@ -134,13 +135,14 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const chapter = at(chapters.filter(c => c.year !== 1959 || year === 1959),year);
     const election = at(elections,year);
     const flag = F.versions.filter(f => f.fromYear <= year).at(-1);
+    const officeholders = offices.forYear(year);
     return {
       year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year,
       midterm:midterm.has(year), flag:{...pick(flag,'label stars stripes fromYear effectiveFrom'),path:flagsPath},
-      sourceIds:ids(chapter,midterm.get(year),election)
+      officeholders, sourceIds:ids(chapter,midterm.get(year),election,officeholders)
     };
   });
-  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag and most recent presidential election. Midterm entries cover congressional elections.');
+  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president and vice president, and most recent presidential election. Midterm entries cover congressional elections.');
   const chapterByYear = byYear(chapters);
   const electionByYear = byYear(elections);
   const partyResult = (s, previous = false) => !s ? missing(previous ? 'No previous allocation' : 'No party allocation')
@@ -288,10 +290,13 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const title = topic.includes(String(y)) ? topic : y + ' · ' + topic;
     const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
     const body = '<p class="jump-links" id="year-' + y + '">' + join([
-        link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
+        link('#officeholders','President and vice president'),link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
         link('#president',e.year + ' presidential election'),link('#map','State allocations'),link('#allocation-table','State results table'),
         link(flagsPath + '#flag-' + a.flag.stars,'U.S. flag · ' + a.flag.label)
       ]) + '</p>' + navigation
+      + '<section aria-labelledby="officeholders">' + heading('officeholders','President and vice president in ' + y)
+      + '<dl class="year-officeholders">' + offices.render(y,h) + '</dl>'
+      + '<p>Changes in permanent officeholders are shown by month. ' + join(a.officeholders.sourceIds.map(source)) + '</p></section>'
       + (y === 2026 ? paras(warning) : '')
       + (m ? heading('midterm','Midterm elections of ' + y) + paras(m.body) + citations(m.sourceIds,'the ' + y + ' midterms') : '')
       + (y === 2026 ? senateTable() : '')

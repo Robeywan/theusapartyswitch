@@ -453,6 +453,14 @@ function render() {
   renderFlag();
   const c = chapter();
   $('#year-label').textContent = model.year;
+  const offices = $('#timeline-officeholders');
+  const yearLabel = String(model.year);
+  if (offices.dataset.year !== yearLabel) {
+    offices.innerHTML = window.ATLAS_OFFICEHOLDERS.render(model.year, esc);
+    offices.dataset.year = yearLabel;
+    offices.setAttribute('aria-label', 'Officeholders in ' + yearLabel);
+    $('#timeline-officeholders-source').setAttribute('href', '/atlas/years/' + yearLabel + '.html#officeholders');
+  }
   $('#year-range').value = model.year;
   $('#year-range').setAttribute('aria-valuetext', model.year + '. ' + c.title);
   $('#period-title').textContent = c.shortTitle || c.title;

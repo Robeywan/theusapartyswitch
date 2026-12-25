@@ -134,6 +134,18 @@ export async function buildCatalog(atlasData) {
     return [e.year, result];
   }));
 
+  const monthLabel = new Intl.DateTimeFormat('en-US', {month:'long',year:'numeric',timeZone:'UTC'});
+  for (const {year,path,officeholders} of years.years) {
+    assert(officeholders?.president.length && officeholders.vicePresident.length, 'Missing officeholders for ' + year);
+    const describe = terms => terms.map(({name,from}) =>
+      (name ?? 'Vacant') + (from && terms.length > 1 ? ' from ' + monthLabel.format(new Date(from + '-01T00:00:00Z')) : '')
+    ).join('; ');
+    add('year', year, 'President and vice president in ' + year, path + '#officeholders', [
+      'President: ' + describe(officeholders.president) + '.',
+      'Vice president: ' + describe(officeholders.vicePresident) + '.'
+    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds)}, ['officeholders', 'served', 'United States', 'succession']);
+  }
+
   for (const ch of years.chapters) {
     const yearRow = years.years.find(row => row.year === ch.year);
     assert(yearRow, 'Missing year ' + ch.year);
