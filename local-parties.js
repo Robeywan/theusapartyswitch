@@ -2714,6 +2714,347 @@
       "kind": "Archival photograph",
       "url": "https://commons.wikimedia.org/wiki/File:Dr._Gerhard_A._Bading_LCCN2014686773_Crop.jpg",
       "description": "The glass-negative portrait is dated March 26, 1912, a week before Bading won the mayoral election."
+    },
+    {
+      "id": "LOCAL_WA_FL_PLATFORM_1920",
+      "title": "Washington Farmer–Labor platform and candidates in The Labor Journal",
+      "publisher": "The Labor Journal (Everett), via Library of Congress",
+      "kind": "Party platform and contemporary newspaper",
+      "url": "https://chroniclingamerica.loc.gov/lccn/sn88085620/1920-09-17/ed-1/seq-1/",
+      "description": "Everett’s labor paper printed the state platform and identified Robert Bridges. The page includes a transcription and an image of the original.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_GRANGE",
+      "title": "Washington State Grange",
+      "publisher": "HistoryLink",
+      "kind": "Party history research",
+      "url": "https://www.historylink.org/File/10717",
+      "description": "Describes the Yakima meeting, William Bouck’s 1920 congressional candidacy and the split within the Grange the following year.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_ELECT_1920",
+      "title": "Washington’s 1920 election for president and governor",
+      "publisher": "HistoryLink",
+      "kind": "Party history research",
+      "url": "https://historylink.org/File/5576",
+      "description": "Explains falling farm prices, the gubernatorial race and the dispute over land leased to Japanese tenants.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_UW",
+      "title": "Rough Beginnings: The Early History of the Communist Party of Washington State",
+      "publisher": "University of Washington Civil Rights and Labor History Consortium",
+      "kind": "Party history research",
+      "url": "https://depts.washington.edu/labhist/cpproject/ko.shtml",
+      "description": "Uses the Mark Litchman papers to trace relations among the state Farmer–Labor Party, the Seattle Labor Party and the Workers Party.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_PORT",
+      "title": "The growth of the Port of Seattle",
+      "publisher": "University of Washington Waterfront Workers History Project",
+      "kind": "Historical monograph",
+      "url": "https://depts.washington.edu/dock/images/magden/seattle/Ch4_OCR.pdf#page=7",
+      "description": "Ronald Magden describes the early public Port of Seattle commission and Robert Bridges’s relationship with longshore labor.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_CANVASS_1920",
+      "title": "Washington legislative journal, official 1920 state election canvass",
+      "publisher": "Washington State Legislature",
+      "kind": "Official election returns",
+      "url": "https://leg.wa.gov/media/2nbljwje/1920-21housejournalexs.pdf#page=64",
+      "description": "Printed page 16 records statewide totals by office for the 1920 general election.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_FL_RAIL_MAP_1922",
+      "title": "Union Pacific system and connecting railroads, 1922",
+      "publisher": "The Portal to Texas History, University of North Texas Libraries",
+      "kind": "Archival railroad map",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth192776/",
+      "description": "A cartographic record of the railway lines linking Washington cities with the interior and the wider West.",
+      "profiles": [
+        "Farmer–Labor Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_DALY_PHOTO",
+      "title": "Miss Alice L. Daly, May 3, 1922",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/resource/npcc.22857/",
+      "description": "National Photo Company portrait of Alice Lorraine Daly during the year she ran for governor.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_DALY_BIO",
+      "title": "Alice Lorraine Daly",
+      "publisher": "History in South Dakota, Liz Almlie",
+      "kind": "Party history research",
+      "url": "https://historysouthdakota.wordpress.com/womens-suffrage-in-sodak/biographies-of-womens-suffrage/alice-lorraine-daly/",
+      "description": "Chronology of Daly’s suffrage work, Nonpartisan League campaigning, political writing and later work on the Dakota Free Press.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_DALY_PRESS",
+      "title": "Dakota Images: Alice Lorraine Daly",
+      "publisher": "South Dakota Historical Society Press",
+      "kind": "Historical biography",
+      "url": "https://www.sdhspress.com/journal/south-dakota-history-51-1/dakota-images-alice-lorraine-daley",
+      "description": "A short historical biography gives context for her public speaking, suffrage work and third-party campaigns.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_GLEND_1922",
+      "title": "Glendale Daily Press, June 8, 1922, front page",
+      "publisher": "Glendale Daily Press, via Wikimedia Commons",
+      "kind": "Contemporary newspaper",
+      "url": "https://commons.wikimedia.org/wiki/File:Glendale_Daily_Press_1922-06-08_(IA_cgl_001830).pdf",
+      "description": "California coverage of the South Dakota Non-Partisan gubernatorial nomination, with a portrait of Daly.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_1922_CANVASS",
+      "title": "Official 1922 South Dakota vote by county, governor",
+      "publisher": "South Dakota Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://sdsos.gov/elections-voting/assets/historicalelectiondata/1922general0001.pdf#page=2",
+      "description": "The contemporary state manual records Daly under the Non-Partisan label and reports the three statewide vote totals.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_1924_CANVASS",
+      "title": "Official South Dakota election statistics, 1924 and 1926",
+      "publisher": "South Dakota Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://sdsos.gov/elections-voting/assets/Archive/Prior%20to%202026/ElectionsReturnsPre1972.pdf#page=11",
+      "description": "South Dakota’s legislative manual records the Farmer–Labor ballot label and totals for statewide and congressional candidates.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_CROWDED",
+      "title": "The Crowded Field: Eight Men for the Senate",
+      "publisher": "South Dakota State Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.sdhspress.com/journal/south-dakota-history-9-4/the-crowded-field-eight-men-for-the-senate",
+      "description": "Explains the 1924 contest, failed fusion negotiations and the struggle between Tom Ayres and Mark Bates over the Farmer–Labor nomination.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_FL_PYLE_PAPERS",
+      "title": "Mamie Shields Pyle papers",
+      "publisher": "Richardson Collection, Digital Library of South Dakota",
+      "kind": "Archival correspondence index",
+      "url": "https://explore.digitalsd.org/digital/collection/richardson/id/7613",
+      "description": "The manuscript collection documents South Dakota suffrage organizing. Almlie identifies a November 9, 1918 letter from Daly to Pyle in the 1918 correspondence.",
+      "profiles": [
+        "Farmer–Labor Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_OVERVIEW",
+      "title": "The Reading Socialists in Retrospect",
+      "publisher": "Berks History Center",
+      "kind": "Party history research",
+      "url": "https://berkshistory.org/article/the-reading-socialists-in-retrospect/",
+      "description": "Chronology of union cooperation, the 1927 and 1929 elections, fusion opposition and the city administrations.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_EARLY",
+      "title": "The Early Years of Reading Socialism",
+      "publisher": "Pennsylvania Heritage",
+      "kind": "Party history research",
+      "url": "https://paheritage.wpengine.com/article/early-years-reading-socialism/",
+      "description": "Places the growth of Reading’s Socialist organization in the context of industrial work and labor organizing.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_STUMP_BIO",
+      "title": "J. Henry Stump: Reading’s Most Memorable Mayor",
+      "publisher": "Berks History Center",
+      "kind": "Historical biography",
+      "url": "https://berkshistory.org/article/j-henry-stump-readings-most-memorable-mayor/",
+      "description": "A local biography of Stump and his years in Reading politics.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_PRESS_ARCHIVE",
+      "title": "Reading Labor Advocate Records, MG-184",
+      "publisher": "Pennsylvania State Archives",
+      "kind": "Archival finding aid",
+      "url": "https://www.phmc.state.pa.us/bah/DAM/mg/mg184.htm",
+      "description": "Inventories minutes, financial records, photographs and correspondence associated with the local labor newspaper.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_MAURER_PHOTO",
+      "title": "J. H. Maurer, Bain News Service glass negative",
+      "publisher": "Library of Congress Prints and Photographs Division",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/pictures/item/2014709441/",
+      "description": "Bain News Service portrait of the labor leader who served on Reading’s city council.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_WIN_1927",
+      "title": "The New Leader reports the Reading Socialist victory, November 12, 1927",
+      "publisher": "The New Leader, via Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/new-leader/1927/v04n21-nov-12-1927-NL.pdf#page=1",
+      "description": "The front page reports the municipal election and prints portraits of Stump and Maurer.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_STUMP_1927",
+      "title": "Reading Sets New Standard, Says Stump",
+      "publisher": "J. Henry Stump in The New Leader, via Marxists Internet Archive",
+      "kind": "First-person election statement",
+      "url": "https://www.marxists.org/history/usa/pubs/new-leader/1927/v04n22-nov-19-1927-NL.pdf#page=2",
+      "description": "In the right column of page two, the mayor-elect addresses voters after the 1927 election.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_HOOPES",
+      "title": "Darlington Hoopes, member biography",
+      "publisher": "Pennsylvania House of Representatives Archives",
+      "kind": "Legislative biography",
+      "url": "https://archives.house.state.pa.us/people/member-biography?ID=1938",
+      "description": "Tracks Hoopes’s service as a Socialist representative from Berks County and links to his papers.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_RD_WILSON",
+      "title": "Lilith M. Wilson, member biography",
+      "publisher": "Pennsylvania House of Representatives Archives",
+      "kind": "Legislative biography",
+      "url": "https://archives.house.state.pa.us/people/member-biography?ID=2406",
+      "description": "Documents Wilson’s election and service as a Socialist representative from Berks County.",
+      "profiles": [
+        "Socialist Party of Reading"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_FINDING_AID",
+      "title": "Freedom and Peace Party Presidential Campaign Pamphlet collection",
+      "publisher": "Missouri Historical Society",
+      "kind": "Archival finding aid",
+      "url": "https://mohistory.mobiusconsortium.org/repositories/2/resources/596",
+      "description": "Names the New York organization as creator, dates the first convention and distinguishes it from California’s Peace and Freedom Party.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_BROCHURE_FRONT",
+      "title": "Vote for Real! Gregory–Lane brochure cover, 1968",
+      "publisher": "Missouri Historical Society, via Digital Public Library of America",
+      "kind": "Campaign literature",
+      "url": "https://commons.wikimedia.org/wiki/File:Brochure_for_the_presidential_campaign_of_Dick_Gregory_and_Mark_Lane,_Freedom_and_Peace_Party,_1968_-_DPLA_-_1d29828867fc423edb497525d1ae49a1_(page_1).jpg",
+      "description": "The campaign cover features Dick Gregory and identifies his New York ballot column and vice-presidential running mate.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_BROCHURE_PLATFORM",
+      "title": "Vote for Real! Gregory–Lane brochure platform, 1968",
+      "publisher": "Missouri Historical Society, via Digital Public Library of America",
+      "kind": "Party platform and campaign literature",
+      "url": "https://commons.wikimedia.org/wiki/File:Brochure_for_the_presidential_campaign_of_Dick_Gregory_and_Mark_Lane,_Freedom_and_Peace_Party,_1968_-_DPLA_-_1d29828867fc423edb497525d1ae49a1_(page_2).jpg",
+      "description": "The unfolded side lists the party’s demands, Gregory’s campaign biography and a number of campaign sponsors.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_OFFICIAL_1968",
+      "title": "New York Electoral College proceedings, 1968 presidential vote",
+      "publisher": "New York State Library",
+      "kind": "Official election returns",
+      "url": "https://nysl.ptfs.com/aw-server/rest/product/purl/NYSL/s/949f0caf-d966-495a-9ece-792fc84ed0c1#page=41",
+      "description": "The official statewide totals list Freedom and Peace separately, with 24,517 votes for Gregory and Lane.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_NMAAHC",
+      "title": "Pamphlet for Dick Gregory’s 1968 write-in presidential campaign",
+      "publisher": "Smithsonian National Museum of African American History and Culture",
+      "kind": "Campaign literature record",
+      "url": "https://nmaahc.si.edu/object/nmaahc_2022.63.4",
+      "description": "Catalogs the hourglass symbols and the printed instruction to vote in Column H on New York machines.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_MILITANT",
+      "title": "Contemporary report on the Freedom and Peace nomination",
+      "publisher": "The Militant, September 13, 1968",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.themilitant.com/1968/3237/MIL3237.pdf#page=10",
+      "description": "The Socialist Workers Party newspaper documents the September announcement, Mark Lane’s nomination and disagreement over Eldridge Cleaver.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_FPE_TULANE",
+      "title": "Dick Gregory for President rally leaflet",
+      "publisher": "Amistad Research Center, via Civil Rights Digital Library",
+      "kind": "Archival campaign literature record",
+      "url": "https://crdl.usg.edu/record/lru_tulane-p16313coll42_21132",
+      "description": "Collection record for campaign literature preserved outside the party’s own archive.",
+      "profiles": [
+        "Freedom and Peace Party of New York"
+      ]
     }
   ];
   const additions = [
@@ -5795,6 +6136,381 @@
       "coverage": {
         "stateCodes": [
           "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-party-of-washington",
+      "title": "Farmer–Labor Party of Washington",
+      "aliases": [
+        "Washington Farmer-Labor Party",
+        "Washington State Farmer-Labor Party",
+        "Washington Farm-Labor Party",
+        "Robert Bridges Farmer-Labor ticket",
+        "Washington Triple Alliance 1920"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1920 organizing convention and the 1922 Senate campaign",
+      "scopeLabel": "Washington · state and congressional elections",
+      "summary": "Washington farmers, unionists and reformers organized an independent ticket in 1920. It outpolled the Democrats for governor and most statewide offices, then struggled to hold its coalition together into the 1922 elections.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-party-of-washington-from-granges-and-unions-to-a-ticket",
+          "heading": "From granges and unions to a ticket",
+          "paragraphs": [
+            "In July 1920, a progressive and radical coalition gathered at Yakima and formed the Farmer–Labor Party of Washington. Supporters included organized labor and Grange activists such as William Bouck. Lower farm prices after the First World War added urgency to the farmers’ organizing. Bouck ran for Congress and lost despite drawing about two-fifths of the vote. [LOCAL_WA_FL_GRANGE; LOCAL_WA_FL_ELECT_1920; LOCAL_WA_FL_UW]",
+            "The Everett Labor Journal published the party’s program during the fall campaign. It called for repeal of Washington’s criminal syndicalism law and restoration of civil liberties, including free speech and peaceful assembly. Printing the platform in a union newspaper put the issues directly before organized workers. [LOCAL_WA_FL_PLATFORM_1920]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-party-of-washington-the-trade-routes-behind-the-coalition",
+          "heading": "The trade routes behind the coalition",
+          "paragraphs": [
+            "Robert Bridges brought experience from the Port of Seattle commission, where he had backed publicly owned port facilities and dealt directly with longshore workers. The railroad map shows the routes joining Puget Sound ports to inland Washington and the rest of the West. It provides geographic context for the interests of farmers, railroad workers and people working on the docks. [LOCAL_WA_FL_PORT; LOCAL_WA_FL_RAIL_MAP_1922]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-union-pacific-railroad-map-1922.jpg",
+            "width": 1500,
+            "height": 1223,
+            "sourceId": "LOCAL_WA_FL_RAIL_MAP_1922",
+            "alt": "Union Pacific map with railway routes running from Seattle and Tacoma through inland Washington to the western United States.",
+            "caption": "This 1922 railroad map shows links between Puget Sound, eastern Washington and markets beyond the state. It depicts rail lines and their connections.",
+            "credit": "Rand McNally and Company, University of Texas at Arlington Library, via The Portal to Texas History",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-washington-what-the-1920-canvass-shows",
+          "heading": "What the 1920 canvass shows",
+          "paragraphs": [
+            "The legislative canvass counted 210,662 votes for Republican Louis F. Hart, 121,371 for Bridges and 66,079 for Democrat W. W. Black. Socialist Labor candidate David Burgess received 1,296. Farmer–Labor also outpolled the Democratic nominees for lieutenant governor, secretary of state and several other offices. [LOCAL_WA_FL_CANVASS_1920]",
+            "In a campaign marked by hostility toward Japanese immigrants and farmers, opponents publicized that Bridges had rented land to two Japanese tenants. He stood by his party’s equality plank. The controversy shows how the campaign for farm and labor reform intersected with a fight over who could work and rent farmland. [LOCAL_WA_FL_ELECT_1920; LOCAL_WA_FL_PLATFORM_1920]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-farmer-labor-1920-official-canvass.jpg",
+            "width": 977,
+            "height": 1520,
+            "sourceId": "LOCAL_WA_FL_CANVASS_1920",
+            "alt": "Page 16 of the Washington House journal, where Robert Bridges’s 121,371 votes appear in the governor’s contest.",
+            "caption": "The joint legislative canvass places Bridges second for governor and records Farmer–Labor candidates across the statewide ticket.",
+            "credit": "Washington State Legislature, Journal of the House",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-washington-fault-lines-in-1922",
+          "heading": "Fault lines in 1922",
+          "paragraphs": [
+            "The coalition’s internal disputes outlasted the 1920 campaign. Grange activists split in 1921, and the Workers Party broke with Farmer–Labor shortly before the 1922 elections. The University of Washington’s account reports 35,352 votes for Farmer–Labor U.S. Senate nominee James Duncan and 489 for Workers Party nominee Franz Bostrom. The result illustrates how difficult it was to keep separate labor and political organizations working through one ticket. [LOCAL_WA_FL_GRANGE; LOCAL_WA_FL_UW]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WA_FL_PLATFORM_1920",
+        "LOCAL_WA_FL_GRANGE",
+        "LOCAL_WA_FL_ELECT_1920",
+        "LOCAL_WA_FL_UW",
+        "LOCAL_WA_FL_PORT",
+        "LOCAL_WA_FL_CANVASS_1920",
+        "LOCAL_WA_FL_RAIL_MAP_1922"
+      ],
+      "relatedIds": [
+        "aph-farmer-labor-party-of-the-united-states-1920",
+        "aph-washington-commonwealth-federation",
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-farmer-labor-party-of-south-dakota"
+      ],
+      "timelineYear": 1920,
+      "indexedPeriod": {
+        "from": 1920,
+        "to": 1922
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-party-of-south-dakota",
+      "title": "Farmer–Labor Party of South Dakota",
+      "aliases": [
+        "South Dakota Farmer-Labor Party",
+        "South Dakota Farmer Labor Party",
+        "Tom Ayres Farmer-Labor",
+        "South Dakota Non-Partisan ticket 1922"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The 1922 Non-Partisan ticket and the mid-1920s Farmer–Labor campaigns",
+      "scopeLabel": "South Dakota · governor, Congress and U.S. Senate",
+      "summary": "South Dakota’s farm insurgency fielded Alice Lorraine Daly on the Non-Partisan ticket in 1922 and Tom Ayres under the Farmer–Labor label in 1924. The candidates built on overlapping networks of farmers, labor advocates and reformers.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-party-of-south-dakota-from-suffrage-to-farm-politics",
+          "heading": "From suffrage to farm politics",
+          "paragraphs": [
+            "Daly taught public speaking at the state normal school in Madison and organized with the South Dakota Universal Franchise League. South Dakota voters approved equal suffrage in 1918. In a letter to Mamie Pyle shortly after the vote, Daly described the outcome from the perspective of an organizer. Two years later the Nonpartisan League backed Daly for superintendent of public instruction. The National Photo Company photographed her in the spring of her 1922 run for governor. [LOCAL_SD_FL_DALY_BIO; LOCAL_SD_FL_DALY_PRESS; LOCAL_SD_FL_PYLE_PAPERS; LOCAL_SD_FL_DALY_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/alice-lorraine-daly-may-1922.jpg",
+            "width": 738,
+            "height": 1024,
+            "sourceId": "LOCAL_SD_FL_DALY_PHOTO",
+            "alt": "Alice Lorraine Daly sits with her hands folded, wearing a dark dress and a patterned brimmed hat.",
+            "caption": "The National Photo Company photographed Daly in May 1922, the year of her campaign for governor.",
+            "credit": "National Photo Company, Library of Congress",
+            "rights": "No known restrictions on publication."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-south-dakota-how-the-press-covered-daly",
+          "heading": "How the press covered Daly",
+          "paragraphs": [
+            "By June 1922, newspapers outside South Dakota were covering Daly’s nomination. The Glendale Daily Press led with her possible place in history as a woman governor. In South Dakota, Daly used the campaign to take up labor disputes, including conditions during a strike at the state coal mine at Haynes. These accounts document different aspects of the same candidacy. [LOCAL_SD_FL_GLEND_1922; LOCAL_SD_FL_DALY_BIO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/glendale-daily-press-alice-daly-june-1922.jpg",
+            "width": 1294,
+            "height": 1650,
+            "sourceId": "LOCAL_SD_FL_GLEND_1922",
+            "alt": "Glendale Daily Press front page with a large Alice Daly portrait beneath a headline about a possible first woman governor.",
+            "caption": "The June 8 Glendale Daily Press identified Daly as the nominee of the Nonpartisan League.",
+            "credit": "Glendale Daily Press (individual photographer uncredited), via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-south-dakota-reading-the-ballot-labels",
+          "heading": "Reading the ballot labels",
+          "paragraphs": [
+            "The 1922 state manual lists Daly as Non-Partisan. She received 46,033 votes, behind Democrat Louis N. Crill’s 50,409 and Republican William H. McMaster’s 78,984. The later manual explicitly marks the 1924 Farmer–Labor nominees with the initials FL. Keeping the two labels visible helps trace the movement as its electoral organization changed. [LOCAL_SD_FL_1922_CANVASS; LOCAL_SD_FL_1924_CANVASS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/south-dakota-1922-official-governor-canvass.jpg",
+            "width": 923,
+            "height": 1520,
+            "sourceId": "LOCAL_SD_FL_1922_CANVASS",
+            "alt": "County-by-county official 1922 table with the governor candidates McMaster, Lorraine Daly and Crill named above their columns.",
+            "caption": "The 1922 official return records 46,033 votes for Daly in the column labeled Non-Partisan.",
+            "credit": "South Dakota Manual, State of South Dakota, digitized by the Secretary of State",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-south-dakota-ayres-and-a-crowded-senate-race",
+          "heading": "Ayres and a crowded Senate race",
+          "paragraphs": [
+            "In 1924, Farmer–Labor state chairman Tom Ayres resisted an arrangement to fuse with the Democrats. Mark P. Bates challenged his nomination and remained on the general-election ballot as an independent. Ayres finished third with 20,952 votes, behind McMaster and Democrat U. S. G. Cherry. The Farmer–Labor ticket also fielded congressional candidates and A. L. Putnam for governor. [LOCAL_SD_FL_CROWDED; LOCAL_SD_FL_1924_CANVASS]",
+            "The label remained in use in 1926. Farmer–Labor U.S. Senate nominee Howard Platt received 12,797 votes. Separate campaigns for governor, Congress and Senate let the coalition contest several offices, even when its candidates faced major-party opponents and other insurgents in the same election. [LOCAL_SD_FL_1924_CANVASS; LOCAL_SD_FL_CROWDED]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_SD_FL_DALY_PHOTO",
+        "LOCAL_SD_FL_DALY_BIO",
+        "LOCAL_SD_FL_DALY_PRESS",
+        "LOCAL_SD_FL_GLEND_1922",
+        "LOCAL_SD_FL_1922_CANVASS",
+        "LOCAL_SD_FL_1924_CANVASS",
+        "LOCAL_SD_FL_CROWDED",
+        "LOCAL_SD_FL_PYLE_PAPERS"
+      ],
+      "relatedIds": [
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-minnesota-farmer-labor-party",
+        "aph-farmer-labor-party-of-the-united-states-1920",
+        "aph-farmer-labor-party-of-washington"
+      ],
+      "timelineYear": 1924,
+      "indexedPeriod": {
+        "from": 1924,
+        "to": 1926
+      },
+      "coverage": {
+        "stateCodes": [
+          "SD"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-reading",
+      "title": "Socialist Party of Reading",
+      "aliases": [
+        "Reading Socialists",
+        "Reading Socialist Party",
+        "Socialist Party of Berks County",
+        "Berks County Socialist Party",
+        "J. Henry Stump Reading Socialists"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "Organized in 1901 · Municipal victories from 1927 through the mid-20th century",
+      "scopeLabel": "Pennsylvania · Reading and Berks County",
+      "summary": "Reading Socialists built a municipal organization around trade unions and a local labor newspaper. They elected a mayor, won control of city council and sent two Socialists to the Pennsylvania House.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-reading-unions-a-newspaper-and-a-local-party",
+          "heading": "Unions, a newspaper and a local party",
+          "paragraphs": [
+            "Reading Socialists formed a local party in 1901 and received their national charter in 1902. Trade-union relationships gave campaigns an audience and a way to organize. The Reading Labor Advocate became a forum for candidates and labor leaders, including editor J. Henry Stump and James H. Maurer, who led the Pennsylvania State Federation of Labor for sixteen years. [LOCAL_PA_RD_EARLY; LOCAL_PA_RD_OVERVIEW; LOCAL_PA_RD_PRESS_ARCHIVE; LOCAL_PA_RD_MAURER_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/james-h-maurer-bain-news-service.jpg",
+            "width": 742,
+            "height": 1024,
+            "sourceId": "LOCAL_PA_RD_MAURER_PHOTO",
+            "alt": "Glass-negative portrait of James H. Maurer in a dark suit and tie, with his name written along the top.",
+            "caption": "James H. Maurer, a Pennsylvania labor leader and later a Socialist member of Reading’s city council.",
+            "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress",
+            "rights": "No known restrictions on publication."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-reading-stump-and-the-1927-ticket",
+          "heading": "Stump and the 1927 ticket",
+          "paragraphs": [
+            "Property assessments became an issue that voters could see in their tax bills. Socialists made those assessments part of their 1927 campaign. With support from organized labor, they won the mayorship, two council seats, two school-board seats and the controller’s office. The New Leader celebrated the result in its first post-election issue. [LOCAL_PA_RD_OVERVIEW; LOCAL_PA_RD_STUMP_BIO; LOCAL_PA_RD_WIN_1927]"
+          ],
+          "image": {
+            "src": "/assets/party-history/reading-socialists-new-leader-november-12-1927.jpg",
+            "width": 1158,
+            "height": 1560,
+            "sourceId": "LOCAL_PA_RD_WIN_1927",
+            "alt": "New Leader front page reporting Socialist wins in Reading and Buffalo, with portraits of Stump and Maurer beside the Reading article.",
+            "caption": "The Socialist newspaper gave the Reading election front-page space, naming Stump as mayor-elect and Maurer as an incoming council member.",
+            "credit": "The New Leader (individual portrait photographers uncredited), digitized by Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-reading-from-the-campaign-to-city-hall",
+          "heading": "From the campaign to City Hall",
+          "paragraphs": [
+            "In his own post-election statement, Stump promised attentive city administration and emphasized public trust. The Socialists won the remaining council seats in 1929. They also pursued practical municipal projects during their later administration, including low-cost housing and airport improvements, with federal funds supporting major work. [LOCAL_PA_RD_STUMP_1927; LOCAL_PA_RD_OVERVIEW]"
+          ],
+          "image": {
+            "src": "/assets/party-history/henry-stump-new-leader-november-19-1927.jpg",
+            "width": 1163,
+            "height": 1560,
+            "sourceId": "LOCAL_PA_RD_STUMP_1927",
+            "alt": "New Leader page with Stump’s signed post-election statement in the far-right column beside an article on workers and the Reading vote.",
+            "caption": "Reading’s mayor-elect addressed supporters in his own words in the far-right column.",
+            "credit": "J. Henry Stump, writing in The New Leader, digitized by Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-reading-fusion-opposition-and-state-office",
+          "heading": "Fusion opposition and state office",
+          "paragraphs": [
+            "Republicans and Democrats backed fusion tickets that defeated Socialist candidates in the 1931 and 1933 city campaigns. When the two parties ran separately again in 1935, Socialists regained ground. Meanwhile Lilith M. Wilson and Darlington Hoopes had won election to the Pennsylvania House in 1930. Both returned after the 1932 and 1934 elections. The city organization thus had a voice in Harrisburg even while it faced coordinated opposition at home. [LOCAL_PA_RD_OVERVIEW; LOCAL_PA_RD_WILSON; LOCAL_PA_RD_HOOPES]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_PA_RD_OVERVIEW",
+        "LOCAL_PA_RD_EARLY",
+        "LOCAL_PA_RD_STUMP_BIO",
+        "LOCAL_PA_RD_PRESS_ARCHIVE",
+        "LOCAL_PA_RD_MAURER_PHOTO",
+        "LOCAL_PA_RD_WIN_1927",
+        "LOCAL_PA_RD_STUMP_1927",
+        "LOCAL_PA_RD_HOOPES",
+        "LOCAL_PA_RD_WILSON"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-butte",
+        "aph-milwaukee-fusion-ticket"
+      ],
+      "timelineYear": 1927,
+      "indexedPeriod": {
+        "from": 1927,
+        "to": 1959
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-freedom-and-peace-party-of-new-york",
+      "title": "Freedom and Peace Party of New York",
+      "aliases": [
+        "Freedom & Peace Party of New York State",
+        "New York Freedom and Peace Party",
+        "Dick Gregory Mark Lane 1968",
+        "Gregory–Lane Column H"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1968 organizing convention and election campaign",
+      "scopeLabel": "New York · state ballot organization",
+      "summary": "New York antiwar, student and Black liberation organizers formed the Freedom and Peace Party in 1968. Their presidential candidates, Dick Gregory and Mark Lane, appeared on the New York ballot in Column H.",
+      "sections": [
+        {
+          "id": "aph-freedom-and-peace-party-of-new-york-organizing-in-new-york",
+          "heading": "Organizing in New York",
+          "paragraphs": [
+            "Peace groups, students and Black liberation organizers held the party’s first convention at the Diplomat Hotel in New York City on June 2, 1968. The New York organization chose the comedian and civil rights activist Dick Gregory for president and former New York assemblyman Mark Lane for vice president. California’s similarly named Peace and Freedom Party operated independently. Its national convention nominated Eldridge Cleaver for president. [LOCAL_NY_FPE_FINDING_AID; LOCAL_NY_FPE_MILITANT; LOCAL_NY_FPE_BROCHURE_FRONT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/gregory-lane-freedom-and-peace-1968-cover.jpg",
+            "width": 887,
+            "height": 2000,
+            "sourceId": "LOCAL_NY_FPE_BROCHURE_FRONT",
+            "alt": "Campaign cover with Dick Gregory speaking into microphones, Mark Lane’s name, two hourglasses and an instruction to vote in Column H.",
+            "caption": "The Gregory–Lane campaign told New Yorkers to vote in the final column on the voting machine. The cover features Gregory’s portrait and the party’s hourglass symbol.",
+            "credit": "Freedom and Peace Party of New York State (individual designer and photographer uncredited), Missouri Historical Society, via DPLA",
+            "rights": "No Known Copyright, as recorded by the Missouri Historical Society."
+          }
+        },
+        {
+          "id": "aph-freedom-and-peace-party-of-new-york-what-the-brochure-promised",
+          "heading": "What the brochure promised",
+          "paragraphs": [
+            "The party called for withdrawing U.S. troops from Vietnam, abolishing the draft and granting amnesty to draft resisters. It also called for Black community control of schools, policing and health services, enforcement of civil rights, free health care, repeal of anti-labor laws and independence for Puerto Rico. The brochure lists supporters including Ossie Davis, Pete Seeger, Benjamin Spock and several civil rights and peace organizers. These were campaign promises, preserved in the organization’s own words. [LOCAL_NY_FPE_BROCHURE_PLATFORM; LOCAL_NY_FPE_FINDING_AID]"
+          ],
+          "image": {
+            "src": "/assets/party-history/gregory-lane-freedom-and-peace-1968-platform.jpg",
+            "width": 2000,
+            "height": 1563,
+            "sourceId": "LOCAL_NY_FPE_BROCHURE_PLATFORM",
+            "alt": "Unfolded black-and-white campaign leaflet with Gregory’s portrait at left, his campaign biography in the center and the party platform at right.",
+            "caption": "The interior puts the party’s Vietnam demands alongside proposals on civil rights, community control, health care, labor and Puerto Rican independence.",
+            "credit": "Freedom and Peace Party of New York State, Missouri Historical Society, via DPLA",
+            "rights": "No Known Copyright, as recorded by the Missouri Historical Society."
+          }
+        },
+        {
+          "id": "aph-freedom-and-peace-party-of-new-york-what-new-york-counted",
+          "heading": "What New York counted",
+          "paragraphs": [
+            "The New York Electoral College proceedings recorded 24,517 votes on the Freedom and Peace line, separate from the votes on the Liberal, Socialist Labor and Socialist Worker lines. The brochure’s instructions concerned New York’s voting machines. Gregory also ran write-in campaigns elsewhere, so the New York statewide total covers only one part of the wider Gregory campaign. [LOCAL_NY_FPE_OFFICIAL_1968; LOCAL_NY_FPE_NMAAHC; LOCAL_NY_FPE_FINDING_AID; LOCAL_NY_FPE_TULANE]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_FPE_FINDING_AID",
+        "LOCAL_NY_FPE_BROCHURE_FRONT",
+        "LOCAL_NY_FPE_BROCHURE_PLATFORM",
+        "LOCAL_NY_FPE_OFFICIAL_1968",
+        "LOCAL_NY_FPE_NMAAHC",
+        "LOCAL_NY_FPE_MILITANT",
+        "LOCAL_NY_FPE_TULANE"
+      ],
+      "relatedIds": [
+        "aph-peace-and-freedom-party",
+        "aph-mississippi-freedom-democratic-party-mfdp",
+        "aph-puerto-rican-socialist-party-psp-1971-organization"
+      ],
+      "timelineYear": 1968,
+      "indexedPeriod": {
+        "from": 1968,
+        "to": 1968
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
         ]
       }
     }

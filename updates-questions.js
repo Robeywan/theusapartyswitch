@@ -6,7 +6,7 @@
   const answers = root.ATLAS_QUESTIONS;
   const senate = root.ATLAS_UPDATES && root.ATLAS_UPDATES.senate;
   if (!Array.isArray(answers) || !senate || !Array.isArray(senate.races)) return;
-  const snapshotDate = root.ATLAS_UPDATES.research.snapshot.asOfDate;
+  const snapshotDate = senate.reviewedOn;
   const snapshotLabel = new Date(snapshotDate + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
   const unique = values => [...new Set(values.filter(Boolean))];
   const ids = value => Array.isArray(value) ? value.filter(v => typeof v === 'string') : [];
@@ -32,7 +32,7 @@
   if (mapColors) {
     mapColors.paragraphs[0] = 'Red for Republican and blue for Democratic are display conventions, not permanent historical identities. On the presidential layer, this atlas colors states by their leading recorded presidential electoral allocation, with historical factions distinguished where needed. That layer does not show winning popular-vote margins or every resident’s political views. [A01; E1960; E2024]';
     mapColors.paragraphs[1] = 'On the presidential layer, hatching marks multiple electoral recipients. It can reflect early constitutional rules, district allocation, unpledged electors, or faithless electors—not necessarily a split statewide popular vote. Before the Twelfth Amendment, electors cast two undifferentiated votes rather than separate presidential and vice-presidential votes. [E1789; E1800; E1960; F2016]';
-    const senateColorText = 'The separate 2026 Senate layer uses red and blue for the party of an AP-called winner in a contested Senate race. Gold means uncalled in the dated snapshot; gray means no Senate contest. These are not presidential electoral votes or a map of both sitting senators. [N26_METHOD; N26_UNCALLED]';
+    const senateColorText = 'The separate 2026 Senate layer uses red and blue for the winner’s party. It identifies each result as state-certified or AP-called. Gray means no Senate contest. [N26_METHOD]';
     if (!mapColors.paragraphs.includes(senateColorText)) mapColors.paragraphs.push(senateColorText);
     addSources(mapColors, ['N26_METHOD', 'N26_UNCALLED']);
   }
@@ -127,6 +127,7 @@
     const state = race.state;
     const sourceIds = ids(race.sourceIds);
     const kind = race.electionType === 'special' ? 'special election' : 'regular election';
+    if (race.certified) return race.note + ' ' + cite(sourceIds.slice(0, 2));
     if (race.status === 'unresolved') {
       return `Reporting reviewed ${snapshotLabel} still listed the ${state} U.S. Senate ${kind} as uncalled. This atlas records no winner or winning party for that unresolved contest. ${cite(sourceIds.length ? sourceIds : ['N26_UNCALLED'])}`;
     }
@@ -173,7 +174,9 @@
       const contests = races.length ? races : (Array.isArray(record.contests) && record.contests.length ? record.contests : [record]);
       paragraphs = [
         contests.map(raceParagraph).join(' '),
-        `This is a dated ${snapshotLabel} snapshot. A media call is separate from official canvassing and certification; certified returns and final vote totals are not established here. The state color concerns this Senate contest, not both sitting senators, presidential electoral votes, or every resident’s views. [N26_AP_COUNTING; N26_METHOD]`
+        contests.every(race => race.certified)
+          ? `The atlas verified the state’s certification by ${snapshotLabel}. Official vote totals are available through the state source. [N26_METHOD]`
+          : `As of the ${snapshotLabel} review, the atlas cites the AP call for this contest. Official canvassing and certification are separate from the media call. [N26_AP_COUNTING; N26_METHOD]`
       ];
       sourceIds.push(...contests.flatMap(r => ids(r.sourceIds)), 'N26_AP_COUNTING', 'N26_METHOD');
     }

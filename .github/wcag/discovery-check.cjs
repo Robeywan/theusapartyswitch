@@ -69,7 +69,7 @@ const document = Object.assign(new Element('document'), {
 });
 const window = {addEventListener(){},requestAnimationFrame:fn=>fn()};
 const context = vm.createContext({window, document, location:{hash:''}, URLSearchParams, URL});
-for (const name of ['data', 'updates-data', 'companion-data', 'profile-research', 'directory-additions',
+for (const name of ['data', 'updates-data', 'election-review', 'companion-data', 'profile-research', 'directory-additions',
   'local-parties', 'profile-evidence', 'source-labels', 'parties', 'questions-data', 'updates-questions', 'questions-engine', 'questions']) {
   vm.runInContext(read(name+'.js'), context, {filename:name+'.js'});
 }

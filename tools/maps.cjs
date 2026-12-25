@@ -29,9 +29,10 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   const pretty = n => n.toLocaleString('en-US');
   const party = code => E.parties[code]?.name || code || '—';
   const statehood = A.states.sourceUrl;
-  const snapshot = U.research.snapshot.asOfDate;
-  const date = new Date(snapshot + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone:'UTC', month:'long', day:'numeric', year:'numeric' });
-  const warning = 'Associated Press race calls as of ' + date + ' are projections. Official certification is a separate step.';
+  const dateLabel = value => new Date(value + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone:'UTC', month:'long', day:'numeric', year:'numeric' });
+  const snapshot = U.senate.reviewedOn;
+  const date = dateLabel(snapshot);
+  const warning = 'Reviewed ' + date + '. Certified rows cite an official canvass or certification record. AP calls are shown where the atlas has yet to verify a certification record.';
   const candidates = new Map();
   function indexCandidate(name, entry) {
     const key = names(name);
@@ -93,12 +94,12 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   });
   const stateJSON = data('states',{ statehoodSource:statehood, elections:electionJSON, states },'States and the District of Columbia','Statehood, regional studies and links to the presidential allocations in each jurisdiction.');
 
-  // Preserve the snapshot date, race status and unofficial counts independently.
+  // Preserve the dates, certification status and tabulation denominator independently.
   const senate = U.senate;
   const contests = states.map(({abbr}) => {
     const r = senate.states[abbr];
     const path = yearPath(2026) + '#senate-' + abbr;
-    const race = { ...pick(r,'stateCode state electionHeld electionDate electionType seatClass status candidate party sourceIds sourceUrl certified'), path };
+    const race = { ...pick(r,'stateCode state electionHeld electionDate electionType seatClass status candidate party sourceIds sourceUrl certified certifiedOn'), path };
     if (r.electionHeld) {
       race.note = r.note;
       if (r.candidates) {
@@ -115,8 +116,8 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     }
     return race;
   });
-  const coverage = pick(senate.coverage,'regularElections specialElections projectedRaces unresolvedRaces noElectionStates calledDemocratic calledRepublican');
-  const senateJSON = data('senate-2026',{ asOfDate:snapshot, electionDate:senate.electionDate, warning, coverage, contests },'2026 U.S. Senate projections','Race calls and state coverage as of ' + date + '.');
+  const coverage = pick(senate.coverage,'regularElections specialElections certifiedRaces projectedRaces unresolvedRaces noElectionStates calledDemocratic calledRepublican');
+  const senateJSON = data('senate-2026',{ asOfDate:snapshot, electionDate:senate.electionDate, warning, coverage, contests },'2026 U.S. Senate results','Reported winners and verified state certifications as of ' + date + '.');
   const people = [...candidates.values()].sort((a,b) => a.name.localeCompare(b.name,'en'));
   const candidateJSON = data('candidates',people,'Candidate index','Names in electoral allocations and the 2026 Senate snapshot, with links to the relevant contests and their sources.');
 
@@ -146,20 +147,26 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     : h(party(s.party)) + (s.split && s.party !== 'TIE' ? ' (split)' : '');
   const allocation = s => s.allocations.map(a => person(a.candidate) + ' (' + h(party(a.party)) + ') ' + h(pretty(a.votes))).join('<br>') + (s.note ? '<br>' + h(s.note) : '');
   const noContest = row => row.stateCode === 'DC' ? 'No U.S. Senate seats' : 'No Senate election in 2026';
-  const call = row => !row.electionHeld ? noContest(row) : row.status === 'projected' ? person(row.candidate) + ' (' + h(party(row.party)) + '), projected' : 'Uncalled';
+  const call = row => {
+    if (!row.electionHeld) return noContest(row);
+    if (!row.candidate) return 'Uncalled';
+    const result = row.certified ? 'certified' : 'AP-called';
+    const stamp = row.certifiedOn ? ' ' + h(dateLabel(row.certifiedOn)) : '';
+    return person(row.candidate) + ' (' + h(party(row.party)) + '), ' + result + stamp;
+  };
   function senateTable() {
-    const totals = contests.find(c => c.voteTotals);
     const o = coverage;
     let html = heading('senate','U.S. Senate elections on November 3, 2026') + paras(warning)
-      + '<p>' + o.regularElections + ' regular elections and ' + o.specialElections + ' special elections. AP projected ' + o.calledDemocratic + ' Democratic and ' + o.calledRepublican + ' Republican victories in the contests on the ballot. ' + source('N26_NOV18_SENATE_BALANCE') + '</p>'
-      + table('U.S. Senate projections as of ' + date,['Jurisdiction','Contest','AP race call','Source'],contests.map(r => [
+      + '<p>' + o.regularElections + ' regular elections and ' + o.specialElections + ' special elections. Democrats won ' + o.calledDemocratic + ' of these contests and Republicans won ' + o.calledRepublican + '. The atlas has verified ' + o.certifiedRaces + ' state certifications. ' + source('N26_DEC_CONGRESS') + '</p>'
+      + table('U.S. Senate results reviewed ' + date,['Jurisdiction','Contest','Result and status','Source'],contests.map(r => [
         tag('senate-' + r.stateCode,link(statePath(r.stateCode) + '#senate',r.state,r.state + ', 2026 U.S. Senate snapshot')),
         r.electionHeld ? h(r.electionType + ', Class ' + r.seatClass) : missing('No contest'), call(r),source(r.sourceIds[0])
       ]));
-    if (totals) {
+    for (const totals of contests.filter(c => c.voteTotals)) {
       const vote = totals.voteTotals;
-      html += '<h3>' + h(totals.state) + ' · unofficial first-choice count</h3>'
-        + table(pretty(vote.totalVotes) + ' first-choice votes, including write-ins',['Candidate','Party','Votes','Share'],vote.candidates.map(c => [
+      const label = h(totals.state + ' · ' + vote.status + ' ' + vote.round + ' count');
+      html += '<h3 id="senate-count-' + h(totals.stateCode) + '">' + label + '</h3>'
+        + table(totals.state + ' · ' + pretty(vote.totalVotes) + ' ' + vote.round + ' votes',['Candidate','Party','Votes','Share'],vote.candidates.map(c => [
           candidates.has(names(c.candidate)) ? person(c.candidate) : h(c.candidate),
           c.party ? h(party(c.party)) : missing('No party listed'),pretty(c.votes),h(c.percent + '%')
         ])) + refs(vote.sourceIds);

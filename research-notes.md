@@ -146,3 +146,11 @@ Kansas reported on November 17 that all 105 counties had completed audits and co
 North Carolina’s 5th and 10th Congressional Districts were awaiting recounts in November 18 reporting. The state lists recount requests from Virginia Foxx (November 17) and Ashley Bell (November 13). [N26_NOV18_NC05_RECOUNT; N26_NOV18_NC10_RECOUNT; N26_NOV18_NC_RECOUNT_REPORT]
 
 The Alaska first-choice summary displays 5:25:35 p.m. on November 18. The Alaska House ranked-choice report displays a 5:20:30 p.m. tabulation time and a 5:38:29 p.m. report time. Its continuing-ballot count differs from the first-choice summary. AP’s Alaska Senate alert was published November 18 at 03:20:05 UTC (November 17 in Alaska). Its Alaska House alert was published November 19 at 02:27:39 UTC (November 18 in Alaska).
+
+## December 25, 2026 election review
+
+The 2026 Senate table compares all 35 winners with the independent national race chronology. It cites official state evidence for 22 certifications and retains the Associated Press call for the other 13 races. Each row identifies its evidence. [All 2026 Senate results](https://americanpoliticalhistory.com/atlas/years/2026.html#senate) · [National results and chronology](https://ballotpedia.org/Election_results,_2026:_U.S._Congress)
+
+Alaska's Senate and governor figures use the official first-choice counts. Alaska's at-large House figure uses the number of votes continuing in the final ranked-choice round. The official Ohio Senate special-election count includes minor-party and write-in votes. [Alaska first-choice report](https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf) · [Alaska House ranked-choice report](https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf#page=3) · [Ohio official canvass](https://www.ohiosos.gov/assets/2026-11-03-certified-election-results.pdf#page=2)
+
+The current timeline also references official records for the two North Carolina House races that went to recounts, the Kansas governor’s race, selected California and Colorado House results, and Maryland’s Question 3. The dated event index preserves early reporting alongside later state certifications. [Election reporting by date](https://americanpoliticalhistory.com/atlas/events/index.html)

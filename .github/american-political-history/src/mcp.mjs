@@ -25,7 +25,7 @@ const voteTotals = z.object({
 });
 const senateContest = z.object({
   stateCode:name, state:name, electionHeld:z.boolean(), electionDate:nullableName, status:name,
-  candidate:nullableName, party:nullableName, certified:z.boolean(), note:nullableName, url,
+  candidate:nullableName, party:nullableName, certified:z.boolean(), certifiedOn:nullableName, note:nullableName, url,
   sourceIds:z.array(name), voteTotals:voteTotals.nullable()
 });
 

@@ -110,17 +110,23 @@ test('public plugin tools and transport', async t => {
       const different = await call('compare_presidential_elections',{earlierYear:1800,laterYear:1804});
       assert(different.states.every(row => row.status === 'not-comparable'));
     });
-    await t.test('dated reporting and unofficial returns', async () => {
+    await t.test('dated reporting and certified state returns', async () => {
       const single = await call('get_senate_2026',{stateCode:'AK'});
       const row = single.contests[0];
       assert.match(single.asOfDate,/^\d{4}-\d{2}-\d{2}$/);
-      assert.equal(row.status,'projected');
-      assert.equal(row.certified,false);
-      assert.equal(row.voteTotals.status,'unofficial');
+      assert.equal(row.status,'certified');
+      assert.equal(row.certified,true);
+      assert.equal(row.certifiedOn,'2026-11-23');
+      assert.equal(row.voteTotals.status,'certified');
       assert.equal(row.voteTotals.round,'first-choice');
+      assert.equal(row.voteTotals.totalVotes,288365);
+      assert(row.sourceIds.includes('N26_DEC_CERT_AK'));
       assert(row.sourceIds.includes('N26_NOV18_AK_COUNTS'));
       const nationwide = await call('get_senate_2026');
-      assert(nationwide.contests.length >= 33 && nationwide.contests.every(contest => contest.electionHeld));
+      assert.equal(nationwide.contests.length,35);
+      assert(nationwide.contests.every(contest => contest.electionHeld));
+      assert.equal(nationwide.coverage.certifiedRaces,nationwide.contests.filter(contest=>contest.certified).length);
+      assert.equal(nationwide.coverage.projectedRaces,nationwide.contests.filter(contest=>contest.status==='projected').length);
       assert(nationwide.sources.every(source => source.url.startsWith(atlas)));
     });
     await t.test('unsupported or unknown records, years, states and writes', async () => {

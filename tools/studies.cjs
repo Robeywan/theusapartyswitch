@@ -58,7 +58,7 @@ module.exports = function studies({A, C, U, F, Q, page, data, h, link, paras, re
           '@type': 'Question', name: q.question,
           acceptedAnswer: {'@type': 'Answer', text: answer}
         },
-        body: `<h2>Answer</h2>${q.year === 2026 ? `<p>Reporting through ${date(reviewed)}. Media calls precede certification.</p>` : ''}
+        body: `<h2>Answer</h2>${q.year === 2026 ? `<p>Election evidence reviewed ${date(reviewed)}. See the dates and status of individual sources below.</p>` : ''}
           ${paras(q.paragraphs)}${sources(q.sourceIds)}
           ${related.length ? `<h2>Related questions</h2>${list(related)}` : ''}
           ${nav('Continue reading', next)}`

@@ -142,7 +142,7 @@ const context = vm.createContext({
   }
 });
 for (const file of [
-  'data.js', 'updates-data.js', 'companion-data.js', 'profile-research.js',
+  'data.js', 'updates-data.js', 'election-review.js', 'companion-data.js', 'profile-research.js',
   'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'updates.js', 'app.js'
 ]) vm.runInContext(read(file), context, {filename: file});
 
@@ -200,10 +200,10 @@ function selectFocused(id, activation) {
 // Senate map. Arrow keys and letter search move the cursor without selecting a state.
 assert.equal(state('AL').getAttribute('tabindex'), '0');
 assert.match(get('#map-results-title').textContent, /2026 U.S. Senate/);
-assert.match(get('#map-results-table').innerHTML, /Associated Press projections.*certification/);
+assert.match(get('#map-results-table').innerHTML, /Certified returns and Associated Press calls/);
 assert.match(resultFor('DC'), /No voting U.S. Senate seat/);
 assert.match(resultFor('WA'), /No Senate election/);
-assert.match(resultFor('TX'), /AP-called winner.*Democratic/);
+assert.match(resultFor('TX'), /Certified winner.*Democratic/);
 assert.match(resultFor('FL'), /Special/);
 const readout = get('#map-tooltip');
 map.dispatch('pointerover', state('TX'), {pointerType: 'mouse'});

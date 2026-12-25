@@ -37,7 +37,7 @@ Use `#view=parties&added=1` to browse the additions. The directory includes grou
 
 The map and timeline share playback controls for stepping by year or election. Play advances through presidential elections and ends at the 2026 midterm overview.
 
-The timeline covers 1789–2026. The November 18, 2026 update includes the Alaska Senate call for Mary Peltola, the Alaska House call for Nick Begich, and the state’s unofficial returns. AP has called all 35 Senate contests (22 Democratic and 13 Republican). The timeline separately reports AP’s 56–44 incoming Senate balance.
+The timeline covers 1789–2026 and opens on the 2026 Senate results. The December 25 review cross-checks all 35 Senate winners and links to official state records where certification was verified. The 2026 year page includes a readable results table and a JSON download. The dated November reports document the earlier calls and counts.
 
 ## Map methodology
 

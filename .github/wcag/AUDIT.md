@@ -160,4 +160,12 @@ Four new profiles use 29 source records. Five archival figures have contextual a
 
 Chromium and axe ran 186 scans at 1,366 and 320 CSS pixels with zero reported violations. The rendered suite decoded the images, followed the New York cartoon credit by keyboard in the interactive directory, and followed the Oregon newspaper credit and backlink with JavaScript disabled. Axe reported 67 incomplete results for human review, including shared contrast and label checks. The public plugin passed nine protocol tests and 21 browser accessibility cases.
 
+## December 25 election review and four state and local party profiles
+
+The automated checks verified 2,670 HTML pages, 25 datasets, 112,035 internal links, 613 tables, 1,894 sources and 193 profiles. The updated coverage includes the 2026 homepage, its Senate table and Alaska’s state-selection panel, historical deep links, and the new Washington, South Dakota, Reading and New York profiles. The script-disabled journey follows the home link to the 2026 Senate reading page and reaches the certified Alaska result. The public plugin passed nine protocol tests and 21 browser accessibility cases.
+
+Chromium and axe ran 202 scans at 1,366 and 320 CSS pixels with zero reported violations. Axe returned 75 incomplete rule results, including contrast over shared layered backgrounds and label checks, for manual review.
+
+Visual and keyboard review covered the initial 2026 map, the previous and next election buttons, the Home link from 1964, and the ten figures with their credits and source links. The four profiles reflowed at 320 CSS pixels with custom text spacing and at 683 CSS pixels with 200 percent CSS text sizing. All ten alternatives were checked against the archival records and the displayed images. Third-party archive viewers, physical devices and native screen-reader testing remain outside the completed checks. Narrator stayed off.
+
 The five alternatives were checked against the archival images and source records. Visual review covered the New York cartoon at desktop width and the Oregon newspaper and Kolb portrait at 320 CSS pixels. All four profiles reflowed with increased text spacing at 320 CSS pixels and with 200 percent text sizing at 683 CSS pixels. Some original archive URLs restricted direct scripted requests. Their catalogs and indexed records provided independent reference points. Native screen-reader and physical-device checks remain open. Narrator stayed off.

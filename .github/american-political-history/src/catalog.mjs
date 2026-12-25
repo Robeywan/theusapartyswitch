@@ -147,6 +147,7 @@ export async function buildCatalog(atlasData) {
     contests:senateData.contests.map(r => ({
       stateCode:r.stateCode, state:r.state, electionHeld:r.electionHeld, electionDate:r.electionDate || null,
       status:r.status, candidate:r.candidate || null, party:nameForParty(r.party), certified:r.certified === true,
+      certifiedOn:r.certifiedOn || null,
       note:r.note || null, url:atlasUrl(r.path), sourceIds:idSet([...(r.sourceIds || []), ...(r.voteTotals?.sourceIds || [])]),
       voteTotals:r.voteTotals ? {
         status:r.voteTotals.status, round:r.voteTotals.round, certified:r.voteTotals.certified === true,

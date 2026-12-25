@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
-for (const name of ['data','updates-data','companion-data','profile-research','directory-additions',
+for (const name of ['data','updates-data','election-review','companion-data','profile-research','directory-additions',
                     'local-parties','profile-evidence','evolution-images','flags','questions-data','updates-questions']) require('../'+name+'.js');
 const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q, ATLAS_EVOLUTION:G } = window;
 const passages = new Map();

@@ -53,11 +53,15 @@ const archiveViews = new Map([
   ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']],
   ['Morrison campaign letterhead', ['aph-crescent-city-democratic-association-of-new-orleans', 'LOCAL_LA_CRESCENT_LETTERHEAD']],
   ['Taylor’s 1907 portrait', ['aph-good-government-league-of-san-francisco', 'LOCAL_CA_SF_GGL_TAYLOR_PORTRAIT']],
-  ['New York mayoral cartoon', ['aph-new-york-county-democracy', 'LOCAL_NY_CD_MAYORAL_CARTOON']]
+  ['New York mayoral cartoon', ['aph-new-york-county-democracy', 'LOCAL_NY_CD_MAYORAL_CARTOON']],
+  ['Washington railroad map', ['aph-farmer-labor-party-of-washington', 'LOCAL_WA_FL_RAIL_MAP_1922']],
+  ['South Dakota official returns', ['aph-farmer-labor-party-of-south-dakota', 'LOCAL_SD_FL_1922_CANVASS']],
+  ['Reading newspaper', ['aph-socialist-party-of-reading', 'LOCAL_PA_RD_STUMP_1927']],
+  ['Gregory and Lane brochure', ['aph-freedom-and-peace-party-of-new-york', 'LOCAL_NY_FPE_BROCHURE_FRONT']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
-  ['midterms', '/#y=2026&mode=midterms', '#map-kicker'],
+  ['midterms', '/', '#map-kicker'],
   ['evolution', '/#y=1964&view=evolution', '#evolution-content h2'],
   ['guide', '/#view=guide', '#guide-content .guide-nav'],
   ['library', '/#view=library', '#source-results .source-card'],
@@ -113,7 +117,11 @@ const historySections = [
   ['aph-oregon-independent-ticket-of-1874', 'the-june-canvass'],
   ['aph-jeffersonian-democrats-of-alabama', 'two-oaths-in-1894'],
   ['aph-new-york-county-democracy', 'one-democratic-ticket-in-1886'],
-  ['aph-milwaukee-fusion-ticket', 'from-fusion-to-nonpartisan-ballots']
+  ['aph-milwaukee-fusion-ticket', 'from-fusion-to-nonpartisan-ballots'],
+  ['aph-farmer-labor-party-of-washington', 'the-trade-routes-behind-the-coalition'],
+  ['aph-farmer-labor-party-of-south-dakota', 'reading-the-ballot-labels'],
+  ['aph-socialist-party-of-reading', 'stump-and-the-1927-ticket'],
+  ['aph-freedom-and-peace-party-of-new-york', 'what-new-york-counted']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -313,6 +321,8 @@ async function layout(page, label, ticks = false) {
 async function exercise(page, name, label) {
   const table = '#map-results-table tbody th[scope="row"]';
   if (name === 'timeline' || name === 'midterms') {
+    assert.equal(await page.inputValue('#year-range'), name === 'timeline' ? '1964' : '2026');
+    if (name === 'midterms') assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
     if (name === 'timeline') {
       const slider = page.locator('#year-range');
       await press(page, '#year-range', 'ArrowLeft');
@@ -345,7 +355,9 @@ async function exercise(page, name, label) {
         assert(values.includes(text), '#map-results-table missing ' + text);
       }
     } else {
-      assert.match(await page.locator('#map-results-table caption').innerText(), /2026.*projections/i);
+      assert.match(await page.locator('#map-results-table caption').innerText(), /2026.*Certified returns and Associated Press calls/);
+      const alaska = page.locator('#map-results-table tbody tr').filter({hasText: 'Alaska'});
+      assert.match(await alaska.innerText(), /Certified winner.*Mary Peltola/s);
     }
     await layout(page, label + ' expanded map', true);
     await audit(page, label + ' expanded map');
@@ -356,6 +368,10 @@ async function exercise(page, name, label) {
     await page.keyboard.press('Enter');
     await focusIs(page, '#us-map [data-state="AK"][aria-pressed="true"]', false);
     assert.equal(await page.inputValue('#state-select'), 'AK', '#state-select did not follow the map');
+    if (name === 'midterms') {
+      assert.match(await page.locator('#story-content').innerText(), /Certified winner.*144,583/s);
+      assert.equal(await page.locator('#story-content a[href="/atlas/years/2026.html#senate-count-AK"]').count(), 1);
+    }
     await press(page, '#tab-state', 'ArrowLeft');
     await focusIs(page, '#tab-evidence[aria-selected="true"]');
     if (name === 'timeline') {
@@ -494,6 +510,11 @@ async function ask(page, label) {
 async function noScripts(page, origin, width) {
   assert.equal(await page.getAttribute('body', 'data-ready'), null, 'body initialized with scripts disabled');
   assert(!await page.locator('.atlas-grid').isVisible(), '.atlas-grid should be hidden without scripts');
+  await page.locator('.reading-start a[href="/atlas/years/2026.html#senate"]').press('Enter');
+  await page.waitForURL(origin + '/atlas/years/2026.html#senate');
+  await visible(page, '#senate-count-AK');
+  assert.match(await page.locator('#senate-AK').locator('xpath=ancestor::tr').innerText(), /Mary Peltola.*certified/s);
+  await page.goto(origin + '/');
   const timeline = await visible(page, '.reading-start a[href="/atlas/years/index.html"]');
   await timeline.click();
   await page.waitForURL(origin + '/atlas/years/index.html');
