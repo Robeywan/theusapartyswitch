@@ -255,5 +255,60 @@
     "license": "Public domain",
     "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Seattle_City_Light%27s_first_plant_at_Cedar_Falls,_1912_(MOHAI_547).jpg",
     "description": "Cedar Falls powerhouse and the Cedar River. Museum of History and Industry accession 547. 640×502 archival JPEG."
+  },
+  {
+    "file": "party-history/chicago-fire-1871.jpg",
+    "title": "Chicago Fire of 1871, Court House",
+    "creator": "C. R. Clark, Newberry Library",
+    "date": "1871",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Court_House_(NBY_1501).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Chicago_Fire_of_1871%2C_Court_House_%28NBY_1501%29.jpg/960px-Chicago_Fire_of_1871%2C_Court_House_%28NBY_1501%29.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.newberry.org/rights-and-reproductions",
+    "description": "Chicago’s courthouse and surrounding debris following the fire. Newberry Library image NBY 1501. 960×858 archival JPEG."
+  },
+  {
+    "file": "party-history/j-frank-allee.jpg",
+    "title": "Senator J. Frank Allee",
+    "creator": "Biographical Directory of the United States Congress",
+    "date": "Circa 1905",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Allee.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/James_Allee.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:James_Allee.jpg#Licensing",
+    "description": "Portrait of the Union Republican elected to the U.S. Senate from Delaware in 1903. 164×225 archival JPEG."
+  },
+  {
+    "file": "party-history/pennsylvania-capitol-dedication.jpg",
+    "title": "Pennsylvania Capitol dedication stereograph",
+    "creator": "Berry, Kelley & Chadwick, Library of Congress Prints and Photographs Division",
+    "date": "1906-10-04",
+    "sourceUrl": "https://www.loc.gov/resource/stereo.1s02343/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/stereo/1s00000/1s02000/1s02300/1s02343r.jpg",
+    "license": "Public domain, 1906 published stereograph",
+    "rightsSourceUrl": "https://www.loc.gov/resource/stereo.1s02343/",
+    "description": "Twin images of the crowd and speakers’ platform during President Theodore Roosevelt’s appearance at the dedication. Library of Congress digital ID stereo.1s02343. 640×327 archival JPEG."
+  },
+  {
+    "file": "party-history/harold-washington.jpg",
+    "title": "Congressional portrait of Harold Washington",
+    "creator": "United States Congress, Biographical Directory",
+    "date": "Circa 1982",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_h_(1).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Washington_h_%281%29.jpg/960px-Washington_h_%281%29.jpg",
+    "license": "Public domain, U.S. government photograph",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_h_(1).jpg#Licensing",
+    "description": "Portrait of the Illinois congressman who went on to serve as Chicago’s mayor. 960×1276 archival JPEG."
+  },
+  {
+    "file": "party-history/san-francisco-earthquake-relief.jpg",
+    "title": "Bread line after the San Francisco earthquake",
+    "creator": "Records of the U.S. Senate, National Archives",
+    "date": "1906",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Typical_Bread_Line_in_the_Early_Stages_of_Relief_Distribution_After_the_1906_San_Francisco_Earthquake_-_NARA_-_306190.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Photograph_of_a_Typical_Bread_Line_in_the_Early_Stages_of_Relief_Distribution_After_the_1906_San_Francisco_Earthquake_-_NARA_-_306190.jpg/960px-Photograph_of_a_Typical_Bread_Line_in_the_Early_Stages_of_Relief_Distribution_After_the_1906_San_Francisco_Earthquake_-_NARA_-_306190.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Typical_Bread_Line_in_the_Early_Stages_of_Relief_Distribution_After_the_1906_San_Francisco_Earthquake_-_NARA_-_306190.jpg#Licensing",
+    "description": "People waiting for bread during relief after the earthquake and fire, preserved in Senate committee papers. National Archives identifier 306190. 960×682 archival JPEG."
   }
 ]

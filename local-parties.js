@@ -1618,6 +1618,174 @@
       "profiles": [
         "Working Class Party of Michigan"
       ]
+    },
+    {
+      "id": "LOCAL_FIRE_ELECTION",
+      "title": "Chicago’s November 7, 1871 municipal election",
+      "publisher": "Chicago History Museum, The Great Chicago Fire & The Web of Memory",
+      "kind": "Historical election chronology",
+      "url": "https://greatchicagofire.org/timeline/item/1871-11-07/",
+      "description": "The entry identifies the Union Fire Proof ticket and records its victory for mayor and fourteen seats on the Common Council."
+    },
+    {
+      "id": "LOCAL_FIRE_ADDRESS",
+      "title": "Mayor Joseph Medill’s inaugural address, 1871",
+      "publisher": "Chicago Public Library",
+      "kind": "Municipal address",
+      "url": "https://www.chipublib.org/mayor-joseph-medill-inaugural-address-1871/",
+      "description": "Medill recounts the loss of municipal records and the finance and rebuilding problems his administration inherited."
+    },
+    {
+      "id": "LOCAL_FIRE_LIMITS",
+      "title": "Chicago’s 1872 ordinance on fire limits and building materials",
+      "publisher": "Chicago Common Council, transcribed by Chicagology",
+      "kind": "Municipal ordinance",
+      "url": "https://chicagology.com/rebuilding/rebuilding267/",
+      "description": "The ordinance sets out the expanded limits and the materials allowed for walls of buildings inside those boundaries."
+    },
+    {
+      "id": "LOCAL_FIRE_PETITION",
+      "title": "Petition to modify Chicago’s fire limits to allow increased housing",
+      "publisher": "Illinois State Archives",
+      "kind": "Municipal petition",
+      "url": "https://www.ilsos.gov/departments/archives/teaching-packages/from-the-ashes/doc20.html",
+      "description": "The petition and the archival commentary record a later clash between access to housing and citywide fire restrictions."
+    },
+    {
+      "id": "LOCAL_FIRE_POLITICS",
+      "title": "Harvey Doolittle Colvin and the People’s Party’s 1873 victory",
+      "publisher": "Chicago Public Library",
+      "kind": "Municipal biography",
+      "url": "https://www.chipublib.org/mayor-harvey-doolittle-colvin-biography/",
+      "description": "Identifies Colvin’s People’s Party and records his November 1873 election over Union candidate Lester Legrand Bond."
+    },
+    {
+      "id": "LOCAL_FIRE_COURTHOUSE",
+      "title": "C. R. Clark’s photograph of the Chicago courthouse after the fire",
+      "publisher": "Newberry Library, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Court_House_(NBY_1501).jpg",
+      "description": "Shows the fire-damaged courthouse and the rubble around it in 1871. Newberry Library image NBY 1501."
+    },
+    {
+      "id": "LOCAL_KS_LO_CALL",
+      "title": "The call for the 1855 Law and Order convention at Leavenworth",
+      "publisher": "Sara T. L. Robinson, Kansas: Its Interior and Exterior Life, via Wikimedia Commons",
+      "kind": "Contemporary account and printed convention call",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kansas%3B_its_interior_and_exterior_life_%28IA_kansasitsinterio01robi%29.pdf#page=154",
+      "description": "Robinson, a Free-State supporter, reproduces the call for a November 14 convention to support the existing territorial authorities."
+    },
+    {
+      "id": "LOCAL_KS_LO_CONSTITUTIONS",
+      "title": "Kansas Historical Society guide to the territorial constitutions",
+      "publisher": "Kansas Historical Society",
+      "kind": "Territorial history",
+      "url": "https://www.kansashistory.gov/kansapedia/kansas-constitutions/16532",
+      "description": "Places the proslavery Law and Order organization and the Free-State movement in the sequence of competing constitutional conventions."
+    },
+    {
+      "id": "LOCAL_KS_LECOMPTON_TEXT",
+      "title": "Original Lecompton Constitution of Kansas Territory",
+      "publisher": "Kansas Historical Society, Kansas Memory",
+      "kind": "Territorial constitution",
+      "url": "https://www.kansasmemory.gov/item/207409",
+      "description": "The manuscript includes Article VII on slavery and the schedule governing submission of the constitution to voters."
+    },
+    {
+      "id": "LOCAL_KS_LECOMPTON_BALLOTS",
+      "title": "Kansas Memory on ballots for and against the Lecompton Constitution",
+      "publisher": "Kansas Historical Society",
+      "kind": "Archival election exhibit",
+      "url": "https://new.kansasmemory.gov/voting-ballots/",
+      "description": "Distinguishes the two ballot choices in December 1857 from the opportunity to reject the entire constitution in January 1858."
+    },
+    {
+      "id": "LOCAL_KS_LECOMPTON_RETURNS",
+      "title": "Territorial legislative report on disputed Lecompton election returns",
+      "publisher": "Kansas Historical Society, Kansas Memory",
+      "kind": "Contemporary election report",
+      "url": "https://www.kansasmemory.gov/item/5434",
+      "description": "The report prints returns for December 1857 and January 1858 and records the Free-State territorial legislature’s objections to several December totals."
+    },
+    {
+      "id": "LOCAL_KS_ENGLISH_ACT",
+      "title": "Federal act resubmitting the terms of Kansas admission, 11 Stat. 269",
+      "publisher": "U.S. Statutes at Large via GovInfo",
+      "kind": "Federal statute",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg269.pdf#page=1",
+      "description": "The 1858 act, commonly called the English Bill, made admission under the Lecompton Constitution contingent on a territorial vote on revised terms."
+    },
+    {
+      "id": "LOCAL_DE_ADDICKS",
+      "title": "The Senate election case of Addicks v. Kenney, 1897",
+      "publisher": "U.S. Senate Historical Office",
+      "kind": "Congressional election history",
+      "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/000Addicks_Kenney.htm",
+      "description": "Follows John Edward Addicks’s unsuccessful Senate challenges, the Republican split and the eventual election of Henry A. du Pont."
+    },
+    {
+      "id": "LOCAL_DE_UNION_FACTION",
+      "title": "Delaware’s Republican factions in Democracy in Delaware",
+      "publisher": "Delaware Public Archives",
+      "kind": "State legislative history",
+      "url": "https://archivesfiles.delaware.gov/ebooks/Democracy_In_Delaware.pdf#page=148",
+      "description": "The legislative history traces the stalemate between the Addicks and Regular Republican forces and the votes in the state legislature."
+    },
+    {
+      "id": "LOCAL_DE_ALLEE_BALL",
+      "title": "The Morning Oregonian reports Delaware’s 1903 Senate elections",
+      "publisher": "The Morning Oregonian, via Historic Oregon Newspapers",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1903-03-03/ed-1/seq-7/ocr/",
+      "description": "Reports selection of J. Frank Allee by the Union Republicans and L. Heisler Ball by the Regular Republicans."
+    },
+    {
+      "id": "LOCAL_DE_SENATE_ROSTER",
+      "title": "Delaware’s U.S. senators and vacant seats",
+      "publisher": "United States Senate",
+      "kind": "Official officeholder roster",
+      "url": "https://www.senate.gov/states/DE/senators.htm",
+      "description": "Gives the vacancy dates and the Senate terms of Allee, Ball and du Pont."
+    },
+    {
+      "id": "LOCAL_DE_ALLEE_PORTRAIT",
+      "title": "Senator J. Frank Allee, circa 1905",
+      "publisher": "Biographical Directory of the United States Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Allee.jpg",
+      "description": "The congressional directory portrait depicts the Union Republican elected in the 1903 Delaware compromise."
+    },
+    {
+      "id": "LOCAL_PA_LINCOLN_VOTE",
+      "title": "Pennsylvania Manual returns for the 1906 governor’s election",
+      "publisher": "Commonwealth of Pennsylvania, via the Lincoln Institute of Land Policy",
+      "kind": "Official election statistics",
+      "url": "https://www.lincolninst.edu/app/uploads/legacy-files/gwipp/upload/sources/Pennsylvania/2007/PAmanual2007.pdf#page=841",
+      "description": "The state manual records candidate totals and the separate ballot-line votes, including the Lincoln line for Lewis Emery Jr."
+    },
+    {
+      "id": "LOCAL_PA_BERRY",
+      "title": "State Treasurer William H. Berry and the Capitol inquiry",
+      "publisher": "Pennsylvania Treasury",
+      "kind": "State officeholder biography",
+      "url": "https://www.patreasury.gov/historical-bios/",
+      "description": "The entry for Berry describes his election and his role in bringing the new Capitol’s spending records to public attention."
+    },
+    {
+      "id": "LOCAL_PA_CAPITOL_COST",
+      "title": "Pennsylvania State Capitol Complex, historical account of the building expenditures",
+      "publisher": "National Park Service",
+      "kind": "National Historic Landmark documentation",
+      "url": "https://irma.nps.gov/DataStore/FileSource/Get/2308195?filename=Pennsylvania_State_Capitol_Complex_NHL_update_SecFinal_2013-02-27_508.pdf#page=44",
+      "description": "Traces public controversy over contracts for furnishings and equipment and distinguishes construction costs from the broader project expenditures."
+    },
+    {
+      "id": "LOCAL_PA_CAPITOL_PHOTO",
+      "title": "Theodore Roosevelt at the dedication of Pennsylvania’s Capitol, October 4, 1906",
+      "publisher": "Library of Congress, Prints and Photographs Division",
+      "kind": "Archival stereograph",
+      "url": "https://www.loc.gov/resource/stereo.1s02343/",
+      "description": "A stereograph taken during the dedication shows Roosevelt speaking before the crowd. Library of Congress digital ID stereo.1s02343."
     }
   ];
   const additions = [
@@ -3300,6 +3468,258 @@
         "stateCodes": [
           "MI"
         ]
+      }
+    },
+    {
+      "id": "aph-fireproof-party-of-chicago",
+      "title": "Fireproof Party of Chicago",
+      "aliases": [
+        "Union Fire Proof ticket",
+        "Fireproof Reform Party",
+        "Chicago Fire-Proof ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1871 election and reconstruction through 1873",
+      "scopeLabel": "Illinois · Chicago municipal elections",
+      "summary": "Weeks after the Great Chicago Fire, a municipal reform ticket elected newspaper editor Joseph Medill mayor. Its success turned the questions of where and how to rebuild into tests of city government.",
+      "sections": [
+        {
+          "id": "aph-fireproof-party-of-chicago-after-the-fire",
+          "heading": "An election weeks after the fire",
+          "paragraphs": [
+            "On November 7, 1871, Chicago voters elected Joseph Medill over Charles C. P. Holden. Medill was a Republican newspaper editor running on a local coalition known as the Union Fire Proof ticket. Other candidates on that ticket won fourteen Common Council seats. The election came only weeks after the October fire had destroyed much of the business district and housing on the North Side. [LOCAL_FIRE_ELECTION; LOCAL_FIRE_COURTHOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-fire-1871.jpg",
+            "width": 960,
+            "height": 858,
+            "sourceId": "LOCAL_FIRE_COURTHOUSE",
+            "alt": "People and a wagon stand among rubble in front of the fire-damaged Chicago courthouse.",
+            "caption": "Chicago’s courthouse after the October 1871 fire, photographed by C. R. Clark.",
+            "credit": "C. R. Clark, Newberry Library",
+            "rights": "Public domain."
+          }
+        },
+        {
+          "id": "aph-fireproof-party-of-chicago-where-wood-was-allowed",
+          "heading": "Where wood could still be used",
+          "paragraphs": [
+            "In his inaugural address Medill described city offices that had lost tax rolls and other documents. The city had to restore its records and rebuild while collecting revenue from a damaged economy. In 1872 Chicago enlarged the area where the outer walls of new buildings had to be made of brick or stone. The fire limits were intended to slow the spread of fires and required costlier materials inside the boundary. [LOCAL_FIRE_ADDRESS; LOCAL_FIRE_LIMITS; LOCAL_FIRE_PETITION]",
+            "The question remained contentious after Medill’s term. Once Chicago extended the limits to the entire city in 1874, petitioners later argued that the rule restricted construction of affordable housing. Fire insurers opposed relaxing it. The reform ticket had made material standards an election issue, and the 1881 petition shows who continued to bear their cost. [LOCAL_FIRE_LIMITS; LOCAL_FIRE_PETITION]"
+          ]
+        },
+        {
+          "id": "aph-fireproof-party-of-chicago-a-new-city-coalition",
+          "heading": "A rival coalition takes City Hall",
+          "paragraphs": [
+            "Medill left office before the end of his term. Acting mayor Lester Legrand Bond ran in November 1873 on the Union ticket. Voters chose Harvey Doolittle Colvin of the People’s Party instead. The coalition elected during the rebuilding emergency had held the mayoralty for one election cycle. [LOCAL_FIRE_ELECTION; LOCAL_FIRE_POLITICS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_FIRE_ELECTION",
+        "LOCAL_FIRE_ADDRESS",
+        "LOCAL_FIRE_LIMITS",
+        "LOCAL_FIRE_PETITION",
+        "LOCAL_FIRE_POLITICS",
+        "LOCAL_FIRE_COURTHOUSE"
+      ],
+      "relatedIds": [
+        "aph-union-labor-party-of-san-francisco",
+        "aph-city-party-of-philadelphia"
+      ],
+      "timelineYear": 1871,
+      "indexedPeriod": {
+        "from": 1871,
+        "to": 1873
+      },
+      "coverage": {
+        "stateCodes": ["IL"]
+      }
+    },
+    {
+      "id": "aph-law-and-order-party-of-kansas-territory",
+      "title": "Law and Order Party of Kansas Territory",
+      "aliases": [
+        "Kansas Law and Order Party",
+        "Leavenworth Law and Order convention",
+        "Kansas proslavery party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1855 organization and the Lecompton campaign through 1858",
+      "scopeLabel": "Kansas Territory · Territorial government and statehood campaign",
+      "summary": "The territorial Law and Order Party backed a legislature that protected slavery and organized against the Free-State movement. The proslavery statehood campaign later produced the Lecompton Constitution and three votes with different rules.",
+      "sections": [
+        {
+          "id": "aph-law-and-order-party-of-kansas-territory-the-leavenworth-convention",
+          "heading": "Defending territorial authority",
+          "paragraphs": [
+            "In November 1855 supporters of the existing territorial government called a convention at Leavenworth. They asked delegates to defend the territorial legislature and its laws. The call answered Free-State organizers who had already drafted a rival constitution at Topeka. Sara Robinson, a Free-State writer, reproduced the Leavenworth call in her contemporary account. The name Law and Order expressed the Kansas organizers’ claim to lawful authority while they defended a legislature that protected slavery. [LOCAL_KS_LO_CALL; LOCAL_KS_LO_CONSTITUTIONS]"
+          ]
+        },
+        {
+          "id": "aph-law-and-order-party-of-kansas-territory-two-versions-of-one-constitution",
+          "heading": "Two versions of one constitution",
+          "paragraphs": [
+            "Proslavery organizers drafted a constitution at Lecompton in 1857. In December, voters were offered a constitution with slavery and a constitution without slavery. Both choices would have put the document into effect. The second would still have protected the ownership claims of people already holding enslaved people in the territory. Free-State supporters largely boycotted that vote. The territorial legislature later challenged totals from some of the precincts that had reported the largest proslavery votes. [LOCAL_KS_LECOMPTON_TEXT; LOCAL_KS_LECOMPTON_BALLOTS; LOCAL_KS_LECOMPTON_RETURNS]"
+          ]
+        },
+        {
+          "id": "aph-law-and-order-party-of-kansas-territory-a-vote-on-admission",
+          "heading": "A vote on admission",
+          "paragraphs": [
+            "In January 1858 a separate referendum let voters reject the whole constitution, and they did. Congress then passed the English Bill, offering admission under Lecompton on revised federal land-grant terms if territorial voters approved the offer. They rejected it in August. Kansas later entered the Union as a free state under the Wyandotte Constitution. The December choice about the slavery clause and the later votes on the whole proposal answered different questions. [LOCAL_KS_LECOMPTON_BALLOTS; LOCAL_KS_ENGLISH_ACT; LOCAL_KS_LO_CONSTITUTIONS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_KS_LO_CALL",
+        "LOCAL_KS_LO_CONSTITUTIONS",
+        "LOCAL_KS_LECOMPTON_TEXT",
+        "LOCAL_KS_LECOMPTON_BALLOTS",
+        "LOCAL_KS_LECOMPTON_RETURNS",
+        "LOCAL_KS_ENGLISH_ACT"
+      ],
+      "relatedIds": [
+        "aph-free-state-party-of-kansas-territory",
+        "aph-republican-party-institutional-origins"
+      ],
+      "timelineYear": 1858,
+      "indexedPeriod": {
+        "from": 1855,
+        "to": 1858
+      },
+      "coverage": {
+        "stateCodes": ["KS"]
+      }
+    },
+    {
+      "id": "aph-union-republican-party-of-delaware",
+      "title": "Union Republican Party of Delaware",
+      "aliases": [
+        "Delaware Union Republicans",
+        "Addicks Republicans",
+        "Addicks faction"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "Mid-1890s split through the 1906 reunion",
+      "scopeLabel": "Delaware · State legislative elections and U.S. Senate selection",
+      "summary": "Supporters of gas entrepreneur John Edward Addicks organized as Union Republicans in a split over who would represent Delaware in the U.S. Senate. The two Republican factions eventually elected one senator apiece, while Addicks himself never won a seat.",
+      "sections": [
+        {
+          "id": "aph-union-republican-party-of-delaware-senators-chosen-by-legislators",
+          "heading": "A race decided inside the legislature",
+          "paragraphs": [
+            "Delaware voters chose their legislators, and the state legislature then chose U.S. senators. Addicks sought a Senate seat by building support among legislative candidates and Republican organizers. By the mid-1890s his followers were known as Union Republicans, and rival Republicans were known as Regulars. In 1897 Addicks contested Democrat Richard R. Kenney’s Senate seat. The U.S. Senate left Kenney seated. [LOCAL_DE_ADDICKS; LOCAL_DE_UNION_FACTION]"
+          ]
+        },
+        {
+          "id": "aph-union-republican-party-of-delaware-two-vacancies",
+          "heading": "Two empty seats",
+          "paragraphs": [
+            "The legislature failed to elect a successor to George Gray in 1899. Kenney’s term ended in 1901 without a successor either. Delaware then had no senator until the factions reached an agreement in March 1903. The deadlock mattered outside the Republican party because the state had no one to take either of its two places in the Senate. [LOCAL_DE_SENATE_ROSTER; LOCAL_DE_UNION_FACTION]"
+          ]
+        },
+        {
+          "id": "aph-union-republican-party-of-delaware-one-senator-from-each-faction",
+          "heading": "One senator from each faction",
+          "paragraphs": [
+            "On March 2, 1903, the factions agreed to elect J. Frank Allee, a Union Republican, to the term ending in 1907. L. Heisler Ball, a Regular, took the term ending in 1905. Addicks continued to seek a seat until 1906, when the Republican groups reunited to send Henry A. du Pont to Washington. The portrait shows Allee, the Union Republican who actually served. [LOCAL_DE_ALLEE_BALL; LOCAL_DE_SENATE_ROSTER; LOCAL_DE_ADDICKS; LOCAL_DE_ALLEE_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/j-frank-allee.jpg",
+            "width": 164,
+            "height": 225,
+            "sourceId": "LOCAL_DE_ALLEE_PORTRAIT",
+            "alt": "A portrait of J. Frank Allee in a dark suit and white collar, with a broad mustache.",
+            "caption": "Senator J. Frank Allee, circa 1905. Delaware’s Union Republicans gained a Senate seat through his election in 1903.",
+            "credit": "Biographical Directory of the United States Congress",
+            "rights": "Public domain."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_DE_ADDICKS",
+        "LOCAL_DE_UNION_FACTION",
+        "LOCAL_DE_ALLEE_BALL",
+        "LOCAL_DE_SENATE_ROSTER",
+        "LOCAL_DE_ALLEE_PORTRAIT"
+      ],
+      "relatedIds": [
+        "aph-republican-party-institutional-origins",
+        "aph-lincoln-party-of-pennsylvania"
+      ],
+      "timelineYear": 1903,
+      "indexedPeriod": {
+        "from": 1895,
+        "to": 1906
+      },
+      "coverage": {
+        "stateCodes": ["DE"]
+      }
+    },
+    {
+      "id": "aph-lincoln-party-of-pennsylvania",
+      "title": "Lincoln Party of Pennsylvania",
+      "aliases": [
+        "Pennsylvania Lincoln Party",
+        "Lincoln Republicans of Pennsylvania"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1905–1906 statewide reform campaigns",
+      "scopeLabel": "Pennsylvania · State treasury and governor elections",
+      "summary": "Insurgent Republicans used the Lincoln Party line to back reform candidates statewide. Their alliance sent William H. Berry to the treasury, where he challenged the cost of furnishing the new Pennsylvania Capitol.",
+      "sections": [
+        {
+          "id": "aph-lincoln-party-of-pennsylvania-a-statewide-ticket",
+          "heading": "A statewide ticket for reform Republicans",
+          "paragraphs": [
+            "Philadelphia reformers organized the City Party around county offices in 1905. In the same election, Republicans opposed to the state organization formed the Lincoln Party and endorsed Democrat William H. Berry for state treasurer. He won 546,892 votes statewide, with 127,512 cast on the Lincoln line. The separate line let Republicans back Berry while keeping their own state organization visible on the ballot. [HIST_PHILA_REFORM_ELECTION; LOCAL_PA_BERRY]"
+          ]
+        },
+        {
+          "id": "aph-lincoln-party-of-pennsylvania-checking-the-capitol-bills",
+          "heading": "Checking the Capitol bills",
+          "paragraphs": [
+            "As treasurer in 1906, Berry challenged spending on furnishings for Pennsylvania’s new Capitol. Money for construction had been accounted for separately from equipment and interior appointments. Berry drew attention to the latter bills, which pushed total spending well above the main construction appropriation. The new building was dedicated on October 4, with President Theodore Roosevelt speaking at the ceremony. The stereograph records the public dedication during the controversy over the bills. [LOCAL_PA_BERRY; LOCAL_PA_CAPITOL_COST; LOCAL_PA_CAPITOL_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-capitol-dedication.jpg",
+            "width": 640,
+            "height": 327,
+            "sourceId": "LOCAL_PA_CAPITOL_PHOTO",
+            "alt": "Two views of a dense crowd gathered in front of a flag-draped platform at the Pennsylvania Capitol.",
+            "caption": "A stereograph of President Theodore Roosevelt at the dedication of Pennsylvania’s new Capitol, October 4, 1906.",
+            "credit": "Berry, Kelley & Chadwick, Library of Congress",
+            "rights": "Public domain."
+          }
+        },
+        {
+          "id": "aph-lincoln-party-of-pennsylvania-the-next-statewide-test",
+          "heading": "The next statewide test",
+          "paragraphs": [
+            "In 1906 the Lincoln Party and Democrats backed Lewis Emery Jr. for governor. Emery drew 145,657 votes on the Lincoln line out of 458,054 across all his lines. Edwin S. Stuart won with 506,418 votes. The separate totals allow readers to see how much each ballot line contributed to the statewide coalition. The reformers won the state treasury in 1905 and fell short of the governorship the following year. [LOCAL_PA_LINCOLN_VOTE; HIST_PHILA_REFORM_ELECTION]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HIST_PHILA_REFORM_ELECTION",
+        "LOCAL_PA_LINCOLN_VOTE",
+        "LOCAL_PA_BERRY",
+        "LOCAL_PA_CAPITOL_COST",
+        "LOCAL_PA_CAPITOL_PHOTO"
+      ],
+      "relatedIds": [
+        "aph-city-party-of-philadelphia",
+        "aph-union-republican-party-of-delaware"
+      ],
+      "timelineYear": 1906,
+      "indexedPeriod": {
+        "from": 1905,
+        "to": 1906
+      },
+      "coverage": {
+        "stateCodes": ["PA"]
       }
     }
   ];

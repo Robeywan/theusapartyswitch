@@ -48,7 +48,8 @@ function serve(request, response) {
 const archiveViews = new Map([
   ['archive', ['aph-hawaiian-independent-home-rule-party', 'DIR_102C']],
   ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']],
-  ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']]
+  ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']],
+  ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -84,7 +85,15 @@ const historySections = [
   ['aph-citizens-union-of-new-york-city', 'inspecting-the-city-s-tenements'],
   ['aph-city-party-of-philadelphia', 'two-reform-tickets-in-one-election'],
   ['aph-municipal-ownership-party-of-seattle', 'when-city-power-lit-the-streets'],
-  ['aph-socialist-party-of-butte', 'the-court-removes-an-elected-mayor']
+  ['aph-socialist-party-of-butte', 'the-court-removes-an-elected-mayor'],
+  ['aph-fireproof-party-of-chicago', 'after-the-fire'],
+  ['aph-law-and-order-party-of-kansas-territory', 'two-versions-of-one-constitution'],
+  ['aph-union-republican-party-of-delaware', 'one-senator-from-each-faction'],
+  ['aph-lincoln-party-of-pennsylvania', 'checking-the-capitol-bills'],
+  ['aph-union-labor-party-of-san-francisco', 'a-relief-committee-after-the-earthquake'],
+  ['aph-harold-washington-party', 'how-special-elections-changed-the-council'],
+  ['aph-minnesota-farmer-labor-party', 'more-time-to-redeem-a-mortgage'],
+  ['aph-citizens-charter-association-of-dallas', 'from-eight-districts-to-fourteen']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -377,6 +386,16 @@ async function exercise(page, name, label) {
     await focusIs(page, '#party-profile-title');
     await press(page, '[data-party-back]');
     await focusIs(page, card);
+    await page.selectOption('#party-scope', 'all');
+    await page.fill('#party-search', 'Fireproof Party');
+    await press(page, '#party-added', 'Space');
+    assert(await page.locator('#party-added').isChecked());
+    const newCard = '#party-results h2 [data-party-open="aph-fireproof-party-of-chicago"]';
+    await press(page, newCard);
+    await focusIs(page, '#party-profile-title');
+    assert.equal(await page.locator('#party-profile-title').textContent(), 'Fireproof Party of Chicago');
+    await press(page, '[data-party-back]');
+    await focusIs(page, newCard);
   } else if (name === 'profile') {
     await press(page, '[data-party-jump="sources-title"]');
     await focusIs(page, '#sources-title');
@@ -452,6 +471,18 @@ async function noScripts(page, origin, width) {
   await sourceLink.press('Enter');
   await page.waitForURL(origin + '/atlas/sources/HIST_FREE_SOIL_PRINT.html');
   await visible(page, 'main a[href="' + freeSoil + '"]');
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').click();
+  const fireproof = '/atlas/parties/aph-fireproof-party-of-chicago.html';
+  const newProfile = await visible(page, 'main a[href="' + fireproof + '"]');
+  await newProfile.press('Enter');
+  await page.waitForURL(origin + fireproof);
+  await visible(page, '#aph-fireproof-party-of-chicago-after-the-fire h2');
+  const electionRecord = await visible(page,
+    '#aph-fireproof-party-of-chicago-after-the-fire a[href="/atlas/sources/LOCAL_FIRE_ELECTION.html"]');
+  await electionRecord.press('Enter');
+  await page.waitForURL(origin + '/atlas/sources/LOCAL_FIRE_ELECTION.html');
+  await visible(page, 'main a[href="' + fireproof + '"]');
 }
 
 async function checkArchiveImages(page) {

@@ -121,3 +121,11 @@ This expansion covers eight party sections, 27 source records and four archival 
 The release checks verified 2,375 HTML pages, 24 public datasets and 1,648 sources. The rendered suite covered all eight sections at 1,366 and 320 CSS pixels. It ran 122 axe scans with zero violations, plus both script-disabled reading journeys. The interactive test followed the Utah document credit to its record and backlink with the keyboard. Axe reported 51 rule results for manual review across the site, including shared contrast and label checks.
 
 All four image alternatives were compared with the archival images and their catalog information. The Seattle figure and credit were reviewed on desktop. The Utah reading layout, image and focused credit were reviewed at 320 CSS pixels, and the image credit and backlink worked with scripting disabled. Native screen-reader and physical-device checks remain open. Narrator stayed off.
+
+## New state and local organization profiles
+
+The release adds four party profiles, expands four existing profiles, and includes 33 source records and five archival figures. The new profiles are linked from the directory and from related histories. The same records generate the sitemap, structured data and downloadable catalog.
+
+The checks verified 2,416 HTML pages, 24 public datasets, 1,681 source records and 173 party profiles. The browser suite ran 140 axe scans at 1,366 and 320 CSS pixels with zero reported violations. It exercised keyboard search and the new-profiles filter, then followed a new party’s image credit to the record and backlink. The script-disabled journeys followed new and existing directory links to their citations. Axe returned 53 rule results for manual review across the site, primarily shared contrast and labeling checks.
+
+All five image alternatives were reviewed against the photographs and catalog descriptions. Visual checks covered the Chicago courthouse photograph on desktop and the Pennsylvania Capitol stereograph with its focused credit at 320 CSS pixels. Following that credit to its source and backlink worked with JavaScript disabled. Native screen-reader and physical-device checks remain open. Narrator stayed off.

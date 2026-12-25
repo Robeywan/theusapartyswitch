@@ -428,6 +428,90 @@
       publisher: 'Silver Bow County MTGenWeb', kind: 'Local historical reference',
       url: 'https://mtgenweb.com/silverbow/mayors_of_butte.htm',
       description: 'The chronology identifies District Judge Roy E. Ayers and dates Duncan’s removal to October 6, 1914.'
+    },
+    {
+      id: 'HIST_SF_RELIEF_COMMITTEE', title: 'San Francisco’s Citizens’ Committee of Fifty',
+      publisher: 'Museum of the City of San Francisco',
+      kind: 'Municipal disaster history',
+      url: 'https://sfmuseum.org/1906/morse2.html',
+      description: 'The historical report records Mayor Schmitz’s appointment of a citizens’ committee and its early work after the 1906 earthquake.'
+    },
+    {
+      id: 'HIST_SF_CONGRESS_RELIEF', title: 'Congressional records on the 1906 San Francisco earthquake',
+      publisher: 'National Archives, Center for Legislative Archives',
+      kind: 'Congressional records',
+      url: 'https://www.archives.gov/legislative/features/sf',
+      description: 'The exhibit identifies emergency federal appropriations for food, water, shelter and other necessities and shows later claims reaching Congress.'
+    },
+    {
+      id: 'HIST_SF_RELIEF_ADMIN', title: 'Dealing with Disaster: The San Francisco Earthquake of 1906',
+      publisher: 'University of California, Berkeley, via eScholarship',
+      kind: 'Historical research',
+      url: 'https://escholarship.org/uc/item/9gd2v192',
+      description: 'The study follows the roles of city leaders, relief volunteers, the Red Cross and federal authorities during the response.'
+    },
+    {
+      id: 'HIST_SF_BREAD_LINE', title: 'Bread line during relief distribution after the San Francisco earthquake', date: '1906',
+      publisher: 'National Archives, Records of the U.S. Senate, via Wikimedia Commons',
+      kind: 'Archival photograph',
+      url: 'https://commons.wikimedia.org/wiki/File:Photograph_of_a_Typical_Bread_Line_in_the_Early_Stages_of_Relief_Distribution_After_the_1906_San_Francisco_Earthquake_-_NARA_-_306190.jpg',
+      description: 'The photograph shows residents waiting for bread during earthquake relief, preserved in Senate committee records. National Archives identifier 306190.'
+    },
+    {
+      id: 'HIST_CHI_WARD_MAP', title: 'The 1986 special aldermanic elections in Harold Washington’s campaign records',
+      publisher: 'Chicago Public Library, Harold Washington Archives and Collections',
+      kind: 'Archival finding aid',
+      url: 'https://www.chipublib.org/fa-washington-harold-political-education-project-records/',
+      description: 'The collection traces the court challenge to Chicago’s ward boundaries and Washington’s organization around the resulting special elections.'
+    },
+    {
+      id: 'HIST_CHI_WARD_RUNOFF', title: 'Four Washington allies change the balance on the Chicago City Council', date: '1986-05-01',
+      publisher: 'The Christian Science Monitor',
+      kind: 'Contemporary newspaper',
+      url: 'https://www.csmonitor.com/1986/0501/awind.html',
+      description: 'Reports the decisive April runoffs and the change from an opposition majority to a tie that let the mayor cast the deciding vote.'
+    },
+    {
+      id: 'HIST_CHI_WASHINGTON_PHOTO', title: 'Congressional portrait of Harold Washington',
+      publisher: 'Biographical Directory of the United States Congress, via Wikimedia Commons',
+      kind: 'Archival photograph',
+      url: 'https://commons.wikimedia.org/wiki/File:Washington_h_(1).jpg',
+      description: 'The official portrait dates to Washington’s congressional service in the early 1980s, before he became Chicago’s mayor.'
+    },
+    {
+      id: 'HIST_MN_MORTGAGE_ACT', title: 'Minnesota’s 1933 mortgage moratorium, chapter 339',
+      publisher: 'Minnesota Office of the Revisor of Statutes',
+      kind: 'State statute',
+      url: 'https://www.revisor.mn.gov/laws/1933/0/Session%2BLaw/Chapter/339/pdf/',
+      description: 'The law lets courts postpone mortgage sales or extend redemption periods during the emergency, subject to terms and a May 1935 time limit.'
+    },
+    {
+      id: 'HIST_MN_BLAISDELL', title: 'Home Building & Loan Association v. Blaisdell, 290 U.S. 398 (1934)',
+      publisher: 'U.S. Reports via GovInfo',
+      kind: 'Supreme Court opinion',
+      url: 'https://www.govinfo.gov/content/pkg/USREPORTS-290/pdf/USREPORTS-290-398.pdf#page=23',
+      description: 'The opinion describes the Minneapolis property, the conditional relief ordered by the state court and the ruling on the temporary law.'
+    },
+    {
+      id: 'HIST_DALLAS_WILLIAMS', title: 'Williams v. City of Dallas, 734 F. Supp. 1317 (1990)', date: '1990-03-28',
+      publisher: 'U.S. District Court for the Northern District of Texas, via Dallas Municipal Archives',
+      kind: 'Federal court opinion',
+      url: 'https://dallascityhall.com/government/citysecretary/archives/Documents/14-1_Williams_v_City_of_Dallas_734_F_Supp_1317_ND_TX_1990.pdf#page=1',
+      description: 'The court considers how the mix of district and citywide positions affected Black and Hispanic voters under the Voting Rights Act.'
+    },
+    {
+      id: 'HIST_DALLAS_WARD_TIMELINE', title: 'Dallas Municipal Archives chronology of the 14–1 council plan',
+      publisher: 'Dallas Municipal Archives',
+      kind: 'Municipal election history',
+      url: 'https://dallascityhall.com/government/citysecretary/archives/Pages/Archives_14-1home.aspx',
+      description: 'The chronology follows the voting-rights litigation, the ten-district proposal and the transition to fourteen districts with a citywide mayor.'
+    },
+    {
+      id: 'HIST_DALLAS_ELECTING_COUNCIL', title: 'Dallas council election records and previous election systems',
+      publisher: 'Dallas Municipal Archives',
+      kind: 'Municipal records guide',
+      url: 'https://dallascityhall.com/government/citysecretary/archives/Pages/Archives_PF_10Elections.aspx',
+      description: 'Describes successive ways of electing the council and identifies the citywide role that the mayor retained after the move to fourteen districts.'
     }
   ];
 
@@ -731,6 +815,54 @@
       paragraphs: [
         'Lewis Duncan’s second term put an elected Socialist mayor between rival groups of miners, the mining company and state officials. A split in the miners’ union led to months of unrest in 1914. Governor Samuel V. Stewart declared martial law and sent the Montana National Guard to Butte. An investigation then turned to how Duncan and Silver Bow County Sheriff Timothy Driscoll had performed their duties during the conflict. [HIST_BUTTE_DISTRICT_REPORT; LOCAL_141]',
         'On October 6, District Judge Roy E. Ayers removed both officials after proceedings over neglect of duty. The judgment ended Duncan’s mayoralty while the local Socialist organization continued to operate. In 1916 the party opened the hall on Harrison Avenue, where the local and state organizations shared space with the party’s publishing company. Holding city office and sustaining a local party proved to be different kinds of work. [HIST_BUTTE_MAYOR_CHRONOLOGY; LOCAL_141; LOCAL_142; LOCAL_143]'
+      ]
+    },
+    {
+      profileId: 'aph-union-labor-party-of-san-francisco', after: '3',
+      slug: 'a-relief-committee-after-the-earthquake', heading: 'A relief committee after the earthquake',
+      sourceIds: ['HIST_SF_RELIEF_COMMITTEE', 'HIST_SF_CONGRESS_RELIEF', 'HIST_SF_RELIEF_ADMIN', 'HIST_SF_BREAD_LINE', 'REF_405'],
+      paragraphs: [
+        'The earthquake of April 18, 1906, came only months after the Union Labor ticket swept the San Francisco supervisors’ races. Mayor Eugene Schmitz called together a Citizens’ Committee of Fifty. He drew on city officials and other civic leaders to organize relief while fires continued to disrupt municipal offices. The committee began with immediate problems such as where to get supplies and how to coordinate their distribution. [REF_405; HIST_SF_RELIEF_COMMITTEE; HIST_SF_RELIEF_ADMIN]',
+        'The city’s efforts soon overlapped with military and Red Cross relief. Congress appropriated money for food, tents, blankets and other necessities. As mayor, Schmitz had to coordinate the city’s work with agencies outside municipal control. The photograph records a bread line during that relief effort. [HIST_SF_RELIEF_ADMIN; HIST_SF_CONGRESS_RELIEF; HIST_SF_BREAD_LINE]'
+      ],
+      image: {
+        src: '/assets/party-history/san-francisco-earthquake-relief.jpg', width: 960, height: 682, sourceId: 'HIST_SF_BREAD_LINE',
+        alt: 'People stand in a long outdoor bread line after the San Francisco earthquake.',
+        caption: 'A bread line during the early relief effort after the 1906 San Francisco earthquake.',
+        credit: 'Records of the U.S. Senate, National Archives', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-harold-washington-party', after: '1',
+      slug: 'how-special-elections-changed-the-council', heading: 'How special elections changed the council',
+      sourceIds: ['HIST_CHI_WARD_MAP', 'HIST_CHI_WARD_RUNOFF', 'HIST_CHI_WASHINGTON_PHOTO', 'LOCAL_106', 'LOCAL_107'],
+      paragraphs: [
+        'The party took its name from a mayor whose coalition had been built ward by ward. After Harold Washington’s election in 1983, twenty-nine of Chicago’s fifty aldermen opposed him. A court challenge to the ward map led to special elections in seven wards in 1986. Victories by Washington allies, including Luis Gutiérrez and Marlene Carter in April runoffs, brought his side to twenty-five seats. He could then break tied council votes. [HIST_CHI_WARD_MAP; HIST_CHI_WARD_RUNOFF; HIST_CHI_WASHINGTON_PHOTO]',
+        'Those ward races show how Washington’s supporters had shared power before the succession battle after his death. In 1989 Timothy Evans drew on some of that coalition to run for mayor through the new party, while other Washington supporters had backed Eugene Sawyer in the council. The party’s name tied it to the earlier administration, and the split over the next mayor changed who worked together. [HIST_CHI_WARD_MAP; LOCAL_106; LOCAL_107]'
+      ],
+      image: {
+        src: '/assets/party-history/harold-washington.jpg', width: 960, height: 1276, sourceId: 'HIST_CHI_WASHINGTON_PHOTO',
+        alt: 'Harold Washington faces the camera in a dark suit and striped tie.',
+        caption: 'Harold Washington during his service in Congress, before his election as mayor of Chicago.',
+        credit: 'Biographical Directory of the United States Congress', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-minnesota-farmer-labor-party', after: 'governing-during-the-depression',
+      slug: 'more-time-to-redeem-a-mortgage', heading: 'More time to redeem a mortgage',
+      sourceIds: ['HIST_MN_MORTGAGE_ACT', 'HIST_MN_BLAISDELL', 'APH_REG09'],
+      paragraphs: [
+        'Under Farmer-Labor governor Floyd Olson, Minnesota passed a mortgage moratorium in 1933. A judge could postpone a foreclosure sale or give an owner more time to redeem a property after its sale. For an extension, the judge could require payments based on the property’s rental value. The state set May 1, 1935 as the latest date to which the law could extend redemption. [APH_REG09; HIST_MN_MORTGAGE_ACT]',
+        'The Blaisdell family obtained more time to redeem their home in Minneapolis. They had to make court-ordered payments to the lender during the extension, generally forty dollars a month. In 1934 the U.S. Supreme Court upheld the Minnesota law as a temporary response to the emergency. The case shows how a Farmer-Labor policy made room for people to remain in their homes while leaving the underlying mortgage debt in place. [HIST_MN_BLAISDELL; HIST_MN_MORTGAGE_ACT]'
+      ]
+    },
+    {
+      profileId: 'aph-citizens-charter-association-of-dallas', after: '3',
+      slug: 'from-eight-districts-to-fourteen', heading: 'From eight districts to fourteen',
+      sourceIds: ['HIST_DALLAS_WILLIAMS', 'HIST_DALLAS_WARD_TIMELINE', 'HIST_DALLAS_ELECTING_COUNCIL', 'LOCAL_071'],
+      paragraphs: [
+        'The Citizens Charter Association dissolved in 1977, while Dallas continued using the council system that helped end its control. Eight council seats were elected in districts. The mayor and two more members still faced the whole city’s electorate. In 1988 Roy Williams and Marvin Crenshaw challenged that system. The federal court found that it diluted Black and Hispanic voting strength in violation of the Voting Rights Act. [LOCAL_071; HIST_DALLAS_WILLIAMS; HIST_DALLAS_WARD_TIMELINE]',
+        'In 1991 Dallas began electing fourteen council members in separate districts. Only the mayor remained on the citywide ballot. The change settled a dispute that had started under the earlier association-backed system. Candidates for all council seats could now win by securing support in their own district. [HIST_DALLAS_WARD_TIMELINE; HIST_DALLAS_ELECTING_COUNCIL]'
       ]
     }
   ];
