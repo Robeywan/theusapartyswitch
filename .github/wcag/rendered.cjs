@@ -45,6 +45,10 @@ function serve(request, response) {
   } catch { missing(); }
 }
 
+const archiveViews = new Map([
+  ['archive', ['aph-hawaiian-independent-home-rule-party', 'DIR_102C']],
+  ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']]
+]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
   ['midterms', '/#y=2026&mode=midterms', '#map-kicker'],
@@ -52,7 +56,7 @@ const interactive = [
   ['guide', '/#view=guide', '#guide-content .guide-nav'],
   ['library', '/#view=library', '#source-results .source-card'],
   ['parties', '/#view=parties', '#party-results .party-card'],
-  ['archive', '/#view=parties&party=aph-hawaiian-independent-home-rule-party', '#party-profile .profile-archive'],
+  ...Array.from(archiveViews, ([name, [id]]) => [name, '/#view=parties&party=' + id, '#party-profile .profile-archive']),
   ['profile', '/#view=parties&party=aph-federalist-party', '#party-profile-title']
 ];
 const historySections = [
@@ -63,7 +67,15 @@ const historySections = [
   ['aph-hawaiian-independent-home-rule-party', 'a-certificate-for-two-terms'],
   ['aph-national-woman-s-party', 'thirty-six-stars-and-a-new-campaign'],
   ['aph-city-fusion-party-of-new-york', 'ranking-candidates-for-the-city-council'],
-  ['aph-mississippi-freedom-democratic-party-mfdp', 'what-two-seats-would-have-meant']
+  ['aph-mississippi-freedom-democratic-party-mfdp', 'what-two-seats-would-have-meant'],
+  ['aph-toleration-party-of-connecticut', 'leaving-a-church-tax'],
+  ['aph-greenback-independent-and-greenback-labor-party', 'what-congress-did-with-the-greenbacks'],
+  ['aph-national-labor-reform-party', 'the-eight-hour-day-at-annapolis'],
+  ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'asking-congress-to-count-the-votes'],
+  ['aph-socialist-party-of-america', 'milwaukee-elected-victor-berger-again'],
+  ['aph-national-democratic-party-of-alabama', 'two-rules-that-kept-candidates-off-the-ballot'],
+  ['aph-d-c-statehood-party', 'two-routes-to-representation'],
+  ['aph-popular-democratic-party-of-puerto-rico-ppd', 'when-the-governor-went-on-the-ballot']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -359,13 +371,14 @@ async function exercise(page, name, label) {
   } else if (name === 'profile') {
     await press(page, '[data-party-jump="sources-title"]');
     await focusIs(page, '#sources-title');
-  } else if (name === 'archive') {
+  } else if (archiveViews.has(name)) {
+    const [id, sourceId] = archiveViews.get(name);
     const credit = '#party-profile .profile-archive a';
     await page.locator(credit).focus();
     await focusIs(page, credit);
     await page.keyboard.press('Enter');
-    await page.waitForURL(url => url.pathname === '/atlas/sources/DIR_102C.html');
-    await visible(page, 'main a[href="/atlas/parties/aph-hawaiian-independent-home-rule-party.html"]');
+    await page.waitForURL(url => url.pathname === '/atlas/sources/' + sourceId + '.html');
+    await visible(page, 'main a[href="/atlas/parties/' + id + '.html"]');
   } else if (name === 'guide') {
     await press(page, '#table-heading-0');
     await visible(page, '#guide-content details[open] table caption');

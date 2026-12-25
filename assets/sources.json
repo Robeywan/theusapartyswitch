@@ -156,5 +156,60 @@
     "license": "No known restrictions on publication",
     "rightsSourceUrl": "https://www.loc.gov/resource/ds.07134/",
     "description": "Freedom Democratic delegate Fannie Lou Hamer in Atlantic City, New Jersey. Library of Congress reproduction LC-DIG-ds-07134. 436×640 archival JPEG."
+  },
+  {
+    "file": "party-history/oliver-wolcott-jr.jpg",
+    "title": "John Vanderlyn’s portrait of Oliver Wolcott Jr.",
+    "creator": "John Vanderlyn, Yale University Art Gallery",
+    "date": "Circa 1820",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Oliver_Wolcott,_Jr._(1760-1833),_B.A._1778,_LL.D._1819_-_1830.2_-_Yale_University_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/John_Vanderlyn_-_Oliver_Wolcott%2C_Jr._%281760-1833%29%2C_B.A._1778%2C_LL.D._1819_-_1830.2_-_Yale_University_Art_Gallery.jpg",
+    "license": "Public domain, faithful reproduction of public-domain art",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Oliver_Wolcott,_Jr._(1760-1833),_B.A._1778,_LL.D._1819_-_1830.2_-_Yale_University_Art_Gallery.jpg#Licensing",
+    "description": "Portrait of the Connecticut governor. Yale University Art Gallery accession 1830.2. 1606×1920 archival JPEG."
+  },
+  {
+    "file": "party-history/james-b-weaver.jpg",
+    "title": "James B. Weaver, Brady-Handy portrait",
+    "creator": "Brady-Handy Photograph Collection, Library of Congress Prints and Photographs Division",
+    "date": "Between 1870 and 1880",
+    "sourceUrl": "https://www.loc.gov/item/2017893439/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/03600/03668r.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.loc.gov/collections/brady-handy/about-this-collection/rights-and-access/",
+    "description": "Seated portrait of the 1880 Greenback-Labor nominee. Library of Congress reproduction LC-DIG-cwpbh-03668. 418×640 archival JPEG."
+  },
+  {
+    "file": "party-history/belva-lockwood.jpg",
+    "title": "Belva Lockwood, Brady-Handy portraits",
+    "creator": "Brady-Handy Photograph Collection, Library of Congress Prints and Photographs Division",
+    "date": "Between 1865 and 1880",
+    "sourceUrl": "https://loc.gov/pictures/resource/cwpbh.04374/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/04300/04374r.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.loc.gov/collections/brady-handy/about-this-collection/rights-and-access/",
+    "description": "Two poses of Belva Lockwood on the same negative. Library of Congress reproduction LC-DIG-cwpbh-04374. 640×516 archival JPEG."
+  },
+  {
+    "file": "party-history/berger-white-debs.jpg",
+    "title": "Victor Berger, Bertha Hale White and Eugene V. Debs",
+    "creator": "National Photo Company Collection, Library of Congress Prints and Photographs Division",
+    "date": "1924-12-13",
+    "sourceUrl": "https://www.loc.gov/item/2016839013/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/npcc/12700/12745r.jpg",
+    "license": "No known restrictions on publication",
+    "rightsSourceUrl": "https://www.loc.gov/item/2016839013/",
+    "description": "Group portrait taken during Berger’s term in the House. Library of Congress reproduction LC-DIG-npcc-12745. 640×519 archival JPEG."
+  },
+  {
+    "file": "party-history/puerto-rico-elective-governor-act.jpg",
+    "title": "President Truman signs the Puerto Rico Elective Governor Act",
+    "creator": "Abbie Rowe, National Park Service, Harry S. Truman Presidential Library & Museum",
+    "date": "1947-08-05",
+    "sourceUrl": "https://www.trumanlibrary.gov/photograph-records/73-2547",
+    "imageUrl": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/73/73-2547.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.trumanlibrary.gov/photograph-records/73-2547",
+    "description": "The Oval Office signing of H.R. 3309, with Jesús T. Piñero among those present. Truman Library accession 73-2547, National Archives identifier 338956192. 800×631 archival JPEG."
   }
 ]

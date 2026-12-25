@@ -105,3 +105,11 @@ The release adds eight profile sections, nineteen source records and five images
 The release suite covers all eight new reading sections and the Hawaiʻi certificate in the interactive directory at 1,366 and 320 CSS pixels. It checks that the images decode at their stated dimensions and fit the viewport. It exercises keyboard focus on an archival citation in the interactive directory and follows the Free Soil image citation from a script-disabled reading page to its record and backlink. The local run completed 86 axe scans with zero automated violations. Axe returned 47 review results across the site.
 
 The image subjects and wording were checked against the five archival files and their descriptions. The Free Soil print was visually reviewed in the narrow reading layout, and the Wilcox certificate and credit were reviewed in the interactive desktop layout. Physical-device and native screen-reader checks remain open. Narrator stayed off.
+
+## Party profiles on ballots and governing rules
+
+Eight additional sections and 25 citations were added to the party directory. Five archival images have contextual alternatives, visible captions and credits, and links to their source records and rights. The reading pages, public datasets and structured data were regenerated from the same records.
+
+The release checks verified 2,346 HTML pages, 24 public datasets and 1,621 sources. There were 104 rendered axe scans at 1,366 and 320 CSS pixels with zero automated violations, plus two script-disabled reading journeys. The browser suite covered all eight new sections and followed the Lockwood image credit by keyboard in the interactive directory. Axe reported 49 rule results for manual review across the site, including shared contrast and label checks.
+
+The five image alternatives were checked against the archival files and catalog descriptions. The rendered Lockwood figure was reviewed on desktop. The Puerto Rico section was reviewed at 320 CSS pixels, where keyboard activation followed the image credit to its source and backlink with JavaScript disabled. Native screen-reader and physical-device checks remain open. Narrator stayed off.

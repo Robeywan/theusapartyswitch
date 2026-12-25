@@ -116,6 +116,156 @@
       publisher: 'Library of Congress, Prints and Photographs Division', kind: 'Archival photograph',
       url: 'https://www.loc.gov/resource/ds.07134/',
       description: 'Warren K. Leffler photographs Hamer in Atlantic City for U.S. News & World Report. The catalog gives the month and place and states that there are no known restrictions on publication. Reproduction LC-DIG-ds-07134.'
+    },
+    {
+      id: 'HIST_CT_CONVENTION', title: 'Connecticut constitutional history, 1818',
+      publisher: 'Connecticut State Library', kind: 'Research guide',
+      url: 'https://libguides.ctstatelibrary.org/law/connecticut-constitutional-history/1818',
+      description: 'The State Library traces the convention, approval and proclamation of the 1818 constitution.'
+    },
+    {
+      id: 'HIST_CT_WOLCOTT', title: 'John Vanderlyn’s portrait of Oliver Wolcott Jr.',
+      publisher: 'Yale University Art Gallery, via Wikimedia Commons', kind: 'Archival painting',
+      url: 'https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Oliver_Wolcott,_Jr._(1760-1833),_B.A._1778,_LL.D._1819_-_1830.2_-_Yale_University_Art_Gallery.jpg',
+      description: 'John Vanderlyn painted Connecticut Governor Oliver Wolcott Jr. around 1820. Yale University Art Gallery accession 1830.2. The digital reproduction is marked public domain.'
+    },
+    {
+      id: 'HIST_GREENBACK_RESUMPTION', title: 'Specie Payment Resumption Act, 18 Stat. 296', date: '1875-01-14',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Federal statute',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-18/pdf/STATUTE-18-PgC296.pdf#page=1',
+      description: 'Chapter 15 sets January 1, 1879 as the date when the Treasury must begin redeeming United States notes in coin on demand under the act’s terms.'
+    },
+    {
+      id: 'HIST_GREENBACK_REISSUE', title: 'Act to forbid the further retirement of U.S. legal-tender notes, 20 Stat. 87', date: '1878-05-31',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Federal statute',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-20/pdf/STATUTE-20-Pg87.pdf',
+      description: 'Chapter 146 prohibits the Treasury from retiring more United States legal-tender notes and directs that received notes be reissued.'
+    },
+    {
+      id: 'HIST_GREENBACK_PLATFORM', title: '1880 Greenback-Labor national platform',
+      publisher: 'Conspectus of the History of Political Parties and the Federal Government, via Wikisource', kind: 'Party platform transcript',
+      url: 'https://en.wikisource.org/wiki/Conspectus_of_the_History_of_Political_Parties_and_the_Federal_Government/1880_National_%28Greenback%29_Party_Platform',
+      description: 'The first two planks of the 1880 platform lay out the party’s proposals for currency and national banks.'
+    },
+    {
+      id: 'HIST_GREENBACK_WEAVER', title: 'James B. Weaver, Brady-Handy portrait',
+      publisher: 'Library of Congress, Prints and Photographs Division', kind: 'Archival photograph',
+      url: 'https://www.loc.gov/item/2017893439/',
+      description: 'The seated portrait of the 1880 Greenback-Labor presidential nominee is dated between 1870 and 1880 in the Library of Congress portrait guide. Reproduction LC-DIG-cwpbh-03668.'
+    },
+    {
+      id: 'HIST_EIGHT_HOUR_ACT', title: 'Eight-Hour Act of 1868, 15 Stat. 77', date: '1868-06-25',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Federal statute',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg77.pdf',
+      description: 'Chapter 72 sets an eight-hour workday for laborers, workmen and mechanics employed by or on behalf of the United States.'
+    },
+    {
+      id: 'HIST_EIGHT_HOUR_PROCLAMATION', title: 'Ulysses S. Grant’s eight-hour law proclamation', date: '1869-05-19',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Presidential proclamation',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-16/pdf/STATUTE-16-Pg1127.pdf',
+      description: 'Grant directs that covered workers’ daily wages not be reduced because Congress has set an eight-hour day.'
+    },
+    {
+      id: 'HIST_EIGHT_HOUR_MARTIN', title: 'United States v. Martin, 94 U.S. 400',
+      publisher: 'U.S. Reports via GovInfo', kind: 'Supreme Court opinion',
+      url: 'https://www.govinfo.gov/content/pkg/USREPORTS-94/pdf/USREPORTS-94-400.pdf#page=1',
+      description: 'The opinion records work schedules at the U.S. Naval Academy and addresses a worker’s claim for pay for hours beyond the eight-hour day.'
+    },
+    {
+      id: 'HIST_LOCKWOOD_PETITION', title: 'Congressional Record index entry for Belva Lockwood’s petition',
+      publisher: 'U.S. Congress via GovInfo', kind: 'Congressional record',
+      url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1885-pt4-v16/pdf/GPO-CRECB-1885-pt4-v16-1.pdf#page=83',
+      description: 'The entry under Senator George F. Hoar identifies Lockwood’s petition to count ballots cast for her and points readers to volume 16, page 621.'
+    },
+    {
+      id: 'HIST_LOCKWOOD_ELECTORS', title: 'Official 1884 Electoral College results',
+      publisher: 'National Archives and Records Administration', kind: 'Official election results',
+      url: 'https://www.archives.gov/electoral-college/1884',
+      description: 'The state-by-state table records electoral votes, including Indiana’s 15 for Grover Cleveland and none for Lockwood.'
+    },
+    {
+      id: 'HIST_LOCKWOOD_PORTRAIT', title: 'Belva Lockwood, Brady-Handy portraits',
+      publisher: 'Library of Congress, Prints and Photographs Division', kind: 'Archival photograph',
+      url: 'https://loc.gov/pictures/resource/cwpbh.04374/',
+      description: 'Two poses on the same negative show lawyer and future presidential candidate Belva Lockwood. The Library dates the portraits between 1865 and 1880. Reproduction LC-DIG-cwpbh-04374.'
+    },
+    {
+      id: 'HIST_BERGER_CONTEST', title: 'Deschler’s Precedents on Victor Berger’s contested elections',
+      publisher: 'U.S. House of Representatives via GovInfo', kind: 'Congressional precedent',
+      url: 'https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V2/html/GPO-HPREC-DESCHLERS-V2-3-15-1.htm',
+      description: 'The sections on Berger’s 1918 election and December 1919 special election reproduce the committee reports, vote totals and House actions.'
+    },
+    {
+      id: 'HIST_BERGER_OPINION', title: 'Berger v. United States, 255 U.S. 22', date: '1921-01-31',
+      publisher: 'U.S. Reports via GovInfo', kind: 'Supreme Court opinion',
+      url: 'https://www.govinfo.gov/content/pkg/USREPORTS-255/pdf/USREPORTS-255-22.pdf',
+      description: 'The Court answers certified questions about the defendants’ affidavit of bias and rules that it required the trial judge to step aside.'
+    },
+    {
+      id: 'HIST_BERGER_HOUSE', title: 'House biography and service dates for Victor Luitpold Berger',
+      publisher: 'U.S. House of Representatives, History, Art & Archives', kind: 'Congressional biography',
+      url: 'https://history.house.gov/People/Detail/9304',
+      description: 'The biography records Berger’s exclusions and his congressional service from March 1923 through March 1929.'
+    },
+    {
+      id: 'HIST_BERGER_GROUP', title: 'Victor Berger, Bertha Hale White and Eugene V. Debs', date: '1924-12-13',
+      publisher: 'Library of Congress, Prints and Photographs Division', kind: 'Archival photograph',
+      url: 'https://www.loc.gov/item/2016839013/',
+      description: 'The National Photo Company photograph shows the three Socialist figures together after Berger returned to the House. The Library lists no known restrictions on publication. Reproduction LC-DIG-npcc-12745.'
+    },
+    {
+      id: 'HIST_AL_VOTING_RIGHTS_ACT', title: 'Voting Rights Act of 1965, original text', date: '1965-08-06',
+      publisher: 'National Archives and Records Administration', kind: 'Federal statute',
+      url: 'https://www.archives.gov/milestone-documents/voting-rights-act',
+      description: 'The transcript includes Section 5’s original procedure for reviewing voting changes in covered jurisdictions.'
+    },
+    {
+      id: 'HIST_DC_CONSTITUTION_VOTE', title: 'Certified 1982 New Columbia constitution vote',
+      publisher: 'Council of the District of Columbia, D.C. Law Library', kind: 'District code and election note',
+      url: 'https://code.dccouncil.gov/us/dc/council/code/sections/1-121',
+      description: 'The note under the District’s convention law records the certified referendum totals of 61,405 in favor and 54,964 against.'
+    },
+    {
+      id: 'HIST_DC_PETITION', title: 'Congressional chronology of New Columbia’s petition for statehood',
+      publisher: 'U.S. Congressional Serial Set via GovInfo', kind: 'Congressional report',
+      url: 'https://www.govinfo.gov/content/pkg/SERIALSET-13806_00_00-033-0305-0000/pdf/SERIALSET-13806_00_00-033-0305-0000.pdf#page=18',
+      description: 'The chronology traces the local initiative, delegate elections, the 1982 vote and the introduction of congressional admission bills.'
+    },
+    {
+      id: 'HIST_DC_REPRESENTATION', title: 'Proposed District of Columbia Voting Rights Amendment, H.J.Res. 554',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Proposed constitutional amendment',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg3795.pdf#page=3',
+      description: 'The 1978 proposal would treat the District as a state for congressional representation, presidential elections and the process of amending the Constitution.'
+    },
+    {
+      id: 'HIST_DC_RATIFICATION', title: 'D.C. statehood and the 1978 amendment’s ratification campaign',
+      publisher: 'League of Women Voters of the District of Columbia', kind: 'Historical timeline',
+      url: 'https://lwvdc.org/content.aspx?club_id=263021&module_id=725326&page_id=22',
+      description: 'Entries for 1978 to 1985 distinguish the proposed national voting-rights amendment from the New Columbia petition and list the 16 states that ratified the amendment.'
+    },
+    {
+      id: 'HIST_PR_PINERO', title: 'Jesús T. Piñero, resident commissioner and appointed governor',
+      publisher: 'U.S. House of Representatives, History, Art & Archives', kind: 'Congressional biography',
+      url: 'https://history.house.gov/People/Detail/19726',
+      description: 'Piñero’s biography documents his selection as governor in 1946, his work for an elective governorship and the first gubernatorial election under the new law.'
+    },
+    {
+      id: 'HIST_PR_ELECTIVE_ACT', title: 'Puerto Rico Elective Governor Act, 61 Stat. 770', date: '1947-08-05',
+      publisher: 'U.S. Statutes at Large via GovInfo', kind: 'Federal statute',
+      url: 'https://www.govinfo.gov/content/pkg/STATUTE-61/pdf/STATUTE-61-Pg770-2.pdf#page=1',
+      description: 'The act amends Section 12 of the 1917 Organic Act to provide for an elected governor, beginning with the November 1948 general election.'
+    },
+    {
+      id: 'HIST_PR_FIRST_RETURNS', title: 'Puerto Rico’s 1948 gubernatorial vote in the 1949 Interior Department report',
+      publisher: 'U.S. Department of the Interior via GovInfo', kind: 'Government report and election data',
+      url: 'https://www.govinfo.gov/content/pkg/GOVPUB-I-4f6c823991cb86cc408b64d4a5998ab6/html/GOVPUB-I-4f6c823991cb86cc408b64d4a5998ab6.htm#:~:text=392%2C386%20votes',
+      description: 'The Puerto Rico section on page 382 gives the vote totals and shares for Luis Muñoz Marín, Martín Travieso and Francisco M. Susoni.'
+    },
+    {
+      id: 'HIST_PR_SIGNING', title: 'President Truman signs the Puerto Rico Elective Governor Act', date: '1947-08-05',
+      publisher: 'Harry S. Truman Presidential Library & Museum', kind: 'Archival photograph',
+      url: 'https://www.trumanlibrary.gov/photograph-records/73-2547',
+      description: 'Abbie Rowe photographed Truman signing H.R. 3309 in the Oval Office. The archive identifies appointed governor Jesús T. Piñero and Resident Commissioner Antonio Fernós-Isern among those present. Accession 73-2547, public domain.'
     }
   ];
 
@@ -221,6 +371,108 @@
         caption: 'Freedom Democratic delegate Fannie Lou Hamer in Atlantic City, August 1964.',
         credit: 'Warren K. Leffler, U.S. News & World Report Photograph Collection, Library of Congress',
         rights: 'No known restrictions on publication.'
+      }
+    },
+    {
+      profileId: 'aph-toleration-party-of-connecticut', after: '2',
+      slug: 'leaving-a-church-tax', heading: 'Leaving a church tax',
+      sourceIds: ['LOCAL_018', 'HIST_CT_CONVENTION', 'HIST_CT_WOLCOTT'],
+      paragraphs: [
+        'Connecticut’s 1818 constitution gave the Toleration coalition’s religious reforms practical effect. Article Seventh barred the law from compelling anyone to belong to or support a church. It gave Christian denominations equal institutional powers and let a religious society tax its own members to pay ministers and maintain houses of worship. The tax could be adopted by a majority at a properly called society meeting. [LOCAL_018; HIST_CT_CONVENTION]',
+        'An existing member stayed on the society’s rolls until leaving. To withdraw, the member left a written notice with the society clerk. That ended liability for future expenses while leaving earlier assessments due. Governor Oliver Wolcott Jr., painted by John Vanderlyn around 1820, was in office when voters adopted these rules. [LOCAL_018; HIST_CT_CONVENTION; HIST_CT_WOLCOTT]'
+      ],
+      image: {
+        src: '/assets/party-history/oliver-wolcott-jr.jpg', width: 1606, height: 1920, sourceId: 'HIST_CT_WOLCOTT',
+        alt: 'Painted portrait of Oliver Wolcott Jr. in a dark coat and white cravat, shown from the chest up.',
+        caption: 'John Vanderlyn’s portrait of Connecticut Governor Oliver Wolcott Jr., circa 1820.',
+        credit: 'John Vanderlyn, Yale University Art Gallery', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-greenback-independent-and-greenback-labor-party', after: 'its-supporters-and-program',
+      slug: 'what-congress-did-with-the-greenbacks', heading: 'What Congress did with the greenbacks',
+      sourceIds: ['HIST_GREENBACK_RESUMPTION', 'HIST_GREENBACK_REISSUE', 'HIST_GREENBACK_PLATFORM', 'HIST_GREENBACK_WEAVER'],
+      paragraphs: [
+        'Congress changed two different things about federal paper money in the 1870s. In 1875 it told the Treasury to begin redeeming United States notes in coin on January 1, 1879. In 1878 it stopped the Treasury from retiring any more of those legal-tender notes. Notes handed in for redemption or otherwise received by the Treasury were to go back into circulation. Holders could exchange paper for coin under the 1875 law while the 1878 law kept the notes in use. [HIST_GREENBACK_RESUMPTION; HIST_GREENBACK_REISSUE]',
+        'The Greenback-Labor platform of 1880 called for the federal government to issue and control both coin and paper currency. Its delegates wanted government-issued legal tender to replace notes issued by national banks. That plank put the authority to issue money at the center of the campaign led by James B. Weaver. [HIST_GREENBACK_PLATFORM; HIST_GREENBACK_WEAVER]'
+      ],
+      image: {
+        src: '/assets/party-history/james-b-weaver.jpg', width: 418, height: 640, sourceId: 'HIST_GREENBACK_WEAVER',
+        alt: 'A bearded James B. Weaver sits in a wooden chair in a three-piece suit.',
+        caption: 'James B. Weaver, the Greenback-Labor nominee in 1880, photographed between 1870 and 1880.',
+        credit: 'Brady-Handy Photograph Collection, Library of Congress', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-national-labor-reform-party', after: '2',
+      slug: 'the-eight-hour-day-at-annapolis', heading: 'The eight-hour day at Annapolis',
+      sourceIds: ['HIST_EIGHT_HOUR_ACT', 'HIST_EIGHT_HOUR_PROCLAMATION', 'HIST_EIGHT_HOUR_MARTIN', 'REF_365'],
+      paragraphs: [
+        'Congress had set an eight-hour day for workers employed by or on behalf of the federal government in 1868. In May 1869, President Ulysses S. Grant directed agencies to preserve daily pay when the law shortened a worker’s day. At the U.S. Naval Academy, a foreman added a worker to shorten shifts in the gas works. Martin, a laborer on the steam-heating side, still regularly worked twelve hours for the same daily pay. [HIST_EIGHT_HOUR_ACT; HIST_EIGHT_HOUR_PROCLAMATION; HIST_EIGHT_HOUR_MARTIN]',
+        'Martin sought compensation for hours beyond eight. The Supreme Court treated the law as a directive to federal officials and held that it gave him no right to extra pay on its own. The dispute gives concrete stakes to the Labor Reform delegates’ demand in 1872 that the federal government secure an eight-hour day for workers hired by its contractors. [HIST_EIGHT_HOUR_MARTIN; REF_365]'
+      ]
+    },
+    {
+      profileId: 'aph-equal-rights-and-national-equal-rights-presidential-tickets', after: 'lockwood-in-1884-and-1888',
+      slug: 'asking-congress-to-count-the-votes', heading: 'Asking Congress to count the votes',
+      sourceIds: ['DIR_024A', 'HIST_LOCKWOOD_PETITION', 'HIST_LOCKWOOD_ELECTORS', 'HIST_LOCKWOOD_PORTRAIT'],
+      paragraphs: [
+        'After the 1884 election, Belva Lockwood petitioned Congress to count votes she said had been cast for her ticket. Senator George F. Hoar presented the petition. In her later account of the campaign, Lockwood reproduced the appeal and recalled complaints about discarded ballots. Her account records what the candidate and her supporters claimed. The congressional proceedings record the appeal itself. [DIR_024A; HIST_LOCKWOOD_PETITION]',
+        'Lockwood also claimed Indiana’s electors had changed their choice to her. The official electoral tally records all 15 Indiana votes for Grover Cleveland and no electoral votes for Lockwood. A voter’s ballot, a state’s popular returns and the votes Congress counts from presidential electors are three different records. The portraits here were made before Lockwood ran for president. [DIR_024A; HIST_LOCKWOOD_ELECTORS; HIST_LOCKWOOD_PORTRAIT]'
+      ],
+      image: {
+        src: '/assets/party-history/belva-lockwood.jpg', width: 640, height: 516, sourceId: 'HIST_LOCKWOOD_PORTRAIT',
+        alt: 'Two views of Belva Lockwood seated in a dark jacket with a lace collar, looking aside and then facing the camera.',
+        caption: 'Two portraits of Belva Lockwood on one negative, photographed between 1865 and 1880.',
+        credit: 'Brady-Handy Photograph Collection, Library of Congress', rights: 'Public domain.'
+      }
+    },
+    {
+      profileId: 'aph-socialist-party-of-america', after: 'war-repression-and-competing-strategies',
+      slug: 'milwaukee-elected-victor-berger-again', heading: 'Milwaukee elected Victor Berger again',
+      sourceIds: ['HIST_BERGER_CONTEST', 'HIST_BERGER_OPINION', 'HIST_BERGER_HOUSE', 'HIST_BERGER_GROUP'],
+      paragraphs: [
+        'Milwaukee voters elected Socialist Victor Berger to the U.S. House in 1918 while he was under indictment under the Espionage Act. After his conviction in 1919, the House refused him the seat on November 10. Wisconsin called a special election. On December 19, Berger won with 24,350 votes to 19,566 for Henry H. Bodenstab, a Republican whom local Democrats endorsed. The House excluded Berger again in January 1920. [HIST_BERGER_CONTEST; HIST_BERGER_HOUSE]',
+        'The criminal case took a separate course. In January 1921 the Supreme Court ruled that Judge Kenesaw Mountain Landis should have stepped aside after the defendants submitted a legally sufficient affidavit of bias. Berger won election in 1922 and returned to the House in 1923. A 1924 photograph shows him with fellow Socialists Bertha Hale White and Eugene V. Debs during that term. [HIST_BERGER_OPINION; HIST_BERGER_HOUSE; HIST_BERGER_GROUP]'
+      ],
+      image: {
+        src: '/assets/party-history/berger-white-debs.jpg', width: 640, height: 519, sourceId: 'HIST_BERGER_GROUP',
+        alt: 'Victor Berger, Bertha Hale White and Eugene V. Debs stand side by side in coats and hats.',
+        caption: 'From left, Victor Berger, Bertha Hale White and Eugene V. Debs on December 13, 1924.',
+        credit: 'National Photo Company Collection, Library of Congress', rights: 'No known restrictions on publication.'
+      }
+    },
+    {
+      profileId: 'aph-national-democratic-party-of-alabama', after: '2',
+      slug: 'two-rules-that-kept-candidates-off-the-ballot', heading: 'Two rules that kept candidates off the ballot',
+      sourceIds: ['LOCAL_088', 'HIST_AL_VOTING_RIGHTS_ACT', 'LOCAL_086'],
+      paragraphs: [
+        'Two rules shaped the party’s 1968 ballot challenge. Alabama’s Garrett Act moved the filing deadline for independent candidates to March 1, before the May meetings that could nominate them. The Supreme Court held that Alabama could not enforce that change without obtaining federal clearance under Section 5 of the Voting Rights Act as it then applied. In Greene County, the probate judge also demanded a second campaign-finance filing from National Democratic Party candidates. He did not require a second filing from the white regular Democratic nominees. The Court found that unequal treatment unconstitutional. [LOCAL_088; HIST_AL_VOTING_RIGHTS_ACT]',
+        'The remedy depended on what voters had been allowed to do. The Court directed that winning party candidates in Etowah, Marengo and Sumter counties receive their offices. In Greene County the party’s candidates had been kept off the ballot, so the Court directed a new election with those names included. The new vote opened county offices to the Black candidates whom the party had organized to elect. [LOCAL_088; LOCAL_086]'
+      ]
+    },
+    {
+      profileId: 'aph-d-c-statehood-party', after: '3',
+      slug: 'two-routes-to-representation', heading: 'Two routes to representation',
+      sourceIds: ['HIST_DC_CONSTITUTION_VOTE', 'HIST_DC_PETITION', 'HIST_DC_REPRESENTATION', 'HIST_DC_RATIFICATION'],
+      paragraphs: [
+        'The statehood campaign gave the District’s 1980 convention initiative a concrete purpose. In 1981 voters elected 45 delegates, five from each ward and five at large. The convention drafted a constitution for a proposed state called New Columbia. On November 2, 1982, District voters approved it by 61,405 votes to 54,964. The District then petitioned Congress for admission. Local approval supplied a constitution for the petition, and admission still required action in Congress. [HIST_DC_CONSTITUTION_VOTE; HIST_DC_PETITION]',
+        'A separate route ran through the states. In 1978 Congress had proposed a federal amendment that would treat the District as a state for representation in Congress, presidential elections and federal constitutional amendments. It needed approval from 38 states within seven years. Only 16 ratified before the deadline in 1985. The admission petition and the proposed amendment therefore depended on different decisions by different governments. [HIST_DC_REPRESENTATION; HIST_DC_RATIFICATION]'
+      ]
+    },
+    {
+      profileId: 'aph-popular-democratic-party-of-puerto-rico-ppd', after: 'episode',
+      slug: 'when-the-governor-went-on-the-ballot', heading: 'When the governor went on the ballot',
+      sourceIds: ['HIST_PR_PINERO', 'HIST_PR_ELECTIVE_ACT', 'HIST_PR_FIRST_RETURNS', 'HIST_PR_SIGNING', 'APH_TER14'],
+      paragraphs: [
+        'In 1946 President Harry S. Truman appointed Jesús T. Piñero governor of Puerto Rico. Piñero had served in Washington as the island’s resident commissioner and supported choosing the governor by election. He stood beside Truman on August 5, 1947, when the president signed the law creating an elective governorship. The act amended Puerto Rico’s existing Organic Act and scheduled the first vote for November 1948. [HIST_PR_PINERO; HIST_PR_ELECTIVE_ACT; HIST_PR_SIGNING]',
+        'On November 2, 1948, voters elected Popular Democratic Party candidate Luis Muñoz Marín. The U.S. Interior Department reported 392,386 votes for him, or 61.2 percent of the votes cast for governor. The election gave the PPD control of the governorship through a territory-wide vote. Four more years passed before the constitution associated with the Commonwealth of Puerto Rico took effect. [HIST_PR_FIRST_RETURNS; HIST_PR_PINERO; APH_TER14]'
+      ],
+      image: {
+        src: '/assets/party-history/puerto-rico-elective-governor-act.jpg', width: 800, height: 631, sourceId: 'HIST_PR_SIGNING',
+        alt: 'President Truman signs the bill at his desk while Jesús T. Piñero and five other people stand behind him.',
+        caption: 'President Truman signs the Elective Governor Act on August 5, 1947. Jesús T. Piñero is second from right.',
+        credit: 'Abbie Rowe, National Park Service, Harry S. Truman Presidential Library & Museum', rights: 'Public domain.'
       }
     }
   ];
