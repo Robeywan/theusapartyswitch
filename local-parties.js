@@ -2034,6 +2034,222 @@
       "kind": "Archival photograph",
       "url": "https://commons.wikimedia.org/wiki/File:1923_BBQ_to_celebrate_the_inauguration_of_Oklahoma_Governor_Jack_Walton.jpg",
       "description": "The archived photograph shows a crowd at the barbecue and a stand marked ‘COFFEE.’ The item record credits the original to the state of Oklahoma."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_CHARTER_HISTORY",
+      "title": "Chicago’s municipal reorganization in the 1870s",
+      "publisher": "Josiah Seymour Currey, digitized by the Internet Archive",
+      "kind": "Historical account, published 1912",
+      "url": "https://archive.org/details/chicagoitshistor02curr/page/n354/mode/2up",
+      "description": "Chapter 36 follows the elections of Colvin, Hoyne and Heath and recounts the dispute over the mayoralty after Chicago changed its charter."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_ADDRESS",
+      "title": "Harvey Doolittle Colvin’s inaugural address, 1873",
+      "publisher": "Chicago Public Library",
+      "kind": "Municipal address",
+      "url": "https://www.chipublib.org/mayor-harvey-doolittle-colvin-inaugural-address-1873/",
+      "description": "The new mayor describes how the election turned on whether to enforce, repeal or change Sunday prohibitions."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_HESING",
+      "title": "‘The People’s Party,’ Political History of Chicago",
+      "publisher": "M. L. Ahern, digitized by the Internet Archive",
+      "kind": "Near-contemporary political history",
+      "url": "https://archive.org/details/politicalhistory00aher/page/n42/mode/2up",
+      "description": "The chapter lists the convention’s organizers and describes the platform adopted by the People’s Party in 1873."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_HOYNE",
+      "title": "Thomas Hoyne and Chicago’s disputed mayoral election",
+      "publisher": "Chicago Public Library",
+      "kind": "Municipal biography",
+      "url": "https://www.chipublib.org/mayor-elect-thomas-hoyne-biography/",
+      "description": "Explains the change to the election calendar and the standoff between the sitting mayor and Hoyne in 1876."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_HEATH",
+      "title": "Monroe Heath’s inaugural address, 1876",
+      "publisher": "Chicago Public Library",
+      "kind": "Municipal address",
+      "url": "https://www.chipublib.org/mayor-monroe-heath-inaugural-address-1876/",
+      "description": "Heath addresses the council after taking office and describes the recent uncertainty over who could act as mayor."
+    },
+    {
+      "id": "LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT",
+      "title": "Portrait of Harvey Doolittle Colvin",
+      "publisher": "Wikimedia Commons",
+      "kind": "Archival portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:HarveyColvin(ChicagoMayor).jpg",
+      "description": "The archival reproduction shows the mayor who took office after the People’s Party victory. The catalog does not identify the photographer or date of the original portrait."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_GRANGE",
+      "title": "A Gift From the Grange",
+      "publisher": "Wisconsin Historical Society",
+      "kind": "Museum collection essay",
+      "url": "https://wisconsinhistory.org/wishistory-stories-updates/granger-gourd-199353/",
+      "description": "Explains the farmers’ movement and Taylor’s Reform candidacy through a presentation gourd made by members of the Kansas Grange."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_TAYLOR",
+      "title": "Governor William Robert Taylor",
+      "publisher": "National Governors Association",
+      "kind": "Officeholder biography",
+      "url": "https://www.nga.org/governor/william-r-taylor/",
+      "description": "Describes Taylor’s farming and political career, his 1873 Reform-Democratic campaign and the railroad legislation of his administration."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_RETURNS",
+      "title": "Wisconsin Blue Book, gubernatorial election returns",
+      "publisher": "Wisconsin Legislative Reference Bureau",
+      "kind": "Official statistical reference",
+      "url": "https://www.wistatedocuments.org/digital/api/collection/p267601coll4/id/26778/download#page=27",
+      "description": "The state’s reference table lists the 1873 and 1875 candidates and vote totals, with Taylor recorded as a Democrat."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_COURT",
+      "title": "Edward G. Ryan and the Potter Law",
+      "publisher": "Wisconsin Court System",
+      "kind": "State court history",
+      "url": "https://www.wicourts.gov/courts/history/article19.htm",
+      "description": "Explains the railroad-rate dispute and the Wisconsin Supreme Court’s reasoning about corporate charters."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_PEIK",
+      "title": "Peik v. Chicago & Northwestern Railway Co., 94 U.S. 164",
+      "publisher": "United States Reports, U.S. Government Publishing Office",
+      "kind": "U.S. Supreme Court opinion",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-94/pdf/USREPORTS-94-164.pdf",
+      "description": "Prints the statute’s dispute over maximum charges and the U.S. Supreme Court’s decision in one of the Granger Cases."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_COLUMBIA",
+      "title": "Wisconsin as a State, in History of Columbia County, Wisconsin",
+      "publisher": "Western Historical Company, digitized by the Library of Congress",
+      "kind": "Near-contemporary state history, published 1880",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofcolumbi00butt/historyofcolumbi00butt.pdf#page=101",
+      "description": "The state history describes the 1875 split result and the legislature’s subsequent change to railroad regulation."
+    },
+    {
+      "id": "LOCAL_WI_REFORM_TAYLOR_PORTRAIT",
+      "title": "Portrait of Wisconsin governor William Robert Taylor",
+      "publisher": "Wisconsin Historical Society, via Wikimedia Commons",
+      "kind": "Archival portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Robert_Taylor.jpg",
+      "description": "The Wisconsin Historical Society’s portrait of Taylor is cataloged as circa 1875."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_JUNE_NEWS",
+      "title": "Charleston Daily News coverage of the Union Reform convention",
+      "publisher": "Historical Newspapers of South Carolina, University of South Carolina Libraries",
+      "kind": "Contemporary newspaper, June 25, 1870",
+      "url": "https://historicnewspapers.sc.edu/lccn/sn84026994/1870-06-25/ed-1/seq-1/",
+      "description": "Contemporary reports and partisan reactions to the coalition’s platform and nominees."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_TICKET",
+      "title": "The Union Reform ticket and September canvass",
+      "publisher": "Charleston Daily News, Historical Newspapers of South Carolina",
+      "kind": "Contemporary newspaper, September 10, 1870",
+      "url": "https://historicnewspapers.sc.edu/lccn/sn84026994/1870-09-10/ed-1/seq-2/",
+      "description": "Names the candidates for governor and lieutenant governor and lists public meetings they were scheduled to address."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_WILLIAMS",
+      "title": "The Great South Carolina Ku Klux Klan Trials, 1871–1872",
+      "publisher": "Lou Falkner Williams, University of Georgia Press, digitized by the University of Florida",
+      "kind": "Historical scholarship",
+      "url": "https://ufdcimages.uflib.ufl.edu/AA/00/03/79/84/00001/greatsouthcaroli00will.pdf#page=39",
+      "description": "Discusses the formation of the coalition, its appeal to Black voters and the limits of its approach to racial equality."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_APPEAL",
+      "title": "An appeal to voters for the Union Reform ticket",
+      "publisher": "Daily Phoenix, Historical Newspapers of South Carolina",
+      "kind": "Contemporary newspaper, October 11, 1870",
+      "url": "https://historicnewspapers.sc.edu/lccn/sn84027008/1870-10-11/ed-1/seq-4/",
+      "description": "A partisan appeal in the Columbia newspaper argues for voting for Carpenter and for a coalition across racial lines."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_RETURNS",
+      "title": "South Carolina Senate Journal, 1870 gubernatorial election returns",
+      "publisher": "South Carolina Senate, digitized copy at Carolana",
+      "kind": "Official election returns printed November 23, 1870",
+      "url": "https://www.carolana.com/SC/Legislators/Documents/Journal_of_the_Senate_of_the_State_of_South_Carolina_1870_1871.pdf#page=24",
+      "description": "The journal reproduces the secretary of state’s county and statewide returns for Scott and Carpenter and records the result."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_BUTLER_BIO",
+      "title": "Matthew Calbraith Butler in the Congressional Biographical Directory",
+      "publisher": "Biographical Directory of the United States Congress, reproduced by Dickinson College",
+      "kind": "Officeholder biography",
+      "url": "https://hd.housedivided.dickinson.edu/node/23761",
+      "description": "Records Butler’s Confederate military service and subsequent terms in the United States Senate."
+    },
+    {
+      "id": "LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT",
+      "title": "Matthew C. Butler in the United States Senate",
+      "publisher": "Thomas C. Seidle’s 1894 volume, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Butler_as_senator.jpg",
+      "description": "The picture was reproduced in Thomas C. Seidle’s 1894 collection of photographs of American political figures."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_MORRISON",
+      "title": "Chep Morrison",
+      "publisher": "Glen Jeansonne and David Luhrssen, 64 Parishes",
+      "kind": "Historical encyclopedia",
+      "url": "https://64parishes.org/entry/chep-morrison",
+      "description": "Follows the 1946 campaign, the mayor’s new organization, his administration, and his departure for the Organization of American States."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_MORRISON_BIO",
+      "title": "DeLesseps Story Morrison in the Dictionary of Louisiana Biography",
+      "publisher": "Louisiana Historical Association",
+      "kind": "Historical biography",
+      "url": "https://www.lahistory.org/resources/dictionary-louisiana-biography/dictionary-of-louisiana-biography-m/",
+      "description": "The Morrison entry gives a chronology of his mayoral campaigns, the organization of the Crescent City Democratic Association and his later diplomatic service."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_1946_REPORT",
+      "title": "Morrison defeats Maestri in New Orleans",
+      "publisher": "Medford Mail Tribune, Historic Oregon Newspapers",
+      "kind": "Contemporary election report, January 23, 1946",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1946-01-23/ed-1/seq-2/ocr/",
+      "description": "A United Press dispatch reports the result of the Democratic primary and identifies the totals available at the time as unofficial."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_PARKER",
+      "title": "The Morrison Era: Reform Politics in New Orleans",
+      "publisher": "Joseph B. Parker, Pelican Publishing, via Google Books",
+      "kind": "Political history and book preview",
+      "url": "https://books.google.com/books?id=KrmjEAAAQBAJ&printsec=frontcover",
+      "description": "Traces the association’s organization and Morrison’s mayoral tenure within the broader history of reform politics in New Orleans."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_LETTERHEAD",
+      "title": "Chep Morrison’s 1950 reelection campaign letterhead",
+      "publisher": "Chep Morrison reelection campaign, via Wikimedia Commons",
+      "kind": "Archival campaign print",
+      "url": "https://commons.wikimedia.org/wiki/File:Re-Elect_Chep_Morrison_1950_Letterhead.jpg",
+      "description": "The campaign asks voters to support the complete ticket, lists district candidates and illustrates street-paving work."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_CHARTER",
+      "title": "New Orleans Incorporated, the 1954 Home Rule Charter",
+      "publisher": "City Archives & Special Collections, New Orleans Public Library",
+      "kind": "Municipal archives exhibit",
+      "url": "https://nolacityarchives.org/2024/02/28/new-orleans-incorporated/",
+      "description": "The city’s exhibit describes the charter campaign and documents the May 1, 1954, inauguration of the charter and the newly elected City Council."
+    },
+    {
+      "id": "LOCAL_LA_CRESCENT_WHITE_HOUSE",
+      "title": "DeLesseps S. Morrison at the White House, June 13, 1961",
+      "publisher": "Robert L. Knudsen, John F. Kennedy Presidential Library and Museum, via Wikimedia Commons",
+      "kind": "Official White House photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Chep_Morrison_1961.jpg",
+      "description": "White House photograph KN-C18060 identifies Morrison as mayor and ambassador-designate to the Organization of American States."
     }
   ];
   const additions = [
@@ -4253,6 +4469,293 @@
       },
       "coverage": {
         "stateCodes": ["OK"]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-chicago",
+      "title": "People’s Party of Chicago",
+      "aliases": [
+        "Chicago People’s Party",
+        "Colvin’s People’s Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1873 election and the Colvin administration, 1873–1876",
+      "scopeLabel": "Illinois · Chicago municipal ticket",
+      "summary": "Chicago’s People’s Party won the mayoralty in 1873 on a promise to change Sunday-closing rules. A dispute over the city’s new charter later left two men claiming the mayor’s office.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-chicago-sunday-closing-and-the-1873-election",
+          "heading": "Sunday closing and the 1873 election",
+          "paragraphs": [
+            "A dispute over opening saloons on Sundays split Chicago’s post-fire electorate. The Common Council’s prohibitions had often gone unenforced. The People’s ticket backed Harvey Doolittle Colvin, who called for repeal or modification of the rules. Anton C. Hesing helped organize the convention that put the ticket in the field. On November 4, 1873, Colvin defeated acting mayor Lester Legrand Bond, the candidate of the Union ticket. [LOCAL_FIRE_POLITICS; LOCAL_CHI_PEOPLES_ADDRESS; LOCAL_CHI_PEOPLES_HESING]"
+          ],
+          "image": {
+            "src": "/assets/party-history/harvey-colvin.jpg",
+            "width": 175,
+            "height": 215,
+            "sourceId": "LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT",
+            "alt": "Harvey Doolittle Colvin, with a full white beard and flowers in his coat lapel.",
+            "caption": "Harvey Doolittle Colvin, elected mayor of Chicago on the People’s Party ticket in 1873.",
+            "credit": "Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-chicago-the-case-for-changing-the-rules",
+          "heading": "The case for changing the rules",
+          "paragraphs": [
+            "In his inaugural address Colvin told the council that enforcement had become unpopular and read his election as a mandate to change the ordinances. He argued that the city could protect worship from disturbance while relaxing the prohibitions. The address is the winning candidate’s account of the result, and it shows how an argument about city licensing could organize an election. The surviving portrait is reproduced without a date for the original. [LOCAL_CHI_PEOPLES_ADDRESS; LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-chicago-a-disputed-mayoralty",
+          "heading": "A disputed mayoralty",
+          "paragraphs": [
+            "In 1875 Chicago adopted the Illinois Cities and Villages Act. Its new election calendar extended Colvin’s term into 1876. Thomas Hoyne won a mayoral vote that spring, with support from the council, but Colvin disputed its validity and stayed in office. A new election brought Monroe Heath to City Hall that summer. Heath’s inaugural address and the city’s mayoral records preserve accounts of the uncertainty over who could act as mayor. [LOCAL_CHI_PEOPLES_CHARTER_HISTORY; LOCAL_CHI_PEOPLES_HOYNE; LOCAL_CHI_PEOPLES_HEATH]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_FIRE_POLITICS",
+        "LOCAL_CHI_PEOPLES_ADDRESS",
+        "LOCAL_CHI_PEOPLES_HESING",
+        "LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT",
+        "LOCAL_CHI_PEOPLES_CHARTER_HISTORY",
+        "LOCAL_CHI_PEOPLES_HOYNE",
+        "LOCAL_CHI_PEOPLES_HEATH"
+      ],
+      "relatedIds": [
+        "aph-fireproof-party-of-chicago",
+        "aph-peoples-party-of-san-francisco",
+        "aph-city-reform-association-of-baltimore"
+      ],
+      "timelineYear": 1873,
+      "indexedPeriod": {
+        "from": 1873,
+        "to": 1876
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-reform-party-of-wisconsin",
+      "title": "Reform Party of Wisconsin",
+      "aliases": [
+        "Wisconsin Reform Party of 1873",
+        "Wisconsin Reform-Democratic ticket",
+        "Democratic-Liberal-Reform ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1873 and 1875 elections, with the 1874 railroad law",
+      "scopeLabel": "Wisconsin · Statewide fusion ticket",
+      "summary": "A Reform coalition headed by Democrat William Robert Taylor won the Wisconsin governorship in 1873. Farmers’ demands for cheaper and fairer shipping helped make railroad regulation the defining issue of its time in office.",
+      "sections": [
+        {
+          "id": "aph-reform-party-of-wisconsin-a-coalition-around-william-robert-taylor",
+          "heading": "A coalition around William Robert Taylor",
+          "paragraphs": [
+            "Democrats, Liberal Republicans and allies in the farmers’ Grange movement supported Taylor, a Dane County farmer and former state legislator. He took 81,599 votes to Republican governor Cadwallader C. Washburn’s 66,224 in 1873. Wisconsin’s later Blue Book files Taylor under the Democratic label. Descriptions of the campaign use the Reform name to identify the wider coalition behind that candidacy. [LOCAL_WI_REFORM_GRANGE; LOCAL_WI_REFORM_TAYLOR; LOCAL_WI_REFORM_RETURNS; LOCAL_WI_REFORM_TAYLOR_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-robert-taylor.jpg",
+            "width": 373,
+            "height": 417,
+            "sourceId": "LOCAL_WI_REFORM_TAYLOR_PORTRAIT",
+            "alt": "William Robert Taylor in a dark coat and bow tie, with a white chin beard.",
+            "caption": "William Robert Taylor, the Reform coalition’s candidate for governor, in a portrait dated circa 1875.",
+            "credit": "Wisconsin Historical Society, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-reform-party-of-wisconsin-railroad-rates-and-the-potter-law",
+          "heading": "Railroad rates and the Potter Law",
+          "paragraphs": [
+            "The legislature enacted the Potter Law in 1874, setting maximum freight and passenger charges. Railroad companies contested the restrictions, arguing that their charters protected their power to set rates. Wisconsin’s Supreme Court relied on the state constitution’s reservation of power to change corporate charters. In Peik, the United States Supreme Court also upheld Wisconsin’s authority to set maximum rates under the circumstances of those cases. [LOCAL_WI_REFORM_COURT; LOCAL_WI_REFORM_PEIK]"
+          ]
+        },
+        {
+          "id": "aph-reform-party-of-wisconsin-the-1875-election-and-the-rates",
+          "heading": "The 1875 election and the rates",
+          "paragraphs": [
+            "In 1875 Republican Harrison Ludington defeated Taylor by 841 votes, even as most of the other statewide Reform candidates won. The next legislature rolled back the 1874 rate controls. The two elections show how the Reform coalition could win several offices in the same year that it lost the governorship, leaving the future of railroad regulation to a changed balance of power. [LOCAL_WI_REFORM_RETURNS; LOCAL_WI_REFORM_COLUMBIA; LOCAL_WI_REFORM_COURT]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WI_REFORM_GRANGE",
+        "LOCAL_WI_REFORM_TAYLOR",
+        "LOCAL_WI_REFORM_RETURNS",
+        "LOCAL_WI_REFORM_TAYLOR_PORTRAIT",
+        "LOCAL_WI_REFORM_COURT",
+        "LOCAL_WI_REFORM_PEIK",
+        "LOCAL_WI_REFORM_COLUMBIA"
+      ],
+      "relatedIds": [
+        "aph-anti-monopoly-party",
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-progressive-party-of-wisconsin"
+      ],
+      "timelineYear": 1873,
+      "indexedPeriod": {
+        "from": 1873,
+        "to": 1876
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-union-reform-party-of-south-carolina",
+      "title": "Union Reform Party of South Carolina",
+      "aliases": [
+        "South Carolina Union Reform Party",
+        "Carpenter and Butler ticket"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1870 Reconstruction election",
+      "scopeLabel": "South Carolina · Statewide Reconstruction coalition",
+      "summary": "South Carolina’s Union Reform Party brought Democratic conservatives and dissenting Republicans together in 1870. Its ticket challenged Republican governor Robert Kingston Scott and tried to win some of the Black voters who had helped build the Republican majority.",
+      "sections": [
+        {
+          "id": "aph-union-reform-party-of-south-carolina-a-coalition-in-reconstruction",
+          "heading": "A coalition in Reconstruction",
+          "paragraphs": [
+            "At its June 1870 convention in Columbia, the coalition accepted the legal framework of Reconstruction and presented itself as a reform alternative to the state’s Republican administration. It nominated Republican circuit judge Richard B. Carpenter for governor and former Confederate officer Matthew Calbraith Butler for lieutenant governor. Its September canvass advertised joint appearances in places including Florence and Marion. [LOCAL_SC_UNION_REFORM_JUNE_NEWS; LOCAL_SC_UNION_REFORM_TICKET; LOCAL_SC_UNION_REFORM_WILLIAMS; LOCAL_SC_UNION_REFORM_BUTLER_BIO]"
+          ]
+        },
+        {
+          "id": "aph-union-reform-party-of-south-carolina-the-appeal-to-black-voters",
+          "heading": "The appeal to Black voters",
+          "paragraphs": [
+            "Reform speakers attacked alleged corruption and high taxes and sought support from Black voters. A partisan appeal in Columbia’s Daily Phoenix argued that Black and white voters had shared interests and urged them to back Carpenter. Historian Lou Falkner Williams describes the coalition’s campaign as an effort to break Republican loyalty that still accommodated white conservative resistance to racial equality. [LOCAL_SC_UNION_REFORM_APPEAL; LOCAL_SC_UNION_REFORM_WILLIAMS]"
+          ]
+        },
+        {
+          "id": "aph-union-reform-party-of-south-carolina-the-returns-and-butler-s-later-career",
+          "heading": "The returns and Butler’s later career",
+          "paragraphs": [
+            "The official returns printed by the state Senate gave Scott 85,071 votes and Carpenter 51,537. The coalition failed to unseat the Republican administration. Butler later represented South Carolina in the United States Senate from 1877 to 1895. The portrait is from the later Senate years, when he was a Democrat in Congress. [LOCAL_SC_UNION_REFORM_RETURNS; LOCAL_SC_UNION_REFORM_BUTLER_BIO; LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/matthew-calbraith-butler.jpg",
+            "width": 918,
+            "height": 1222,
+            "sourceId": "LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT",
+            "alt": "Matthew Calbraith Butler in a dark coat and tie, with a white mustache.",
+            "caption": "Matthew Calbraith Butler, the 1870 Union Reform candidate for lieutenant governor, in a portrait published in 1894 during his U.S. Senate service.",
+            "credit": "Thomas C. Seidle’s collection, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_SC_UNION_REFORM_JUNE_NEWS",
+        "LOCAL_SC_UNION_REFORM_TICKET",
+        "LOCAL_SC_UNION_REFORM_WILLIAMS",
+        "LOCAL_SC_UNION_REFORM_BUTLER_BIO",
+        "LOCAL_SC_UNION_REFORM_APPEAL",
+        "LOCAL_SC_UNION_REFORM_RETURNS",
+        "LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT"
+      ],
+      "relatedIds": [
+        "aph-southern-unionists-and-reconstruction-republican-organizations",
+        "aph-conservative-party-of-virginia"
+      ],
+      "timelineYear": 1870,
+      "indexedPeriod": {
+        "from": 1870,
+        "to": 1870
+      },
+      "coverage": {
+        "stateCodes": [
+          "SC"
+        ]
+      }
+    },
+    {
+      "id": "aph-crescent-city-democratic-association-of-new-orleans",
+      "title": "Crescent City Democratic Association of New Orleans",
+      "aliases": [
+        "Crescent City Democratic Association",
+        "CCDA",
+        "Chep Morrison’s organization"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "Founded in 1946 during the Morrison mayoral era, 1946–1961",
+      "scopeLabel": "Louisiana · New Orleans organization active in Democratic primaries",
+      "summary": "After winning the 1946 New Orleans mayoral primary, Chep Morrison built the Crescent City Democratic Association. It recruited slates for city elections and used appointments to keep supporters organized.",
+      "sections": [
+        {
+          "id": "aph-crescent-city-democratic-association-of-new-orleans-from-reform-campaign-to-city-organization",
+          "heading": "From reform campaign to city organization",
+          "paragraphs": [
+            "DeLesseps Story ‘Chep’ Morrison defeated Mayor Robert S. Maestri in the January 1946 Democratic primary with backing from groups including veterans, women, Black voters and business leaders. Women marched with brooms on Canal Street to dramatize his promise to clean up City Hall. Once in office he formed the Crescent City Democratic Association, which coordinated candidates and distributed patronage during his mayoralty. [LOCAL_LA_CRESCENT_1946_REPORT; LOCAL_LA_CRESCENT_MORRISON; LOCAL_LA_CRESCENT_MORRISON_BIO; LOCAL_LA_CRESCENT_PARKER]"
+          ]
+        },
+        {
+          "id": "aph-crescent-city-democratic-association-of-new-orleans-the-entire-ticket-on-one-letterhead",
+          "heading": "The entire ticket on one letterhead",
+          "paragraphs": [
+            "The 1950 reelection letterhead asked voters to support Morrison and his entire slate. It paired pictures of street-paving crews with names for the Commission Council and assessor. The first district list shows T. S. Fitzpatrick and Charles P. Collins, and the second shows Victor H. Schiro and Henry Grelle. The print shows how Morrison’s campaign tied public improvements to races farther down the ticket. [LOCAL_LA_CRESCENT_LETTERHEAD; LOCAL_LA_CRESCENT_PARKER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chep-morrison-1950-letterhead.jpg",
+            "width": 1280,
+            "height": 415,
+            "sourceId": "LOCAL_LA_CRESCENT_LETTERHEAD",
+            "alt": "Illustrated 1950 letterhead asks voters to reelect Mayor Chep Morrison and vote the entire ticket. A list of district candidates appears next to drawings of street-paving work.",
+            "caption": "Morrison’s 1950 reelection letterhead urged a vote for the entire ticket. The illustration presents street paving alongside the slate of district candidates.",
+            "credit": "Chep Morrison reelection campaign, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-crescent-city-democratic-association-of-new-orleans-a-new-charter-and-the-end-of-morrison-s-mayoralty",
+          "heading": "A new charter and the end of Morrison’s mayoralty",
+          "paragraphs": [
+            "New Orleans inaugurated a new home rule charter and City Council on May 1, 1954. The charter shifted municipal government from a commission arrangement to a mayor–council system. Morrison cultivated Black civic leaders and expanded some city hiring, while drawing criticism for his response to school desegregation. The local organization remained centered on city politics even as he ran unsuccessfully for governor. [LOCAL_LA_CRESCENT_CHARTER; LOCAL_LA_CRESCENT_MORRISON; LOCAL_LA_CRESCENT_MORRISON_BIO]",
+            "Morrison left the mayoralty in 1961 when President John F. Kennedy appointed him ambassador to the Organization of American States. The White House photograph shows him in June as ambassador-designate. Schiro, who appears on the 1950 letterhead, succeeded him as mayor. [LOCAL_LA_CRESCENT_MORRISON_BIO; LOCAL_LA_CRESCENT_WHITE_HOUSE; LOCAL_LA_CRESCENT_LETTERHEAD]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chep-morrison-1961.jpg",
+            "width": 411,
+            "height": 418,
+            "sourceId": "LOCAL_LA_CRESCENT_WHITE_HOUSE",
+            "alt": "Chep Morrison in a blue suit and red tie, seated beside a green telephone in the Oval Office.",
+            "caption": "Chep Morrison at the White House on June 13, 1961, as ambassador-designate to the Organization of American States.",
+            "credit": "Robert L. Knudsen, John F. Kennedy Presidential Library and Museum, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_LA_CRESCENT_1946_REPORT",
+        "LOCAL_LA_CRESCENT_MORRISON",
+        "LOCAL_LA_CRESCENT_MORRISON_BIO",
+        "LOCAL_LA_CRESCENT_PARKER",
+        "LOCAL_LA_CRESCENT_LETTERHEAD",
+        "LOCAL_LA_CRESCENT_CHARTER",
+        "LOCAL_LA_CRESCENT_WHITE_HOUSE"
+      ],
+      "relatedIds": [
+        "aph-citizens-league-of-new-orleans",
+        "aph-citizens-charter-association-of-dallas"
+      ],
+      "timelineYear": 1946,
+      "indexedPeriod": {
+        "from": 1946,
+        "to": 1961
+      },
+      "coverage": {
+        "stateCodes": [
+          "LA"
+        ]
       }
     }
   ];

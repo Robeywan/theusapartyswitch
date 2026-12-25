@@ -771,5 +771,59 @@
     "license": "Public domain in the United States.",
     "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:We_Can_Do_It!.jpg#Licensing",
     "description": "J. Howard Miller designed this wartime production poster for Westinghouse in 1942. 960×1242 archive image."
+  },
+  {
+    "file": "party-history/harvey-colvin.jpg",
+    "title": "Portrait of Harvey Doolittle Colvin",
+    "creator": "Photographer unidentified",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HarveyColvin(ChicagoMayor).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/HarveyColvin%28ChicagoMayor%29.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:HarveyColvin(ChicagoMayor).jpg#Licensing",
+    "description": "The archival reproduction shows the mayor who took office after the People’s Party victory. The catalog does not identify the photographer or date of the original portrait."
+  },
+  {
+    "file": "party-history/william-robert-taylor.jpg",
+    "title": "Portrait of Wisconsin governor William Robert Taylor",
+    "creator": "Artist unidentified",
+    "date": "Circa 1875",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Robert_Taylor.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/William_Robert_Taylor.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:William_Robert_Taylor.jpg#Licensing",
+    "description": "The Wisconsin Historical Society’s portrait of Taylor is cataloged as circa 1875."
+  },
+  {
+    "file": "party-history/matthew-calbraith-butler.jpg",
+    "title": "Matthew C. Butler in the United States Senate",
+    "creator": "Photographer unidentified",
+    "date": "Published in 1894",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butler_as_senator.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Butler_as_senator.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Butler_as_senator.jpg",
+    "description": "The picture was reproduced in Thomas C. Seidle’s 1894 collection of photographs of American political figures."
+  },
+  {
+    "file": "party-history/chep-morrison-1950-letterhead.jpg",
+    "title": "Chep Morrison’s 1950 reelection campaign letterhead",
+    "creator": "Uncredited artist for the Chep Morrison reelection campaign",
+    "date": "1950",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Re-Elect_Chep_Morrison_1950_Letterhead.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Re-Elect_Chep_Morrison_1950_Letterhead.jpg/1280px-Re-Elect_Chep_Morrison_1950_Letterhead.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Re-Elect_Chep_Morrison_1950_Letterhead.jpg",
+    "description": "The campaign asks voters to support the complete ticket, lists district candidates and illustrates street-paving work."
+  },
+  {
+    "file": "party-history/chep-morrison-1961.jpg",
+    "title": "DeLesseps S. Morrison at the White House, June 13, 1961",
+    "creator": "Robert L. Knudsen, White House photographer",
+    "date": "June 13, 1961",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chep_Morrison_1961.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chep_Morrison_1961.jpg",
+    "license": "Public domain in the United States.",
+    "rightsSourceUrl": "https://commons.wikimedia.org/wiki/File:Chep_Morrison_1961.jpg",
+    "description": "White House photograph KN-C18060 identifies Morrison as mayor and ambassador-designate to the Organization of American States."
   }
 ]

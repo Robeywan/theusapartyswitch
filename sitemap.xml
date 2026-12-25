@@ -41,6 +41,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-conservative-party-of-virginia.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-constitutional-union-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-constitutionalists-of-pennsylvania.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-crescent-city-democratic-association-of-new-orleans.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-d-c-statehood-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-democratic-party-institutional-origins.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-democratic-republican-party-or-jeffersonian-republicans.html</loc></url>
@@ -112,6 +113,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peace-and-freedom-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-people-s-party-of-utah-territory.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-independent-party-of-california.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-chicago.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-san-francisco.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-the-1970s.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-or-populist-party.html</loc></url>
@@ -136,6 +138,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-readjuster-party-of-virginia.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-reform-national-reform-and-national-liberal-parties-in-the-hawaiian-kingdom.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-reform-party-of-the-united-states.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-reform-party-of-wisconsin.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-relief-and-anti-relief-parties-of-kentucky.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-republican-moderate-party-of-alaska.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-republican-party-institutional-origins.html</loc></url>
@@ -167,6 +170,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-party-of-1936.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-party-of-puerto-rico-alliance-and-liberal-successors.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-reform-party-of-south-carolina.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-union-republican-party-of-delaware.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-united-citizens-party-of-south-carolina.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-united-labor-party-and-the-henry-george-coalition.html</loc></url>
@@ -1279,6 +1283,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_ACT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_POLICE_CASE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_BAL_REFORM_VOTING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_ADDRESS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_CHARTER_HISTORY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_COLVIN_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_HEATH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_HESING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CHI_PEOPLES_HOYNE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ADDICKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_BALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_PORTRAIT.html</loc></url>
@@ -1296,6 +1306,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_TEXT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CONSTITUTIONS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_1946_REPORT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_CHARTER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_LETTERHEAD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_MORRISON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_MORRISON_BIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_PARKER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_WHITE_HOUSE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_ALEXANDER_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_CAMPAIGN_CARD.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_GGO_ELECTION_ROSTER.html</loc></url>
@@ -1323,6 +1340,20 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_PUBLIC_WORKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_KEYSTONE_TENER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_LINCOLN_VOTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_APPEAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_BUTLER_BIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_JUNE_NEWS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_TICKET.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_WILLIAMS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_COLUMBIA.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_COURT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_GRANGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_PEIK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_TAYLOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_TAYLOR_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_adams.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_bharrison.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_buchanan.html</loc></url>
@@ -2116,6 +2147,8 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-174.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-175.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-176.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-177.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-178.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-18.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-19.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-2.html</loc></url>

@@ -137,3 +137,11 @@ The directory adds four profiles, 31 historical source records and four credited
 The rendered release suite runs 156 axe scans at 1,366 and 320 CSS pixels. The interaction checks switch every period, decode the three assigned images, verify their dimensions and layout, and follow an image citation by keyboard. The script-disabled journeys follow the Baltimore directory record and the 1959 gallery through their image records and backlinks. Axe identified 61 incomplete rule results for human review across the suite, including shared layered-background contrast and label checks.
 
 Visual review covered the default gallery in both viewports, the first period’s portrait and focus treatment, and the new Baltimore and Philadelphia profile figures. The alternatives were compared with the archival images and their catalog records. The gallery has visible captions, descriptive records and license links for the two Creative Commons photographs. Native screen-reader and physical-device checks remain open. Narrator stayed off.
+
+## Chicago, Wisconsin, South Carolina and New Orleans profiles
+
+Four new directory profiles have seven citations apiece, drawing on 27 additional source records and one existing record. Five archival figures have contextual alternatives, visible captions and provenance. The site checks verified 2,530 HTML pages, 24 public datasets, 1,778 source records and 181 profiles.
+
+Chromium and axe ran 166 scans across the 1,366 and 320 CSS pixel viewports with zero reported violations. The suite decoded all five figures, checked the Morrison campaign credit by keyboard in the interactive directory, and followed its credit and backlink with JavaScript disabled. Axe returned 63 incomplete rule results for human review, including shared contrast and label checks. The public plugin passed nine protocol tests and 21 browser accessibility cases.
+
+All five alternatives were checked against the images and archival records. Visual review covered the Morrison letterhead at both widths and the Taylor and Butler portraits at 320 CSS pixels. All four new profiles reflowed with increased text spacing at 320 CSS pixels and with 200 percent text sizing at 683 CSS pixels. Native screen-reader and physical-device checks remain open. Narrator stayed off.

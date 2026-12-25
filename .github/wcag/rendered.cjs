@@ -50,7 +50,8 @@ const archiveViews = new Map([
   ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']],
   ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']],
   ['Pennsylvania Capitol dedication', ['aph-lincoln-party-of-pennsylvania', 'LOCAL_PA_CAPITOL_PHOTO']],
-  ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']]
+  ['Walton inaugural barbecue', ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'LOCAL_OK_FLRL_BARBECUE_PHOTO']],
+  ['Morrison campaign letterhead', ['aph-crescent-city-democratic-association-of-new-orleans', 'LOCAL_LA_CRESCENT_LETTERHEAD']]
 ]);
 const interactive = [
   ['timeline', '/#y=1964', '#map-heading'],
@@ -98,7 +99,11 @@ const historySections = [
   ['aph-city-reform-association-of-baltimore', 'a-new-board-and-a-reform-slate'],
   ['aph-good-government-organization-of-los-angeles', 'the-first-mayoral-vote-for-women'],
   ['aph-keystone-party-of-pennsylvania', 'the-fusion-that-won-philadelphia'],
-  ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'winning-the-democratic-primary']
+  ['aph-farmer-labor-reconstruction-league-of-oklahoma', 'winning-the-democratic-primary'],
+  ['aph-peoples-party-of-chicago', 'sunday-closing-and-the-1873-election'],
+  ['aph-reform-party-of-wisconsin', 'railroad-rates-and-the-potter-law'],
+  ['aph-union-reform-party-of-south-carolina', 'the-returns-and-butler-s-later-career'],
+  ['aph-crescent-city-democratic-association-of-new-orleans', 'the-entire-ticket-on-one-letterhead']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -413,10 +418,8 @@ async function exercise(page, name, label) {
     await focusIs(page, '#sources-title');
   } else if (archiveViews.has(name)) {
     const [id, sourceId] = archiveViews.get(name);
-    const credit = '#party-profile .profile-archive a';
-    await page.locator(credit).focus();
-    await focusIs(page, credit);
-    await page.keyboard.press('Enter');
+    const credit = '#party-profile .profile-archive a[href="/atlas/sources/' + sourceId + '.html"]';
+    await press(page, credit);
     await page.waitForURL(url => url.pathname === '/atlas/sources/' + sourceId + '.html');
     await visible(page, 'main a[href="/atlas/parties/' + id + '.html"]');
   } else if (name === 'guide') {
@@ -533,6 +536,20 @@ async function noScripts(page, origin, width) {
   await page.locator('main .profile-archive a[href="/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html"]').press('Enter');
   await page.waitForURL(origin + '/atlas/sources/LOCAL_BAL_BROWN_PORTRAIT.html');
   await visible(page, 'main a[href="' + baltimore + '"]');
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').press('Enter');
+  const crescentCity = '/atlas/parties/aph-crescent-city-democratic-association-of-new-orleans.html';
+  const crescentCityEntry = await visible(page, 'main a[href="' + crescentCity + '"]');
+  await crescentCityEntry.press('Enter');
+  await page.waitForURL(origin + crescentCity);
+  await visible(page, 'main .profile-archive img', 2);
+  await checkArchiveImages(page);
+  const letterhead = '/atlas/sources/LOCAL_LA_CRESCENT_LETTERHEAD.html';
+  await page.locator('main .profile-archive a[href="' + letterhead + '"]').press('Enter');
+  await page.waitForURL(origin + letterhead);
+  const crescentCityBacklink = await visible(page, 'main a[href="' + crescentCity + '"]');
+  await crescentCityBacklink.press('Enter');
+  await page.waitForURL(origin + crescentCity);
 
   await page.locator('header nav a[href="/atlas/years/index.html"]').press('Enter');
   const evolution = '/atlas/years/evolution.html';
