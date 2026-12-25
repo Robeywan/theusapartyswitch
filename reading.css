@@ -41,6 +41,11 @@ li p{margin:.15rem 0}
 figure{margin:1.25rem 0}
 img{max-width:100%;height:auto}
 figcaption,footer{font-size:.95rem}
+.profile-archive{max-width:43rem}
+.profile-archive img{display:block;width:auto;max-height:36rem;border:1px solid #9c8b70}
+.profile-archive figcaption{margin-top:.55rem}
+.profile-archive-credit{display:block;margin-top:.35rem}
+.profile-archive a{display:inline-block;min-height:24px}
 .scroll{position:relative;max-width:100%;overflow-x:auto;scroll-padding-inline:.6rem;margin:1.5rem 0 2rem}
 .electoral-grid{display:grid;grid-template-columns:repeat(12,minmax(7ch,max-content));gap:.35rem .5rem;width:max-content;padding:.55rem;font-family:ui-monospace,Consolas,monospace}
 .electoral-grid a{justify-self:start;min-width:24px;min-height:24px;white-space:nowrap}

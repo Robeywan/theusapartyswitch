@@ -97,3 +97,11 @@ Before a conformance determination, complete the following checks with people us
 3. Verify all illustrations in context, color samples over imagery in every state, and language changes within historical quotations. Review any new findings against the [W3C guidance](https://www.w3.org/WAI/WCAG22/Understanding/).
 
 The [release instructions](../../README.md#reading-pages-and-development-checks) describe installation. Run `node tools/build.cjs` and `node tools/check.cjs` from the repository root. The [browser checks](rendered.cjs) enumerate the tested pages and interactions. Extend the sample whenever a layout, content type or workflow changes.
+
+## Archival party-profile expansion
+
+The release adds eight profile sections, nineteen source records and five images with captions, contextual alternatives and rights information. The figures appear in the interactive directory and in the initial HTML of their permanent reading pages. The public party data and Article structured data link the images to their source records.
+
+The release suite covers all eight new reading sections and the Hawaiʻi certificate in the interactive directory at 1,366 and 320 CSS pixels. It checks that the images decode at their stated dimensions and fit the viewport. It exercises keyboard focus on an archival citation in the interactive directory and follows the Free Soil image citation from a script-disabled reading page to its record and backlink. The local run completed 86 axe scans with zero automated violations. Axe returned 47 review results across the site.
+
+The image subjects and wording were checked against the five archival files and their descriptions. The Free Soil print was visually reviewed in the narrow reading layout, and the Wilcox certificate and credit were reviewed in the interactive desktop layout. Physical-device and native screen-reader checks remain open. Narrator stayed off.

@@ -15,7 +15,7 @@ const publicFiles = new Set([
   'accessibility.css', 'discovery-access.css', 'interaction.css', 'landscapes.css',
   'map-panel.css', 'parties.css', 'patriotic.css', 'questions.css', 'reading.css', 'style.css', 'updates.css',
   'app.js', 'companion-data.js', 'data.js', 'directory-additions.js', 'flags.js', 'local-parties.js',
-  'parties.js', 'profile-research.js', 'questions-data.js', 'questions-engine.js', 'questions.js',
+  'parties.js', 'profile-evidence.js', 'profile-research.js', 'questions-data.js', 'questions-engine.js', 'questions.js',
   'source-labels.js', 'updates-data.js', 'updates-questions.js', 'updates.js'
 ]);
 const tracked = execFileSync('git', ['ls-files', '-z'], {cwd: root, encoding: 'utf8'}).split('\0').filter(Boolean);

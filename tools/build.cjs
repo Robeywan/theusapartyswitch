@@ -9,7 +9,7 @@ const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
 for (const name of ['data','updates-data','companion-data','profile-research','directory-additions',
-                    'local-parties','flags','questions-data','updates-questions']) require('../'+name+'.js');
+                    'local-parties','profile-evidence','flags','questions-data','updates-questions']) require('../'+name+'.js');
 const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q } = window;
 const passages = new Map();
 const sources = new Map(A.content.sources.map(s => {
@@ -92,7 +92,7 @@ function data(key, records, title, description) {
 const nav = [['/atlas/index.html','All collections'],['/atlas/years/index.html','Timeline'],
   ['/atlas/states/index.html','States & D.C.'],['/atlas/parties/index.html','Party directory'],
   ['/atlas/sources/index.html','Sources'],['/atlas/guide/index.html','Guide'],['/atlas/data/index.html','Public data']];
-function page({path:file, title, section, body, description, type, about, mainEntity, citation = [], sourceId}) {
+function page({path:file, title, section, body, description, type, about, mainEntity, image, citation = [], sourceId}) {
   assert(file && title && section && body, 'Incomplete '+file);
   const url = origin+file;
   const ids = [...new Set([...body.matchAll(/href="\/atlas\/sources\/([\w-]+)\.html"/g)].map(m=>m[1]).filter(id=>sources.has(id)))];
@@ -102,7 +102,7 @@ function page({path:file, title, section, body, description, type, about, mainEn
   }
   const citations = file.startsWith('/atlas/sources/') ? citation : ids.map(id=>origin+sourcePath(id));
   const ld = {'@context':'https://schema.org','@type':type || (file.endsWith('index.html')?'CollectionPage':'WebPage'),
-    '@id':url, url, name:title, inLanguage:'en', description, about, mainEntity,
+    '@id':url, url, name:title, inLanguage:'en', description, about, mainEntity, image,
     isPartOf:{'@type':'WebSite','@id':origin+'/#site',url:origin+'/',name:'American Political History'},
     citation:citations.length ? citations : undefined};
   pages.set(file,{title,ids});

@@ -52,7 +52,18 @@ const interactive = [
   ['guide', '/#view=guide', '#guide-content .guide-nav'],
   ['library', '/#view=library', '#source-results .source-card'],
   ['parties', '/#view=parties', '#party-results .party-card'],
+  ['archive', '/#view=parties&party=aph-hawaiian-independent-home-rule-party', '#party-profile .profile-archive'],
   ['profile', '/#view=parties&party=aph-federalist-party', '#party-profile-title']
+];
+const historySections = [
+  ['aph-rhode-island-peoples-party-and-the-dorr-movement', 'who-counted-as-a-voter'],
+  ['aph-free-soil-party', 'the-plow-on-the-campaign-banner'],
+  ['aph-free-state-party-of-kansas-territory', 'two-questions-at-topeka'],
+  ['aph-readjuster-party-of-virginia', 'paying-taxes-with-a-bond-coupon'],
+  ['aph-hawaiian-independent-home-rule-party', 'a-certificate-for-two-terms'],
+  ['aph-national-woman-s-party', 'thirty-six-stars-and-a-new-campaign'],
+  ['aph-city-fusion-party-of-new-york', 'ranking-candidates-for-the-city-council'],
+  ['aph-mississippi-freedom-democratic-party-mfdp', 'what-two-seats-would-have-meant']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -75,7 +86,8 @@ const reading = [
   ['years/1789', '#allocation-table'],
   ['parties/aph-puerto-rican-autonomist-party-and-its-divided-successors', '#evidence'],
   ['sources/index', 'main a[href*="/atlas/sources/"]'],
-  ['data/index', 'main a[href$=".json"]']
+  ['data/index', 'main a[href$=".json"]'],
+  ...historySections.map(([id, suffix])=>['parties/' + id, '#' + id + '-' + suffix + ' h2'])
 ];
 
 async function visible(page, selector, exact) {
@@ -347,6 +359,13 @@ async function exercise(page, name, label) {
   } else if (name === 'profile') {
     await press(page, '[data-party-jump="sources-title"]');
     await focusIs(page, '#sources-title');
+  } else if (name === 'archive') {
+    const credit = '#party-profile .profile-archive a';
+    await page.locator(credit).focus();
+    await focusIs(page, credit);
+    await page.keyboard.press('Enter');
+    await page.waitForURL(url => url.pathname === '/atlas/sources/DIR_102C.html');
+    await visible(page, 'main a[href="/atlas/parties/aph-hawaiian-independent-home-rule-party.html"]');
   } else if (name === 'guide') {
     await press(page, '#table-heading-0');
     await visible(page, '#guide-content details[open] table caption');
@@ -392,6 +411,46 @@ async function noScripts(page, origin, width) {
   await visible(page, 'main table caption');
   assert.equal(await page.locator('main a[href^="#state-"]').count(), 51, 'No-script map links');
   assert(await page.evaluate(() => document.documentElement.scrollWidth) <= width + 1, 'No-script year reflow');
+
+  await page.locator('header nav a[href="/atlas/parties/index.html"]').click();
+  const freeSoil = '/atlas/parties/aph-free-soil-party.html';
+  await page.locator('main a[href="' + freeSoil + '"]').click();
+  await page.waitForURL(origin + freeSoil);
+  await visible(page, '#aph-free-soil-party-the-plow-on-the-campaign-banner h2');
+  await checkArchiveImages(page);
+  const sourceLink = await visible(page, 'main .profile-archive a');
+  await sourceLink.scrollIntoViewIfNeeded();
+  await sourceLink.focus();
+  // A script-disabled document cannot settle an assertion with page animation callbacks.
+  assert(await sourceLink.evaluate(link => {
+    const box = link.getBoundingClientRect();
+    return document.activeElement === link && box.top >= 0 && box.bottom <= innerHeight &&
+      link.contains(document.elementFromPoint((box.left + box.right) / 2, (box.top + box.bottom) / 2));
+  }), 'The archival source link must have unobscured keyboard focus without JavaScript');
+  await sourceLink.press('Enter');
+  await page.waitForURL(origin + '/atlas/sources/HIST_FREE_SOIL_PRINT.html');
+  await visible(page, 'main a[href="' + freeSoil + '"]');
+}
+
+async function checkArchiveImages(page) {
+  const images = await page.locator('figure.profile-archive img:visible').all();
+  for (const image of images) {
+    await image.scrollIntoViewIfNeeded();
+    const result = await image.evaluate(async node => {
+      await node.decode();
+      const bounds = node.getBoundingClientRect();
+      return {
+        src: node.getAttribute('src'), alt: node.getAttribute('alt'),
+        width: node.naturalWidth, height: node.naturalHeight,
+        declaredWidth: Number(node.getAttribute('width')), declaredHeight: Number(node.getAttribute('height')),
+        fits: bounds.width > 0 && bounds.right <= document.documentElement.clientWidth + 1 && bounds.left >= -1
+      };
+    });
+    assert(result.alt && result.width > 0 && result.height > 0 && result.fits, 'Missing or clipped archival image ' + result.src);
+    assert.equal(result.width, result.declaredWidth, 'Image width ' + result.src);
+    assert.equal(result.height, result.declaredHeight, 'Image height ' + result.src);
+  }
+  if (images.length) await page.evaluate(() => window.scrollTo(0, 0));
 }
 
 async function contextFor(browser, origin, width, scripts) {
@@ -437,6 +496,7 @@ async function visit(context, origin, width, route, selector, name) {
     if (name !== 'reading') await visible(page, 'body[data-ready="true"]');
     await visible(page, 'main h1:visible', 1);
     await layout(page, label, name === 'timeline' || name === 'midterms');
+    await checkArchiveImages(page);
     await audit(page, label);
     if (name !== 'reading') await exercise(page, name, label);
   } catch (error) {

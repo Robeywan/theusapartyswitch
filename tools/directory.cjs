@@ -1,6 +1,7 @@
 'use strict';
 module.exports = function({A,C,page,data,h,link,originalLink,paras,source,origin}) {
   const path = id => '/atlas/parties/'+id+'.html';
+  const {renderFigure} = window.ATLAS_PROFILE_EVIDENCE;
   const records = new Map(C.profiles.map(p=>[p.id,p]));
   const sources = new Map(A.content.sources.map(s=>[s.id,s]));
   const byName = (a,b) => a.title.localeCompare(b.title,'en');
@@ -12,7 +13,7 @@ module.exports = function({A,C,page,data,h,link,originalLink,paras,source,origin
     const year = p.timelineYear, theme = C.sections.find(t=>t.id===p.sectionId);
     const states = (p.coverage?.stateCodes || []).map(code=>A.states.states[code]);
     const otherNames = p.aliases.filter(a=>a!==p.title);
-    const sections = p.sections.map(({id,heading,paragraphs})=>({id,heading,paragraphs}));
+    const sections = p.sections.map(({id,heading,paragraphs,image})=>({id,heading,paragraphs,image}));
     const overview = [p.summary,...(p.overviewParagraphs||[]).slice(1)];
     const notes = new Map((p.referenceNotes||[]).map(r=>[r.id,r]));
     const reading = [...new Set(p.sourceIds)].map(id=>{
@@ -33,15 +34,20 @@ module.exports = function({A,C,page,data,h,link,originalLink,paras,source,origin
       '<p>'+links.filter(Boolean).join(' · ')+'</p>',
       paras(overview),
       otherNames.length?'<p><b>Names and search terms</b> · '+h(otherNames.join(' · '))+'</p>':'',
-      ...sections.map(s=>'<section id="'+h(s.id)+'"><h2>'+h(s.heading)+'</h2>'+paras(s.paragraphs)+'</section>'),
+      ...sections.map(s=>'<section id="'+h(s.id)+'"><h2>'+h(s.heading)+'</h2>'+paras(s.paragraphs)+renderFigure(s.image)+'</section>'),
       related.length?'<h2>Related histories</h2><p>These profiles offer comparisons across organizations and elections.</p>'+list(related):'',
       '<h2 id="evidence">Sources and further reading</h2><ol>'+reading.map(r=>
         '<li>'+source(r.id)+(r.note?paras(r.note,r.id):'')+originalLink(r.id,r.url,'Open original · '+r.id)+'</li>').join('')+'</ol>',
       '<p>'+link('/#view=parties&party='+p.id,'View in the interactive directory')+'</p>'
     ].join('\n');
-    page({path:file,title:p.title,section:'Party history · '+theme.title,description:p.summary,type:'Article',body,about});
+    const images = sections.filter(s=>s.image).map(({image})=>({
+      '@type':'ImageObject', contentUrl:origin+image.src, caption:image.caption, creditText:image.credit,
+      isBasedOn:origin+'/atlas/sources/'+image.sourceId+'.html'
+    }));
+    page({path:file,title:p.title,section:'Party history · '+theme.title,description:p.summary,type:'Article',body,about,
+      image:images.length?images:undefined});
     entries.push({id:p.id,title:p.title,url:origin+file,theme:theme.title,scope:p.scopeLabel,period:p.dateLabel,
-      searchTerms:otherNames,overview,sections,sourceIds:p.sourceIds,
+      searchTerms:otherNames,overview,sections:sections.map(s=>s.image?{...s,image:{...s.image,src:origin+s.image.src}}:s),sourceIds:p.sourceIds,
       relatedProfileIds:p.relatedIds,stateCodes:states.map(s=>s.abbr),timelineYear:year});
   }
   // Fixed ID ranges keep download URLs stable as the directory grows.

@@ -101,5 +101,60 @@
     "rightsSourceUrl": "https://npgallery.nps.gov/AssetDetail/f78c36f6-ead6-414c-b4a4-a2367f781861",
     "description": "Decorative backdrop for Ask the atlas. Badlands National Park, South Dakota. 2000×1125 JPEG; resized and compressed from the credited source. The complete composition is retained in the asset; the viewport may crop the backdrop to fit.",
     "section": "ask"
+  },
+  {
+    "file": "party-history/free-soil-banner.jpg",
+    "title": "Grand democratic free soil banner",
+    "creator": "N. Currier, Library of Congress Prints and Photographs Division",
+    "date": "1848",
+    "sourceUrl": "https://www.loc.gov/item/2001700249/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/pga/08900/08990r.jpg",
+    "license": "No known restrictions on publication",
+    "rightsSourceUrl": "https://www.loc.gov/item/2001700249/",
+    "description": "Campaign lithograph for Martin Van Buren and Charles Francis Adams. Library of Congress reproduction LC-DIG-pga-08990. 472×640 archival JPEG."
+  },
+  {
+    "file": "party-history/william-mahone.jpg",
+    "title": "William Mahone, Brady-Handy portrait",
+    "creator": "Brady-Handy Photograph Collection, Library of Congress Prints and Photographs Division",
+    "date": "Between 1865 and 1880",
+    "sourceUrl": "https://www.loc.gov/item/2017895085/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/04800/04844r.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.loc.gov/collections/brady-handy/about-this-collection/rights-and-access/",
+    "description": "Standing portrait of William Mahone in a dark suit and top hat. Library of Congress digital ID cwpbh.04844. 516×640 archival JPEG."
+  },
+  {
+    "file": "party-history/wilcox-election-certificate.jpg",
+    "title": "Certificate of election for Robert W. Wilcox",
+    "creator": "Territory of Hawaiʻi. Records of the U.S. House of Representatives, National Archives and Records Administration",
+    "date": "1900-11-30",
+    "sourceUrl": "https://www.visitthecapitol.gov/artifact/certificate-election-robert-w-wilcox-delegate-territory-hawaii-november-30-1900",
+    "imageUrl": "https://www.visitthecapitol.gov/sites/default/files/images/exhibitions/artifacts/D-1079_Certificate_Election_Robert_Wilcox_11-30-1900_HR56A-J1_28451-2016-001-ac.jpg",
+    "license": "Public domain. 1900 territorial government record reproduced by the U.S. Capitol Visitor Center.",
+    "rightsSourceUrl": "https://www.visitthecapitol.gov/artifact/certificate-election-robert-w-wilcox-delegate-territory-hawaii-november-30-1900",
+    "description": "The certificate for Wilcox’s partial term in the Fifty-sixth Congress, with Sanford B. Dole’s signature and the territorial seal. 1757×3000 archival JPEG."
+  },
+  {
+    "file": "party-history/suffrage-ratification-banner.jpg",
+    "title": "Alice Paul unfurls the ratification banner",
+    "creator": "Harris & Ewing, Library of Congress Prints and Photographs Division",
+    "date": "1920",
+    "sourceUrl": "https://www.loc.gov/resource/hec.30267/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/hec/30200/30267r.jpg",
+    "license": "Public domain",
+    "rightsSourceUrl": "https://www.loc.gov/rr/print/res/140_harr.html",
+    "description": "The completed banner at National Woman’s Party headquarters in Washington, D.C. Library of Congress digital ID hec.30267. 640×462 archival JPEG."
+  },
+  {
+    "file": "party-history/fannie-lou-hamer-atlantic-city.jpg",
+    "title": "Fannie Lou Hamer at the Democratic National Convention",
+    "creator": "Warren K. Leffler, U.S. News & World Report Photograph Collection, Library of Congress",
+    "date": "1964-08",
+    "sourceUrl": "https://www.loc.gov/resource/ds.07134/",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/ds/07100/07134r.jpg",
+    "license": "No known restrictions on publication",
+    "rightsSourceUrl": "https://www.loc.gov/resource/ds.07134/",
+    "description": "Freedom Democratic delegate Fannie Lou Hamer in Atlantic City, New Jersey. Library of Congress reproduction LC-DIG-ds-07134. 436×640 archival JPEG."
   }
 ]

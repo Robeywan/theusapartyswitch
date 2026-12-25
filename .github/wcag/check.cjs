@@ -94,9 +94,22 @@ while(queue.length) {
   }
 }
 for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
+const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
+const partyData = new Map([...files].filter(([file])=>/^\/atlas\/data\/parties-\d+\.json$/.test(file))
+  .flatMap(([,text])=>JSON.parse(text)).map(record=>[record.id,record]));
 for (const p of C.profiles) {
   const f = '/atlas/parties/'+p.id+'.html', ids = pages.get(f).ids;
   assert(p.sourceIds.length && p.sourceIds.every(id=>ids.includes(id)),'Evidence '+f);
+  for (const section of p.sections.filter(section=>section.image)) {
+    const image = section.image, credit = credits.get(image.src);
+    assert(credit?.license && credit?.rightsSourceUrl && credit.sourceUrl===sources.get(image.sourceId).url,'Missing archival credit '+image.src);
+    assert(fs.statSync(path.join(root,image.src)).isFile() && ids.includes(image.sourceId),'Missing archival image or citation '+f);
+    const structured = JSON.parse(repeated(files.get(f),/<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+    assert(structured.image?.some(item=>item['@type']==='ImageObject' && item.contentUrl===origin+image.src &&
+      item.caption===image.caption && item.creditText===image.credit),'Missing structured image description '+f);
+    const documented = partyData.get(p.id).sections.find(item=>item.id===section.id)?.image;
+    assert.deepEqual(documented,{...image,src:origin+image.src},'Missing public image data '+f);
+  }
   if (p.isLocalAddition) {
     assert(new Set(p.sourceIds).size>=4 && p.sections.length>=3 && p.coverage.stateCodes.length,'Local record '+f);
     assert(p.sourceIds.every(id=>p.sections.some(s=>s.paragraphs.some(v=>v.includes(id)))),'Unused local reference '+f);
