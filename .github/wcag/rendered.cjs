@@ -16,7 +16,7 @@ let scans = 0, reviews = 0;
 // Serve only the homepage, its declared dependencies and published reading assets.
 // Never map arbitrary URLs to the working directory, .github, tools or node_modules.
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const published = new Set(['/index.html', '/reading.css', '/sitemap.xml', '/robots.txt']);
+const published = new Set(['/app.webmanifest','/offline.html','/offline.js','/service-worker.js','/index.html', '/reading.css', '/sitemap.xml', '/robots.txt']);
 for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
   published.add('/' + file);
 }
@@ -24,6 +24,7 @@ published.add('/assets/officeholders/terms.js');
 published.add('/assets/officeholders/history.js');
 published.add('/assets/officeholders/roster.css');
 const types = {
+  webmanifest: 'application/manifest+json',
   html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
   svg: 'image/svg+xml', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf',
   woff2: 'font/woff2', json: 'application/json', xml: 'application/xml', txt: 'text/plain'
@@ -160,6 +161,13 @@ const reading = [
   ['officeholders/index', '.officeholder-index a'],
   ['officeholders/thomas-jefferson', '#state-1790'],
   ['officeholders/john-jay', '#state-1789'],
+  ['officeholders/garret-a-hobart', '#vice-president-1897 .bio-context'],
+  ['officeholders/aaron-burr', '#vice-president-1801 .office-evidence'],
+  ['officeholders/benjamin-franklin-butler', '#justice-1833 .bio-context'],
+  ['officeholders/robert-f-kennedy', '#justice-1961 .bio-context'],
+  ['officeholders/john-adams-dix', '#treasury-1861 .bio-context'],
+  ['officeholders/les-aspin', '#defense-1993 .bio-context'],
+  ['officeholders/james-madison-porter', '#war-1843 .bio-context'],
   ['officeholders/colin-powell', '#state-2001 .office-evidence'],
   ['officeholders/henry-l-stimson', '#war-1940 .office-evidence'],
   ['officeholders/robert-mcnamara', '#defense-1961 .office-evidence'],
@@ -415,9 +423,16 @@ async function exercise(page, name, label) {
       await cabinetBio.waitFor();
       assert.match(await cabinetBio.innerText(),/Revenue Act/);
       assert.match(await cabinetBio.locator('.bio-detail').innerText(),/Operation Twist/);
-      assert(await cabinetBio.locator('.office-evidence img').evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
+      assert.match(await cabinetBio.locator('.bio-context').innerText(),/investment|qualifying equipment/);
+      const illustrations = cabinetBio.locator('.office-evidence img');
+      assert.equal(await illustrations.count(),2);
+      for (const illustration of await illustrations.all()) {
+        assert(await illustration.evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
+      }
       assert(await cabinetBio.locator('.bio-documents a').count()>=1);
-      assert.match(await cabinetBio.locator('figcaption').innerText(),/Knudsen/);
+      const captions = (await cabinetBio.locator('figcaption').allInnerTexts()).join(' ');
+      assert.match(captions,/Knudsen/);
+      assert.match(captions,/Statutes at Large/);
       assert(await cabinetBio.locator('a[href^="https://"]').count() >= 2);
       await audit(page,label + ' cabinet biography');
       await page.keyboard.press('Escape');
@@ -621,7 +636,14 @@ async function noScripts(page, origin, width) {
   await visible(page, '#state-2025 .bio-account');
   await visible(page, '#state-2025 .bio-detail');
   await visible(page, '#state-2025 figure figcaption a');
-  assert(await page.locator('#state-2025 figure img').evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
+  const figures = page.locator('#state-2025 figure');
+  assert(await figures.count() >= 2);
+  for (const figure of await figures.all()) {
+    const img = figure.locator('img');
+    assert(await img.evaluate(async el=>{await el.decode();return !!el.alt && el.naturalWidth>0 && el.naturalHeight>0}));
+    assert.match(await figure.locator('figcaption a').getAttribute('href'),/^https:\/\//);
+    assert((await figure.locator('.evidence-credit').innerText()).trim());
+  }
   assert.match(await page.locator('main').innerText(),/Marco Rubio.*Panama.*Sources/s);
   assert(await page.locator('.service-entry li a[href^="https://"]').count() >= 2);
   await page.locator('.service-entry a[href="/atlas/years/2025.html#officeholders"]').press('Enter');
@@ -870,6 +892,7 @@ async function run() {
         '--disable-sync', '--no-first-run', '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']
     });
     for (const width of [1366, 320]) {
+      await require('./pwa.cjs')(browser, origin, width, audit, layout);
       const enabled = await contextFor(browser, origin, width, true);
       for (const [name, route, selector] of interactive) {
         await visit(enabled, origin, width, route, selector, name);
@@ -883,8 +906,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 11);
+    // Install help, offline fallback, saved pages, two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 14);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

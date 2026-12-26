@@ -1,0 +1,32 @@
+#install-app {
+  max-width: 36rem;
+  margin-block: .6rem 1rem;
+  color: #fffefa;
+  font: 1rem/1.55 var(--font);
+  overflow-wrap: anywhere;
+  scroll-margin: 5rem;
+}
+#install-app summary {
+  cursor: pointer;
+  padding-block: .65rem;
+  color: #ffe4ab;
+  font-weight: 700;
+  min-height: 44px;
+}
+#install-app summary:hover { text-decoration: underline; }
+#install-app button {
+  border-radius: .35rem;
+  padding: .7rem 1.2rem;
+  background: #fffefa;
+  color: #172f40;
+  min-height: 44px;
+  font-weight: 700;
+}
+#install-app [hidden] { display: none; }
+#install-app :focus-visible { outline: 3px solid #ffe4ab; outline-offset: 3px; }
+#install-app p, #install-app a { font-size: 1rem; }
+#install-app a { padding-block: .55rem; }
+@media (forced-colors: active) {
+  #install-app :focus-visible { outline-color: Highlight; }
+}
+@media print { #install-app { display: none; } }

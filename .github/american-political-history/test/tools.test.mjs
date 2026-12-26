@@ -140,6 +140,11 @@ test('public plugin tools and transport', async t => {
       assert.match(item.text,/Genêt.*Louisiana Purchase/s);
       assert(item.metadata.service.every(t=>t.references.length >= 2 && t.portrait.credit));
       assert(item.metadata.service.every(t=>t.detail.length > 100));
+      const vicePresident = item.metadata.service.find(t=>t.label==='Vice president');
+      assert.match(vicePresident.context,/minority/);
+      assert(item.text.includes(vicePresident.context));
+      assert(vicePresident.illustrations.some(a=>a.credit.includes('Thomas Jefferson') && a.alt && a.rights));
+      assert(vicePresident.documents.some(d=>d.url.includes('govinfo.gov') && d.label.includes('Manual')));
       const presidency = item.metadata.service.find(t=>t.label==='President');
       assert.match(presidency.detail,/Meriwether Lewis/);
       assert.match(item.text,/Meriwether Lewis/);

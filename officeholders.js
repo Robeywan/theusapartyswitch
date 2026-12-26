@@ -349,7 +349,7 @@
   }
 
   // Keep the quick view and the script-free reading edition on the same text and credits.
-  function evidence({detail, illustrations = [], documents = []}, escape) {
+  function evidence({detail, context, illustrations = [], documents = []}, escape) {
     if (!detail) return '';
     const visual = illustrations.map(art =>
       '<figure class="office-evidence"><img src="' + escape(art.src) + '" width="' + art.width + '" height="' + art.height
@@ -359,7 +359,8 @@
       + '</figcaption></figure>').join('');
     const sources = documents.length ? '<h3>Primary sources</h3><ul class="bio-documents">'
       + documents.map(d => '<li><a href="' + escape(d.url) + '">' + escape(d.label) + '</a></li>').join('') + '</ul>' : '';
-    return '<p class="bio-detail">' + escape(detail) + '</p>' + visual + sources;
+    return '<p class="bio-detail">' + escape(detail) + '</p>'
+      + (context ? '<p class="bio-context">' + escape(context) + '</p>' : '') + visual + sources;
   }
 
   window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render, profiles, person, evidence});

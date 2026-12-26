@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "American Political History",
+  "short_name": "History Atlas",
+  "description": "Explore U.S. elections, political parties, and the people who served in federal office.",
+  "lang": "en-US",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#172f40",
+  "icons": [
+    {
+      "src": "/assets/app/atlas-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app/atlas-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app/atlas-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

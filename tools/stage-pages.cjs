@@ -10,7 +10,7 @@ const destination = process.argv[2] && path.resolve(process.argv[2]);
 assert(destination && !fs.existsSync(destination), 'Supply a new, empty artifact path.');
 const publicRoots = new Set(['assets', 'atlas', 'flags', 'fonts']);
 const publicFiles = new Set([
-  'index.html', 'CNAME', 'robots.txt', 'sitemap.xml', 'ACCESSIBILITY.md', 'research-notes.md',
+  'index.html', 'app.webmanifest', 'install.js', 'install.css', 'offline.html', 'offline.js', 'service-worker.js', 'CNAME', 'robots.txt', 'sitemap.xml', 'ACCESSIBILITY.md', 'research-notes.md',
   'map-license.txt', 'election-data-validation.json',
   'accessibility.css', 'discovery-access.css', 'evolution.css', 'interaction.css', 'landscapes.css',
   'map-panel.css', 'parties.css', 'patriotic.css', 'questions.css', 'reading.css', 'style.css', 'updates.css',

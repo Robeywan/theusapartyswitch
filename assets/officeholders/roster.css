@@ -233,7 +233,8 @@ body:has(.office-bio[open]) {overflow:hidden}
 }
 
 /* Both biography views use the uncropped page or photograph. */
-.office-bio .bio-detail,.service-entry .bio-detail {
+.office-bio .bio-detail,.service-entry .bio-detail,
+.office-bio .bio-context,.service-entry .bio-context {
   margin:1rem 0 1.3rem;font:1.08rem/1.55 Atlas,Arial,sans-serif;
 }
 .office-evidence {

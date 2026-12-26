@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Offline reading · American Political History</title>
+<link rel="manifest" href="/app.webmanifest">
+<link rel="apple-touch-icon" href="/assets/app/atlas-180.png">
+<link rel="stylesheet" href="/reading.css">
+<style>
+main { max-width:44rem; margin:2rem auto; padding:0 1.25rem; overflow-wrap:anywhere }
+main :is(a,button) { display:inline-block; padding:.65rem .2rem; min-height:44px }
+main button { padding-inline:1rem; font:inherit; color:#fff; background:#172f40; border:2px solid; cursor:pointer }
+main [hidden] { display:none }
+main :focus-visible { outline:3px solid #9e3426; outline-offset:2px }
+@media(forced-colors:active) { main :focus-visible { outline-color:Highlight } }
+</style>
+<script defer src="/offline.js"></script>
+</head>
+<body>
+<main>
+<a href="/">Return to the American Political History atlas</a>
+<h1>Offline reading</h1>
+<p id="missing" hidden>That page isn’t saved on this device. Reconnect to open it, or choose a saved page below.</p>
+<p>Open a reading page from the atlas while connected to save it here. This browser can keep up to 40 recent pages. Older copies may be out of date. Some pictures and links to other archives require a connection.</p>
+<h2>Saved on this device</h2>
+<p id="reading-status" role="status"></p>
+<noscript><p>Open saved links from your browser history. Turn on JavaScript to see the list here.</p></noscript>
+<ul id="saved-pages"></ul>
+<button type="button" hidden id="clear-pages">Clear saved pages and pictures</button>
+</main>
+</body></html>

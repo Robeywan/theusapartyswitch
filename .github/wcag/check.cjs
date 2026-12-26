@@ -93,7 +93,11 @@ while(queue.length) {
     if(!seen.has(target)) {seen.add(target); if(docs.has(target)) queue.push(target);}
   }
 }
-for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml'].includes(file)) assert(seen.has(file),'Orphan: '+file);
+// The service worker is executable infrastructure reached via registration, like robots.txt via the crawler.
+assert(home.includes('rel="manifest" href="/app.webmanifest"') && home.includes('src="/install.js?v=1"'));
+assert(seen.has('/offline.html') && read('install.js').includes("register('/service-worker.js'"));
+assert.equal(files.get('/service-worker.js'),read('service-worker.js').replaceAll('\r\n','\n'));
+for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml','/service-worker.js'].includes(file)) assert(seen.has(file),'Orphan: '+file);
 const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
 // Both the quick view and the reading edition must identify the right
 // appointment, including service in two offices during the same year.
@@ -101,7 +105,8 @@ const bios = JSON.parse(files.get('/atlas/data/officeholders.json'));
 const bioIndex = files.get('/atlas/officeholders/index.html');
 const appointments = new Set();
 const narratives = new Set();
-const serviceDetails = new Set(), evidenceFiles = new Set(), documentUrls = new Set();
+const imageDigests = new Map();
+const contexts = new Set(), serviceDetails = new Set(), evidenceFiles = new Set(), documentUrls = new Set();
 assert.equal(bios.length, new Set(Object.values(window.ATLAS_EXECUTIVE_TERMS).flat().map(o=>o.personId).filter(Boolean)).size);
 for (const profile of bios) {
   const html = files.get(profile.path);
@@ -121,13 +126,24 @@ for (const profile of bios) {
     assert(section && section.includes(h(term.history)) && section.includes(h(term.dates)));
     assert(section.includes(h(term.portrait.credit)) && section.includes(h(term.portrait.sourceUrl)));
     assert.equal(term.detail,record.account.detail);
+    assert.equal(term.context,record.account.context);
+    if (term.context) {
+      assert(term.context.length > 100 && !contexts.has(term.context) && term.context!==term.detail,address);
+      contexts.add(term.context);
+      assert(section.includes('class="bio-context">'+h(term.context)+'</p>'),address);
+    }
     assert(term.detail.length>100 && !serviceDetails.has(term.detail) && section.includes(h(term.detail)), address);
     serviceDetails.add(term.detail);
     assert.equal((section.match(/<figure class="office-evidence">/g)||[]).length,term.illustrations.length,address);
     assert.equal((section.match(/class="bio-documents"/g)||[]).length,Number(term.documents.length>0),address);
+    assert(term.documents.length>0, 'Missing primary record '+address);
     assert.equal(new Set(term.documents.map(d=>d.url)).size,term.documents.length,address);
     term.documents.forEach(d=>documentUrls.add(d.url));
+    assert.equal(new Set(term.illustrations.map(a=>a.sourceUrl)).size,term.illustrations.length,'Repeated illustration source '+address);
     for (const a of term.illustrations) {
+      const digest = require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root,a.src))).digest('hex');
+      assert.equal(imageDigests.get(digest) ?? a.src, a.src, 'Reuse the existing asset for identical photographs '+address);
+      imageDigests.set(digest,a.src);
       const credit = credits.get(a.src);
       assert(credit && credit.creator===a.credit && credit.sourceUrl===a.sourceUrl && credit.license===a.rights,address);
       assert(a.alt.length>15 && a.caption!==a.alt && section.includes('alt="'+h(a.alt)+'"') && section.includes(h(a.caption)),address);
@@ -148,7 +164,7 @@ for (const profile of bios) {
 assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
 assert.equal(serviceDetails.size,appointments.size);
 assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
-assert(evidenceFiles.size>100 && documentUrls.size>250,'Missing archival evidence');
+assert(contexts.size>=170 && evidenceFiles.size>270 && documentUrls.size>440,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();

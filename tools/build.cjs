@@ -79,7 +79,7 @@ function table(caption, headings, rows) {
   return `<div class="scroll" role="group" aria-label="Scrollable table" tabindex="0"><table><caption>${h(caption)}</caption><thead><tr>${cells}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
 function put(file, text) {
-  assert(/^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(file),file);
+  assert(/^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml|service-worker\.js)$/i.test(file),file);
   assert(!files.has(file),'Duplicate output '+file);
   files.set(file, text.replace(/\r\n/g,'\n').replace(/[ \t]+$/gm,'').trim()+'\n');
 }
@@ -140,6 +140,24 @@ require('./library.cjs')({...api,sources,backlinks,sourcePath,catalog});
 put('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
   ['/', ...Array.from(pages.keys()).sort()].map(file=>'  <url><loc>'+h(origin+file)+'</loc></url>').join('\n')+'\n</urlset>');
 put('/robots.txt','User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml');
+function generateWorker() {
+  const normalized = file => fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n');
+  const home = normalized('index.html');
+  const template = normalized('tools/worker-template.js');
+  const paths = new Set(['/', '/offline.html', '/offline.js', '/reading.css', '/reading.css?v=3', '/app.webmanifest',
+    ...JSON.parse(normalized('app.webmanifest')).icons.map(icon => icon.src)]);
+  for (const [,file] of home.matchAll(/<(?:link|script)\b[^>]*?(?:href|src)="\/?([\w./-]+\.(?:js|css|svg|png)(?:\?v=[\w.-]+)?)"/gi))
+    paths.add('/'+file);
+  for (const font of fs.readdirSync(path.join(root,'fonts')).filter(f=>/\.(?:woff2|ttf)$/.test(f)).sort())
+    paths.add('/fonts/'+font);
+  const hash = require('node:crypto').createHash('sha256').update(template);
+  for (const key of paths) {
+    const file = key === '/' ? 'index.html' : key.split('?')[0];
+    hash.update(key).update(/\.(?:html|css|js|webmanifest|svg)$/.test(file) ? normalized(file) : fs.readFileSync(path.join(root,file)));
+  }
+  return template.replace('__RELEASE__',hash.digest('hex').slice(0,16)).replace('__FILES__',JSON.stringify([...paths],null,2));
+}
+put('/service-worker.js',generateWorker());
 function build(check) {
   const stale = [];
   for (const [file, content] of files) {
