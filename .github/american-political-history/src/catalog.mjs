@@ -119,13 +119,19 @@ export async function buildCatalog(atlasData) {
   for (const profile of biographies) {
     const {name, id, path, terms} = profile;
     assert(terms.length && path === '/atlas/officeholders/' + id + '.html');
-    const service = terms.map(({label, dates, party, note, path, history, references, portrait}) => ({
-      label, dates, party, ...(note ? {note} : {}), url:atlasUrl(path), history,
+    const service = terms.map(({label, dates, party, note, path, history, detail, documents, illustrations, references, portrait}) => ({
+      label, dates, party, ...(note ? {note} : {}), url:atlasUrl(path), history, detail,
+      documents:documents.map(r=>({label:r.label, url:originalUrl(r.url)})),
+      illustrations:illustrations.map(({src, alt, caption, credit, rights, sourceUrl})=>({
+        url:new URL(src,atlasOrigin).href, alt, caption, credit, rights, sourceUrl:originalUrl(sourceUrl)
+      })),
       references:references.map(r=>({label:r.label, url:originalUrl(r.url)})),
       portrait:{url:portrait.src, credit:portrait.credit, rights:portrait.rights, sourceUrl:portrait.sourceUrl}
     }));
     add('officeholder', id, name, path, service.flatMap(t => [
-      present([t.label, t.dates, t.party, t.note]).join(' · '), t.history,
+      present([t.label, t.dates, t.party, t.note]).join(' · '), t.history, t.detail,
+      ...t.documents.map(r=>'Primary source · '+r.label+' · '+r.url),
+      ...t.illustrations.map(a=>a.caption+' · '+a.credit+' · '+a.rights+' · '+a.sourceUrl),
       ...t.references.map(r=>r.label+' · '+r.url)
     ]), {
       service, sourceIds:idSet(terms.flatMap(t=>t.sourceIds)),

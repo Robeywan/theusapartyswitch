@@ -738,6 +738,7 @@ roster.addEventListener('click', ev => {
     + '<p>' + esc(dates) + '</p><p>' + esc(link.querySelector('.officer-party').textContent) + '</p></div></div>'
     + (note ? '<p class="bio-note">' + esc(note) + '</p>' : '')
     + '<p class="bio-account">' + esc(account.history) + '</p>'
+    + (window.ATLAS_OFFICEHOLDERS.evidence?.(account, esc) || '')
     + '<h3>Sources</h3><ul>' + citations.map(ref => '<li><a href="' + esc(ref.url) + '">' + esc(ref.label) + '</a></li>').join('') + '</ul>'
     + '<a class="bio-more" href="' + esc(path) + '">Full profile and portrait credits</a>';
   bio.showModal();

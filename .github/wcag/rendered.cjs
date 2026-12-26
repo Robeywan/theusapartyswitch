@@ -160,6 +160,12 @@ const reading = [
   ['officeholders/index', '.officeholder-index a'],
   ['officeholders/thomas-jefferson', '#state-1790'],
   ['officeholders/john-jay', '#state-1789'],
+  ['officeholders/colin-powell', '#state-2001 .office-evidence'],
+  ['officeholders/henry-l-stimson', '#war-1940 .office-evidence'],
+  ['officeholders/robert-mcnamara', '#defense-1961 .office-evidence'],
+  ['officeholders/william-p-fessenden', '#treasury-1864 .bio-documents'],
+  ['officeholders/nicholas-katzenbach', '#justice-1965 .office-evidence'],
+  ['officeholders/kamala-harris', '#vice-president-2021 .office-evidence'],
   ['officeholders/todd-blanche', '#justice-2026'],
   ['officeholders/grover-cleveland', '#president-1893'],
   ['years/1789', '#allocation-table'],
@@ -408,6 +414,10 @@ async function exercise(page, name, label) {
       const cabinetBio = page.getByRole('dialog', {name:'C. Douglas Dillon'});
       await cabinetBio.waitFor();
       assert.match(await cabinetBio.innerText(),/Revenue Act/);
+      assert.match(await cabinetBio.locator('.bio-detail').innerText(),/Operation Twist/);
+      assert(await cabinetBio.locator('.office-evidence img').evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
+      assert(await cabinetBio.locator('.bio-documents a').count()>=1);
+      assert.match(await cabinetBio.locator('figcaption').innerText(),/Knudsen/);
       assert(await cabinetBio.locator('a[href^="https://"]').count() >= 2);
       await audit(page,label + ' cabinet biography');
       await page.keyboard.press('Escape');
@@ -609,6 +619,9 @@ async function noScripts(page, origin, width) {
   await page.locator('.year-officeholders .office-state a').press('Enter');
   await page.waitForURL(origin+'/atlas/officeholders/marco-rubio.html#state-2025');
   await visible(page, '#state-2025 .bio-account');
+  await visible(page, '#state-2025 .bio-detail');
+  await visible(page, '#state-2025 figure figcaption a');
+  assert(await page.locator('#state-2025 figure img').evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
   assert.match(await page.locator('main').innerText(),/Marco Rubio.*Panama.*Sources/s);
   assert(await page.locator('.service-entry li a[href^="https://"]').count() >= 2);
   await page.locator('.service-entry a[href="/atlas/years/2025.html#officeholders"]').press('Enter');
@@ -813,7 +826,22 @@ async function visit(context, origin, width, route, selector, name) {
     await layout(page, label, name === 'timeline' || name === 'midterms');
     await checkArchiveImages(page);
     if (await page.locator('.service-entry').count()) {
-      const portraits = page.locator('.service-entry img');
+      const entries = page.locator('.service-entry');
+      assert.equal(await entries.locator('.bio-detail').count(),await entries.count());
+      const figures = entries.locator('figure.office-evidence');
+      assert.equal(await figures.locator('figcaption a[href^="https://"]').count(),await figures.count());
+      assert.equal(await figures.locator('img').count(),await figures.count());
+      assert.equal(await entries.locator('img').count(),await entries.count()+await figures.count());
+      assert(await figures.evaluateAll(async all => {
+        for (const figure of all) {
+          const img=figure.querySelector('img');
+          await img.decode();
+          if (!img.alt || !img.naturalWidth || !img.naturalHeight || new URL(img.src).origin!==location.origin) return false;
+          if (!figure.querySelector('.evidence-credit')?.textContent.trim()) return false;
+        }
+        return true;
+      }));
+      const portraits = page.locator('.service-entry .bio-intro img');
       assert.equal(await portraits.count(), await page.locator('.service-entry').count());
       assert(await portraits.evaluateAll(async images => {
         await Promise.all(images.map(img=>img.decode()));

@@ -101,6 +101,7 @@ const bios = JSON.parse(files.get('/atlas/data/officeholders.json'));
 const bioIndex = files.get('/atlas/officeholders/index.html');
 const appointments = new Set();
 const narratives = new Set();
+const serviceDetails = new Set(), evidenceFiles = new Set(), documentUrls = new Set();
 assert.equal(bios.length, new Set(Object.values(window.ATLAS_EXECUTIVE_TERMS).flat().map(o=>o.personId).filter(Boolean)).size);
 for (const profile of bios) {
   const html = files.get(profile.path);
@@ -119,7 +120,24 @@ for (const profile of bios) {
     const section = html.split('id="'+term.fragment+'"')[1]?.split('</section>')[0];
     assert(section && section.includes(h(term.history)) && section.includes(h(term.dates)));
     assert(section.includes(h(term.portrait.credit)) && section.includes(h(term.portrait.sourceUrl)));
-    for (const ref of term.references) {
+    assert.equal(term.detail,record.account.detail);
+    assert(term.detail.length>100 && !serviceDetails.has(term.detail) && section.includes(h(term.detail)), address);
+    serviceDetails.add(term.detail);
+    assert.equal((section.match(/<figure class="office-evidence">/g)||[]).length,term.illustrations.length,address);
+    assert.equal((section.match(/class="bio-documents"/g)||[]).length,Number(term.documents.length>0),address);
+    assert.equal(new Set(term.documents.map(d=>d.url)).size,term.documents.length,address);
+    term.documents.forEach(d=>documentUrls.add(d.url));
+    for (const a of term.illustrations) {
+      const credit = credits.get(a.src);
+      assert(credit && credit.creator===a.credit && credit.sourceUrl===a.sourceUrl && credit.license===a.rights,address);
+      assert(a.alt.length>15 && a.caption!==a.alt && section.includes('alt="'+h(a.alt)+'"') && section.includes(h(a.caption)),address);
+      assert(section.includes('src="'+h(a.src)+'"') && section.includes(h(a.credit)) && section.includes(h(a.rights)),address);
+      assert(section.includes('href="'+h(a.sourceUrl)+'"') && ld.citation.includes(a.sourceUrl),address);
+      assert(ld.image.some(img=>new URL(img.contentUrl).pathname===a.src && img.creditText===a.credit),address);
+      assert(fs.statSync(path.join(root,a.src)).size>1000 && credit.imageUrl.startsWith('https://'),address);
+      evidenceFiles.add(a.src);
+    }
+    for (const ref of [...term.references,...term.documents]) {
       assert(ld.citation.includes(ref.url) && section.includes('href="'+h(ref.url)+'"'),address);
     }
     assert(!narratives.has(term.history) && !appointments.has(address),'Repeated history '+address);
@@ -128,6 +146,10 @@ for (const profile of bios) {
   }
 }
 assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
+assert.equal(serviceDetails.size,appointments.size);
+assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
+assert(evidenceFiles.size>100 && documentUrls.size>250,'Missing archival evidence');
+console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();
 for (const {year, officeholders: record} of JSON.parse(files.get('/atlas/data/years.json')).years) {

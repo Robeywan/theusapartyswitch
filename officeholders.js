@@ -348,5 +348,19 @@
       + cabinet.map(group => office(group.office, group.label, group.members)).join('');
   }
 
-  window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render, profiles, person});
+  // Keep the quick view and the script-free reading edition on the same text and credits.
+  function evidence({detail, illustrations = [], documents = []}, escape) {
+    if (!detail) return '';
+    const visual = illustrations.map(art =>
+      '<figure class="office-evidence"><img src="' + escape(art.src) + '" width="' + art.width + '" height="' + art.height
+      + '" alt="' + escape(art.alt) + '"><figcaption>' + escape(art.caption)
+      + '<span class="evidence-credit">' + escape(art.credit) + ' · ' + escape(art.rights) + '</span>'
+      + '<a href="' + escape(art.sourceUrl) + '">View original<span class="sr-only"> · ' + escape(art.caption) + '</span></a>'
+      + '</figcaption></figure>').join('');
+    const sources = documents.length ? '<h3>Primary sources</h3><ul class="bio-documents">'
+      + documents.map(d => '<li><a href="' + escape(d.url) + '">' + escape(d.label) + '</a></li>').join('') + '</ul>' : '';
+    return '<p class="bio-detail">' + escape(detail) + '</p>' + visual + sources;
+  }
+
+  window.ATLAS_OFFICEHOLDERS = Object.freeze({forYear, render, profiles, person, evidence});
 })();
