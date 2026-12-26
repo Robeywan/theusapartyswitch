@@ -43,7 +43,9 @@ function serve(request, response) {
     const data = fs.readFileSync(file);
     response.writeHead(200, {
       'Content-Type': types[path.extname(file).slice(1)], 'Content-Length': data.length,
-      'X-Content-Type-Options': 'nosniff'
+      'X-Content-Type-Options': 'nosniff',
+      // Match the public host so a fresh browser cache can exercise offline behavior.
+      'Cache-Control': 'max-age=600'
     });
     response.end(request.method === 'GET' ? data : undefined);
   } catch { missing(); }

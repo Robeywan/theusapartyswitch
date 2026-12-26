@@ -45,7 +45,10 @@ self.addEventListener('fetch', event => {
   if (!core && !page && !picture) return;
   const name = core ? shellName : page ? pages : media;
   // Fetch fresh data when online. Fall back only on connection failure, never on a 404.
-  const response = fetch(req);
+  // A fresh HTTP cache hit can look like a network response even after
+  // a reader clears recent pages offline. Revalidate before saving again.
+  const response = !core && req.cache === 'default'
+    ? fetch(req, {cache:'no-cache'}) : fetch(req);
   if (!core) {
     event.waitUntil(response.then(result => {
       if (result.status === 404 || result.status === 410) {

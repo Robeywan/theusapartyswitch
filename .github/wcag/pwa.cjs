@@ -70,10 +70,16 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     assert.equal(await launcher.innerText(),'Offline reading');
     await page.goto(origin + profile + '?exclude=1');
     await page.goto(origin + profile);
-    await page.waitForFunction(async path=>{
+    // Await the cache writes themselves. A pending promise is not a cache hit.
+    assert(await page.evaluate(async path=>{
       const cache = await caches.open('aph-reading-v1');
-      return await cache.match(path) && await caches.match(document.images[0].src,{cacheName:'aph-media-v1'});
-    },profile);
+      const deadline = performance.now()+10000;
+      while (performance.now()<deadline) {
+        if (await cache.match(path) && await caches.match(document.images[0].src,{cacheName:'aph-media-v1'})) return true;
+        await new Promise(resolve=>setTimeout(resolve,50));
+      }
+      return false;
+    },profile),'The profile and portrait must be stored before disconnecting');
     const keys = await page.evaluate(async()=> (await (await caches.open('aph-reading-v1')).keys()).map(r=>r.url));
     assert.deepEqual(keys,[origin+profile]);
     await context.setOffline(true);
@@ -111,8 +117,11 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await page.locator('#clear-pages').press('Enter');
     await page.waitForFunction(()=>document.getElementById('reading-status').textContent.includes('cleared'));
     assert.equal(await page.locator('#saved-pages li').count(),0);
+    assert(await page.evaluate(async()=>!(await caches.has('aph-reading-v1')) && !(await caches.has('aph-media-v1'))));
     await page.goto(origin+profile);
     assert((await page.locator('main').innerText()).includes('Offline edition'));
+    assert.equal(await page.locator('img').count(),0);
+    assert(await page.evaluate(async()=>!(await caches.has('aph-reading-v1'))));
     await context.setOffline(false);
     await page.goto(origin+'/');
     await page.evaluate(()=>navigator.serviceWorker.ready.then(r=>r.update()).then(()=>true));
