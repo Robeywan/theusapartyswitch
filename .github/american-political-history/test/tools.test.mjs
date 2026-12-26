@@ -147,6 +147,13 @@ test('public plugin tools and transport', async t => {
       assert(vicePresident.documents.some(d=>d.url.includes('govinfo.gov') && d.label.includes('Manual')));
       const presidency = item.metadata.service.find(t=>t.label==='President');
       assert.match(presidency.detail,/Meriwether Lewis/);
+      assert.match(presidency.context,/domestic trade in enslaved people/);
+      assert(presidency.documents.some(d=>d.label.includes('1807') && d.url.includes('STATUTE-2-Pg426.pdf')));
+      const stanton = await call('fetch',{id:'officeholder:edwin-m-stanton'});
+      const war = stanton.metadata.service.find(t=>t.context?.includes('John Wilkes Booth'));
+      assert(war && stanton.text.includes(war.context));
+      assert(war.illustrations.some(a=>a.credit.includes('Stern Collection') && a.alt.includes('Herold')));
+      assert(war.documents.some(d=>d.url.includes('loc.gov/') && d.label.includes('reward notice')));
       assert.match(item.text,/Meriwether Lewis/);
       assert(presidency.documents.some(doc=>doc.url.startsWith('https://www.archives.gov/')));
       assert(presidency.illustrations.some(a=>a.alt && a.credit && a.rights && a.url.includes('/assets/office-evidence/')));

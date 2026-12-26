@@ -20,6 +20,7 @@ module.exports = function ({offices, publicMember, bioIndex, page, data, h, link
     assert(account?.history?.length >= 80 && account.references.length >= 2, 'Incomplete term ' + path);
     const {detail, context, illustrations, documents} = account;
     assert(detail?.length > 100 && detail !== account.history, 'Missing service detail ' + path);
+    assert(context?.length > 100 && context !== detail && context !== account.history, 'Missing historical context ' + path);
     assert(Array.isArray(illustrations) && Array.isArray(documents));
     for (const {src, alt, width, height, caption, credit, rights, sourceUrl} of illustrations) {
       assert(/^\/assets\/office-evidence\/[a-z0-9-]+\.(?:jpg|png)$/.test(src) && width > 0 && height > 0, path);
@@ -51,7 +52,7 @@ module.exports = function ({offices, publicMember, bioIndex, page, data, h, link
     person.terms.push({office, label, year, dates, fragment, path, party:affiliation,
       ...(partyUrl && party === affiliation ? {partyUrl} : {}),
       ...((record.service || record.transition) ? {note:record.service || record.transition} : {}),
-      portrait, history:account.history, detail, ...(context ? {context} : {}), illustrations, documents, references, sourceIds});
+      portrait, history:account.history, detail, context, illustrations, documents, references, sourceIds});
   }
   const profiles = Array.from(people.values()).sort((a,b) =>
     sortName(a.name).localeCompare(sortName(b.name),'en') || a.name.localeCompare(b.name,'en'));

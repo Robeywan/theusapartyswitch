@@ -149,11 +149,9 @@ for (const profile of bios) {
     assert(section.includes(h(term.portrait.credit)) && section.includes(h(term.portrait.sourceUrl)));
     assert.equal(term.detail,record.account.detail);
     assert.equal(term.context,record.account.context);
-    if (term.context) {
-      assert(term.context.length > 100 && !contexts.has(term.context) && term.context!==term.detail,address);
-      contexts.add(term.context);
-      assert(section.includes('class="bio-context">'+h(term.context)+'</p>'),address);
-    }
+    assert(term.context?.length > 100 && !contexts.has(term.context) && term.context!==term.detail,address);
+    contexts.add(term.context);
+    assert(section.includes('class="bio-context">'+h(term.context)+'</p>'),address);
     assert(term.detail.length>100 && !serviceDetails.has(term.detail) && section.includes(h(term.detail)), address);
     serviceDetails.add(term.detail);
     assert.equal((section.match(/<figure class="office-evidence">/g)||[]).length,term.illustrations.length,address);
@@ -187,7 +185,8 @@ for (const profile of bios) {
 assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
 assert.equal(serviceDetails.size,appointments.size);
 assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
-assert(contexts.size>=336 && evidenceFiles.size>=512 && documentUrls.size>=678,'Missing archival evidence');
+  assert.equal(contexts.size,appointments.size, 'Each term needs its own historical context');
+  assert(evidenceFiles.size>=619 && documentUrls.size>=802,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();
