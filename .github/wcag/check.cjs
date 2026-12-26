@@ -136,6 +136,7 @@ for (const profile of bios) {
     serviceDetails.add(term.detail);
     assert.equal((section.match(/<figure class="office-evidence">/g)||[]).length,term.illustrations.length,address);
     assert.equal((section.match(/class="bio-documents"/g)||[]).length,Number(term.documents.length>0),address);
+    assert(term.illustrations.length>0, 'Missing archival illustration '+address);
     assert(term.documents.length>0, 'Missing primary record '+address);
     assert.equal(new Set(term.documents.map(d=>d.url)).size,term.documents.length,address);
     term.documents.forEach(d=>documentUrls.add(d.url));
@@ -164,7 +165,7 @@ for (const profile of bios) {
 assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
 assert.equal(serviceDetails.size,appointments.size);
 assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
-assert(contexts.size>=170 && evidenceFiles.size>270 && documentUrls.size>440,'Missing archival evidence');
+assert(contexts.size>=336 && evidenceFiles.size>=512 && documentUrls.size>=678,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();

@@ -150,6 +150,12 @@ test('public plugin tools and transport', async t => {
       assert.match(item.text,/Meriwether Lewis/);
       assert(presidency.documents.some(doc=>doc.url.startsWith('https://www.archives.gov/')));
       assert(presidency.illustrations.some(a=>a.alt && a.credit && a.rights && a.url.includes('/assets/office-evidence/')));
+      const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
+      const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
+      assert(treasury && barr.text.includes(treasury.context));
+      assert.match(barr.text,/155 high-income returns in 1967/);
+      assert(treasury.illustrations.some(a=>a.alt && a.credit && a.rights));
+      assert(treasury.documents.some(doc=>doc.url.endsWith('AR_TREASURY_1969.pdf#page=232')));
       const year = await call('fetch',{id:'year:1963'});
       const both = [year.metadata.officeholders.president.at(-1), year.metadata.officeholders.vicePresident[0]];
       assert.deepEqual(both.map(p=>p.profilePath.split('#')[1]),['president-1963','vice-president-1961']);

@@ -22,7 +22,7 @@ module.exports = function ({offices, publicMember, bioIndex, page, data, h, link
     assert(detail?.length > 100 && detail !== account.history, 'Missing service detail ' + path);
     assert(Array.isArray(illustrations) && Array.isArray(documents));
     for (const {src, alt, width, height, caption, credit, rights, sourceUrl} of illustrations) {
-      assert(/^\/assets\/office-evidence\/[a-z0-9-]+\.jpg$/.test(src) && width > 0 && height > 0, path);
+      assert(/^\/assets\/office-evidence\/[a-z0-9-]+\.(?:jpg|png)$/.test(src) && width > 0 && height > 0, path);
       assert(alt && caption && credit && rights && new URL(sourceUrl).protocol === 'https:', path);
     }
     for (const {label,url} of documents) {
