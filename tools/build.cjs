@@ -79,7 +79,7 @@ function table(caption, headings, rows) {
   return `<div class="scroll" role="group" aria-label="Scrollable table" tabindex="0"><table><caption>${h(caption)}</caption><thead><tr>${cells}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
 function put(file, text) {
-  assert(/^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml|service-worker\.js)$/i.test(file),file);
+  assert(file==='/assets/app/biographies.json' || /^\/atlas\/[a-z0-9/_-]+\.(html|json)$|^\/(?:robots\.txt|sitemap\.xml|service-worker\.js)$/i.test(file),file);
   assert(!files.has(file),'Duplicate output '+file);
   files.set(file, text.replace(/\r\n/g,'\n').replace(/[ \t]+$/gm,'').trim()+'\n');
 }
@@ -91,7 +91,8 @@ function data(key, records, title, description) {
 }
 const nav = [['/atlas/index.html','All collections'],['/atlas/years/index.html','Timeline'],
   ['/atlas/states/index.html','States & D.C.'],['/atlas/parties/index.html','Party directory'],
-  ['/atlas/sources/index.html','Sources'],['/atlas/guide/index.html','Guide'],['/atlas/data/index.html','Public data']];
+  ['/atlas/sources/index.html','Sources'],['/atlas/guide/index.html','Guide'],['/atlas/data/index.html','Public data'],
+  ['/#install-app','Install app'],['/offline.html','Offline reading']];
 function page({path:file, title, section, body, description, type, about, mainEntity, image, citation = [], sourceId, stylesheet}) {
   assert(file && title && section && body, 'Incomplete '+file);
   const url = origin+file;
@@ -115,7 +116,10 @@ function page({path:file, title, section, body, description, type, about, mainEn
 <title>${h(title)}${section.startsWith('Source library · ') ? ' · '+h(section) : ''} · American Political History</title>
 ${description?'<meta name="description" content="'+h(description)+'">':''}
 <link rel="canonical" href="${h(url)}">
-<link rel="stylesheet" href="/reading.css?v=3">
+<meta name="theme-color" content="#172f40">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="apple-touch-icon" href="/assets/app/atlas-180.png">
+<link rel="stylesheet" href="/reading.css?v=4">
 ${stylesheet ? '<link rel="stylesheet" href="'+h(stylesheet)+'">\n' : ''}<link rel="icon" href="/flags/us-50.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script type="application/ld+json">${json(ld)}</script>
@@ -129,7 +133,7 @@ ${stylesheet ? '<link rel="stylesheet" href="'+h(stylesheet)+'">\n' : ''}<link r
 <h1>${sourceText(title,sourceId)}</h1>
 ${body}
 </article></main>
-<footer><p>${anchor(url,'Permanent link to '+sourceText(title,sourceId))}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
+<footer><p>${anchor(url,'Permanent link to '+sourceText(title,sourceId))}</p><p>${link('/atlas/index.html','Browse the full Atlas')} · ${link('/','Interactive atlas')} · ${link('/offline.html','Offline reading')} · ${link('/sitemap.xml','XML sitemap')}</p></footer>
 </body></html>`);
 }
 const api = {A,C,U,F,Q,G,page,data,h,link,originalLink,paras,refs,table,source,slug,origin};
@@ -140,12 +144,27 @@ require('./library.cjs')({...api,sources,backlinks,sourcePath,catalog});
 put('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
   ['/', ...Array.from(pages.keys()).sort()].map(file=>'  <url><loc>'+h(origin+file)+'</loc></url>').join('\n')+'\n</urlset>');
 put('/robots.txt','User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml');
+// One compressed transfer instead of a separate installation request per person.
+// Start with the same approved public pages. Keep the sources, credits, figure
+// descriptions and term anchors, without requiring a single photograph to load.
+const offlineProfiles = {};
+for (const {path: address} of JSON.parse(files.get('/atlas/data/officeholders.json'))) {
+  assert(/^\/atlas\/officeholders\/[a-z0-9-]+\.html$/.test(address));
+  offlineProfiles[address] = files.get(address)
+    .replace('<article>', '<article><p><strong>Offline edition</strong> · Reconnect for photographs and original documents.</p>')
+    .replace(/<img alt="[^"]*" src="\/assets\/officeholders\/[^"]+"[^>]*>/g, '')
+    .replace(/<img src="\/assets\/office-evidence\/[^"]+"[^>]* alt="([^"]+)">/g, '<p>$1</p>');
+  assert(!offlineProfiles[address].includes('<img '), 'Unaccounted offline image '+address);
+}
+put('/assets/app/biographies.json',JSON.stringify(offlineProfiles));
 function generateWorker() {
   const normalized = file => fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n');
   const home = normalized('index.html');
   const template = normalized('tools/worker-template.js');
+  const manifest = JSON.parse(normalized('app.webmanifest'));
   const paths = new Set(['/', '/offline.html', '/offline.js', '/reading.css', '/reading.css?v=3', '/app.webmanifest',
-    ...JSON.parse(normalized('app.webmanifest')).icons.map(icon => icon.src)]);
+    '/reading.css?v=4', '/assets/app/biographies.json', '/atlas/index.html',
+    ...manifest.shortcuts.map(s => s.url), ...manifest.icons.map(icon => icon.src)]);
   for (const [,file] of home.matchAll(/<(?:link|script)\b[^>]*?(?:href|src)="\/?([\w./-]+\.(?:js|css|svg|png)(?:\?v=[\w.-]+)?)"/gi))
     paths.add('/'+file);
   for (const font of fs.readdirSync(path.join(root,'fonts')).filter(f=>/\.(?:woff2|ttf)$/.test(f)).sort())
@@ -153,7 +172,8 @@ function generateWorker() {
   const hash = require('node:crypto').createHash('sha256').update(template);
   for (const key of paths) {
     const file = key === '/' ? 'index.html' : key.split('?')[0];
-    hash.update(key).update(/\.(?:html|css|js|webmanifest|svg)$/.test(file) ? normalized(file) : fs.readFileSync(path.join(root,file)));
+    const content = files.get(file) ?? (/\.(?:html|css|js|webmanifest|svg)$/.test(file) ? normalized(file) : fs.readFileSync(path.join(root,file)));
+    hash.update(key).update(content);
   }
   return template.replace('__RELEASE__',hash.digest('hex').slice(0,16)).replace('__FILES__',JSON.stringify([...paths],null,2));
 }

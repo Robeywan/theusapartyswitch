@@ -1,10 +1,10 @@
 #!/bin/sh
 set -eu
 # Do not publish unstaged changes by regenerating against a partially staged input.
-if ! git diff --quiet -- '*.js' '*.css' index.html tools .github/wcag .github/workflows atlas sitemap.xml robots.txt; then
+if ! git diff --quiet -- '*.js' '*.css' index.html app.webmanifest offline.html assets/app tools .github/wcag .github/workflows atlas sitemap.xml robots.txt; then
   echo "Stage your Atlas inputs and review any generated changes before committing." >&2
   exit 1
 fi
 node tools/build.cjs
 node tools/check.cjs
-git add -- atlas sitemap.xml robots.txt
+git add -- atlas sitemap.xml robots.txt service-worker.js assets/app/biographies.json

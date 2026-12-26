@@ -9,6 +9,21 @@
   "display": "standalone",
   "background_color": "#f6f5f0",
   "theme_color": "#172f40",
+  "shortcuts": [
+    {
+      "name": "Federal officeholders",
+      "short_name": "Biographies",
+      "url": "/atlas/officeholders/index.html"
+    },
+    {
+      "name": "Party directory",
+      "url": "/atlas/parties/index.html"
+    },
+    {
+      "name": "Offline reading",
+      "url": "/offline.html"
+    }
+  ],
   "icons": [
     {
       "src": "/assets/app/atlas-192.png",

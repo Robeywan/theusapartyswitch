@@ -21,6 +21,11 @@ header a:hover{color:#ffdf9c}
 header a:focus-visible{outline-color:white;box-shadow:none}
 .brand{color:#fff4d8;font:normal clamp(1.5rem,4vw,2.2rem)/1.2 Caslon,Georgia,serif;text-decoration:none}
 header nav,.ranges{display:flex;gap:.2rem 1.4rem;margin-top:.7rem;flex-wrap:wrap}
+header nav a[href="/offline.html"]{display:none}
+@media (display-mode:standalone){
+  header nav a[href="/#install-app"]{display:none}
+  header nav a[href="/offline.html"]{display:inline-block}
+}
 nav a,li a,.jump-links a,footer a,table a{display:inline-block;max-width:100%;min-width:24px;min-height:max(24px,1.6rem);overflow-wrap:anywhere}
 .jump-links a[href^="#letter-"]{text-align:center}
 header nav a{font-size:.95rem;line-height:2}

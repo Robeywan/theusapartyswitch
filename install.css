@@ -1,3 +1,18 @@
+.hero-actions { flex-wrap: wrap; }
+#install-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .8rem;
+  background: #112d49;
+  border: 1px solid #e6c887;
+  border-radius: .25rem;
+  color: #ffe4ab;
+  font-weight: 700;
+  text-decoration: none;
+  text-underline-offset: .25em;
+}
+#install-link:hover, #install-link:focus-visible { text-decoration: underline; }
 #install-app {
   max-width: 36rem;
   margin-block: .6rem 1rem;
@@ -26,7 +41,8 @@
 #install-app :focus-visible { outline: 3px solid #ffe4ab; outline-offset: 3px; }
 #install-app p, #install-app a { font-size: 1rem; }
 #install-app a { padding-block: .55rem; }
+#install-app p a { padding-block: 0; text-decoration: underline; }
 @media (forced-colors: active) {
   #install-app :focus-visible { outline-color: Highlight; }
 }
-@media print { #install-app { display: none; } }
+@media print { #install-app, #install-link { display: none; } }

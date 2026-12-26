@@ -3,6 +3,7 @@
 const shellName = 'aph-shell-__RELEASE__';
 const pages = 'aph-reading-v1', media = 'aph-media-v1';
 const shell = new Set(__FILES__);
+const biographies = '/assets/app/biographies.json';
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(shellName);
@@ -61,6 +62,21 @@ self.addEventListener('fetch', event => {
     const hit = await caches.match(key, {cacheName:name});
     if (hit) return hit;
     if (page) {
+      // Only serve a prebuilt biography at its own public URL. A recent
+      // illustrated copy above takes precedence over this text edition.
+      if (/^\/atlas\/officeholders\/[a-z0-9-]+\.html$/.test(path)) {
+        const pack = await caches.match(biographies, {cacheName:shellName});
+        if (pack) {
+          const records = await pack.json().catch(() => null);
+          if (records && Object.hasOwn(records,path) && typeof records[path] === 'string') {
+            return new Response(records[path], {headers:{
+              'Content-Type':'text/html; charset=utf-8',
+              'Content-Security-Policy':"default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'",
+              'X-Content-Type-Options':'nosniff'
+            }});
+          }
+        }
+      }
       const fallback = await caches.match('/offline.html', {cacheName:shellName});
       if (fallback) return new Response(fallback.body, {headers:{'Content-Type':'text/html; charset=utf-8'}});
     }

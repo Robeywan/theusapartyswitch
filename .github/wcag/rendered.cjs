@@ -231,8 +231,11 @@ async function press(page, selector, key = 'Enter') {
   await page.keyboard.press(key);
 }
 
+// Run the test engine through Playwright, outside the page's script tags.
+// The text edition intentionally blocks executable scripts by policy.
+const axeSource = fs.readFileSync(axePath,'utf8');
 async function audit(page, label) {
-  if (!await page.evaluate(() => Boolean(window.axe?.run))) await page.addScriptTag({path: axePath});
+  if (!await page.evaluate(() => Boolean(window.axe?.run))) await page.evaluate(axeSource);
   const result = await page.evaluate(async standards => {
     for (const tag of standards) {
       if (!window.axe.getRules([tag]).length) throw new Error('axe-core has no rules for ' + tag);
@@ -286,7 +289,12 @@ async function layout(page, label, ticks = false) {
       if (!title || Math.abs(parseFloat(getComputedStyle(title[0]).fontSize) - 2 * title[2]) > .1)
         throw new Error('Text enlargement did not apply');
     });
-    const css = spaced ? await page.addStyleTag({content: spacing}) : null;
+    const css = spaced ? await page.evaluateHandle(text => {
+      const sheet = new CSSStyleSheet();
+      sheet.replaceSync(text);
+      document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+      return sheet;
+    }, spacing) : null;
     const problems = await page.evaluate(async ({ticks, spaced}) => {
       await document.fonts.ready;
       const root = document.documentElement;
@@ -362,7 +370,12 @@ async function layout(page, label, ticks = false) {
     }, {ticks, spaced});
     if (doubled) await page.evaluate(() => window.restoreTextSizes());
     for (const issue of problems) failures.push(label + ' [' + variation + '] ' + issue);
-    if (css) await css.evaluate(node => node.remove());
+    if (css) {
+      await css.evaluate(sheet => {
+        document.adoptedStyleSheets = document.adoptedStyleSheets.filter(item => item !== sheet);
+      });
+      await css.dispose();
+    }
   }
 }
 
@@ -914,8 +927,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Install help, offline fallback, saved pages, two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 14);
+    // Install help, offline fallback, saved pages, offline directory and profile, two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 16);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

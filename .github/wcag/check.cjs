@@ -49,7 +49,9 @@ for (const [file,html] of docs) {
   const title = html.match(/<title>([^<]+)<\/title>/)[1];
   assert(!titles.has(title),'Indistinguishable page title '+title);
   titles.add(title);
+  assert(html.includes('rel="manifest" href="/app.webmanifest"') && html.includes('rel="apple-touch-icon" href="/assets/app/atlas-180.png"'),file+' app identity');
   if(file==='/') continue;
+  assert(html.includes('href="/#install-app">Install app</a>') && html.includes('href="/offline.html">Offline reading</a>'),file+' app links');
   for (const [,id,name] of html.matchAll(/<a href="\/atlas\/sources\/([\w-]+)\.html"([^>]*)>\[[\w-]+\]<\/a>/g)) {
     assert(name.includes('aria-label="['+id+'] '+h(sources.get(id).title)+'"'),'Opaque citation '+id+' on '+file);
   }
@@ -94,14 +96,25 @@ while(queue.length) {
   }
 }
 // The service worker is executable infrastructure reached via registration, like robots.txt via the crawler.
-assert(home.includes('rel="manifest" href="/app.webmanifest"') && home.includes('src="/install.js?v=1"'));
+assert(home.includes('id="install-link"') && home.includes('src="/install.js?v=2"'));
 assert(seen.has('/offline.html') && read('install.js').includes("register('/service-worker.js'"));
 assert.equal(files.get('/service-worker.js'),read('service-worker.js').replaceAll('\r\n','\n'));
+// The public reading bundle is reached only via the registered worker.
+const bundlePath = '/assets/app/biographies.json';
+const worker = files.get('/service-worker.js');
+const cached = JSON.parse(worker.match(/const shell = new Set\((\[.*?\])\);/s)[1]);
+assert(worker.includes("const biographies = '"+bundlePath+"';") && cached.includes(bundlePath));
+for (const {url} of JSON.parse(read('app.webmanifest')).shortcuts) {
+  assert(seen.has(url) && cached.includes(url),'Unreachable app shortcut '+url);
+}
+seen.add(bundlePath);
 for (const file of files.keys()) if(!['/robots.txt','/sitemap.xml','/service-worker.js'].includes(file)) assert(seen.has(file),'Orphan: '+file);
 const credits = new Map(JSON.parse(read('assets/sources.json')).map(credit=>['/assets/'+credit.file,credit]));
 // Both the quick view and the reading edition must identify the right
 // appointment, including service in two offices during the same year.
 const bios = JSON.parse(files.get('/atlas/data/officeholders.json'));
+const library = JSON.parse(files.get(bundlePath));
+assert.deepEqual(Object.keys(library).sort(),bios.map(profile=>profile.path).sort());
 const bioIndex = files.get('/atlas/officeholders/index.html');
 const appointments = new Set();
 const narratives = new Set();
@@ -110,6 +123,10 @@ const contexts = new Set(), serviceDetails = new Set(), evidenceFiles = new Set(
 assert.equal(bios.length, new Set(Object.values(window.ATLAS_EXECUTIVE_TERMS).flat().map(o=>o.personId).filter(Boolean)).size);
 for (const profile of bios) {
   const html = files.get(profile.path);
+  const offline = library[profile.path];
+  assert(offline.includes('<strong>Offline edition</strong>') && !/<img\b|<script(?! type="application\/ld\+json")/i.test(offline),profile.path);
+  assert.deepEqual(repeated(offline,/\shref="([^"]+)"/g),repeated(html,/\shref="([^"]+)"/g),profile.path+' offline links');
+  assert.deepEqual(repeated(offline,/\sid="([^"]+)"/g),repeated(html,/\sid="([^"]+)"/g),profile.path+' offline anchors');
   const ld = JSON.parse(repeated(html,/<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
   assert(bioIndex.includes('href="'+profile.path+'"') && profile.terms.length > 0);
   assert.equal(ld['@type'],'ProfilePage');
@@ -123,6 +140,11 @@ for (const profile of bios) {
     assert.equal(term.history,record.account.history);
     assert(term.references.length >= 2 && term.sourceIds.length);
     const section = html.split('id="'+term.fragment+'"')[1]?.split('</section>')[0];
+    const offlineTerm = offline.split('id="'+term.fragment+'"')[1]?.split('</section>')[0];
+    for (const text of [term.dates,term.history,term.detail,term.context,term.portrait.credit,
+      ...term.illustrations.flatMap(a=>[a.alt,a.caption,a.credit,a.rights])].filter(Boolean)) {
+      assert(offlineTerm.includes(h(text)),'Missing offline evidence '+address);
+    }
     assert(section && section.includes(h(term.history)) && section.includes(h(term.dates)));
     assert(section.includes(h(term.portrait.credit)) && section.includes(h(term.portrait.sourceUrl)));
     assert.equal(term.detail,record.account.detail);

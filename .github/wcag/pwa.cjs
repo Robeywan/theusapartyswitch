@@ -11,8 +11,15 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     page.on('pageerror', e=>errors.push(e.message));
     const client = await context.newCDPSession(page);
     await client.send('Page.enable');
-    await page.goto(origin + '/#install-app');
+    const directory = '/atlas/officeholders/index.html';
+    const profile = '/atlas/officeholders/thomas-jefferson.html';
+    const unopened = '/atlas/officeholders/henry-d-gilpin.html';
+    await page.goto(origin + profile);
+    assert.equal((await client.send('Page.getAppManifest')).url,origin+'/app.webmanifest');
+    await Promise.all([page.waitForURL(url=>url.pathname==='/'),
+      page.getByRole('link',{name:'Install app',exact:true}).press('Enter')]);
     await page.waitForFunction(()=>navigator.serviceWorker.controller && document.body.dataset.ready !== undefined);
+    await page.waitForFunction(()=>document.getElementById('offline-state').textContent.includes('ready for offline use'));
     assert(await page.locator('#install-app').evaluate(el=>el.open));
     const manifest = await client.send('Page.getAppManifest');
     assert.equal(manifest.url, origin+'/app.webmanifest');
@@ -21,6 +28,7 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     assert.equal(app.name,'American Political History');
     assert.equal(app.display,'standalone');
     for (const key of ['id','start_url','scope']) assert.equal(app[key],'/');
+    assert.deepEqual(app.shortcuts.map(item=>item.url),[directory,'/atlas/parties/index.html','/offline.html']);
     assert.deepEqual(app.icons.map(i=>i.sizes), ['192x192','512x512','512x512']);
     assert.equal(app.icons[2].purpose,'maskable');
     for (const icon of app.icons) {
@@ -35,6 +43,11 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await summary.focus();
     await summary.press('Enter');
     assert.equal(await page.locator('#install-app').evaluate(el=>el.open),false);
+    const launcher = page.locator('#install-link');
+    if (width===320) await launcher.tap(); else await launcher.press('Enter');
+    await page.waitForFunction(()=>document.querySelector('#install-app').open);
+    assert(await summary.evaluate(el=>document.activeElement===el));
+    await summary.press('Enter');
     if (width===320) await summary.tap(); else await summary.press('Space');
     await page.evaluate(()=>{
       const event = new Event('beforeinstallprompt',{cancelable:true});
@@ -52,7 +65,9 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await page.keyboard.press('Enter');
     await page.waitForFunction(()=>window.prompted && document.getElementById('install-state').textContent.includes('canceled'));
     assert(await summary.evaluate(el=>document.activeElement===el));
-    const profile = '/atlas/officeholders/thomas-jefferson.html';
+    await page.evaluate(()=>window.dispatchEvent(new Event('appinstalled')));
+    assert.equal(await launcher.getAttribute('href'),'/offline.html');
+    assert.equal(await launcher.innerText(),'Offline reading');
     await page.goto(origin + profile + '?exclude=1');
     await page.goto(origin + profile);
     await page.waitForFunction(async path=>{
@@ -65,6 +80,22 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await page.goto(origin+'/');
     await page.waitForSelector('body[data-ready]');
     assert.equal(await page.locator('#year-label').innerText(),'2026');
+    await page.goto(origin+'/atlas/parties/index.html');
+    assert(await page.locator('main a[href^="/atlas/parties/"]').count()>100);
+    await page.goto(origin+directory);
+    assert.equal(await page.locator('main li a[href^="/atlas/officeholders/"]').count(),require('../../atlas/data/officeholders.json').length);
+    await audit(page,width+'px offline officeholders');
+    await layout(page,width+'px offline officeholders');
+    const entry = page.getByRole('link',{name:'Henry D. Gilpin',exact:true});
+    if (width===320) await entry.tap(); else await entry.press('Enter');
+    await page.waitForURL(origin+unopened);
+    assert.equal(await page.locator('h1').innerText(),'Henry D. Gilpin');
+    assert((await page.locator('main').innerText()).includes('Offline edition'));
+    assert((await page.locator('#justice-1840 .bio-context').innerText()).includes('James Covey'));
+    assert(await page.locator('.bio-documents a[href^="https://"]').count()>0);
+    assert.equal(await page.locator('img').count(),0);
+    await audit(page,width+'px offline biography');
+    await layout(page,width+'px offline biography');
     await page.goto(origin+'/atlas/years/1799.html');
     await page.locator('#missing').waitFor();
     await audit(page,width+'px unavailable offline page');
@@ -80,9 +111,14 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await page.locator('#clear-pages').press('Enter');
     await page.waitForFunction(()=>document.getElementById('reading-status').textContent.includes('cleared'));
     assert.equal(await page.locator('#saved-pages li').count(),0);
+    await page.goto(origin+profile);
+    assert((await page.locator('main').innerText()).includes('Offline edition'));
     await context.setOffline(false);
     await page.goto(origin+'/');
     await page.evaluate(()=>navigator.serviceWorker.ready.then(r=>r.update()).then(()=>true));
+    await page.goto(origin+unopened);
+    assert((await page.locator('img').count())>0);
+    assert(!(await page.locator('main').innerText()).includes('Offline edition'));
     assert.deepEqual(errors,[]);
   } finally {
     await context.close();
