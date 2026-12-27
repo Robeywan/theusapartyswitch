@@ -192,6 +192,11 @@ test('public plugin tools and transport', async t => {
       assert.match(byrnes.text,/50,000 tons of wheat/);
       assert(wheat.documents.some(d=>d.url.endsWith('frus1946v05/d419')));
       assert(wheat.illustrations.some(a=>a.credit.includes('Abbie Rowe') && a.alt.includes('Byrnes') && a.rights));
+      const devens = await call('fetch',{id:'officeholder:charles-devens'});
+      const pay = devens.metadata.service.find(t=>t.detail?.includes('pay officials'));
+      assert(pay && devens.text.includes(pay.detail));
+      assert(pay.documents.some(d=>d.url.endsWith('SERIALSET-01866_00_00-137-0138-0000.pdf#page=8')));
+      assert(pay.illustrations.some(a=>a.credit.includes('Library of Congress') && a.alt.includes('Devens') && a.rights));
       const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
       const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
       assert(treasury && barr.text.includes(treasury.context));
