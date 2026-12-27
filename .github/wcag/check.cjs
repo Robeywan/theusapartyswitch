@@ -188,7 +188,7 @@ assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
 assert.equal(serviceDetails.size,appointments.size);
 assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
   assert.equal(contexts.size,appointments.size, 'Each term needs its own historical context');
-  assert(evidenceFiles.size>=868 && documentUrls.size>=1039,'Missing archival evidence');
+  assert(evidenceFiles.size>=916 && documentUrls.size>=1100,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();
