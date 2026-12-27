@@ -154,6 +154,11 @@ test('public plugin tools and transport', async t => {
       assert(war && stanton.text.includes(war.context));
       assert(war.illustrations.some(a=>a.credit.includes('Stern Collection') && a.alt.includes('Herold')));
       assert(war.documents.some(d=>d.url.includes('loc.gov/') && d.label.includes('reward notice')));
+      const rawlins = await call('fetch',{id:'officeholder:john-aaron-rawlins'});
+      const bridge = rawlins.metadata.service.find(t=>t.detail?.includes('135 feet'));
+      assert(bridge && rawlins.text.includes(bridge.detail));
+      assert(bridge.documents.some(d=>d.url.includes('USREPORTS-109-385.pdf#page=4')));
+      assert(bridge.illustrations.some(a=>a.credit.includes('Currier & Ives') && a.alt.includes('Brooklyn Bridge') && a.rights));
       assert.match(item.text,/Meriwether Lewis/);
       assert(presidency.documents.some(doc=>doc.url.startsWith('https://www.archives.gov/')));
       assert(presidency.illustrations.some(a=>a.alt && a.credit && a.rights && a.url.includes('/assets/office-evidence/')));
