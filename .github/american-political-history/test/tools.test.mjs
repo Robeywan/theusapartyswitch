@@ -162,6 +162,15 @@ test('public plugin tools and transport', async t => {
       assert.match(item.text,/Meriwether Lewis/);
       assert(presidency.documents.some(doc=>doc.url.startsWith('https://www.archives.gov/')));
       assert(presidency.illustrations.some(a=>a.alt && a.credit && a.rights && a.url.includes('/assets/office-evidence/')));
+      const cass = await call('fetch',{id:'officeholder:lewis-cass'});
+      const cassWar = cass.metadata.service.find(t=>t.context?.includes('Lewis Ross'));
+      const cassState = cass.metadata.service.find(t=>t.context?.includes('$7,788.75'));
+      assert(cassWar && cassState && cassWar !== cassState);
+      assert(cass.text.includes(cassWar.context) && cass.text.includes(cassState.context));
+      assert(cassWar.documents.some(d=>d.url.includes('dlg.usg.edu/record/dlg_zlna_pa0227')));
+      assert(cassWar.illustrations.some(a=>a.alt.includes('Cherokee') && a.credit.includes('Royce') && a.rights));
+      assert(cassState.documents.some(d=>d.url.endsWith('SERIALSET-01064_00_00-016-0026-0000.pdf#page=1')));
+      assert(cassState.illustrations.some(a=>a.alt.includes('Northumberland') && a.credit.includes('Cass') && a.rights));
       const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
       const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
       assert(treasury && barr.text.includes(treasury.context));
