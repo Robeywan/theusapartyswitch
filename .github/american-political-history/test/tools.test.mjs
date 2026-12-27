@@ -82,6 +82,23 @@ test('public plugin tools and transport', async t => {
       assert(connection.citations.every(url => url.startsWith(atlas + 'atlas/sources/')));
       assert(party.metadata.images.some(image => /Fannie Lou Hamer/.test(image.alt) && image.credit && image.rights));
     });
+    await t.test('local tickets, archival credits and connections across directory pages', async () => {
+      const records = [
+        ['aph-social-democratic-party-of-milwaukee', 'milwaukee-fusion-ticket', 'Emil Seidel'],
+        ['aph-socialist-party-of-bridgeport', 'socialist-party-of-reading', 'Jasper McLevy'],
+        ['aph-socialist-party-of-washington', 'farmer-labor-party-of-washington', 'Anna Maley'],
+        ['aph-independent-party-of-south-dakota', 'farmer-labor-party-of-south-dakota', 'James H. Kyle'],
+        ['aph-farmer-labor-party-of-sheridan-county', 'farmer-labor-party-of-colorado', 'Clair Stoner'],
+      ];
+      for (const [id, other, candidate] of records) {
+        const party = await call('fetch',{id:'party:' + id});
+        assert(party.text.includes(candidate), id);
+        assert(party.metadata.sources.length >= 6, id);
+        assert(party.metadata.images.length >= 2 && party.metadata.images.every(img=>img.alt && img.credit && img.rights),id);
+        const link = party.metadata.connections.find(c=>c.id==='party:aph-'+other);
+        assert(link && link.citations.length >= 2 && link.explanation, id);
+      }
+    });
     await t.test('sitting presidents, vice presidents and vacancies by year', async () => {
       const found = await call('search',{query:'President and vice president in 1974'});
       assert.equal(found.results[0].id,'year:1974');

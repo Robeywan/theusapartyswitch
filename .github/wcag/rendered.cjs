@@ -69,6 +69,11 @@ const archiveViews = new Map([
   ['Schenectady strikers photograph', ['aph-socialist-party-of-schenectady', 'LOCAL_NY_SCH_STRIKERS_CITY_HALL']],
   ['Oklahoma Socialist ticket', ['aph-socialist-party-of-oklahoma', 'LOCAL_OK_SOC_TICKET_1914']],
   ['Tijerina campaign poster', ['aph-peoples-constitutional-party-of-new-mexico', 'LOCAL_NM_PCP_POSTER_1968']],
+  ['Seidel family photograph', ['aph-social-democratic-party-of-milwaukee', 'LOCAL_WI_SDP_FAMILY']],
+  ['Yellow Mill Bridge plan', ['aph-socialist-party-of-bridgeport', 'LOCAL_CT_BPT_DRAWING']],
+  ['Anna Maley portrait', ['aph-socialist-party-of-washington', 'LOCAL_WA_SP_MALEY']],
+  ['South Dakota Independent ticket', ['aph-independent-party-of-south-dakota', 'LOCAL_SD_IND_GOVERNOR']],
+  ['Sheridan County ticket', ['aph-farmer-labor-party-of-sheridan-county', 'LOCAL_MT_SH_TICKET']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -140,7 +145,12 @@ const historySections = [
   ['aph-farmer-labor-party-of-colorado', 'two-senate-contests'],
   ['aph-socialist-party-of-schenectady', 'the-little-falls-textile-strike'],
   ['aph-socialist-party-of-oklahoma', 'a-statewide-ticket-in-1914'],
-  ['aph-peoples-constitutional-party-of-new-mexico', 'what-the-court-certified']
+  ['aph-peoples-constitutional-party-of-new-mexico', 'what-the-court-certified'],
+  ['aph-social-democratic-party-of-milwaukee', 'a-majority-at-city-hall'],
+  ['aph-socialist-party-of-bridgeport', 'who-could-authorize-another-bond-issue'],
+  ['aph-socialist-party-of-washington', 'an-editor-runs-for-governor'],
+  ['aph-independent-party-of-south-dakota', 'a-ticket-of-their-own'],
+  ['aph-farmer-labor-party-of-sheridan-county', 'nominations-at-the-farmer-labor-temple']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -652,6 +662,21 @@ async function exercise(page, name, label) {
     assert.equal(await page.locator('#party-profile-title').textContent(), 'Farmer-Labor Reconstruction League of Oklahoma');
     await press(page, '[data-party-back]');
     await focusIs(page, oklahoma);
+    for (const [person, id] of [
+      ['Emil Seidel', 'aph-social-democratic-party-of-milwaukee'],
+      ['Jasper McLevy', 'aph-socialist-party-of-bridgeport'],
+      ['Anna Maley', 'aph-socialist-party-of-washington'],
+      ['Henry L. Loucks', 'aph-independent-party-of-south-dakota'],
+      ['Clair Stoner', 'aph-farmer-labor-party-of-sheridan-county'],
+    ]) {
+      await page.fill('#party-search', person);
+      const result = '#party-results h2 [data-party-open="' + id + '"]';
+      await press(page, result);
+      await focusIs(page, '#party-profile-title');
+      await checkArchiveImages(page, '#party-profile .profile-archive img:visible');
+      await press(page, '[data-party-back]');
+      await focusIs(page, result);
+    }
   } else if (name === 'profile') {
     await press(page, '[data-party-jump="sources-title"]');
     await focusIs(page, '#sources-title');

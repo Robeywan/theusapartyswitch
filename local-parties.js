@@ -3528,6 +3528,435 @@
       "profiles": [
         "People’s Constitutional Party of New Mexico"
       ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_ELECTION",
+      "title": "Milwaukee Social Democrats sweep the city election, April 6, 1910, front page (PDF)",
+      "publisher": "Morning Oregonian · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1910-04-06/ed-1/seq-1.pdf",
+      "description": "An overnight dispatch reports the mayoral result and the party’s control of the Common Council. Its estimate of the margin was preliminary.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_FAMILY",
+      "title": "Emil Seidel and family, Bain glass negative 12120",
+      "publisher": "Library of Congress · George Grantham Bain Collection",
+      "kind": "Archival photograph",
+      "url": "https://hdl.loc.gov/loc.pnp/ggbain.12120",
+      "description": "Bain News Service group portrait. The inscription on the negative identifies the family.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_CITY",
+      "title": "Emil Seidel",
+      "publisher": "Bethany Harding · Encyclopedia of Milwaukee, University of Wisconsin–Milwaukee",
+      "kind": "Municipal history",
+      "url": "https://emke.uwm.edu/entry/emil-seidel/",
+      "description": "Seidel’s work with organized labor and the council on wages, housing, public health and city planning.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_BERGER",
+      "title": "Victor L. Berger, Harris & Ewing portrait",
+      "publisher": "Library of Congress · Harris & Ewing Collection, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Victor_L._Berger.jpg",
+      "description": "The studio portrait is cataloged as hec.16979. The photographer’s record gives no date.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_HOUSE",
+      "title": "Victor Berger in Chronicling America",
+      "publisher": "Library of Congress · Newspaper and Current Periodical Reading Room",
+      "kind": "Newspaper research guide",
+      "url": "https://guides.loc.gov/chronicling-america-victor-berger",
+      "description": "A chronology and selected newspapers trace the Milwaukee editor’s election to Congress and the subsequent challenges to his seat.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_SDP_SERVICES",
+      "title": "Milwaukee’s Socialist administrations and public works",
+      "publisher": "University of Wisconsin–Milwaukee · UWM Report",
+      "kind": "Municipal history",
+      "url": "https://uwm.edu/news/as-dnc-2020-nears-a-look-back-at-milwaukees-socialistic-past/",
+      "description": "An account of infrastructure spending, the services it provided for residents and employers, and the attacks on Zeidler during the Cold War.",
+      "profiles": [
+        "Social Democratic Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_BOOKS",
+      "title": "Socialist Party minutes and account books, boxes 9–11 (PDF)",
+      "publisher": "Bridgeport History Center · Jasper McLevy Collection, BHC-MSS-0002",
+      "kind": "Archival finding aid",
+      "url": "https://bportlibrary.org/hc/wp-content/uploads/BHC-MSS-0002-JasperMcLevy-Collection-1.pdf#page=7",
+      "description": "Series III identifies records of membership meetings and party finances, including minutes from 1900 and 1932.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_MEETING",
+      "title": "Jasper McLevy at a membership meeting, BGP-000406.005",
+      "publisher": "Bridgeport History Center · Bridgeport Public Library",
+      "kind": "Archival photograph",
+      "url": "https://bportlibrary.org/hc/ve/vex13/9011A108-59FB-4991-8424-863965613225.htm",
+      "description": "A photograph in the library’s exhibition on McLevy shows the mayor at a meeting of Bridgeport Socialists.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_LIFE",
+      "title": "Jasper McLevy Collection, biographical sketch and scope (PDF)",
+      "publisher": "Bridgeport History Center · Bridgeport Public Library",
+      "kind": "Archival finding aid",
+      "url": "https://bportlibrary.org/hc/wp-content/uploads/BHC-MSS-0002-JasperMcLevy-Collection-1.pdf#page=1",
+      "description": "The biographical sketch on the first two pages covers union leadership, city finances, public works, housing and the 1957 election.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_DRAWING",
+      "title": "Yellow Mill Bridge, general plan and elevation, sheet 1, February 1927",
+      "publisher": "Historic American Engineering Record · Library of Congress, HAER CT-146-36",
+      "kind": "Engineering drawing",
+      "url": "https://commons.wikimedia.org/wiki/File:General_Plan_and_Elevation,_Sheet_1_-_Yellow_Mill_Bridge,_Spanning_Yellow_Mill_Channel_at_Stratford_Avenue,_Bridgeport,_Fairfield_County,_CT_HAER_CT-146-36.tif",
+      "description": "The City Engineer’s Office preserved the contract drawings for the Stratford Avenue crossing.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_KEY",
+      "title": "Key to the Yellow Mill Bridge contract plans (PDF)",
+      "publisher": "Historic American Engineering Record · Library of Congress",
+      "kind": "Archival inventory",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ct/ct0500/ct0584/data/ct0584cap.pdf#page=6",
+      "description": "Identifies the commission, engineer, sheet number and date of the general plan.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_BRIDGE",
+      "title": "Two generations of the Yellow Mill Bridge, around 1930",
+      "publisher": "Bridgeport Public Library · Historic American Engineering Record, HAER CT-146-35",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Ca._1930_historic_view_facing_northeast,_showing_Yellow_Mill_Bridge_and_inset_showing_former_ca._1901_Yellow_Mill_Bridge._Photo_located_at_the_Bridgeport_Public_Library,_Bridgeport,_CT._HAER_CT-146-35.tif",
+      "description": "A view of the completed bridge with the earlier crossing in an inset.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_ELECTIONS",
+      "title": "Mayoral returns for 1929, 1931 and 1933 and McLevy’s radio address (PDF)",
+      "publisher": "Gregory Galer · Historic American Engineering Record, HAER CT-146, p. 18",
+      "kind": "Election returns and campaign speech",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ct/ct0500/ct0584/data/ct0584data.pdf#page=19",
+      "description": "Footnotes 73, 74 and 77 give figures from the city’s Municipal Register. The accompanying text quotes the 1933 broadcast.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_BONDS",
+      "title": "The Yellow Mill dispute in the 1929 campaign (PDF)",
+      "publisher": "Historic American Engineering Record · Library of Congress, HAER CT-146, p. 17",
+      "kind": "Municipal history",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ct/ct0500/ct0584/data/ct0584data.pdf#page=18",
+      "description": "The bridge investigation, McLevy’s proposal to submit additional bonds to voters and the campaign against city debt.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_SNOW",
+      "title": "Blizzard of 1934, silent home movie and local reporting",
+      "publisher": "Bridgeport History Center · Bridgeport Public Library",
+      "kind": "Archival film and commentary",
+      "url": "https://bportlibrary.org/hc/films/blizzard-of-1934/",
+      "description": "The library places this film, probably made in neighboring Fairfield, alongside newspaper accounts of the response in Bridgeport.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_CT_BPT_SERVICE",
+      "title": "Jasper McLevy and the politics of municipal spending",
+      "publisher": "Lennie Grimaldi · Bridgeport History Center",
+      "kind": "Municipal history",
+      "url": "https://bportlibrary.org/hc/heroes-and-villains/jasper-mclevy/",
+      "description": "Civil service, maintenance costs, the critics of municipal thrift and Samuel Tedesco’s victory.",
+      "profiles": [
+        "Socialist Party of Bridgeport"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_ORGANIZATION",
+      "title": "Squabbling Socialists in Washington State, 1900–1917",
+      "publisher": "University of Washington · Labor Press Project",
+      "kind": "Party history and primary documents",
+      "url": "https://depts.washington.edu/labhist/laborpress/squabbling.htm",
+      "description": "Includes the 1901 party pledge and traces disputes over local autonomy, endorsements and statewide votes.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_MAPS",
+      "title": "Mapping the Socialist Party in Washington State",
+      "publisher": "University of Washington · Civil Rights and Labor History Consortium",
+      "kind": "Election and membership data",
+      "url": "https://depts.washington.edu/labhist/maps-sp.shtml",
+      "description": "Local election victories, state membership, county voting patterns and sources for the historical maps.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_MALEY",
+      "title": "Anna Agnes Maley, editor and candidate, 1872–1918",
+      "publisher": "HistoryLink · Washington State History",
+      "kind": "Biography and archival photograph",
+      "url": "https://www.historylink.org/File/8308",
+      "description": "Describes the move to Everett, the editorship, the statewide race and subsequent party divisions. Includes a portrait credited to the Labor Journal.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_PRIMARY",
+      "title": "Washington’s primary and the Socialist mail vote, September 19, 1912, p. 3 (PDF)",
+      "publisher": "Beaver State Herald · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn94052316/1912-09-19/ed-1/seq-3.pdf#page=1",
+      "description": "In its account of Washington’s primary, the newspaper distinguished a party mail referendum from the state ballot.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_VOTE",
+      "title": "Washington’s November 1912 election with women voting statewide",
+      "publisher": "HistoryLink · Washington State History",
+      "kind": "Election history",
+      "url": "https://historylink.org/File/5589",
+      "description": "Sets Maley’s tally alongside the other candidates for governor and explains the 1910 suffrage amendment.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_WEEKLY",
+      "title": "The Commonwealth of Everett, 1911–1914",
+      "publisher": "University of Washington · Labor Press Project",
+      "kind": "Newspaper history",
+      "url": "https://depts.washington.edu/labhist/laborpress/Commonwealth.shtml",
+      "description": "A study of the Socialist weekly, including the editors, surviving issues and the final account of its financial troubles.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SP_PRESS",
+      "title": "The Washington Socialist, Everett, 1914–1915",
+      "publisher": "Library of Congress · Chronicling America, LCCN sn88085769",
+      "kind": "Digitized newspaper collection",
+      "url": "https://www.loc.gov/item/sn88085769/",
+      "description": "The catalog history identifies business manager Katherine Hodgins and explains why a new publication replaced The Commonwealth.",
+      "profiles": [
+        "Socialist Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_LOUCKS",
+      "title": "Henry Langford Loucks and the South Dakota Farmers’ Alliance records",
+      "publisher": "South Dakota State University · Archives and Special Collections",
+      "kind": "Archival collection",
+      "url": "https://accessarchives.sdstate.edu/index.php/Loucks%2C-Henry-L-Henry-Langford-1846-1928",
+      "description": "The collection links Loucks’s editorials, speeches, letters and convention records to his work with farm cooperatives.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_ALLIANCE",
+      "title": "Why Populism succeeded in South Dakota, pp. 338–339 (PDF)",
+      "publisher": "D. Jerome Tweton · South Dakota History, vol. 22, no. 4",
+      "kind": "Historical study",
+      "url": "https://www.sdhspress.com/journal/south-dakota-history-22-4/considering-why-populism-succeeded-in-south-dakota-and-failed-in-north-dakota/vol-22-no-4-considering-why-populism-succeeded-in-south-dakota-and-failed-in-north-dakota.pdf#page=9",
+      "description": "The 1890 nominations and votes, the election of Kyle and Loucks’s objections to a joint ticket with the Democrats.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_GOVERNOR",
+      "title": "The three candidates for governor in 1890 (PDF)",
+      "publisher": "Doane Robinson, revised by R. F. Kerr · A History of South Dakota, 1907, Library of Congress",
+      "kind": "Historical account",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofsouthda00robi/historyofsouthda00robi.pdf#page=65",
+      "description": "Chapter XXIII records Mellette, Loucks and Taylor and describes the legislative balance that followed the election.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_KYLE",
+      "title": "Senator James H. Kyle, 1891–1894",
+      "publisher": "C. M. Bell · Library of Congress, 2016689493, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Kyle,_Senator_Crop.jpg",
+      "description": "Portrait from the C. M. Bell studio. The catalog dates the sitting to the early years of Kyle’s Senate service.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_BALLOT",
+      "title": "The fortieth ballot in the South Dakota legislature, p. 16 (PDF)",
+      "publisher": "U.S. Congress · Memorial Addresses on the Life and Character of James H. Kyle, 1902",
+      "kind": "Congressional proceedings",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-04252_00_00-001-0451-0000/pdf/SERIALSET-04252_00_00-001-0451-0000.pdf#page=18",
+      "description": "A memorial address gives the votes for Kyle, Sterling, Tripp and Campbell and describes Kyle’s election to the state senate.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_PARTY",
+      "title": "Senators representing third or minor parties",
+      "publisher": "U.S. Senate Historical Office",
+      "kind": "Official roster",
+      "url": "https://www.senate.gov/senators/SenatorsRepresentingThirdorMinorParties.htm",
+      "description": "The Senate groups Kyle with the Populists in its retrospective list of third-party senators.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_LEE",
+      "title": "The election of Andrew Lee and the work of the 1897 legislature, p. 341 (PDF)",
+      "publisher": "D. Jerome Tweton · South Dakota History",
+      "kind": "Historical study",
+      "url": "https://www.sdhspress.com/journal/south-dakota-history-22-4/considering-why-populism-succeeded-in-south-dakota-and-failed-in-north-dakota/vol-22-no-4-considering-why-populism-succeeded-in-south-dakota-and-failed-in-north-dakota.pdf#page=12",
+      "description": "The state election totals and subsequent action on railroad charges and direct legislation.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_INITIATIVE",
+      "title": "The roots of direct democracy in South Dakota’s 1898 referendum",
+      "publisher": "John Dinan and Jac C. Heckelman · State Politics & Policy Quarterly",
+      "kind": "Historical election analysis",
+      "url": "https://www.cambridge.org/core/journals/state-politics-and-policy-quarterly/article/roots-of-direct-democracy-in-the-united-states-south-dakotas-1898-referendum-creating-the-first-statewide-initiative-process/8EAE30C622FE0D104C9DCF996BBAF335",
+      "description": "Explains the alliance of farmers and workers, the change in the party name and the coalition behind the 1898 amendment.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_SD_IND_REFERENDUM",
+      "title": "Initiatives and Referenda, historical introduction (PDF)",
+      "publisher": "South Dakota Legislative Research Council",
+      "kind": "Legislative history",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/Issue%20Memo/255034.pdf#page=1",
+      "description": "The 1898 amendment totals and the difference between legislation proposed by voters and later authority to initiate constitutional amendments.",
+      "profiles": [
+        "Independent Party of South Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_PAPER",
+      "title": "The Producers News of Plentywood, Montana, 1918–1937",
+      "publisher": "Library of Congress · Chronicling America, LCCN sn85053305",
+      "kind": "Digitized newspaper collection",
+      "url": "https://www.loc.gov/item/sn85053305/",
+      "description": "The publication history follows the Nonpartisan League, Charles Taylor’s organizing, local Communist participation and the newspaper’s closing.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_CONVENTION",
+      "title": "Nominations at the Farmer–Labor Temple, June 30, 1926, p. 5 (PDF)",
+      "publisher": "The Daily Worker, New York edition · Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/dailyworker/1926/1926-ny/v03-n144-NY-jun-30-1926-DW-LOC.pdf#page=5",
+      "description": "A dispatch from Plentywood names the Sheridan County legislative candidates and describes who selected them.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_TICKET",
+      "title": "Election day account of Farmer–Labor campaigns, November 2, 1926, front page (PDF)",
+      "publisher": "The Daily Worker, New York edition · Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/dailyworker/1926/1926-ny/v03-n248-NY-nov-02-1926-DW-LOC.pdf#page=1",
+      "description": "The paper names candidates for sheriff, county attorney and superintendent of schools and identifies the Workers Party’s support.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_REPORT",
+      "title": "C. E. Taylor reports on Sheridan and Daniels counties, November 9, 1926, p. 2 (PDF)",
+      "publisher": "The Daily Worker, New York edition · Marxists Internet Archive",
+      "kind": "Candidate’s election report",
+      "url": "https://www.marxists.org/history/usa/pubs/dailyworker/1926/1926-ny/v03-n254-NY-nov-09-1926-DW-LOC.pdf#page=2",
+      "description": "Taylor’s signed dispatch reports his own election, the sheriff’s race and the order of finish for Congress within Sheridan County.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_HOUSE",
+      "title": "November 2, 1926, congressional election statistics, Montana, p. 11 (PDF)",
+      "publisher": "Clerk of the U.S. House of Representatives",
+      "kind": "Official election returns",
+      "url": "https://clerk.house.gov/member_info/electionInfo/1926election.pdf#page=11",
+      "description": "The Second District totals list Republican Scott Leavitt, Democrat Harry Mitchell, Farmer–Labor candidate Clair Stoner and Socialist J. M. Kruse.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_STUDY",
+      "title": "The Red Corner, a history of northeastern Montana",
+      "publisher": "Montana Historical Society Press · Verlaine Stoner McDonald",
+      "kind": "Historical monograph and research description",
+      "url": "https://mhs.mt.gov/pubs/Books/Book-Info-Pages/The-Red-Corner",
+      "description": "The publisher describes the book’s use of oral histories, local newspapers and personal papers to trace the county’s Communist movement.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_SH_RUN",
+      "title": "The Producers News, digitized issues and editorial history",
+      "publisher": "Marxists Internet Archive · Early American Marxism",
+      "kind": "Newspaper archive",
+      "url": "https://www.marxists.org/history/usa/pubs/producers-news/index.htm",
+      "description": "An issue index and editorial chronology document the paper’s association with the United Farmers League in the Depression.",
+      "profiles": [
+        "Farmer–Labor Party of Sheridan County"
+      ]
     }
   ];
   const additions = [
@@ -7450,6 +7879,504 @@
       "coverage": {
         "stateCodes": [
           "NM"
+        ]
+      }
+    },
+    {
+      "id": "aph-social-democratic-party-of-milwaukee",
+      "title": "Social Democratic Party of Milwaukee",
+      "aliases": [
+        "Milwaukee Socialists",
+        "Social Democratic Party of Wisconsin in Milwaukee",
+        "Milwaukee Socialist Party",
+        "Sewer socialism",
+        "Emil Seidel",
+        "Victor Berger",
+        "Daniel Hoan",
+        "Frank Zeidler"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "Three Socialist mayors between 1910 and 1960",
+      "scopeLabel": "Wisconsin · Milwaukee city government and congressional elections",
+      "summary": "In 1910 Milwaukee’s Social Democrats won the mayor’s office and a majority on the Common Council. A coalition soon drove them out of City Hall, but two more Socialist mayors would govern the city for a combined 36 years.",
+      "sections": [
+        {
+          "id": "aph-social-democratic-party-of-milwaukee-a-majority-at-city-hall",
+          "heading": "A majority at City Hall",
+          "paragraphs": [
+            "On April 5, 1910, Milwaukee voters elected Emil Seidel, a former patternmaker and alderman, as mayor. The morning papers reported a second victory that gave the result much of its force. The Social Democrats had won all six council seats elected citywide and enough ward seats to control the Common Council. Seidel would have allies when it came time to vote on city spending. [LOCAL_WI_SDP_ELECTION; LOCAL_WI_SDP_CITY]",
+            "A studio photograph from the Bain News Service places Seidel with his family. The photographer labeled the negative with the family name. [LOCAL_WI_SDP_FAMILY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/milwaukee-social-democrats-election-1910.jpg",
+            "width": 1450,
+            "height": 1707,
+            "sourceId": "LOCAL_WI_SDP_ELECTION",
+            "alt": "Front page of the Morning Oregonian with a Milwaukee dispatch reporting Socialist victories for mayor and council.",
+            "caption": "On April 6 the Oregonian reported the result from Milwaukee. The first dispatch estimated the margin and identified the new council majority.",
+            "credit": "Morning Oregonian · Historic Oregon Newspapers, University of Oregon",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-milwaukee-a-city-as-an-employer",
+          "heading": "A city as an employer",
+          "paragraphs": [
+            "One way to change working conditions was to start with the city’s own payroll. Seidel and organized labor pressed for an eight-hour day and higher minimum pay for municipal workers. The council also took up housing, public health and the use of the harbor. The nickname “sewer socialism” caught the emphasis on services people used every day, from water treatment to neighborhood parks. [LOCAL_WI_SDP_CITY; LOCAL_WI_SDP_FAMILY; LOCAL_WI_MKE_FUSION_SEIDEL; LOCAL_WI_MKE_FUSION_HOAN; LOCAL_WI_SDP_SERVICES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/emil-seidel-family-bain.jpg",
+            "width": 743,
+            "height": 1024,
+            "sourceId": "LOCAL_WI_SDP_FAMILY",
+            "alt": "Emil Seidel stands between a girl in a light dress and a seated woman in a studio portrait labeled Seidel and family.",
+            "caption": "The Bain News Service labeled this group portrait with the family name. Its approximate date spans both of Seidel’s years in office.",
+            "credit": "Bain News Service · George Grantham Bain Collection, Library of Congress, ggbain.12120",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-milwaukee-the-milwaukee-vote-reaches-congress",
+          "heading": "The Milwaukee vote reaches Congress",
+          "paragraphs": [
+            "That November, Milwaukee voters sent Victor Berger to the U.S. House. He became the first Socialist elected to Congress. Seidel appeared on the national ballot two years later as the running mate of Socialist presidential candidate Eugene V. Debs. By then he had already lost the mayor’s office. [LOCAL_WI_SDP_HOUSE; LOCAL_WI_SDP_BERGER; LOCAL_WI_MKE_FUSION_SEIDEL; LOCAL_WI_MKE_FUSION_RETURNS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/victor-berger-harris-ewing.jpg",
+            "width": 1442,
+            "height": 1868,
+            "sourceId": "LOCAL_WI_SDP_BERGER",
+            "alt": "Victor Berger wears rimless glasses and a dark jacket in a head-and-shoulders studio portrait.",
+            "caption": "Berger’s election in 1910 gave Milwaukee Socialists a voice in the House as well as a majority on the city council.",
+            "credit": "Harris & Ewing · Library of Congress, hec.16979",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-milwaukee-how-the-socialists-returned",
+          "heading": "How the Socialists returned",
+          "paragraphs": [
+            "Republicans and Democrats backed Gerhard Bading against Seidel in 1912. Two years later Milwaukee used a nonpartisan primary. Bading again defeated Seidel, but voters retained Socialist Daniel Hoan as city attorney. In 1916 Hoan beat Bading for mayor. He served until 1940. [LOCAL_WI_MKE_FUSION_RETURNS; LOCAL_WI_MKE_FUSION_1914_PRIMARY; LOCAL_WI_MKE_FUSION_1914_RETURNS; LOCAL_WI_MKE_FUSION_TIMELINE; LOCAL_WI_SDP_SERVICES]",
+            "Frank Zeidler won in 1948 and served three terms. During the Cold War opponents accused him of sympathizing with communism. When he chose to leave office in 1960, half a century had passed since Seidel’s first victory. Three Socialists had occupied the mayor’s office for 38 of those 50 years. [LOCAL_WI_MKE_FUSION_SEIDEL; LOCAL_WI_SDP_SERVICES]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WI_SDP_ELECTION",
+        "LOCAL_WI_SDP_CITY",
+        "LOCAL_WI_SDP_FAMILY",
+        "LOCAL_WI_MKE_FUSION_SEIDEL",
+        "LOCAL_WI_MKE_FUSION_HOAN",
+        "LOCAL_WI_SDP_SERVICES",
+        "LOCAL_WI_SDP_HOUSE",
+        "LOCAL_WI_SDP_BERGER",
+        "LOCAL_WI_MKE_FUSION_RETURNS",
+        "LOCAL_WI_MKE_FUSION_1914_PRIMARY",
+        "LOCAL_WI_MKE_FUSION_1914_RETURNS",
+        "LOCAL_WI_MKE_FUSION_TIMELINE"
+      ],
+      "relatedIds": [
+        "aph-milwaukee-fusion-ticket",
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-reading"
+      ],
+      "timelineYear": 1910,
+      "indexedPeriod": {
+        "from": 1910,
+        "to": 1960
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-bridgeport",
+      "title": "Socialist Party of Bridgeport",
+      "aliases": [
+        "Bridgeport Socialists",
+        "Bridgeport Socialist Party",
+        "Jasper McLevy",
+        "Yellow Mill Bridge",
+        "Jasper McLevy administration"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "Party records from 1900 and the McLevy administration, 1933–1957",
+      "scopeLabel": "Connecticut · Bridgeport municipal elections",
+      "summary": "A roofer and union organizer turned a long campaign against city patronage into 24 years as mayor of Bridgeport. The Socialist Party’s ledgers and a disputed bridge project help explain how Jasper McLevy won.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-bridgeport-the-books-behind-the-campaign",
+          "heading": "The books behind the campaign",
+          "paragraphs": [
+            "The local party kept minutes as early as 1900. In boxes 9 and 10 of the Jasper McLevy Collection, a reader can follow the work of the financial secretary, consult account books from the years before the Depression and find minutes from 1932. A photograph in the same library places McLevy among the members at a general meeting. [LOCAL_CT_BPT_BOOKS; LOCAL_CT_BPT_MEETING]",
+            "McLevy worked as a roofer and organized for the Central Labor Union. In 1903 he helped secure free textbooks for elementary school pupils. By the time he won City Hall, he had spent three decades working on what the city bought and who paid for it. [LOCAL_CT_BPT_LIFE; LOCAL_CT_BPT_SERVICE]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-bridgeport-who-could-authorize-another-bond-issue",
+          "heading": "Who could authorize another bond issue?",
+          "paragraphs": [
+            "When the cost of replacing the Yellow Mill Bridge ran over budget, McLevy pointed to a decision voters had never been asked to make. The original bonds were limited to $800,000. He argued that a public vote on additional borrowing would have forced the commission to explain the overruns before it could raise more money. [LOCAL_CT_BPT_DRAWING; LOCAL_CT_BPT_KEY; LOCAL_CT_BPT_BONDS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/yellow-mill-bridge-contract-plan-1927.jpg",
+            "width": 1024,
+            "height": 836,
+            "sourceId": "LOCAL_CT_BPT_DRAWING",
+            "alt": "Engineering sheet with a plan of the roadway above a side elevation of the bridge and its piers.",
+            "caption": "Sheet 1 of the contract drawings shows the Stratford Avenue crossing that became an issue in two mayoral campaigns.",
+            "credit": "Yellow Mill Bridge Commission and Edwin J. Beugler · plan photographed by Robert Brewster, HAER CT-146-36, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-bridgeport-from-third-place-to-the-mayors-office",
+          "heading": "From third place to the mayor’s office",
+          "paragraphs": [
+            "In 1929, when McLevy emphasized the city’s debt, he received just 1,968 votes. Edward Buckingham won that election after campaigning on the bridge scandal. In 1931 McLevy came within 2,805 votes of beating him. [LOCAL_CT_BPT_BONDS; LOCAL_CT_BPT_ELECTIONS]",
+            "In 1933 McLevy used radio to explain how party leaders rewarded supporters with contracts and city jobs. He promised to make spending visible to any resident. He defeated acting mayor James Dunn by 22,445 votes to 16,375, with Republican John Schwarz Jr. taking 7,321. The bridge was a vivid example of his argument, one of several controversies voters took to the polls. [LOCAL_CT_BPT_BRIDGE; LOCAL_CT_BPT_ELECTIONS; LOCAL_CT_BPT_SERVICE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/bridgeport-yellow-mill-bridge-circa-1930.jpg",
+            "width": 1024,
+            "height": 818,
+            "sourceId": "LOCAL_CT_BPT_BRIDGE",
+            "alt": "The new bridge runs across the channel toward the far shore. An inset shows its much smaller predecessor.",
+            "caption": "The Bridgeport Public Library preserved this comparison of the new bridge with the crossing it replaced.",
+            "credit": "Photographer unidentified · Bridgeport Public Library, HAER CT-146-35, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-bridgeport-what-thrift-meant-in-office",
+          "heading": "What thrift meant in office",
+          "paragraphs": [
+            "Civil service rules made it harder to distribute jobs as party favors. The city also expanded waterfront walks and redirected sewage to treatment plants. During the blizzard of February 1934, McLevy asked residents to clear their own steps so city crews could concentrate on streets and public property. [LOCAL_CT_BPT_LIFE; LOCAL_CT_BPT_SNOW; LOCAL_CT_BPT_SERVICE]",
+            "The same caution about spending eventually cost McLevy support. He resisted some urban renewal grants because Bridgeport would have to pay for maintenance after the grants ran out. Democrat Samuel Tedesco defeated him in 1957. [LOCAL_CT_BPT_SERVICE; LOCAL_CT_BPT_LIFE]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CT_BPT_BOOKS",
+        "LOCAL_CT_BPT_MEETING",
+        "LOCAL_CT_BPT_LIFE",
+        "LOCAL_CT_BPT_SERVICE",
+        "LOCAL_CT_BPT_DRAWING",
+        "LOCAL_CT_BPT_KEY",
+        "LOCAL_CT_BPT_BONDS",
+        "LOCAL_CT_BPT_ELECTIONS",
+        "LOCAL_CT_BPT_BRIDGE",
+        "LOCAL_CT_BPT_SNOW"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-reading",
+        "aph-socialist-party-of-schenectady",
+        "aph-social-democratic-party-of-milwaukee"
+      ],
+      "timelineYear": 1933,
+      "indexedPeriod": {
+        "from": 1900,
+        "to": 1957
+      },
+      "coverage": {
+        "stateCodes": [
+          "CT"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-washington",
+      "title": "Socialist Party of Washington",
+      "aliases": [
+        "Washington State Socialist Party",
+        "Socialists of Washington State",
+        "Anna Agnes Maley",
+        "Everett Socialists",
+        "The Commonwealth of Everett",
+        "Allen Yost",
+        "Washington Socialist newspaper"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "State organization in 1901 through the Everett newspapers of 1915",
+      "scopeLabel": "Washington · Everett, Edmonds, Seattle and the statewide ticket",
+      "summary": "Washington Socialists won a mayor’s office in Edmonds, divided over cooperation with other parties and nominated newspaper editor Anna Maley for governor by mail. She drew more than 37,000 votes in 1912.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-washington-who-could-share-a-ticket",
+          "heading": "Who could share a ticket?",
+          "paragraphs": [
+            "In 1901 the Social Democratic Party of Washington took the name Socialist Party of Washington. The party’s proposed constitution asked members to commit themselves to independent political action. What should a local do when a candidate could win with help from people outside the party? [LOCAL_WA_SP_ORGANIZATION]",
+            "The issue divided Socialists in Spokane. When their local refused to expel Judge Richardson over the circumstances of his election, a statewide party vote expelled the local itself. Its members joined other branches in Spokane. Meanwhile in Edmonds, a town of about 1,500, voters chose Socialist Allen Yost for mayor in 1903. [LOCAL_WA_SP_ORGANIZATION; LOCAL_WA_SP_MAPS]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-washington-an-editor-runs-for-governor",
+          "heading": "An editor runs for governor",
+          "paragraphs": [
+            "In September 1911 Anna Maley came to Everett to edit The Commonwealth. The paper allowed her to address readers well beyond the meeting hall. In the spring of 1912 she left the editor’s desk to become the first woman to run for governor of Washington. That year the state party counted 6,326 members, the fourth largest total in the country. [LOCAL_WA_SP_MALEY; LOCAL_WA_SP_WEEKLY; LOCAL_WA_SP_MAPS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/anna-maley-editor-everett.jpg",
+            "width": 260,
+            "height": 341,
+            "sourceId": "LOCAL_WA_SP_MALEY",
+            "alt": "An oval portrait with a printed line identifying Anna Maley as the editor of The Commonwealth.",
+            "caption": "Maley edited the Socialist weekly in Everett before running for governor in 1912.",
+            "credit": "Labor Journal, photographer unidentified · reproduced by HistoryLink",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-washington-two-votes-for-the-same-nomination",
+          "heading": "Two votes for the same nomination",
+          "paragraphs": [
+            "Party members chose their statewide ticket in a referendum by mail. When the state held its primary, those choices had to appear on the official ballot too. A newspaper covering the primary found only one Socialist candidate for each office. Readers looking at that ballot alone would miss the earlier vote among the members. [LOCAL_WA_SP_PRIMARY]",
+            "Washington voters had approved equal suffrage in 1910. In the first statewide general election that followed, Maley received 37,155 votes, about 12 percent of the vote for governor. Her support at the polls was several times the size of the party’s membership. [LOCAL_WA_SP_VOTE; LOCAL_WA_SP_MALEY; LOCAL_WA_SP_MAPS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-socialist-mail-vote-beaver-state-herald-1912.jpg",
+            "width": 1413,
+            "height": 2010,
+            "sourceId": "LOCAL_WA_SP_PRIMARY",
+            "alt": "Newspaper page with a Washington primary report describing the earlier Socialist mail referendum.",
+            "caption": "The primary report explains how Maley had already secured her party’s endorsement before the official vote.",
+            "credit": "Beaver State Herald · Historic Oregon Newspapers, University of Oregon",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-washington-when-the-weekly-lost-its-equipment",
+          "heading": "When the weekly lost its equipment",
+          "paragraphs": [
+            "Publishing required cash as well as contributors. Early in 1914 business manager Katherine Hodgins brought The Commonwealth to the point where it could meet current bills and pay down some debt. Creditors nevertheless seized its property in March. The editors described missing an issue. Snohomish County Socialists answered by starting The Washington Socialist, which ran into 1915. [LOCAL_WA_SP_WEEKLY; LOCAL_WA_SP_PRESS]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WA_SP_ORGANIZATION",
+        "LOCAL_WA_SP_MAPS",
+        "LOCAL_WA_SP_MALEY",
+        "LOCAL_WA_SP_WEEKLY",
+        "LOCAL_WA_SP_PRIMARY",
+        "LOCAL_WA_SP_VOTE",
+        "LOCAL_WA_SP_PRESS"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-farmer-labor-party-of-washington",
+        "aph-socialist-party-of-butte"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1901,
+        "to": 1915
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-independent-party-of-south-dakota",
+      "title": "Independent Party of South Dakota",
+      "aliases": [
+        "South Dakota Independent Party",
+        "South Dakota Independents of 1890",
+        "South Dakota People’s Party",
+        "South Dakota Populists",
+        "Henry L. Loucks",
+        "James H. Kyle",
+        "Dakota Ruralist"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The Independent ticket of 1890 and the Populist campaigns through 1898",
+      "scopeLabel": "South Dakota · Farmers’ Alliance, elections and direct legislation",
+      "summary": "South Dakota Independents lost the race for governor in 1890 but helped elect a United States senator within months. As Populists they later helped give voters the power to propose laws and challenge acts of the legislature.",
+      "sections": [
+        {
+          "id": "aph-independent-party-of-south-dakota-a-ticket-of-their-own",
+          "heading": "A ticket of their own",
+          "paragraphs": [
+            "Farmers had already organized to buy supplies together and insure one another against loss. In 1890 members of the Farmers’ Alliance and Knights of Labor took another step. They formed an Independent Party and nominated alliance president Henry L. Loucks for governor. He used the Dakota Ruralist to argue that farmers needed to study how government made economic rules. [LOCAL_SD_IND_LOUCKS; LOCAL_SD_IND_ALLIANCE; LOCAL_SD_IND_INITIATIVE]",
+            "Republican governor Arthur Mellette won reelection. Loucks nevertheless finished ahead of Democrat Maris Taylor with 24,591 votes. The distribution of seats in the legislature gave the two opposition parties a chance to decide a different contest. [LOCAL_SD_IND_GOVERNOR; LOCAL_SD_IND_ALLIANCE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/south-dakota-independent-ticket-1890-robinson.jpg",
+            "width": 1294,
+            "height": 2010,
+            "sourceId": "LOCAL_SD_IND_GOVERNOR",
+            "alt": "Opening page of chapter XXIII lists the three candidates for governor and describes the divided legislature.",
+            "caption": "Robinson’s history pairs the Republican victory for governor with the much closer struggle for control of the legislature.",
+            "credit": "Doane Robinson, revised by R. F. Kerr · Educator School Supply Co., Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-independent-party-of-south-dakota-forty-ballots-for-a-senator",
+          "heading": "Forty ballots for a senator",
+          "paragraphs": [
+            "State legislators still elected U.S. senators. As the contest dragged on in 1891, Democrats and Independents agreed on James H. Kyle, an Aberdeen Congregational minister who had just won a state senate seat. On the fortieth ballot he received 75 votes. Republican Thomas Sterling had 55, Democrat Bartlett Tripp eight and Hugh Campbell one. [LOCAL_SD_IND_BALLOT; LOCAL_SD_IND_GOVERNOR; LOCAL_SD_IND_KYLE]",
+            "A reader following Kyle across the records will find two labels. The congressional memorial calls him an Independent at his election. The Senate’s historical list groups him with the Populists, the name commonly used for the People’s Party that South Dakota Independents joined. [LOCAL_SD_IND_BALLOT; LOCAL_SD_IND_PARTY; LOCAL_SD_IND_INITIATIVE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/senator-james-h-kyle-bell.jpg",
+            "width": 960,
+            "height": 1280,
+            "sourceId": "LOCAL_SD_IND_KYLE",
+            "alt": "James Kyle in a dark suit with a high collar and bow tie, photographed in the early 1890s.",
+            "caption": "Kyle entered the U.S. Senate in 1891 after an agreement between South Dakota’s Independent and Democratic legislators.",
+            "credit": "C. M. Bell · Library of Congress, 2016689493, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-independent-party-of-south-dakota-when-cooperation-became-a-liability",
+          "heading": "When cooperation became a liability",
+          "paragraphs": [
+            "Loucks feared a shared ticket would convince disaffected Republicans that a vote for reform amounted to a vote for the Democrats. The Populists ran separately in 1892 and 1894. In 1896 their bargaining position changed. Silver Republicans joined them, and the Democrats endorsed a slate the Populists had already chosen. Andrew Lee won the governorship by 319 votes. [LOCAL_SD_IND_ALLIANCE; LOCAL_SD_IND_LEE]"
+          ]
+        },
+        {
+          "id": "aph-independent-party-of-south-dakota-a-vote-on-how-to-make-laws",
+          "heading": "A vote on how to make laws",
+          "paragraphs": [
+            "The new legislature empowered railroad commissioners to set maximum rates. It also put a change in the rules of lawmaking before the electorate. In 1898 voters approved it by 23,816 to 16,483. South Dakotans could now propose legislation by petition and call for a vote on laws passed by their representatives. The power to initiate a change to the state constitution came much later, in 1972. [LOCAL_SD_IND_LEE; LOCAL_SD_IND_INITIATIVE; LOCAL_SD_IND_REFERENDUM]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_SD_IND_LOUCKS",
+        "LOCAL_SD_IND_ALLIANCE",
+        "LOCAL_SD_IND_INITIATIVE",
+        "LOCAL_SD_IND_GOVERNOR",
+        "LOCAL_SD_IND_BALLOT",
+        "LOCAL_SD_IND_KYLE",
+        "LOCAL_SD_IND_PARTY",
+        "LOCAL_SD_IND_LEE",
+        "LOCAL_SD_IND_REFERENDUM"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-farmer-labor-party-of-south-dakota",
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl"
+      ],
+      "timelineYear": 1890,
+      "indexedPeriod": {
+        "from": 1890,
+        "to": 1898
+      },
+      "coverage": {
+        "stateCodes": [
+          "SD"
+        ]
+      }
+    },
+    {
+      "id": "aph-farmer-labor-party-of-sheridan-county",
+      "title": "Farmer–Labor Party of Sheridan County",
+      "aliases": [
+        "Sheridan County Farmer-Labor Party",
+        "Montana Farmer-Labor Party in Sheridan County",
+        "Farmer Labor Party of Montana",
+        "Plentywood Farmer Labor",
+        "Charles E. Taylor",
+        "Clair Stoner",
+        "Rodney Salisbury",
+        "Producers News"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The 1926 ticket and the Plentywood press, 1918–1937",
+      "scopeLabel": "Montana · Sheridan County and the Second Congressional District",
+      "summary": "A Farmer–Labor ticket in northeastern Montana put a newspaper editor, a sheriff and a candidate for Congress before the same voters in 1926. The local returns and district totals tell very different stories about the reach of their coalition.",
+      "sections": [
+        {
+          "id": "aph-farmer-labor-party-of-sheridan-county-a-press-in-plentywood",
+          "heading": "A press in Plentywood",
+          "paragraphs": [
+            "The Nonpartisan League sent Charles E. Taylor to Plentywood to start a newspaper. The first Producers News appeared on April 19, 1918. Its readers encountered an argument about the cost of getting grain to market. The League wanted regulated freight rates, state banks and publicly owned grain elevators. Within two years the newspaper reported a circulation of 2,500. [LOCAL_MT_SH_PAPER; LOCAL_MT_SH_RUN]"
+          ]
+        },
+        {
+          "id": "aph-farmer-labor-party-of-sheridan-county-nominations-at-the-farmer-labor-temple",
+          "heading": "Nominations at the Farmer–Labor Temple",
+          "paragraphs": [
+            "In June 1926 a gathering of farmers and workers in Plentywood chose Taylor for the state senate and Robert Larson and P. J. Wallace for the state house. The ticket reached into the daily business of the county. Candidates included Rodney Salisbury for sheriff, Arthur Erickson for county attorney and Emma Crone for superintendent of schools. [LOCAL_MT_SH_CONVENTION; LOCAL_MT_SH_TICKET]",
+            "The Daily Worker, a Communist newspaper, urged support for Farmer–Labor candidates. Historians describe Communist organizers holding public office in Sheridan County. To see how a voter encountered these candidates, it helps to distinguish an activist’s political affiliations from the party name printed in the returns. [LOCAL_MT_SH_TICKET; LOCAL_MT_SH_STUDY; LOCAL_MT_SH_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/sheridan-county-farmer-labor-ticket-november-1926.jpg",
+            "width": 1450,
+            "height": 1864,
+            "sourceId": "LOCAL_MT_SH_TICKET",
+            "alt": "Election day front page of The Daily Worker with a Montana report listing candidates for state and county office.",
+            "caption": "The paper urged support for Farmer–Labor candidates in several states. Its Montana account names the Sheridan County ticket.",
+            "credit": "The Daily Worker, New York edition · Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-sheridan-county-what-a-candidate-reported",
+          "heading": "What a candidate reported",
+          "paragraphs": [
+            "Taylor himself supplied the newspaper’s account of the result. In a dispatch dated November 7, he reported his reelection to the state senate, Larson’s return to the house and another term for Salisbury as sheriff. Taylor also reported that Farmer–Labor congressional candidate Clair Stoner had carried Sheridan County. His account gives a participant’s view of the local vote. [LOCAL_MT_SH_REPORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/charles-taylor-reports-sheridan-county-1926.jpg",
+            "width": 1450,
+            "height": 1844,
+            "sourceId": "LOCAL_MT_SH_REPORT",
+            "alt": "Page two carries Taylor’s dispatch on Farmer–Labor victories in two Montana counties.",
+            "caption": "Taylor reported on an election in which he was also a candidate. His account of Stoner’s lead concerned Sheridan County.",
+            "credit": "C. E. Taylor, correspondent · The Daily Worker, New York edition, via Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-farmer-labor-party-of-sheridan-county-the-view-across-the-district",
+          "heading": "The view across the district",
+          "paragraphs": [
+            "Sheridan County was only one part of Montana’s Second District. In the House clerk’s tally, Republican Scott Leavitt won with 48,617 votes. Democrat Harry B. Mitchell received 37,306, Stoner 2,382 and Socialist J. M. Kruse 270. The same ticket that could put its supporters in charge of county offices finished third for Congress. [LOCAL_MT_SH_HOUSE; LOCAL_MT_SH_REPORT]",
+            "During the Depression the Producers News became a voice for the United Farmers League and covered fights over farm foreclosures. Its circulation declined amid political disputes and changes in federal farm relief. The paper closed in 1937. [LOCAL_MT_SH_PAPER; LOCAL_MT_SH_RUN; LOCAL_MT_SH_STUDY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/montana-second-district-house-returns-1926.jpg",
+            "width": 1450,
+            "height": 1876,
+            "sourceId": "LOCAL_MT_SH_HOUSE",
+            "alt": "Under Montana, the Second District table lists four candidates and the vote total for each.",
+            "caption": "The official district totals put Stoner third and list Farmer–Labor and Socialist as separate ballot labels.",
+            "credit": "Clerk of the U.S. House of Representatives · Election Statistics, p. 11",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MT_SH_PAPER",
+        "LOCAL_MT_SH_RUN",
+        "LOCAL_MT_SH_CONVENTION",
+        "LOCAL_MT_SH_TICKET",
+        "LOCAL_MT_SH_STUDY",
+        "LOCAL_MT_SH_HOUSE",
+        "LOCAL_MT_SH_REPORT"
+      ],
+      "relatedIds": [
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl",
+        "aph-communist-party-usa",
+        "aph-socialist-party-of-butte",
+        "aph-farmer-labor-party-of-colorado"
+      ],
+      "timelineYear": 1926,
+      "indexedPeriod": {
+        "from": 1918,
+        "to": 1937
+      },
+      "coverage": {
+        "stateCodes": [
+          "MT"
         ]
       }
     }

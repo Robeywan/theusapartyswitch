@@ -842,6 +842,41 @@
       heading: "Oklahoma farm organizing on separate electoral tracks",
       text: "Oklahoma’s Socialists organized among tenant farmers and ran Fred W. Holt for governor under their own name in 1914. The later Farmer–Labor Reconstruction League adopted a farm-and-labor program and backed Jack Walton through the Democratic primary in 1922. The two official returns show how the choice of ballot line changed between the campaigns.",
       sourceIds: ["LOCAL_OK_SOC_OVERVIEW","LOCAL_OK_SOC_CANVASS_1914","LOCAL_OK_FLRL_PLATFORM","LOCAL_OK_FLRL_PRIMARY"]
+    },
+    {
+      profiles: ["aph-social-democratic-party-of-milwaukee","aph-milwaukee-fusion-ticket"],
+      kind: "Electoral opposition",
+      heading: "Why Milwaukee’s parties backed a single challenger",
+      text: "A Socialist majority won City Hall and the Common Council in 1910. Milwaukee’s Democrats and Republicans then united behind former health commissioner Gerhard Bading, who defeated Emil Seidel in 1912. In 1914 voters backed Bading for mayor and a Socialist, Daniel Hoan, for city attorney on the same nonpartisan ballot.",
+      sourceIds: ["LOCAL_WI_SDP_ELECTION","LOCAL_WI_MKE_FUSION_TIMELINE","LOCAL_WI_MKE_FUSION_RETURNS","LOCAL_WI_MKE_FUSION_1914_RETURNS"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-bridgeport","aph-socialist-party-of-reading"],
+      kind: "Historical comparison",
+      heading: "What a municipal tax bill could tell a voter",
+      text: "In Reading, Pennsylvania, Socialists made property assessments an election issue in 1927. In Bridgeport, Connecticut, Jasper McLevy asked who could authorize additional borrowing for a bridge. Each local party gave voters a way to judge the administration of a city through a financial decision they could follow.",
+      sourceIds: ["LOCAL_CT_BPT_BONDS","LOCAL_CT_BPT_ELECTIONS","LOCAL_PA_RD_OVERVIEW","LOCAL_PA_RD_WIN_1927"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-washington","aph-farmer-labor-party-of-washington"],
+      kind: "Historical comparison",
+      heading: "Two Washington bids for governor",
+      text: "Anna Maley’s Socialist campaign in 1912 won 37,155 votes. Eight years later a separate coalition of farmers and trade unionists ran Robert Bridges on the Farmer–Labor ticket. His 121,371 votes put him ahead of the Democratic candidate. The changing vote totals describe distinct coalitions in different elections.",
+      sourceIds: ["LOCAL_WA_SP_VOTE","LOCAL_WA_SP_PRIMARY","LOCAL_WA_FL_GRANGE","LOCAL_WA_FL_CANVASS_1920"]
+    },
+    {
+      profiles: ["aph-independent-party-of-south-dakota","aph-farmer-labor-party-of-south-dakota"],
+      kind: "Historical comparison",
+      heading: "Three names on South Dakota farm tickets",
+      text: "Henry Loucks ran as an Independent in 1890. A generation later, South Dakota’s official records list Alice Daly as Non-Partisan in 1922 and identify the Farmer–Labor slate in 1924. The three elections show how differently farm organizers described their tickets across the decades.",
+      sourceIds: ["LOCAL_SD_IND_GOVERNOR","LOCAL_SD_IND_ALLIANCE","LOCAL_SD_FL_1922_CANVASS","LOCAL_SD_FL_1924_CANVASS"]
+    },
+    {
+      profiles: ["aph-farmer-labor-party-of-sheridan-county","aph-farmer-labor-party-of-colorado"],
+      kind: "Historical comparison",
+      heading: "When Farmer–Labor and Socialist appeared side by side",
+      text: "Colorado counted separate Farmer–Labor and Socialist candidates for governor in 1924. Montana’s Second District did the same for Congress in 1926. Clair Stoner’s 2,382 Farmer–Labor votes and J. M. Kruse’s 270 Socialist votes appear on different lines of the House clerk’s return.",
+      sourceIds: ["LOCAL_MT_SH_HOUSE","LOCAL_CO_FL_1924_GOV","LOCAL_CO_FL_1924_GOV_COUNTS"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

@@ -412,6 +412,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-equal-rights-party-or-locofocos.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-colorado.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-illinois.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-sheridan-county.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-south-dakota.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-the-united-states-1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-farmer-labor-party-of-washington.html</loc></url>
@@ -438,6 +439,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independence-reform-independence-alliance-party-of-minnesota.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-citizens-movement-of-the-u-s-virgin-islands.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-party-of-oregon.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-party-of-south-dakota.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-independent-voters-association-of-north-dakota.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-jaybird-democratic-association.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-jeffersonian-democrats-of-alabama.html</loc></url>
@@ -523,13 +525,16 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-party-and-silver-democrats-of-nevada.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-republican-party-and-movement.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-silver-republican-party-of-idaho.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-social-democratic-party-of-milwaukee.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-equality-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-america.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-bridgeport.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-butte.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-oklahoma.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-reading.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-schenectady.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-washington.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-successors-spusa-sdusa-dsoc-and-dsa.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-workers-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-south-carolina-workers-party.html</loc></url>
@@ -1719,6 +1724,16 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_DENVER_1924.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_LAFOLLETTE_POSTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_LAFOLLETTE_RADIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BONDS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BOOKS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BRIDGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_DRAWING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_ELECTIONS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_KEY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_LIFE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_MEETING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_SERVICE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_SNOW.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ADDICKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_BALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_DE_ALLEE_PORTRAIT.html</loc></url>
@@ -1772,6 +1787,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_GAGE_PORTRAIT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_ORAL_HISTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MO_KC_CA_WOMEN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_CONVENTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_HOUSE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_PAPER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_REPORT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_RUN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_STUDY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_TICKET.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_ABSENTEE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_CONVENTION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_COURT_1968.html</loc></url>
@@ -1863,6 +1885,15 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_FL_DALY_PRESS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_FL_GLEND_1922.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_FL_PYLE_PAPERS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_ALLIANCE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_BALLOT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_GOVERNOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_INITIATIVE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_KYLE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_LEE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_LOUCKS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_PARTY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_REFERENDUM.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_CANVASS_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_ELECT_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_GRANGE.html</loc></url>
@@ -1870,6 +1901,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_PORT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_RAIL_MAP_1922.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_UW.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_MALEY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_MAPS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_ORGANIZATION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_PRESS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_PRIMARY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_VOTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_SP_WEEKLY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_1914_PRIMARY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_1914_RETURNS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_MKE_FUSION_BADING_PHOTO.html</loc></url>
@@ -1884,6 +1922,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_RETURNS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_TAYLOR.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_REFORM_TAYLOR_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_BERGER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_CITY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_ELECTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_FAMILY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_HOUSE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WI_SDP_SERVICES.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_adams.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_bharrison.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/M_buchanan.html</loc></url>
@@ -2748,8 +2792,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-196.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-197.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-198.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-199.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-2.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-20.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-200.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-201.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-202.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-21.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-22.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-23.html</loc></url>
