@@ -181,6 +181,11 @@ test('public plugin tools and transport', async t => {
         assert(term.documents.some(d=>d.url===url));
         assert(term.illustrations.some(a=>a.credit.includes(archive) && a.alt.includes('Dexter') && a.rights));
       }
+      const lincoln = await call('fetch',{id:'officeholder:robert-todd-lincoln'});
+      const harbors = lincoln.metadata.service.find(t=>t.detail?.includes('stone jetty'));
+      assert(harbors && lincoln.text.includes(harbors.detail));
+      assert(harbors.documents.some(d=>d.url.endsWith('SERIALSET-02162_00_00-043-0044-0000.pdf#page=12')));
+      assert(harbors.illustrations.some(a=>a.credit.includes('Berrer') && a.alt.includes('Saco') && a.rights));
       const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
       const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
       assert(treasury && barr.text.includes(treasury.context));

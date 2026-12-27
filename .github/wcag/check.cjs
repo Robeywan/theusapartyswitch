@@ -157,7 +157,9 @@ for (const profile of bios) {
     assert.equal((section.match(/<figure class="office-evidence">/g)||[]).length,term.illustrations.length,address);
     assert.equal((section.match(/class="bio-documents"/g)||[]).length,Number(term.documents.length>0),address);
     assert(term.illustrations.length>0, 'Missing archival illustration '+address);
-    assert(term.documents.length>0, 'Missing primary record '+address);
+    // Links to separate pages in one report are useful, but still cite one document.
+    const primaryDocuments = new Set(term.documents.map(d=>d.url.split('#')[0]));
+    assert(primaryDocuments.size>=2, 'Each term needs at least two primary documents '+address);
     assert.equal(new Set(term.documents.map(d=>d.url)).size,term.documents.length,address);
     term.documents.forEach(d=>documentUrls.add(d.url));
     assert.equal(new Set(term.illustrations.map(a=>a.sourceUrl)).size,term.illustrations.length,'Repeated illustration source '+address);
@@ -186,7 +188,7 @@ assert.equal(appointments.size,window.ATLAS_OFFICEHOLDERS.profiles.size);
 assert.equal(serviceDetails.size,appointments.size);
 assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWith('/assets/office-evidence/'))));
   assert.equal(contexts.size,appointments.size, 'Each term needs its own historical context');
-  assert(evidenceFiles.size>=794 && documentUrls.size>=959,'Missing archival evidence');
+  assert(evidenceFiles.size>=868 && documentUrls.size>=1039,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
 const rosterPortraits = new Set();
