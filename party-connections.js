@@ -877,6 +877,55 @@
       heading: "When Farmer–Labor and Socialist appeared side by side",
       text: "Colorado counted separate Farmer–Labor and Socialist candidates for governor in 1924. Montana’s Second District did the same for Congress in 1926. Clair Stoner’s 2,382 Farmer–Labor votes and J. M. Kruse’s 270 Socialist votes appear on different lines of the House clerk’s return.",
       sourceIds: ["LOCAL_MT_SH_HOUSE","LOCAL_CO_FL_1924_GOV","LOCAL_CO_FL_1924_GOV_COUNTS"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-kansas","aph-union-labor-party"],
+      kind: "Shared organizers",
+      heading: "A county ticket in Wichita",
+      text: "In June 1890 members of the Farmers’ Alliance and Union Labor met in Wichita and chose a Sedgwick County ticket together. Kansas organizers drew on the networks of the earlier Union Labor campaign to build the People’s Party. At the state level the new party also brought in the Knights of Labor and other farm organizations.",
+      sourceIds: ["APH_AGR08","APH_AGR07","LOCAL_KS_POP_SIMPSON"]
+    },
+    {
+      profiles: ["aph-peoples-independent-party-of-nebraska","aph-independent-party-of-south-dakota"],
+      kind: "Parallel campaigns",
+      heading: "Two Alliance presidents run for governor",
+      text: "Nebraska’s John H. Powers and South Dakota’s Henry L. Loucks both led farmers’ alliances and ran for governor as Independents in 1890. Both lost. Nebraska’s Independents won both legislative chambers, while in South Dakota an agreement with Democrats helped the Independents elect James Kyle to the U.S. Senate.",
+      sourceIds: ["LOCAL_NE_POP_STATE","LOCAL_NE_POP_RESULT","LOCAL_SD_IND_LOUCKS","LOCAL_SD_IND_GOVERNOR","LOCAL_SD_IND_BALLOT"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-colorado","aph-silver-republican-party-of-idaho"],
+      kind: "Different routes to silver reform",
+      heading: "Silver on two western tickets",
+      text: "Davis Waite won in Colorado in 1892 as a Populist with a program that included both silver and shorter working hours. Four years later, Idaho Republicans who broke with their national party over gold backed William Jennings Bryan. They negotiated with Idaho Populists over other offices even as they shared a presidential candidate.",
+      sourceIds: ["LOCAL_CO_POP_ORGANIZATION","LOCAL_CO_POP_CITY","LOCAL_ID_SR_ALIGNMENT","LOCAL_ID_SR_ROLL"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-georgia","aph-peoples-party-or-populist-party"],
+      kind: "National and state nominations",
+      heading: "One presidential candidate and two running mates",
+      text: "Georgia’s Tom Watson joined William Jennings Bryan on the national Populist ticket in 1896. The Democrats nominated Bryan with Arthur Sewall. At the same time Georgia Populists backed Prohibitionist Seaborn Wright for governor. A common presidential nominee left the organizations free to make different choices for other offices.",
+      sourceIds: ["LOCAL_GA_POP_PARTY","LOCAL_GA_POP_HOUSE","APH_AGR13","APH_AGR06"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-texas","aph-greenback-independent-and-greenback-labor-party"],
+      kind: "Monetary reform",
+      heading: "From paper money to crop loans",
+      text: "Greenback organizers argued that the federal government could put more currency in circulation to ease tight credit. The Texas Populists carried that argument into the cotton market. Their proposed subtreasury system would let a grower borrow against a crop while waiting to sell it.",
+      sourceIds: ["APH_AGR13","LOCAL_TX_POP_POLICY","APH_AGR04"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-kansas","aph-peoples-independent-party-of-nebraska"],
+      kind: "Congressional endorsements",
+      heading: "Where Democrats stood aside in 1890",
+      text: "Kansas Populist Jerry Simpson and Nebraska Independent William McKeighan each won a House seat with a Democratic endorsement. In the next Nebraska district, Omer Kem had to beat a Democratic nominee as well as the Republican. The congressional directory lets readers compare the three races from the same election.",
+      sourceIds: ["LOCAL_KS_POP_SIMPSON","LOCAL_NE_POP_DISTRICTS","LOCAL_NE_POP_COUNT"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-texas","aph-peoples-party-of-georgia"],
+      kind: "Convention alliance",
+      heading: "Why Texas delegates wanted Georgia’s Watson",
+      text: "Texas organizers opposed turning their party’s presidential ticket over to the Democrats in 1896. Keeping Georgia’s Tom Watson in the race for vice president gave Populists a national nominee of their own even after they chose William Jennings Bryan for president.",
+      sourceIds: ["LOCAL_TX_POP_BANNER","APH_AGR13","LOCAL_GA_POP_PARTY","LOCAL_GA_POP_HOUSE"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

@@ -74,6 +74,11 @@ const archiveViews = new Map([
   ['Anna Maley portrait', ['aph-socialist-party-of-washington', 'LOCAL_WA_SP_MALEY']],
   ['South Dakota Independent ticket', ['aph-independent-party-of-south-dakota', 'LOCAL_SD_IND_GOVERNOR']],
   ['Sheridan County ticket', ['aph-farmer-labor-party-of-sheridan-county', 'LOCAL_MT_SH_TICKET']],
+  ['Simpson election entry', ['aph-peoples-party-of-kansas', 'LOCAL_KS_POP_SIMPSON']],
+  ['Butcher convention photograph', ['aph-peoples-independent-party-of-nebraska', 'LOCAL_NE_POP_CONVENTION']],
+  ['Cripple Creek work schedules', ['aph-peoples-party-of-colorado', 'LOCAL_CO_POP_START']],
+  ['Watson directory entry', ['aph-peoples-party-of-georgia', 'LOCAL_GA_POP_ENTRY']],
+  ['Nugent frontispiece', ['aph-peoples-party-of-texas', 'LOCAL_TX_POP_PORTRAIT']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -150,7 +155,12 @@ const historySections = [
   ['aph-socialist-party-of-bridgeport', 'who-could-authorize-another-bond-issue'],
   ['aph-socialist-party-of-washington', 'an-editor-runs-for-governor'],
   ['aph-independent-party-of-south-dakota', 'a-ticket-of-their-own'],
-  ['aph-farmer-labor-party-of-sheridan-county', 'nominations-at-the-farmer-labor-temple']
+  ['aph-farmer-labor-party-of-sheridan-county', 'nominations-at-the-farmer-labor-temple'],
+  ['aph-peoples-party-of-kansas', 'a-separate-ticket-for-alliance-voters'],
+  ['aph-peoples-independent-party-of-nebraska', 'a-photograph-from-columbus'],
+  ['aph-peoples-party-of-colorado', 'the-price-of-two-hours'],
+  ['aph-peoples-party-of-georgia', 'why-the-records-give-watson-two-parties'],
+  ['aph-peoples-party-of-texas', 'who-would-lend-at-harvest']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -668,6 +678,11 @@ async function exercise(page, name, label) {
       ['Anna Maley', 'aph-socialist-party-of-washington'],
       ['Henry L. Loucks', 'aph-independent-party-of-south-dakota'],
       ['Clair Stoner', 'aph-farmer-labor-party-of-sheridan-county'],
+      ['William A. Peffer', 'aph-peoples-party-of-kansas'],
+      ['Omer Kem', 'aph-peoples-independent-party-of-nebraska'],
+      ['Davis Hanson Waite', 'aph-peoples-party-of-colorado'],
+      ['Tom Watson', 'aph-peoples-party-of-georgia'],
+      ['Thomas Nugent', 'aph-peoples-party-of-texas'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';

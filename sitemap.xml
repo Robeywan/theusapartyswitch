@@ -489,8 +489,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-people-s-party-of-utah-territory.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-constitutional-party-of-new-mexico.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-independent-party-of-california.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-independent-party-of-nebraska.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-chicago.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-colorado.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-georgia.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-kansas.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-san-francisco.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-texas.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-of-the-1970s.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-peoples-party-or-populist-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-popular-democratic-party-of-puerto-rico-ppd.html</loc></url>
@@ -1724,6 +1729,15 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_DENVER_1924.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_LAFOLLETTE_POSTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_FL_LAFOLLETTE_RADIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_AGREEMENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_CITY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_GOVERNOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_MAP.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_MEETING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_ORGANIZATION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_SETTLEMENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_START.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CO_POP_SUFFRAGE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BONDS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BOOKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CT_BPT_BRIDGE.html</loc></url>
@@ -1745,6 +1759,19 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_LIMITS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_PETITION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_FIRE_POLITICS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_BLACK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_CARTOON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_CASES.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_CHALLENGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_DOYLE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_ENTRY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_HOUSE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_LATER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_PARTY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_PRESS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_SPECIAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_TESTIMONY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_ALIGNMENT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_DUBOIS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_DUBOIS_PORTRAIT.html</loc></url>
@@ -1766,6 +1793,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_TEXT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CONSTITUTIONS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_CARD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_GOVERNOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_MOVEMENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_PEFFER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_PUCK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_SIMPSON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_TRUCE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_1946_REPORT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_CHARTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_LETTERHEAD.html</loc></url>
@@ -1794,6 +1828,15 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_RUN.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_STUDY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_MT_SH_TICKET.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_CONVENTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_COUNT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_DEAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_DISTRICTS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_GOVERNOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_KEM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_NOMINATION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_RESULT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NE_POP_STATE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_ABSENTEE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_CONVENTION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NM_PCP_COURT_1968.html</loc></url>
@@ -1894,6 +1937,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_LOUCKS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_PARTY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SD_IND_REFERENDUM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_BANNER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_NUGENT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_OPENING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_POLICY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_POP_RAYNER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_CANVASS_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_ELECT_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_GRANGE.html</loc></url>
@@ -2798,6 +2847,10 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-200.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-201.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-202.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-203.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-204.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-205.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-206.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-21.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-22.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-23.html</loc></url>

@@ -3957,6 +3957,490 @@
       "profiles": [
         "Farmer–Labor Party of Sheridan County"
       ]
+    },
+    {
+      "id": "LOCAL_KS_POP_MOVEMENT",
+      "title": "Populism in Kansas",
+      "publisher": "Kansas Historical Society · Kansapedia",
+      "kind": "State history",
+      "url": "https://www.kansashistory.gov/kansapedia/populism/15160",
+      "description": "Explains foreclosure, movement newspapers, the roles of Mary Elizabeth Lease and Annie Diggs and the Republican response.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_PEFFER",
+      "title": "Kansas senators, Class 3",
+      "publisher": "United States Senate · States in the Senate",
+      "kind": "Official roster",
+      "url": "https://www.senate.gov/states/KS/senators.shtml",
+      "description": "John J. Ingalls’s term ended on March 3, 1891. William A. Peffer’s began the following day.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_CARD",
+      "title": "William A. Peffer of Kansas, Presidential Possibilities trade card",
+      "publisher": "The Metropolitan Museum of Art · Jefferson R. Burdick Collection, 63.350.206.124.23",
+      "kind": "Trade card",
+      "url": "https://www.metmuseum.org/art/collection/search/702189",
+      "description": "The museum identifies the issuer, series, printing process and collection of this commercial portrait of Peffer.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_TRUCE",
+      "title": "Memoranda on the Populist War, February 1893",
+      "publisher": "Kansas Historical Society · Kansas Memory, item 210826",
+      "kind": "Agreement and correspondence",
+      "url": "https://www.kansasmemory.gov/item/210826",
+      "description": "The settlement and George Douglass’s accompanying statement distinguish leaving the chamber from settling the legal dispute.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_GOVERNOR",
+      "title": "Lorenzo D. Lewelling and the first Populist administration",
+      "publisher": "Kansas Historical Society · Kansapedia",
+      "kind": "Gubernatorial biography",
+      "url": "https://www.kansashistory.gov/kansapedia/lorenzo-d-lewelling/17109",
+      "description": "Discusses Lewelling’s term, secret ballots, mortgage relief and the appointment of Mary Elizabeth Lease.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_PUCK",
+      "title": "Peffer’s populistic boom, Puck, October 10, 1894",
+      "publisher": "Frank Marion Hutchins · Library of Congress, Prints and Photographs Division, 2012648663",
+      "kind": "Political cartoon",
+      "url": "https://www.loc.gov/item/2012648663/",
+      "description": "A satirical cover casts the Kansas senator as the passenger in a failing balloon labeled Populism.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_POP_SIMPSON",
+      "title": "Jerry Simpson’s Seventh District return, May 1892 (PDF)",
+      "publisher": "Official Congressional Directory · 52nd Congress, GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1892-05-07/pdf/CDIR-1892-05-07.pdf#page=42",
+      "description": "Simpson’s entry names his previous parties, the Democratic endorsement and the vote for the two principal candidates.",
+      "profiles": [
+        "People’s Party of Kansas"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_CONVENTION",
+      "title": "The Columbus convention that nominated Omer Kem, July 15, 1890",
+      "publisher": "Solomon D. Butcher · Nebraska State Historical Society, RG2608.PH:000000-002184, via Wikimedia Commons",
+      "kind": "Convention photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3APopulist_Party_at_Columbus_Nebraska.jpg",
+      "description": "The catalog identifies the congressional gathering at Columbus and preserves a variant of the party name.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_STATE",
+      "title": "The People’s Party and the Lincoln convention of 1890",
+      "publisher": "Nebraska State Historical Society",
+      "kind": "State history",
+      "url": "https://history.nebraska.gov/publications_section/the-peoples-party/",
+      "description": "Traces the petition drive, the state nomination, campaign songs and the division of offices at the election.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_NOMINATION",
+      "title": "The Alliance and the vote for governor at the state convention (PDF)",
+      "publisher": "David Stephens Trask · Nebraska History 56, 1975",
+      "kind": "Political history",
+      "url": "https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1975Fusion.pdf#page=7",
+      "description": "Describes the People’s Committee and gives the delegate count for John Powers and Charles Van Wyck.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_RESULT",
+      "title": "Three parties divide the Nebraska election of 1890 (PDF)",
+      "publisher": "David Stephens Trask · Nebraska History 56, 1975",
+      "kind": "Election history",
+      "url": "https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1975Fusion.pdf#page=8",
+      "description": "Separates the Democratic victory for governor from the Independent legislative majority and Republican victories for the other state offices.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_DISTRICTS",
+      "title": "Nebraska’s Second and Third Districts, May 1892 (PDF)",
+      "publisher": "Official Congressional Directory · 52nd Congress, GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1892-05-07/pdf/CDIR-1892-05-07.pdf#page=66",
+      "description": "McKeighan’s entry names both his nominators and his endorsers. The account of Kem’s Third District begins immediately below.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_COUNT",
+      "title": "Omer Kem’s Third District returns, continued (PDF)",
+      "publisher": "Official Congressional Directory · 52nd Congress, GovInfo",
+      "kind": "Congressional election record",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1892-05-07/pdf/CDIR-1892-05-07.pdf#page=67",
+      "description": "The top of the page completes Kem’s Nebraska entry with the votes for four candidates and the scattering vote.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_KEM",
+      "title": "Omer Madison Kem of Broken Bow",
+      "publisher": "U.S. House of Representatives · History, Art & Archives, K000083",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/K/KEM%2C-Omer-Madison-%28K000083%29/",
+      "description": "Records Kem’s service in three Congresses under the Populist label.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_DEAL",
+      "title": "The bargain over Holcomb and Bryan in 1894 (PDF)",
+      "publisher": "David Stephens Trask · Nebraska History 56, 1975, p. 430",
+      "kind": "Political history",
+      "url": "https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1975Fusion.pdf#page=14",
+      "description": "Explains why Democratic support for Holcomb involved a possible second choice in a U.S. Senate election.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_NE_POP_GOVERNOR",
+      "title": "Silas Alexander Holcomb, Nebraska’s tenth governor",
+      "publisher": "National Governors Association",
+      "kind": "Gubernatorial biography",
+      "url": "https://www.nga.org/governor/silas-alexander-holcomb/",
+      "description": "Dates both victories and describes the school land legislation and state treasury issues during Holcomb’s administration.",
+      "profiles": [
+        "People’s Independent Party of Nebraska"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_ORGANIZATION",
+      "title": "Davis Hanson Waite and the organization of the Colorado People’s Party",
+      "publisher": "Denver Public Library · Special Collections and Archives",
+      "kind": "Political biography",
+      "url": "https://history.denverlibrary.org/colorado-biographies/davis-hanson-waite-1825-1901",
+      "description": "Traces the party’s formation in Denver, support for silver, the 1892 campaign and the suffrage proclamation.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_GOVERNOR",
+      "title": "Governor Davis Hanson Waite, Colorado, 1893–1895",
+      "publisher": "National Governors Association",
+      "kind": "Gubernatorial biography",
+      "url": "https://www.nga.org/governor/davis-hanson-waite/",
+      "description": "Describes Waite’s work in Aspen, his election as a Populist and his unsuccessful run for another term.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_CITY",
+      "title": "Davis Waite and the City Hall War",
+      "publisher": "Amy Zimmer · Colorado State Library, Colorado Virtual Library",
+      "kind": "State history",
+      "url": "https://www.coloradovirtuallibrary.org/resource-sharing/state-pubs-blog/time-machine-tuesday-davis-waite-and-the-city-hall-war/",
+      "description": "Covers the party’s labor proposals, the dispute over the Denver Fire and Police Board, the court ruling and the 1894 election.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_SUFFRAGE",
+      "title": "Colorado women’s suffrage in historic newspapers",
+      "publisher": "Colorado State Library · Colorado Historic Newspapers Collection",
+      "kind": "Newspaper guide",
+      "url": "https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/topics-in-history-womens-suffrage/",
+      "description": "Places the successful 1893 referendum alongside the earlier campaign and coverage in the Colorado press.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_START",
+      "title": "Work schedules and the notice at the Pharmacist mine, printed p. 75 (PDF)",
+      "publisher": "U.S. Bureau of Labor · Senate Document 122, 58th Congress, 1905",
+      "kind": "Federal investigation",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_report_on_labor_disturbances_in_the_state_of_Colorado%2C_from_1880_to_1904%2C_inclusive%2C_with_correspondence_relating_thereto_%28IA_cu31924002400889%29.pdf#page=81",
+      "description": "Chapter VI records the different workdays in the district and the January 1894 choice between a longer shift and a pay cut.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_MEETING",
+      "title": "Waite’s meeting with the strikers at Altman, printed p. 79 (PDF)",
+      "publisher": "U.S. Bureau of Labor · Senate Document 122, 58th Congress, 1905",
+      "kind": "Federal investigation",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_report_on_labor_disturbances_in_the_state_of_Colorado%2C_from_1880_to_1904%2C_inclusive%2C_with_correspondence_relating_thereto_%28IA_cu31924002400889%29.pdf#page=85",
+      "description": "Describes how miners authorized the governor to negotiate and how the June conference in Denver came about.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_AGREEMENT",
+      "title": "Cripple Creek wage agreement, June 4, 1894, printed p. 80 (PDF)",
+      "publisher": "Davis H. Waite, J. J. Hagerman and D. H. Moffat · text reproduced by the U.S. Bureau of Labor, 1905",
+      "kind": "Labor agreement",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_report_on_labor_disturbances_in_the_state_of_Colorado%2C_from_1880_to_1904%2C_inclusive%2C_with_correspondence_relating_thereto_%28IA_cu31924002400889%29.pdf#page=86",
+      "description": "Sets wages, hours and the lunch interval. The last clause asks other mine owners to adopt the terms.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_SETTLEMENT",
+      "title": "The withdrawal of the deputies, printed p. 84 (PDF)",
+      "publisher": "U.S. Bureau of Labor · Senate Document 122, 58th Congress, 1905",
+      "kind": "Federal investigation",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_report_on_labor_disturbances_in_the_state_of_Colorado%2C_from_1880_to_1904%2C_inclusive%2C_with_correspondence_relating_thereto_%28IA_cu31924002400889%29.pdf#page=90",
+      "description": "Reprints General Brooks’s account of the standoff and dates the second agreement that allowed operations to resume.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_CO_POP_MAP",
+      "title": "Sanborn fire insurance map of Cripple Creek, sheet 2, December 1894",
+      "publisher": "Sanborn Map Company · Library of Congress, Geography and Map Division, sanborn00981_001, via Wikimedia Commons",
+      "kind": "Fire insurance map",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASanborn_Fire_Insurance_Map_from_Cripple_Creek%2C_Teller_County%2C_Colorado._LOC_sanborn00981_001-2.jpg",
+      "description": "Shows the streets, building footprints and uses in part of the town six months after the wage agreement.",
+      "profiles": [
+        "People’s Party of Colorado"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_PARTY",
+      "title": "Georgia’s Populist Party and the elections of the 1890s",
+      "publisher": "Barton C. Shaw · New Georgia Encyclopedia",
+      "kind": "Party history",
+      "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/populist-party/",
+      "description": "Explains the Alliance program, state nominations, Black participation, disputed elections and the coalitions of 1896.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_ENTRY",
+      "title": "Georgia’s Tenth District in the 52nd Congress, May 1892 (PDF)",
+      "publisher": "Official Congressional Directory · 52nd Congress, GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1892-05-07/pdf/CDIR-1892-05-07.pdf#page=28",
+      "description": "Watson’s entry describes his election in 1890 as a Democrat and records the vote against Republican Anthony Williams.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_HOUSE",
+      "title": "Thomas Edward Watson of Thomson",
+      "publisher": "U.S. House of Representatives · History, Art & Archives, W000205",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/W/WATSON%2C-Thomas-Edward-%28W000205%29/",
+      "description": "The retrospective House biography gives the Populist label for his term. Compare the contemporary directory and the account of his change of party.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_PRESS",
+      "title": "People’s Party Paper, Atlanta, 1891–1898",
+      "publisher": "Library of Congress · Chronicling America, LCCN sn83016235",
+      "kind": "Newspaper catalog",
+      "url": "https://www.loc.gov/item/sn83016235/",
+      "description": "Identifies the Atlanta newspaper associated with the party and Watson.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_DOYLE",
+      "title": "H. Seb Doyle’s arrival in Thomson in 1892 (PDF)",
+      "publisher": "Bryant K. Barnes II · University of Georgia, 2017, pp. 1–2",
+      "kind": "Historical research",
+      "url": "https://openscholar.uga.edu/record/20673/files/barnes_bryant_k_201705_ma.pdf#page=9",
+      "description": "Compares Doyle’s testimony, Watson’s account and Democratic press coverage of the reported threat against the preacher.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_TESTIMONY",
+      "title": "Doyle’s accusations and the response in Hancock County (PDF)",
+      "publisher": "Bryant K. Barnes II · University of Georgia, 2017, p. 14",
+      "kind": "Historical research",
+      "url": "https://openscholar.uga.edu/record/20673/files/barnes_bryant_k_201705_ma.pdf#page=22",
+      "description": "Analyzes the charges of attempted bribery and coercion and the arguments made by Doyle’s opponents.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_CASES",
+      "title": "Contested elections at the start of the 53rd Congress, 1893 (PDF)",
+      "publisher": "Clerk of the U.S. House of Representatives · House Miscellaneous Document 10, GovInfo",
+      "kind": "Congressional record",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-03151_00_00-010-0010-0000/pdf/SERIALSET-03151_00_00-010-0010-0000.pdf#page=1",
+      "description": "The clerk’s list includes the Watson and Black contest from Georgia’s Tenth District after the election of 1892.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_SPECIAL",
+      "title": "Tenth District special election of October 2, 1895 (PDF)",
+      "publisher": "Official Congressional Directory · 54th Congress, January 15, 1896, GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1896-01-15/pdf/CDIR-1896-01-15.pdf#page=33",
+      "description": "Black’s entry dates his resignation and the special election and gives the votes recorded for both candidates.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_CHALLENGE",
+      "title": "Watson v. Black reaches the House calendar, 1897, p. 1729 (PDF)",
+      "publisher": "Congressional Record · U.S. House of Representatives, GovInfo",
+      "kind": "Congressional proceedings",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1897-pt2-v29/pdf/GPO-CRECB-1897-pt2-v29-19.pdf#page=13",
+      "description": "The House received the unanimous committee report and ordered it printed and referred to the calendar.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_BLACK",
+      "title": "James Conquest Cross Black of Augusta",
+      "publisher": "U.S. House of Representatives · History, Art & Archives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/9425",
+      "description": "Lists two periods of service separated by Black’s resignation and election to the resulting vacancy.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_LATER",
+      "title": "Thomas E. Watson and the turn toward disfranchisement",
+      "publisher": "New Georgia Encyclopedia",
+      "kind": "Political biography",
+      "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/thomas-e-watson-1856-1922/",
+      "description": "Follows Watson’s presidential campaigns, his support for Hoke Smith and his attacks on Black political rights.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_PORTRAIT",
+      "title": "Thomas E. Watson of Georgia, October 1904",
+      "publisher": "The American Monthly Review of Reviews · via Internet Archive and Wikimedia Commons",
+      "kind": "Magazine portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Hon._Thomas_E._Watson_of_Georgia.jpg",
+      "description": "A portrait published during Watson’s first campaign for president on the People’s Party ticket.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_GA_POP_CARTOON",
+      "title": "Bill, Tom and Eugene, October 8, 1908",
+      "publisher": "Charles Lewis Bartholomew · Minneapolis Journal, Hennepin County Library, via DPLA and Wikimedia Commons",
+      "kind": "Political cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File:Bill,_Tom_And_Eugene_-_DPLA_-_5e0871f4ac4775153c9c200a652fe4d0.jpg",
+      "description": "The artist pairs candidates by first name. The labels distinguish Populist Watson from Thomas Hisgen of the Independence Party.",
+      "profiles": [
+        "People’s Party of Georgia"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_NUGENT",
+      "title": "Thomas Lewis Nugent, judge and candidate for governor",
+      "publisher": "Worth Robert Miller · Handbook of Texas, Texas State Historical Association",
+      "kind": "Political biography",
+      "url": "https://www.tshaonline.org/handbook/entries/nugent-thomas-lewis",
+      "description": "Reports the votes for Nugent in 1892 and 1894, his previous nomination for a judgeship and the role of religious belief in his politics.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_PORTRAIT",
+      "title": "Portrait and inscription in Life Work of Thomas L. Nugent, 1896 (PDF)",
+      "publisher": "Catharine Nugent, editor · Library of Congress copy via Internet Archive and Wikimedia Commons",
+      "kind": "Memorial volume",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Life_work_of_Thomas_L._Nugent_%28IA_lifeworkofthomas00nugen%29.pdf#page=8",
+      "description": "The portrait precedes the title page of the volume assembled by Nugent’s widow after his death.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_RAYNER",
+      "title": "John Baptis Rayner, organizer and platform committee member",
+      "publisher": "Gregg Cantrell · Handbook of Texas, Texas State Historical Association",
+      "kind": "Political biography",
+      "url": "https://www.tshaonline.org/handbook/entries/rayner-john-baptis",
+      "description": "Follows Rayner from teaching and preaching in Calvert to campaign work and committee positions in the state party.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_OPENING",
+      "title": "Opening address at Grandview, August 24, 1894, printed p. 179 (PDF)",
+      "publisher": "Thomas L. Nugent · Life Work of Thomas L. Nugent, 1896",
+      "kind": "Campaign speech",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Life_work_of_Thomas_L._Nugent_%28IA_lifeworkofthomas00nugen%29.pdf#page=187",
+      "description": "The opening of the candidate’s speech for governor places a conflict between employers and workers at the center of the campaign.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_POLICY",
+      "title": "Nugent on railroad rates and arbitration, printed p. 204 (PDF)",
+      "publisher": "Thomas L. Nugent · Life Work of Thomas L. Nugent, 1896",
+      "kind": "Campaign speech",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Life_work_of_Thomas_L._Nugent_%28IA_lifeworkofthomas00nugen%29.pdf#page=212",
+      "description": "Distinguishes public control of communications and currency from labor provisions that the candidate wanted Texas to enact.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_POP_BANNER",
+      "title": "The Texas delegation at the St. Louis convention, July 24, 1896 (PDF)",
+      "publisher": "New York Journal · Library of Congress, Chronicling America",
+      "kind": "Contemporary newspaper",
+      "url": "https://tile.loc.gov/storage-services/service/sgp/sgpbatches/batch_dlc_archibald_ver01/data/sn84024350/print2433/1896072401/0098.pdf#page=1",
+      "description": "Reporting from the convention floor describes the banner the Texas delegates brought in to advocate an independent ticket.",
+      "profiles": [
+        "People’s Party of Texas"
+      ]
     }
   ];
   const additions = [
@@ -8377,6 +8861,570 @@
       "coverage": {
         "stateCodes": [
           "MT"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-kansas",
+      "title": "People’s Party of Kansas",
+      "aliases": [
+        "Kansas Populists",
+        "Kansas People’s Party",
+        "Populist Party of Kansas",
+        "Kansas Farmers’ Alliance",
+        "Jeremiah Simpson",
+        "Sockless Jerry",
+        "William Alfred Peffer",
+        "Lorenzo D. Lewelling",
+        "Annie Diggs",
+        "Mary Elizabeth Lease",
+        "Kansas Legislative War"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "From the Topeka convention of 1890 to the Republican recovery of the late 1890s",
+      "scopeLabel": "Kansas · Topeka and the state legislature",
+      "summary": "In January 1893 two sets of lawmakers met in the same room in Topeka. Each claimed to be the Kansas House of Representatives. A party organized barely three years earlier had won the governorship and put Republican control of the House in doubt.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-kansas-a-separate-ticket-for-alliance-voters",
+          "heading": "A separate ticket for Alliance voters",
+          "paragraphs": [
+            "A farmer facing foreclosure could join the Farmers’ Alliance without giving up a party allegiance. That left a practical problem for members who wanted to elect their own lawmakers. In June 1890 delegates in Topeka created a separate People’s Party to nominate candidates. The gathering included 41 Alliance men and 28 Knights of Labor. The new party could put a name on the ballot while the Alliance continued to organize farmers. [APH_AGR08; LOCAL_KS_POP_MOVEMENT]",
+            "Mary Elizabeth Lease spoke at the August nominating convention. Annie Diggs wrote for the Populist press. At meetings, people could take home pamphlets on currency reform and songs to sing at the next rally. For farmers paying to ship a harvest, the platform’s call for public control of the railroads touched a bill they knew well. [APH_AGR08; LOCAL_KS_POP_MOVEMENT]",
+            "Consider the ballot in the Seventh Congressional District. Jeremiah “Jerry” Simpson had voted with the Greenback and Union Labor parties. The People’s Party nominated him and Democrats endorsed him. The congressional directory lists 32,003 votes for Simpson and 25,181 for Republican James R. Hallowell. [LOCAL_KS_POP_SIMPSON; APH_AGR08]"
+          ],
+          "image": {
+            "src": "/assets/party-history/jerry-simpson-kansas-return-1892.jpg",
+            "width": 1279,
+            "height": 2010,
+            "sourceId": "LOCAL_KS_POP_SIMPSON",
+            "alt": "The Kansas Seventh District entry describes Jerry Simpson’s earlier party affiliations and gives the vote totals.",
+            "caption": "The directory records both the party that nominated Simpson and the Democrats who supported him in 1890.",
+            "credit": "Official Congressional Directory, 52nd Congress · U.S. Government Publishing Office, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-kansas-how-a-state-election-changed-the-senate",
+          "heading": "How a state election changed the Senate",
+          "paragraphs": [
+            "Voters also changed the U.S. Senate when they chose state lawmakers in 1890. The legislature still elected senators. With the Populists in control of the Kansas House, Republican John J. Ingalls lost his seat. William A. Peffer began a six-year term on March 4, 1891. His long beard made him instantly recognizable to commercial artists and cartoonists. [APH_AGR08; LOCAL_KS_POP_MOVEMENT; LOCAL_KS_POP_PEFFER; LOCAL_KS_POP_CARD; LOCAL_KS_POP_PUCK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-peffer-kansas-trade-card.jpg",
+            "width": 500,
+            "height": 797,
+            "sourceId": "LOCAL_KS_POP_CARD",
+            "alt": "Color lithograph of a bearded William A. Peffer above the printed words Presidential Possibilities and his name and state.",
+            "caption": "A tobacco company put Peffer in its Presidential Possibilities series. The card was an advertisement and made no claim that a party had nominated him.",
+            "credit": "The Giles Company for W. Duke, Sons & Co. · The Metropolitan Museum of Art, Jefferson R. Burdick Collection, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-kansas-two-speakers-in-one-chamber",
+          "heading": "Two speakers in one chamber",
+          "paragraphs": [
+            "In 1892 Lorenzo D. Lewelling won the governorship and the Populists won the state Senate. Contested House seats left the majority in dispute. On January 10 Republicans and Populists each chose officers. For a month the two Houses conducted business in the same hall. When Populists locked the doors, Republican speaker George Douglass led a group that broke in with a sledgehammer on February 15. The historical society preserves the hammer. [DIR_021B; DIR_021A]",
+            "Lewelling and Douglass reached an agreement on February 17. The Republicans kept the hall, the Populists moved to another room and the proceedings against the Populist clerk were dropped. Douglass put a crucial reservation in writing. The bargain left the question of which House was lawful for a court to decide. [LOCAL_KS_POP_TRUCE; DIR_021A]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-kansas-what-survived-the-defeat",
+          "heading": "What survived the defeat",
+          "paragraphs": [
+            "On February 25 the Kansas Supreme Court sided with the Republicans by two votes to one. Populist representatives returned as the minority. They still secured a secret ballot and changes to mortgage law. Their proposals for railroad regulation failed. By the end of the decade Republicans had recovered control of the legislature and state offices. [DIR_021A; LOCAL_KS_POP_GOVERNOR; LOCAL_KS_POP_MOVEMENT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/peffer-populistic-boom-puck-1894.jpg",
+            "width": 721,
+            "height": 1024,
+            "sourceId": "LOCAL_KS_POP_PUCK",
+            "alt": "Peffer reaches for loose ropes as a balloon marked Populism bursts above Washington, with the Capitol in the distance.",
+            "caption": "Hutchins drew the senator clinging to a collapsing balloon in 1894. Peffer still had more than two years left in his Senate term.",
+            "credit": "Frank Marion Hutchins · Puck, Library of Congress, Prints and Photographs Division, 2012648663",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "APH_AGR08",
+        "LOCAL_KS_POP_MOVEMENT",
+        "LOCAL_KS_POP_SIMPSON",
+        "LOCAL_KS_POP_PEFFER",
+        "LOCAL_KS_POP_CARD",
+        "LOCAL_KS_POP_PUCK",
+        "DIR_021B",
+        "DIR_021A",
+        "LOCAL_KS_POP_TRUCE",
+        "LOCAL_KS_POP_GOVERNOR"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-union-labor-party",
+        "aph-independent-party-of-south-dakota"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1890,
+        "to": 1898
+      },
+      "coverage": {
+        "stateCodes": [
+          "KS"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-independent-party-of-nebraska",
+      "title": "People’s Independent Party of Nebraska",
+      "aliases": [
+        "Nebraska Populists",
+        "Populist Party of Nebraska",
+        "Independent People’s Party of Nebraska",
+        "Nebraska Independents",
+        "People’s Party of Nebraska",
+        "Omer Madison Kem",
+        "William Arthur McKeighan",
+        "John H. Powers",
+        "Silas A. Holcomb",
+        "Nebraska Farmers’ Alliance"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The Independent ticket of 1890 and fusion campaigns of 1894 and 1896",
+      "scopeLabel": "Nebraska · Columbus, Lincoln and the congressional districts",
+      "summary": "Two Nebraska farmers reached Congress in 1890 under the Independent label. One won with Democratic support. The other beat a Democrat as well as a Republican. Their races show how much a party label can leave out.",
+      "sections": [
+        {
+          "id": "aph-peoples-independent-party-of-nebraska-a-photograph-from-columbus",
+          "heading": "A photograph from Columbus",
+          "paragraphs": [
+            "Solomon Butcher photographed a crowd in the doorway and along the front of a building in Columbus on July 15, 1890. The gathering had nominated Omer Kem for the U.S. House. Delegates in this congressional district had chosen a candidate two weeks before the statewide convention met in Lincoln. [LOCAL_NE_POP_CONVENTION; LOCAL_NE_POP_STATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/butcher-columbus-nebraska-convention-1890.jpg",
+            "width": 1280,
+            "height": 849,
+            "sourceId": "LOCAL_NE_POP_CONVENTION",
+            "alt": "Rows of men stand across a storefront and fill the doorway behind a plank walk. The photograph is faded on the left.",
+            "caption": "The Columbus meeting chose a congressional candidate. The separate state convention chose a ticket for Nebraska offices on July 29.",
+            "credit": "Solomon D. Butcher · Nebraska State Historical Society, Butcher Collection, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-independent-party-of-nebraska-a-petition-becomes-a-party",
+          "heading": "A petition becomes a party",
+          "paragraphs": [
+            "The Farmers’ Alliance had a rule against partisan politics. Organizers working through a People’s Committee gathered some 15,000 signatures for a declaration that called for public ownership of railroads and telegraph lines, free coinage of silver and taxes on wealth. The response gave them a way to measure support for an independent ticket. [LOCAL_NE_POP_STATE; LOCAL_NE_POP_NOMINATION]",
+            "At Lincoln the delegates faced a choice between an experienced antimonopoly politician and an organizer from their own ranks. Alliance president John H. Powers defeated former U.S. senator Charles Van Wyck by 474 votes to 390 for the nomination. Democrat James Boyd won the governorship in November. The Independents won control of both houses of the legislature. [LOCAL_NE_POP_STATE; LOCAL_NE_POP_NOMINATION; LOCAL_NE_POP_RESULT]"
+          ]
+        },
+        {
+          "id": "aph-peoples-independent-party-of-nebraska-two-routes-to-the-house",
+          "heading": "Two routes to the House",
+          "paragraphs": [
+            "In the Second District, William McKeighan had previously run for Congress as a Democrat. In 1890 the Independents nominated him and Democrats endorsed him. The congressional directory gives him 36,104 votes against 21,776 for Republican N. V. Harlan. [LOCAL_NE_POP_DISTRICTS]",
+            "In the Third District the Democrats fielded W. H. Thompson, who drew 22,353 votes. Kem won with 31,831 to Republican George Dorsey’s 25,440. The directory calls Kem an Independent. The House’s later biography classifies all three of his terms as Populist. Both descriptions lead to the same officeholder. [LOCAL_NE_POP_DISTRICTS; LOCAL_NE_POP_COUNT; LOCAL_NE_POP_KEM]"
+          ],
+          "image": {
+            "src": "/assets/party-history/nebraska-independent-congressional-districts-1892.jpg",
+            "width": 1294,
+            "height": 2010,
+            "sourceId": "LOCAL_NE_POP_DISTRICTS",
+            "alt": "The Second District entry for McKeighan appears above the Third District county list and the opening lines of Kem’s biography.",
+            "caption": "The 1892 directory records the Democratic endorsement of McKeighan. Kem’s totals continue at the top of the next page.",
+            "credit": "Official Congressional Directory, 52nd Congress · U.S. Government Publishing Office, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-independent-party-of-nebraska-the-price-of-a-joint-ticket",
+          "heading": "The price of a joint ticket",
+          "paragraphs": [
+            "In 1894 supporters of Democrat William Jennings Bryan backed Populist Silas Holcomb for governor. In return, Populist legislators were to support Bryan for the U.S. Senate if their own first choice failed. Republicans won enough legislative seats to keep that promise from ever being tested. [LOCAL_NE_POP_DEAL; LOCAL_NE_POP_GOVERNOR]",
+            "Holcomb won the governorship and a second term in 1896. His administration dealt with the use of state school lands and corruption in the state treasurer’s office. The two elections gave the Populists four years in the governor’s office. [LOCAL_NE_POP_DEAL; LOCAL_NE_POP_GOVERNOR]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NE_POP_CONVENTION",
+        "LOCAL_NE_POP_STATE",
+        "LOCAL_NE_POP_NOMINATION",
+        "LOCAL_NE_POP_RESULT",
+        "LOCAL_NE_POP_DISTRICTS",
+        "LOCAL_NE_POP_COUNT",
+        "LOCAL_NE_POP_KEM",
+        "LOCAL_NE_POP_DEAL",
+        "LOCAL_NE_POP_GOVERNOR"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-independent-party-of-south-dakota",
+        "aph-peoples-party-of-kansas"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1890,
+        "to": 1898
+      },
+      "coverage": {
+        "stateCodes": [
+          "NE"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-colorado",
+      "title": "People’s Party of Colorado",
+      "aliases": [
+        "Colorado Populists",
+        "Colorado People’s Party",
+        "Populist Party of Colorado",
+        "Davis Hanson Waite",
+        "Davis H. Waite",
+        "Bloody Bridles Waite",
+        "Cripple Creek miners",
+        "Free Coinage Miners’ Union",
+        "Denver City Hall War"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The Denver organization of 1891 and the Waite administration, 1893–1895",
+      "scopeLabel": "Colorado · Denver, Aspen and the Cripple Creek mining district",
+      "summary": "In 1894 Colorado’s Populist governor signed a wage agreement on behalf of striking miners. The same spring he had sent the militia to Denver City Hall to remove two officials. Each dispute tested how far a governor could go to settle a local conflict.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-colorado-silver-and-an-eight-hour-day",
+          "heading": "Silver and an eight-hour day",
+          "paragraphs": [
+            "By September 1891 Colorado organizers had formed a branch of the People’s Party in Denver. Keeping a market for silver mattered to mining communities, but a mine owner and a miner could agree about silver and disagree about the length of a shift. Colorado Populists also called for an eight-hour day, limits on child labor and legislation holding employers responsible for workplace injuries. [LOCAL_CO_POP_ORGANIZATION; LOCAL_CO_POP_CITY]",
+            "Aspen editor Davis Hanson Waite won the governorship in November 1892. Voters also sent 39 Populists to the legislature. The following year, Colorado voters approved equal suffrage. Waite proclaimed the result in December, giving women a vote in the statewide election in which he would seek another term. [LOCAL_CO_POP_GOVERNOR; LOCAL_CO_POP_CITY; LOCAL_CO_POP_ORGANIZATION; LOCAL_CO_POP_SUFFRAGE]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-colorado-the-price-of-two-hours",
+          "heading": "The price of two hours",
+          "paragraphs": [
+            "On January 17, 1894, miners at the Pharmacist mine faced a choice. They could work ten hours and take lunch on their own time, or work eight hours for $2.50. The union rate had been $3 for eight hours. Similar notices appeared at other large mines, drawing much of the district into the dispute. [LOCAL_CO_POP_START]"
+          ],
+          "image": {
+            "src": "/assets/party-history/cripple-creek-pharmacist-mine-notice-1894.jpg",
+            "width": 1197,
+            "height": 2010,
+            "sourceId": "LOCAL_CO_POP_START",
+            "alt": "Opening page of the Cripple Creek strike chapter compares mine schedules and describes the January notice at the Pharmacist mine.",
+            "caption": "The federal investigators counted 40 mines and prospects on eight-hour schedules and nine on nine-hour schedules when the dispute began.",
+            "credit": "U.S. Bureau of Labor · Government Printing Office, Cornell University copy via Internet Archive and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-colorado-a-standoff-in-denver",
+          "heading": "A standoff in Denver",
+          "paragraphs": [
+            "That spring Waite tried to dismiss two members of Denver’s Fire and Police Board. They refused to leave City Hall, where armed supporters defended them. Waite called out the militia. A court drew a line between his power to remove the officials and his attempt to use troops to carry out the order. He had the first power. He lacked the second. [LOCAL_CO_POP_CITY; LOCAL_CO_POP_ORGANIZATION]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-colorado-who-signed-for-the-miners",
+          "heading": "Who signed for the miners?",
+          "paragraphs": [
+            "On May 28 the strikers at Altman authorized Waite to negotiate for them. On June 4 he signed an agreement in Denver with mine owners J. J. Hagerman and David H. Moffat. Four hours of work, twenty minutes for lunch and four more hours of work earned $3. Hiring was to be open to union and nonunion miners alike. [LOCAL_CO_POP_MEETING; LOCAL_CO_POP_AGREEMENT]",
+            "The signatures alone could not end the strike. The two owners asked others to accept the terms, and a force of deputies was still moving toward the miners. Waite ordered the National Guard to the district. A second agreement on June 10 provided for the deputies to leave. The mines resumed work at the negotiated hours and pay. [LOCAL_CO_POP_AGREEMENT; LOCAL_CO_POP_SETTLEMENT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/waite-cripple-creek-agreement-june-1894.jpg",
+            "width": 1197,
+            "height": 2010,
+            "sourceId": "LOCAL_CO_POP_AGREEMENT",
+            "alt": "Printed agreement in three numbered clauses followed by the names of Waite, Hagerman and Moffat and the date June 4, 1894.",
+            "caption": "The document identifies the governor as the representative of the Free Coinage Miners’ Union and other miners in the district.",
+            "credit": "U.S. Bureau of Labor · Government Printing Office, Cornell University copy via Internet Archive and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-colorado-the-november-verdict",
+          "heading": "The November verdict",
+          "paragraphs": [
+            "In November Republican Albert McIntire defeated Waite. Waite left office in January 1895. A decade later federal investigators reported that miners in the district still worked the eight-hour day at the agreed rate. [LOCAL_CO_POP_CITY; LOCAL_CO_POP_GOVERNOR; LOCAL_CO_POP_SETTLEMENT; LOCAL_CO_POP_MAP]"
+          ],
+          "image": {
+            "src": "/assets/party-history/cripple-creek-sanborn-december-1894-sheet-two.jpg",
+            "width": 960,
+            "height": 1139,
+            "sourceId": "LOCAL_CO_POP_MAP",
+            "alt": "Street plan of Cripple Creek with yellow building footprints, two liveries and a church near First Street and Carr Avenue.",
+            "caption": "A December fire insurance survey records part of Cripple Creek six months after the agreement. The blocks around Bennett Avenue include a church and livery buildings.",
+            "credit": "Sanborn Map Company · Library of Congress, Geography and Map Division, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CO_POP_ORGANIZATION",
+        "LOCAL_CO_POP_CITY",
+        "LOCAL_CO_POP_GOVERNOR",
+        "LOCAL_CO_POP_SUFFRAGE",
+        "LOCAL_CO_POP_START",
+        "LOCAL_CO_POP_MEETING",
+        "LOCAL_CO_POP_AGREEMENT",
+        "LOCAL_CO_POP_SETTLEMENT",
+        "LOCAL_CO_POP_MAP"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-silver-republican-party-of-idaho",
+        "aph-farmer-labor-party-of-colorado"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1891,
+        "to": 1895
+      },
+      "coverage": {
+        "stateCodes": [
+          "CO"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-georgia",
+      "title": "People’s Party of Georgia",
+      "aliases": [
+        "Georgia Populists",
+        "Populist Party of Georgia",
+        "Georgia People’s Party",
+        "Tom Watson",
+        "Thomas E. Watson",
+        "H. Seb Doyle",
+        "James C. C. Black",
+        "William L. Peek",
+        "James K. Hines",
+        "Seaborn Wright",
+        "People’s Party Paper"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "State campaigns of 1892–1896 and Tom Watson’s return in 1904 and 1908",
+      "scopeLabel": "Georgia · The Tenth District and statewide tickets",
+      "summary": "Georgia Populists challenged Democratic control of cotton country. Black speakers helped campaign for Tom Watson in the 1890s. A decade later he helped a Democratic governor win office on a promise to strip Black Georgians of the vote.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-georgia-why-the-records-give-watson-two-parties",
+          "heading": "Why the records give Watson two parties",
+          "paragraphs": [
+            "Georgia cotton growers wanted a way to borrow against stored crops so they could choose when to sell. Supporters of the Farmers’ Alliance initially pursued that goal through the Democratic Party. In 1890 voters in the Tenth District sent one of those Democrats, Thomas E. Watson of Thomson, to Congress. [LOCAL_GA_POP_PARTY; LOCAL_GA_POP_ENTRY]",
+            "During his term Watson broke with the Democrats, joined the Populists and started the People’s Party Paper. That change explains an apparent contradiction. The 1892 congressional directory records the party that elected him. The House’s later biography calls him a Populist. There was only one term in the House. [LOCAL_GA_POP_HOUSE; LOCAL_GA_POP_PRESS; LOCAL_GA_POP_ENTRY; LOCAL_GA_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/georgia-watson-congressional-directory-1892.jpg",
+            "width": 1299,
+            "height": 2010,
+            "sourceId": "LOCAL_GA_POP_ENTRY",
+            "alt": "Georgia’s Tenth District entry describes Watson’s work as a lawyer and farmer and his election as a Democrat.",
+            "caption": "The directory preserves Watson’s earlier Democratic affiliation even as he campaigned for reelection as a Populist.",
+            "credit": "Official Congressional Directory, 52nd Congress · U.S. Government Publishing Office, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-georgia-a-preacher-campaigns-in-thomson",
+          "heading": "A preacher campaigns in Thomson",
+          "paragraphs": [
+            "With William L. Peek running for governor in 1892, the party invited two Black delegates to its state convention. It opposed convict leasing, which put prisoners, most of them Black, to work for private companies. White Populist leaders sought Black votes while stopping short of endorsing social equality. [LOCAL_GA_POP_PARTY]",
+            "H. Seb Doyle, a Black preacher campaigning for Watson, publicly accused Democratic officials of intimidation. He testified that he received a warning about a threat to his life when he got off the train at Thomson. Armed supporters gathered at Watson’s home. Local Democrats disputed the account. Historian Bryant Barnes compares their version with Doyle’s own testimony about political coercion. [LOCAL_GA_POP_DOYLE; LOCAL_GA_POP_TESTIMONY]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-georgia-a-resignation-and-a-second-vote",
+          "heading": "A resignation and a second vote",
+          "paragraphs": [
+            "Democrat James C. C. Black defeated Watson in 1892. The House clerk listed Watson’s challenge among the contested elections. When Black won again in 1894, reports of more votes than voters in some counties prompted another dispute. Black resigned on March 4, 1895, opening the seat to a special election. [LOCAL_GA_POP_CASES; LOCAL_GA_POP_PARTY; LOCAL_GA_POP_SPECIAL; LOCAL_GA_POP_BLACK]",
+            "The congressional directory gives the October 2 result as 10,193 votes for Black and 8,637 for Watson. Watson challenged the election again, and in 1897 the House received a committee report on the case. Black served through the end of the term. [LOCAL_GA_POP_SPECIAL; LOCAL_GA_POP_CHALLENGE; LOCAL_GA_POP_BLACK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/georgia-tenth-district-special-election-1895.jpg",
+            "width": 1275,
+            "height": 2010,
+            "sourceId": "LOCAL_GA_POP_SPECIAL",
+            "alt": "The Tenth District entry lists Black’s resignation and the votes for Black and Watson in the 1895 special election.",
+            "caption": "This was a separate election to fill the vacancy Black created by resigning. It was the third contest between the two candidates since 1892.",
+            "credit": "Official Congressional Directory, 54th Congress · U.S. Government Publishing Office, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-georgia-two-alliances-in-a-single-year",
+          "heading": "Two alliances in a single year",
+          "paragraphs": [
+            "In 1896 national Populists shared a presidential nominee with the Democrats, William Jennings Bryan, and picked Watson for vice president. At home, Georgia Populists turned to Prohibitionist Seaborn Wright to challenge Democratic governor William Atkinson. Both campaigns lost. Watson later headed the national People’s Party ticket in 1904 and 1908. [LOCAL_GA_POP_PARTY; LOCAL_GA_POP_LATER; LOCAL_GA_POP_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/tom-watson-georgia-review-1904.jpg",
+            "width": 500,
+            "height": 648,
+            "sourceId": "LOCAL_GA_POP_PORTRAIT",
+            "alt": "An oval portrait shows Thomas Watson in a dark suit and high white collar facing the camera.",
+            "caption": "The magazine published Watson’s portrait during his 1904 presidential campaign, eight years after his nomination for vice president.",
+            "credit": "Photographer unidentified · The American Monthly Review of Reviews, via Internet Archive and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-georgia-an-attack-on-former-allies",
+          "heading": "An attack on former allies",
+          "paragraphs": [
+            "Watson used his influence with former Populist voters to support Democrat Hoke Smith for governor in 1906. Smith pushed through a constitutional amendment that effectively disenfranchised Black voters. By his 1908 presidential campaign Watson openly advocated white supremacy. The people he sought to exclude included the very electorate his party had courted in the Tenth District. [LOCAL_GA_POP_LATER; LOCAL_GA_POP_PARTY; LOCAL_GA_POP_CARTOON]"
+          ],
+          "image": {
+            "src": "/assets/party-history/bill-tom-and-eugene-bartholomew-1908.jpg",
+            "width": 960,
+            "height": 1130,
+            "sourceId": "LOCAL_GA_POP_CARTOON",
+            "alt": "Three cartoon handshakes pair Taft with Bryan, Hisgen with Watson and Chafin with Debs by their shared first names.",
+            "caption": "Bartholomew paired the two Toms by first name. Hisgen was running for the Independence Party and Watson for the People’s Party.",
+            "credit": "Charles Lewis Bartholomew · Minneapolis Journal, Hennepin County Library, via DPLA and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_GA_POP_PARTY",
+        "LOCAL_GA_POP_ENTRY",
+        "LOCAL_GA_POP_HOUSE",
+        "LOCAL_GA_POP_PRESS",
+        "LOCAL_GA_POP_DOYLE",
+        "LOCAL_GA_POP_TESTIMONY",
+        "LOCAL_GA_POP_CASES",
+        "LOCAL_GA_POP_SPECIAL",
+        "LOCAL_GA_POP_BLACK",
+        "LOCAL_GA_POP_CHALLENGE",
+        "LOCAL_GA_POP_LATER",
+        "LOCAL_GA_POP_PORTRAIT",
+        "LOCAL_GA_POP_CARTOON"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-peoples-party-of-texas",
+        "aph-populist-republican-fusion-in-north-carolina"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1908
+      },
+      "coverage": {
+        "stateCodes": [
+          "GA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-texas",
+      "title": "People’s Party of Texas",
+      "aliases": [
+        "Texas Populists",
+        "Texas People’s Party",
+        "Populist Party of Texas",
+        "Thomas Lewis Nugent",
+        "Thomas Nugent",
+        "John Baptis Rayner",
+        "J. B. Rayner",
+        "Stump Ashby",
+        "Southern Farmers’ Alliance",
+        "Texas middle-of-the-road Populists"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "From the party’s formation in 1892 through the campaigns of the late 1890s",
+      "scopeLabel": "Texas · Fort Worth, Calvert and statewide campaigns",
+      "summary": "In two elections Thomas Nugent went from about a quarter of the Texas vote for governor to more than a third. The party that nominated him also gave Black organizer John Rayner a seat on the committee that wrote its platform.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-texas-who-would-lend-at-harvest",
+          "heading": "Who would lend at harvest?",
+          "paragraphs": [
+            "Charles Macune of the Farmers’ Alliance proposed that growers borrow directly from the federal government against land or crops. With a loan against stored cotton, a farmer could wait for a better price instead of selling as soon as the harvest came in. Alliance members disagreed about how to win that change. Some wanted to press the Democrats. Others wanted their own candidates. [APH_AGR13; LOCAL_GA_POP_PARTY]",
+            "In April 1892 dissident Texas Democrats joined the Populists. The new party nominated former judge Thomas Nugent for governor. Democrats split between incumbent James Hogg and challenger George Clark. Nugent finished third with 108,483 votes, about a quarter of the total. [APH_AGR13; LOCAL_TX_POP_NUGENT; LOCAL_TX_POP_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/thomas-nugent-texas-memorial-portrait.jpg",
+            "width": 1194,
+            "height": 1945,
+            "sourceId": "LOCAL_TX_POP_PORTRAIT",
+            "alt": "Portrait of Thomas Nugent in a dark coat with a white beard, followed by a handwritten inscription.",
+            "caption": "Catharine Nugent placed this portrait before the title page of the collection of her husband’s speeches and letters.",
+            "credit": "Portrait maker unidentified · Catharine Nugent, editor, Library of Congress copy via Internet Archive and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-texas-who-wrote-the-platform",
+          "heading": "Who wrote the platform?",
+          "paragraphs": [
+            "John Baptis Rayner, a teacher and preacher in Calvert, joined the party in 1892. Two years later delegates elected him to the state executive committee and the platform committee. He used the latter position to press the party to take stronger stands for Black Texans’ rights. He spent the next four years traveling the state to organize voters. [LOCAL_TX_POP_RAYNER]",
+            "Committee seats offered influence inside the party. Voting still carried risks. Historian Donna Barnes describes intimidation of Black voters and reports that employees of the state penitentiary at Huntsville lost their jobs after refusing to pledge support for the Democrats. [APH_AGR13; LOCAL_TX_POP_RAYNER]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-texas-what-nugent-proposed-at-grandview",
+          "heading": "What Nugent proposed at Grandview",
+          "paragraphs": [
+            "Nugent opened his second campaign for governor on August 24, 1894, by describing the conflict between organized capital and working people. He wanted government ownership of enough railroad lines to control rates. For labor disputes in Texas he proposed arbitration that a court could enforce, even if that required changing the state constitution. [LOCAL_TX_POP_OPENING; LOCAL_TX_POP_POLICY]",
+            "That November Nugent drew 152,731 votes, about 36 percent. Democrat Charles Culberson won the governorship. The Populists won 22 seats in the Texas House and two in the state Senate. [LOCAL_TX_POP_NUGENT; APH_AGR13]"
+          ],
+          "image": {
+            "src": "/assets/party-history/nugent-grandview-texas-campaign-speech-1894.jpg",
+            "width": 1194,
+            "height": 1945,
+            "sourceId": "LOCAL_TX_POP_OPENING",
+            "alt": "The opening page of the Grandview campaign speech gives its date and begins with a discussion of capital and labor.",
+            "caption": "The published speech gives readers a chance to compare Nugent’s opening argument with the practical proposals on page 204.",
+            "credit": "Thomas L. Nugent · edited by Catharine Nugent, Library of Congress copy via Internet Archive and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-texas-a-banner-at-the-national-convention",
+          "heading": "A banner at the national convention",
+          "paragraphs": [
+            "Nugent died in December 1895. The next summer Texas delegates carried a banner into the national convention at St. Louis urging a straight Populist ticket. The delegates who called themselves middle-of-the-roaders wanted to preserve their ability to run candidates independent of the Democrats. [LOCAL_TX_POP_NUGENT; LOCAL_TX_POP_BANNER; APH_AGR13]",
+            "The convention chose Democrat William Jennings Bryan for president and Georgia Populist Tom Watson for vice president. Texas organizer Stump Ashby had helped fight for a separate vice-presidential nominee. That left supporters of Bryan facing a second choice between Watson and the Democratic nominee, Arthur Sewall. [APH_AGR13; LOCAL_GA_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-delegation-st-louis-journal-july-1896.jpg",
+            "width": 1450,
+            "height": 1852,
+            "sourceId": "LOCAL_TX_POP_BANNER",
+            "alt": "Newspaper coverage of the Populist convention in St. Louis includes a report on the Texas delegation’s banner.",
+            "caption": "The reporter describes the Texans bringing their banner onto the convention floor during the struggle over the ticket.",
+            "credit": "New York Journal · Library of Congress, Chronicling America",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "APH_AGR13",
+        "LOCAL_GA_POP_PARTY",
+        "LOCAL_TX_POP_NUGENT",
+        "LOCAL_TX_POP_PORTRAIT",
+        "LOCAL_TX_POP_RAYNER",
+        "LOCAL_TX_POP_OPENING",
+        "LOCAL_TX_POP_POLICY",
+        "LOCAL_TX_POP_BANNER"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-peoples-party-of-georgia"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1898
+      },
+      "coverage": {
+        "stateCodes": [
+          "TX"
         ]
       }
     }
