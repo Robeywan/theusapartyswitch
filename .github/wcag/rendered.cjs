@@ -228,6 +228,15 @@ const reading = [
   ['officeholders/george-clinton', '#vice-president-1805 .bio-documents'],
   ['officeholders/charles-devens', '#justice-1877 .bio-documents'],
   ['officeholders/james-s-sherman', '#vice-president-1909 .bio-documents'],
+  ['officeholders/nelson-a-rockefeller', '#vice-president-1974 .bio-documents'],
+  ['officeholders/charles-curtis', '#vice-president-1929 .bio-documents'],
+  ['officeholders/charles-j-folger', '#treasury-1881 .bio-documents'],
+  ['officeholders/henry-stanbery', '#justice-1866 .bio-documents'],
+  ['officeholders/cyrus-vance', '#state-1977 .bio-documents'],
+  ['officeholders/joe-biden', '#vice-president-2009 .bio-documents'],
+  ['officeholders/elliot-richardson', '#justice-1973 .bio-documents'],
+  ['officeholders/henry-l-stimson', '#state-1929 .bio-documents'],
+  ['officeholders/john-adams', '#vice-president-1789 .bio-documents'],
   ['officeholders/franklin-macveagh', '#treasury-1909 .bio-documents'],
   ['officeholders/theodore-roosevelt', '#vice-president-1901 .bio-documents'],
   ['officeholders/loretta-lynch', '#justice-2015 .bio-documents'],
@@ -507,17 +516,20 @@ async function exercise(page, name, label) {
       const cabinetBio = page.getByRole('dialog', {name:'C. Douglas Dillon'});
       await cabinetBio.waitFor();
       assert.match(await cabinetBio.innerText(),/Revenue Act/);
+      assert.match(await cabinetBio.locator('.bio-account').innerText(),/investment credit.*\$10,000.*\$700/s);
       assert.match(await cabinetBio.locator('.bio-detail').innerText(),/Operation Twist/);
-      assert.match(await cabinetBio.locator('.bio-context').innerText(),/investment|qualifying equipment/);
+      assert.match(await cabinetBio.locator('.bio-context').innerText(),/gold backing.*February 1964/s);
       const illustrations = cabinetBio.locator('.office-evidence img');
-      assert.equal(await illustrations.count(),2);
+      assert.equal(await illustrations.count(),5);
       for (const illustration of await illustrations.all()) {
         assert(await illustration.evaluate(async img=>{await img.decode();return !!img.alt && img.naturalWidth>0}));
       }
-      assert(await cabinetBio.locator('.bio-documents a').count()>=1);
+      assert(await cabinetBio.locator('.bio-documents a').count()>=8);
+      assert.equal(await cabinetBio.locator('.bio-documents a[href$="STATUTE-76-Pg960.pdf#page=4"]').count(),1);
       const captions = (await cabinetBio.locator('figcaption').allInnerTexts()).join(' ');
       assert.match(captions,/Knudsen/);
       assert.match(captions,/Statutes at Large/);
+      assert.match(captions,/Federal Open Market Committee/);
       assert(await cabinetBio.locator('a[href^="https://"]').count() >= 2);
       await audit(page,label + ' cabinet biography');
       await page.keyboard.press('Escape');
