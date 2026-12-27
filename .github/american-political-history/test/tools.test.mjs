@@ -197,6 +197,11 @@ test('public plugin tools and transport', async t => {
       assert(pay && devens.text.includes(pay.detail));
       assert(pay.documents.some(d=>d.url.endsWith('SERIALSET-01866_00_00-137-0138-0000.pdf#page=8')));
       assert(pay.illustrations.some(a=>a.credit.includes('Library of Congress') && a.alt.includes('Devens') && a.rights));
+      const macveagh = await call('fetch',{id:'officeholder:franklin-macveagh'});
+      const washing = macveagh.metadata.service.find(t=>t.detail?.includes('washing machine'));
+      assert(washing && macveagh.text.includes(washing.detail));
+      assert(washing.documents.some(d=>d.url.endsWith('AR_TREASURY_1912.pdf#page=63')));
+      assert(washing.illustrations.some(a=>a.credit.includes('Library of Congress') && a.alt.includes('washing') && a.rights));
       const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
       const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
       assert(treasury && barr.text.includes(treasury.context));
