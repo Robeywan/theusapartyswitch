@@ -282,3 +282,13 @@ At both widths, the timeline tests covered 1,781 links and 422 distinct dialogs 
 The plugin test caught a lost explanation of minority rights in Jefferson’s manual. That explanation was restored. All 11 tool tests and 21 browser cases passed. The offline test now forces a new navigation when revisiting two fragments of the same document. It verified all 30 updated accounts, links and credits offline with nine direct visits at 320 pixels.
 
 Run the separate sitewide build and accessibility checks before publishing. Incomplete contrast and label checks on other surfaces still require human review. Narrator stayed off. Live screen-reader behavior, physical touch devices, real browser zoom and accessibility of third-party archives remain unverified. This review does not establish WCAG conformance.
+
+## 27 December 2026 · Cabinet decisions and William Rufus King
+
+Expanded 29 terms for 28 people, including separate accounts of Samuel Dexter’s work at War and Treasury. Seven more term views are now part of the release check. The evidence tests require at least 794 illustrations and 959 distinct primary source URLs. The plugin checks both Dexter letters and the repository credits for each.
+
+Playwright checked all 361 biography pages without JavaScript in Chromium at 320 and 1366 CSS pixels. The 722 page visits covered 422 terms at each width and verified 1,588 image instances against the public records. Axe reported no violations, incomplete results or execution errors on the 56 changed page views and 58 corresponding dialog views. Measured text contrast ranged from 7.85 to 13.36 on the pages and 8.23 to 13.95 in the dialogs.
+
+The timeline test exercised 1,781 links and 422 unique appointments across 238 years at each width. The focused tests covered keyboard and emulated touch opening, Escape, focus restoration, names, links, pause and all dialog illustrations. Sixteen terms also passed at 320, 390, 768 and 1366 pixels with 200% text, spacing overrides, forced colors, keyboard traversal and scripts disabled. Image and screenshot review included Dexter’s manuscript, the Maine banknote, four 1919 front pages, Taft’s report and the Mayaguez photographs.
+
+The local offline test verified all 29 changed accounts, documents and image credits plus nine direct visits at 320 pixels. The plugin passed 11 tool tests and 21 browser cases. Keep the full release check in place for publication. Other sitewide contrast and label results await human review. Narrator stayed off. Live screen-reader checks, real device touch and browser zoom and the accessibility of external archives remain incomplete. These results do not establish WCAG conformance.

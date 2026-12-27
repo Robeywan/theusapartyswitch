@@ -171,6 +171,16 @@ test('public plugin tools and transport', async t => {
       assert(cassWar.illustrations.some(a=>a.alt.includes('Cherokee') && a.credit.includes('Royce') && a.rights));
       assert(cassState.documents.some(d=>d.url.endsWith('SERIALSET-01064_00_00-016-0026-0000.pdf#page=1')));
       assert(cassState.illustrations.some(a=>a.alt.includes('Northumberland') && a.credit.includes('Cass') && a.rights));
+      const dexter = await call('fetch',{id:'officeholder:samuel-dexter'});
+      const dexterWar = dexter.metadata.service.find(t=>t.detail?.includes('Lieutenant Pratt'));
+      const dexterTreasury = dexter.metadata.service.find(t=>t.detail?.includes('William Simmons'));
+      assert(dexterWar && dexterTreasury && dexterWar !== dexterTreasury);
+      for (const [term,record,archive] of [[dexterWar,'76151','Historical Society of Pennsylvania'],[dexterTreasury,'77714','Massachusetts Historical Society']]) {
+        const url = 'https://wardepartmentpapers.org/document/'+record+'/';
+        assert(dexter.text.includes(term.context));
+        assert(term.documents.some(d=>d.url===url));
+        assert(term.illustrations.some(a=>a.credit.includes(archive) && a.alt.includes('Dexter') && a.rights));
+      }
       const barr = await call('fetch',{id:'officeholder:joseph-w-barr'});
       const treasury = barr.metadata.service.find(t=>t.context?.includes('21 returns'));
       assert(treasury && barr.text.includes(treasury.context));
