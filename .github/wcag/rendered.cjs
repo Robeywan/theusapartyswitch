@@ -79,6 +79,11 @@ const archiveViews = new Map([
   ['Cripple Creek work schedules', ['aph-peoples-party-of-colorado', 'LOCAL_CO_POP_START']],
   ['Watson directory entry', ['aph-peoples-party-of-georgia', 'LOCAL_GA_POP_ENTRY']],
   ['Nugent frontispiece', ['aph-peoples-party-of-texas', 'LOCAL_TX_POP_PORTRAIT']],
+  ['Brown portrait plate', ['aph-liberal-republican-party-of-missouri', 'LOCAL_MO_LR_SITTING']],
+  ['Hearst portrait plate', ['aph-municipal-ownership-league-of-new-york-city', 'LOCAL_NY_MOL_PORTRAIT']],
+  ['Johnson state portrait', ['aph-progressive-party-of-california', 'LOCAL_CA_BM_BLUE']],
+  ['Umatilla officers', ['aph-womens-ticket-of-umatilla', 'LOCAL_OR_UM_PORTRAITS']],
+  ['Jackson council photograph', ['aph-womens-ticket-of-jackson', 'LOCAL_WY_JH_GROUP']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -160,7 +165,12 @@ const historySections = [
   ['aph-peoples-independent-party-of-nebraska', 'a-photograph-from-columbus'],
   ['aph-peoples-party-of-colorado', 'the-price-of-two-hours'],
   ['aph-peoples-party-of-georgia', 'why-the-records-give-watson-two-parties'],
-  ['aph-peoples-party-of-texas', 'who-would-lend-at-harvest']
+  ['aph-peoples-party-of-texas', 'who-would-lend-at-harvest'],
+  ['aph-liberal-republican-party-of-missouri', 'a-former-radical-changes-course'],
+  ['aph-municipal-ownership-league-of-new-york-city', 'off-course-in-williamsburg'],
+  ['aph-progressive-party-of-california', 'before-there-was-a-separate-ticket'],
+  ['aph-womens-ticket-of-umatilla', 'seven-names-to-write-in'],
+  ['aph-womens-ticket-of-jackson', 'the-price-of-a-passable-street']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -683,6 +693,11 @@ async function exercise(page, name, label) {
       ['Davis Hanson Waite', 'aph-peoples-party-of-colorado'],
       ['Tom Watson', 'aph-peoples-party-of-georgia'],
       ['Thomas Nugent', 'aph-peoples-party-of-texas'],
+      ['B. Gratz Brown', 'aph-liberal-republican-party-of-missouri'],
+      ['William Randolph Hearst', 'aph-municipal-ownership-league-of-new-york-city'],
+      ['Hiram Johnson', 'aph-progressive-party-of-california'],
+      ['Laura Starcher', 'aph-womens-ticket-of-umatilla'],
+      ['Grace Miller', 'aph-womens-ticket-of-jackson'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';

@@ -96,6 +96,13 @@ test('public plugin tools and transport', async t => {
         ['aph-peoples-party-of-texas', 'greenback-independent-and-greenback-labor-party', 'Thomas Nugent'],
         ['aph-peoples-party-of-kansas', 'peoples-independent-party-of-nebraska', 'William A. Peffer'],
         ['aph-peoples-party-of-texas', 'peoples-party-of-georgia', 'Thomas Nugent'],
+        ['aph-liberal-republican-party-of-missouri', 'liberal-republican-party', 'B. Gratz Brown'],
+        ['aph-municipal-ownership-league-of-new-york-city', 'independence-party-and-hearsts-independence-league', 'William Randolph Hearst'],
+        ['aph-progressive-party-of-california', 'progressive-party-of-1912-or-bull-moose-party', 'Hiram Johnson'],
+        ['aph-womens-ticket-of-umatilla', 'national-woman-s-party', 'Laura Starcher'],
+        ['aph-womens-ticket-of-jackson', 'equal-rights-and-national-equal-rights-presidential-tickets', 'Grace Miller'],
+        ['aph-womens-ticket-of-umatilla', 'womens-ticket-of-jackson', 'Laura Starcher'],
+        ['aph-municipal-ownership-league-of-new-york-city', 'municipal-ownership-party-of-seattle', 'William Randolph Hearst'],
       ];
       for (const [id, other, candidate] of records) {
         const party = await call('fetch',{id:'party:' + id});

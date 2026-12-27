@@ -4441,6 +4441,578 @@
       "profiles": [
         "People’s Party of Texas"
       ]
+    },
+    {
+      "id": "LOCAL_MO_LR_BROWN",
+      "title": "Governor Benjamin Gratz Brown, 1871–1873, finding aid 3.20",
+      "publisher": "Missouri State Archives · Office of the Governor",
+      "kind": "Archival guide",
+      "url": "https://www.sos.mo.gov/CMSImages/Archives/rg003-20.pdf#page=3",
+      "description": "The biographical sketch on pages 2–3 follows Brown from antislavery politics through the Republican division and describes tax, education and civil service policy.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_SITTING",
+      "title": "Hon. B. Gratz Brown, Missouri, record 527011",
+      "publisher": "Mathew Brady · U.S. National Archives via Wikimedia Commons",
+      "kind": "Photographic plate",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHon._B._Gratz_Brown%2C_Missouri_-_NARA_-_527011.jpg",
+      "description": "Multiple exposures of the future governor on a single plate, dated approximately 1860–65. The catalog gives the National Archives identifier.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_OATH",
+      "title": "Civil War resources of the Supreme Court of Missouri",
+      "publisher": "Missouri State Archives",
+      "kind": "Court records guide",
+      "url": "https://www.sos.mo.gov/archives/resources/civilwar/10",
+      "description": "Describes the loyalty requirement for voters, Frank Blair’s challenge in the courts and the removal of the oath in 1870.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_AMENDMENT",
+      "title": "Missouri in 1870, ratifying the Fifteenth Amendment",
+      "publisher": "Missouri State Archives · Timeline of Historic Missouri",
+      "kind": "State chronology",
+      "url": "https://www.sos.mo.gov/archives/history/timeline/4",
+      "description": "Records the state’s January 10 ratification and explains the amendment’s protection against racial discrimination in voting.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_SCHURZ",
+      "title": "Senator Carl Schurz, cwpbh.04020",
+      "publisher": "Library of Congress · Brady-Handy Photograph Collection via Wikimedia Commons",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACarl_Schurz_-_Brady-Handy.jpg",
+      "description": "A portrait of the Missouri senator, cataloged between 1870 and 1880. The record supplies the collection and negative numbers.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_SPEECH",
+      "title": "Carl Schurz on the Missouri split, Senate speech of December 15, 1870",
+      "publisher": "Frederic Bancroft, ed. · Speeches, Correspondence and Political Papers of Carl Schurz, vol. II, 1913",
+      "kind": "Senate speech",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Speeches%2C_correspondence_and_political_papers_of_Carl_Schurz_%28IA_speechescorrespo02schu%29.pdf#page=32",
+      "description": "Schurz prints the rival resolutions on pages 15–16 and recounts the nomination of Brown on page 32. His account defends his own break with the convention.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_COMMITTEE",
+      "title": "State Republican Committee address to the people of Missouri, 1870",
+      "publisher": "Missouri State Republican Committee · Library of Congress, printed ephemera",
+      "kind": "Campaign address",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe08/rbpe086/08601500/08601500.pdf#page=4",
+      "description": "The committee defends leaving the question of restoring voting rights to each Republican voter and attacks Schurz’s conduct at the convention.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_MCCLURG",
+      "title": "Governor Joseph McClurg Collection, MS378, p. 3",
+      "publisher": "Missouri State Archives · Manuscripts",
+      "kind": "Archival guide",
+      "url": "https://www.sos.mo.gov/CMSImages/Archives/manuscripts/RG998_MS378.pdf#page=3",
+      "description": "The incumbent’s biographical record describes commercial ties to former Confederates and the opposition coalition in the 1870 race.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_RETURNS",
+      "title": "Missouri returns and the vote of St. Louis, pp. 70–71",
+      "publisher": "The World Almanac, 1872 · Library of Congress",
+      "kind": "Election tables",
+      "url": "https://tile.loc.gov/storage-services/service/gdc/scd0002/0009/00097488897/00097488897.pdf#page=73",
+      "description": "The preceding page gives county and state totals. Page 71 prints the rival tickets and places the 1870 gubernatorial vote beside two later city contests.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_GOVERNOR",
+      "title": "Benjamin Gratz Brown in the Hall of Governors",
+      "publisher": "State of Missouri · Office of Administration",
+      "kind": "Governor biography",
+      "url": "https://oa.mo.gov/hall_of_governors/Brown",
+      "description": "Traces the coalition with Democrats, the 1872 presidential nomination contest and Brown’s subsequent support for Greeley.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_MO_LR_PRINT",
+      "title": "Greeley and Brown campaign lithograph, 1872",
+      "publisher": "Henry Brueckner and Svobodin Merinsky · Library of Congress via Wikimedia Commons",
+      "kind": "Campaign print",
+      "url": "https://commons.wikimedia.org/wiki/File%3AGreeley-Brown-1872.jpg",
+      "description": "The print pairs the candidates with George Washington, Abraham Lincoln, state emblems and scenes of industry and war. Library of Congress reproduction cph.3a16347.",
+      "profiles": [
+        "Liberal Republican Party of Missouri"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_CAMPAIGN",
+      "title": "Hearst’s Flamboyant Run for City Hall in 1905",
+      "publisher": "David Nasaw · CUNY Matters, Winter 2001",
+      "kind": "Historical account",
+      "url": "https://www1.cuny.edu/events/cunymatters/2001_winter/cityhall.htm",
+      "description": "An adaptation from Nasaw’s biography of Hearst reconstructs his street meetings, utility program, election-day complaints and December certification.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_PORTRAIT",
+      "title": "William Randolph Hearst, portrait plate facing p. 176",
+      "publisher": "Roscoe C. E. Brown · History of the State of New York, Political and Governmental, vol. IV, 1922",
+      "kind": "Portrait and biographical note",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofstateof05smithr/historyofstateof05smithr.pdf#page=223",
+      "description": "The caption identifies the publisher’s congressional service and distinguishes the ballot labels he used in 1905, 1906 and 1909.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_OWNERSHIP",
+      "title": "The contest over municipal ownership, September 9, 1905",
+      "publisher": "Morning Oregonian, p. 3 · Historic Oregon Newspapers",
+      "kind": "Political dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1905-09-09/ed-1/seq-3.pdf",
+      "description": "A New York dispatch compares the use of the municipal ownership slogan by different organizations and asks how the city might acquire private utilities.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_MAP",
+      "title": "Manhattan lines in The New York Subway Souvenir, 1904",
+      "publisher": "Burroughs & Co., New York · Wikimedia Commons",
+      "kind": "Transit map",
+      "url": "https://commons.wikimedia.org/wiki/File%3A1904_IRT_NYC_Subwaymap.jpg",
+      "description": "The surviving excerpt shows stations on the Broadway and Lenox Avenue branches, with Central Park between them. It predates the election.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_BALLOT",
+      "title": "The three-way race and the Assembly results, pp. 118–119",
+      "publisher": "Roscoe C. E. Brown · Syracuse Press, 1922, via Library of Congress",
+      "kind": "Political history",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofstateof05smithr/historyofstateof05smithr.pdf#page=152",
+      "description": "Brown describes Hearst’s coalition, the vote for district attorney and the Assembly contests. His account identifies cross-endorsements in individual districts.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_LAWSON",
+      "title": "The Stockholder, Finance and Railways, November 4, 1905",
+      "publisher": "Thomas W. Lawson · Library of Congress, printed ephemera, rbpe.13101800",
+      "kind": "Published endorsement",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe131/13101800/13101800.pdf",
+      "description": "The Library’s transcription preserves Lawson’s appeal to policyholders and depositors. His preferred candidates for mayor and district attorney stood on different tickets.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_CARTOON",
+      "title": "Charles F. Murphy in prison stripes, November 10, 1905",
+      "publisher": "Tad Dorgan · New York Evening Journal via Wikimedia Commons",
+      "kind": "Editorial cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File%3A1905_cartoon_of_Charlie_Murphy_as_a_prisoner.jpg",
+      "description": "A cartoon in Hearst’s newspaper depicts the Tammany leader after the election. The catalog identifies the reprint in Current Literature, October 1906.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_TALLY",
+      "title": "The League seeks original tally sheets, November 15, 1905",
+      "publisher": "Morning Oregonian, p. 3 · Historic Oregon Newspapers",
+      "kind": "Court reporting",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1905-11-15/ed-1/seq-3.pdf",
+      "description": "The dispatch of November 14 describes the order sought by the League and the county clerk’s obligation to produce records or explain why he could not.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_COURT",
+      "title": "The recount bill and the challenge to the mayor’s title, p. 139",
+      "publisher": "Roscoe C. E. Brown · Syracuse Press, 1922, via Library of Congress",
+      "kind": "Political history",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofstateof05smithr/historyofstateof05smithr.pdf#page=177",
+      "description": "Distinguishes the fate of the state recount legislation from the attorney general’s separate suit over McClellan’s right to hold office.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_VERDICT",
+      "title": "Hearst Is Defeated, July 9, 1908",
+      "publisher": "Washington County News, Forest Grove, p. 3 · University of Oregon Libraries",
+      "kind": "Trial report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088154/1908-07-09/ed-1/seq-3.pdf",
+      "description": "The right-hand column describes Justice Lambert’s instruction to the jury and the outcome of the trial over the 1905 mayoral election.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_MOL_LEAGUE",
+      "title": "The Independence League convention of September 1906, p. 130",
+      "publisher": "Roscoe C. E. Brown · Syracuse Press, 1922, via Library of Congress",
+      "kind": "Convention history",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofstateof05smithr/historyofstateof05smithr.pdf#page=168",
+      "description": "Covers the debate at Carnegie Hall over a full state ticket, cooperation with Democrats and public control of utilities.",
+      "profiles": [
+        "Municipal Ownership League of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_GOVERNOR",
+      "title": "Hiram Johnson, governor of California, 1911–1917",
+      "publisher": "California State Library · Governor’s Gallery",
+      "kind": "Governor biography",
+      "url": "https://governors.library.ca.gov/governor/hiram-johnson/",
+      "description": "Covers the challenge to Southern Pacific, Johnson’s role in drafting the 1913 land law and his election to the Senate. Includes links to both inaugural addresses.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_BLUE",
+      "title": "Governor Hiram W. Johnson in the 1911 California Blue Book",
+      "publisher": "State of California · Wikimedia Commons",
+      "kind": "Official portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHiram_W._Johnson%2C_Governor_of_California.jpg",
+      "description": "This portrait comes from the state roster for the first year Johnson held the governorship as a Republican.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_WOMEN",
+      "title": "Governor Hiram W. Johnson and the Progressive Movement in California",
+      "publisher": "California State Archives · In Relation to the Rights of Suffrage",
+      "kind": "Archival exhibit",
+      "url": "https://exhibits.sos.ca.gov/s/In-Relation-to-the-Rights-of-Suffrage/page/governor-hiram-w-johnson",
+      "description": "Follows women’s organizing during the 1910 campaign and the path from a platform pledge to Proposition 4 in 1911.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_DELEGATION",
+      "title": "California for Roosevelt, 1912",
+      "publisher": "Moffett Studio · University of California, Berkeley, via Wikimedia Commons",
+      "kind": "Convention photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACalifornia_for_Roosevelt%2C_1912.jpg",
+      "description": "A California delegation poses behind its placards. The catalog identifies Hiram Johnson, George Pardee and Philip Bancroft.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_NATIONAL",
+      "title": "California Senate timeline, November 5, 1912",
+      "publisher": "United States Senate · States in the Senate",
+      "kind": "Election chronology",
+      "url": "https://www.senate.gov/states/CA/timeline.htm",
+      "description": "The 1912 entry identifies California’s sitting governor as Theodore Roosevelt’s vice-presidential candidate.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_PRIMARY",
+      "title": "California voters choose candidates, August 25, 1914",
+      "publisher": "Oregon Daily Journal, p. 8 · Historic Oregon Newspapers",
+      "kind": "Primary election report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042444/1914-08-25/ed-1/seq-8.pdf",
+      "description": "The election-day account describes the unopposed Progressive candidate for governor and the competition for other nominations.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_ENROLLMENT",
+      "title": "Party enrollment before the 1914 general election, p. 177",
+      "publisher": "Arthur N. Holcombe · State Government in the United States, Macmillan, 1916",
+      "kind": "Contemporary statistical table",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/State_government_in_the_United_States_%28IA_stategovernmenti00holc%29.pdf#page=195",
+      "description": "The middle column lists California party registrations. The author distinguishes enrollment from taking an active part in an organization.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_VICTORY",
+      "title": "Governors elected across the states, November 12, 1914",
+      "publisher": "Mt. Scott Herald, p. 2 · Historic Oregon Newspapers",
+      "kind": "Election summary",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn00063558/1914-11-12/ed-1/seq-2.pdf",
+      "description": "The roundup of state contests identifies California as a state that reelected a Progressive governor.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_ROSTER",
+      "title": "Governors in the history of California constitutional officeholders",
+      "publisher": "California Secretary of State · California Roster 2025",
+      "kind": "Official roster",
+      "url": "https://admin.cdn.sos.ca.gov/ca-roster/2025/history-of-officers.pdf#page=1",
+      "description": "The consecutive entries for Johnson identify the party and starting date for each of his two terms as governor.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_OATH",
+      "title": "Governor Johnson taking the oath, January 5, 1915",
+      "publisher": "McCurry · California State Library via Wikimedia Commons",
+      "kind": "Inauguration photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AGovernor_Johnson_taking_oath.jpg",
+      "description": "The legislative chamber and the audience frame the oath at the start of the second term. The state library record is linked from the photograph’s catalog page.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_BOOTH",
+      "title": "Johnson and Booth in the California Senate primary, October 15, 1916",
+      "publisher": "Sunday Oregonian, p. 2 · Historic Oregon Newspapers",
+      "kind": "Campaign analysis",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83045782/1916-10-15/ed-1/seq-2.pdf",
+      "description": "The account distinguishes the votes for Johnson in the Republican primary from the votes he received from Progressives.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_BM_QUALIFY",
+      "title": "Parties qualified for California primaries, p. 9-3",
+      "publisher": "California Secretary of State · June 2016 primary election guide",
+      "kind": "Ballot history",
+      "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2016-primary/section-9-political-party-information.pdf#page=3",
+      "description": "The state lists the Bull Moose organization separately from Progressive and Independent Progressive parties of later decades.",
+      "profiles": [
+        "Progressive Party of California"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_HISTORY",
+      "title": "Laura Stockton Starcher",
+      "publisher": "Melinda Jette · Oregon Historical Society, Oregon History Project",
+      "kind": "Historical essay",
+      "url": "https://www.oregonhistoryproject.org/articles/historical-records/laura-stockton-starcher/",
+      "description": "Explains Umatilla’s ballot, the two continuing council seats and the public works undertaken over four years. Includes a separate 1917 portrait.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_CITY",
+      "title": "Umatilla’s account of the women’s administration, p. 20",
+      "publisher": "City of Umatilla · 2021–22 budget",
+      "kind": "Municipal history",
+      "url": "https://www.umatilla.gov/DocumentCenter/View/368/2021-2022-Fiscal-Year-Budget---PDF-PDF#page=20",
+      "description": "A historical inset in the city budget describes the 1916 election, its margin and the beginnings of the city library.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_RESULT",
+      "title": "The seven offices decided in Umatilla, December 6, 1916",
+      "publisher": "East Oregonian, p. 1 · Historic Oregon Newspapers",
+      "kind": "Election report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn88086023/1916-12-06/ed-1/seq-1.pdf",
+      "description": "A dispatch from Umatilla names the mayor and other winners the day after the election. The newspaper often identifies married women by their husbands’ names.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_MARGIN",
+      "title": "The incumbent mayor describes the surprise, December 7, 1916",
+      "publisher": "Morning Oregonian, p. 1 · Historic Oregon Newspapers",
+      "kind": "Contemporary interview",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1916-12-07/ed-1/seq-1.pdf",
+      "description": "The incumbent describes how late he learned of the opposing campaign. The paper gives the number of ballots cast and reports a margin.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_PORTRAITS",
+      "title": "Six portraits of Umatilla officials, December 10, 1916",
+      "publisher": "Sunday Oregonian, p. 10 · University of Oregon Libraries",
+      "kind": "Illustrated newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83045782/1916-12-10/ed-1/seq-10.pdf",
+      "description": "The portrait arrangement identifies six winners. Alongside it, Starcher explains her approach to the cost of policing and the condition of the streets.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_PRESS",
+      "title": "Newspaper syndicates seek Umatilla photographs, December 27, 1916",
+      "publisher": "East Oregonian, p. 3 · Historic Oregon Newspapers",
+      "kind": "Press report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn88086023/1916-12-27/ed-1/seq-3.pdf",
+      "description": "The Pendleton newspaper describes requests from picture services and a national weekly for photographs of the mayor and the other women.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_OATH",
+      "title": "Umatilla officers take their oaths, January 10, 1917",
+      "publisher": "Morning Oregonian, p. 1 · Historic Oregon Newspapers",
+      "kind": "Inauguration report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1917-01-10/ed-1/seq-1.pdf",
+      "description": "Gives the officers’ own first names and describes the change of administration after the outgoing council finished its business.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_MESSAGE",
+      "title": "Umatilla Women Now in Complete Control, January 13, 1917",
+      "publisher": "The Hermiston Herald, p. 1 · University of Oregon Libraries",
+      "kind": "Inaugural message",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071046/1917-01-13/ed-1/seq-1.pdf",
+      "description": "The account of the first meeting identifies the two holdovers, the decision about a marshal and the mayor’s request for street lighting. It reproduces part of her address.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_UM_SUCCESSOR",
+      "title": "The council chooses a successor to Starcher, September 15, 1917",
+      "publisher": "Morning Oregonian, p. 1 · Historic Oregon Newspapers",
+      "kind": "Succession report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1917-09-15/ed-1/seq-1.pdf",
+      "description": "A short Pendleton dispatch reports the mayor’s resignation and the council’s appointment of Helen T. Duncan.",
+      "profiles": [
+        "Women’s Ticket of Umatilla"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_RETURNS",
+      "title": "Exploring the Myths of ‘Petticoats Rule’ in Jackson Hole, pp. 4–5",
+      "publisher": "Jackson Hole Historical Society & Museum · Summer 2015 newsletter",
+      "kind": "Local history and election returns",
+      "url": "https://jacksonholehistory.org/wp-content/uploads/Newsletter-Summer-2015.pdf#page=4",
+      "description": "Reconstructs the platform, gives the vote for each candidate by term length, names the appointees and traces the next election.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_GROUP",
+      "title": "Jackson’s newly elected officials, June 13, 1920",
+      "publisher": "Underwood & Underwood · Sunday Oregonian, p. 4 · University of Oregon Libraries",
+      "kind": "Press photograph",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83045782/1920-06-13/ed-1/seq-86.pdf",
+      "description": "The newspaper’s illustrated news page names the five officials in its center column. Their group photograph appears at right beneath the sailing yacht.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_TICKETS",
+      "title": "Two slates in Jackson, June 27, 1920",
+      "publisher": "Sunday Oregonian, magazine section, p. 2 · University of Oregon Libraries",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83045782/1920-06-27/ed-1/seq-86.pdf",
+      "description": "The lower left columns describe the caucus and list rival candidates for one-year and two-year places. The headline plays up the town’s reputation for outlaws.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_RACE",
+      "title": "Jackson’s mayoral contest, June 27, 1920",
+      "publisher": "Morning Register, Eugene, p. 11 · Historic Oregon Newspapers",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088115/1920-06-27/ed-1/seq-11.pdf",
+      "description": "The report beginning low in the second column gives Miller’s margin over Lovejoy and recounts how the contest looked to an editor on the losing side.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_VOTE",
+      "title": "Wyoming Ratifies the 19th Amendment",
+      "publisher": "Rebecca Hein · WyoHistory.org",
+      "kind": "State history",
+      "url": "https://wyohistory.org/index.php/encyclopedia/wyoming-ratifies-19th-amendment",
+      "description": "Reconstructs the state legislature’s special session in January 1920 and puts the Jackson election in the national ratification campaign.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_MARSHAL",
+      "title": "Founding Females, the account of Pearl Williams Hupp",
+      "publisher": "History Jackson Hole",
+      "kind": "Biographical collection",
+      "url": "https://jacksonholehistory.org/learn/archives-research/founding-females/",
+      "description": "The biographical sketch follows Pearl Williams from her job at the drugstore to her appointment as marshal at age 22.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_CENTENNIAL",
+      "title": "Petticoat Rules, the first women leaders of Jackson a century later",
+      "publisher": "History Jackson Hole · Buckrail, May 26, 2020",
+      "kind": "Museum retrospective",
+      "url": "https://buckrail.com/petticoat-rules-the-first-women-leaders-of-jackson-100-years-ago/",
+      "description": "Draws on the museum’s photographs and local records to distinguish elected offices from appointments and follow town work in the first six months.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_MINUTES",
+      "title": "Jackson’s all-women town council a century later, June 5, 2020",
+      "publisher": "Kamila Kudelska · Wyoming Public Radio",
+      "kind": "Radio interview and transcript",
+      "url": "https://www.wyomingpublicmedia.org/open-spaces/2020-06-05/petticoat-rulers-1920-all-women-jackson-town-council-inspires-women-today",
+      "description": "Museum director Morgan Jaouen describes what the town minutes record about taxes, roads, electricity and litter.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
+    },
+    {
+      "id": "LOCAL_WY_JH_SQUARE",
+      "title": "Town Square, Jackson, Wyoming, postcard Y-1322",
+      "publisher": "Harold Sanborn · Wikimedia Commons",
+      "kind": "Historic postcard",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHarold_Sanborn_Y-1322_-_Town_Square%2C_Jackson%2C_Wyoming.jpg",
+      "description": "The later postcard shows the rail fence, green and surrounding businesses. The catalog dates the view to approximately the 1940s or 1950s.",
+      "profiles": [
+        "Women’s Ticket of Jackson"
+      ]
     }
   ];
   const additions = [
@@ -9425,6 +9997,569 @@
       "coverage": {
         "stateCodes": [
           "TX"
+        ]
+      }
+    },
+    {
+      "id": "aph-liberal-republican-party-of-missouri",
+      "title": "Liberal Republican Party of Missouri",
+      "aliases": [
+        "Missouri Liberal Republicans",
+        "B. Gratz Brown",
+        "Benjamin Gratz Brown",
+        "Carl Schurz",
+        "William Grosvenor",
+        "Missouri governor election of 1870"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The state split in 1870 and Brown’s administration, 1871–1873",
+      "scopeLabel": "Missouri · State convention, St. Louis and the governorship",
+      "summary": "Missouri Republicans split over voting rights after the Civil War. With Democratic support, the dissidents elected a governor two years before they challenged President Grant.",
+      "sections": [
+        {
+          "id": "aph-liberal-republican-party-of-missouri-a-former-radical-changes-course",
+          "heading": "A former Radical changes course",
+          "paragraphs": [
+            "In 1864 Missouri senator B. Gratz Brown had signed the call for a Radical Republican convention. By 1870 the former senator was running for governor against the state’s Radical Republican incumbent, Joseph Washington McClurg. The divide opened over how long the victors in the Civil War should keep former Confederates away from the polls. [LOCAL_MO_LR_BROWN; LOCAL_MO_LR_SITTING; LOCAL_MO_LR_MCCLURG]",
+            "Missouri’s 1865 constitution required voters to swear to their wartime loyalty. In January 1870 the state ratified the Fifteenth Amendment, which barred governments from denying citizens the vote on grounds of race, color or previous servitude. Missouri voters still had a different question to settle under their own constitution. Should the wartime loyalty test survive? [LOCAL_MO_LR_OATH; LOCAL_MO_LR_AMENDMENT; LOCAL_MO_LR_COMMITTEE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/missouri-b-gratz-brown-brady-plate.jpg",
+            "width": 2006,
+            "height": 3000,
+            "sourceId": "LOCAL_MO_LR_SITTING",
+            "alt": "Four side views of a seated, bearded Brown facing right appear on a single photographic plate.",
+            "caption": "Brown in the Civil War era, before his break with the Missouri Radicals. The surviving plate preserves four exposures from the sitting.",
+            "credit": "Mathew Brady · U.S. National Archives, 527011 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberal-republican-party-of-missouri-what-a-convention-could-promise",
+          "heading": "What a convention could promise",
+          "paragraphs": [
+            "Senator Carl Schurz wanted the Republican convention to recommend a yes vote on the amendments removing political disabilities. His opponents would endorse putting the question to the voters but leave each Republican free to choose. The difference was whether the party itself would tell voters that the time had come to restore those rights. [LOCAL_MO_LR_SPEECH; LOCAL_MO_LR_COMMITTEE; LOCAL_MO_LR_SCHURZ]",
+            "Schurz and his allies left the convention and nominated Brown. In a Senate speech that December, Schurz argued that they had kept faith with Republican principles. The state committee’s campaign address accused him of trying to destroy the party. The two sides described the same choice to their readers in strikingly different terms. [LOCAL_MO_LR_SPEECH; LOCAL_MO_LR_COMMITTEE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/missouri-carl-schurz-brady-handy.jpg",
+            "width": 960,
+            "height": 1211,
+            "sourceId": "LOCAL_MO_LR_SCHURZ",
+            "alt": "Carl Schurz sits in a dark coat with a bow tie, a full beard and round spectacles.",
+            "caption": "Schurz defended the walkout in the U.S. Senate. His published speech preserves the wording of the competing resolutions.",
+            "credit": "Mathew Brady and Levin C. Handy, Brady-Handy Collection · Library of Congress, cwpbh.04020 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberal-republican-party-of-missouri-a-coalition-on-the-ballot",
+          "heading": "A coalition on the ballot",
+          "paragraphs": [
+            "Brown, Schurz and William Grosvenor also called for lower tariffs and changes in how government jobs were filled. The Missouri State Archives points to an economic reason some Republicans wanted reconciliation. Rebuilding their businesses meant dealing with former Confederates. Democrats helped the Liberals defeat McClurg in November 1870. Voters also removed the oath. [LOCAL_MO_LR_BROWN; LOCAL_MO_LR_MCCLURG; LOCAL_MO_LR_OATH]",
+            "The World Almanac counted 104,374 votes for Brown statewide. In the city of St. Louis its ward table gives him 13,885 votes to McClurg’s 3,978. To find the governor’s race, read the last pair of columns. The center columns also list a Brown, this time in the April 1871 mayoral contest. [LOCAL_MO_LR_RETURNS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/st-louis-governor-ward-returns-1870.jpg",
+            "width": 1070,
+            "height": 1430,
+            "sourceId": "LOCAL_MO_LR_RETURNS",
+            "alt": "The two rightmost columns list Brown as Liberal and McClurg as Radical in the November 1870 governor’s race by ward.",
+            "caption": "The almanac printed three elections side by side. Only the last two columns concern the contest for governor.",
+            "credit": "The World Almanac, p. 71, St. Louis table detail · Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberal-republican-party-of-missouri-from-jefferson-city-to-a-national-ticket",
+          "heading": "From Jefferson City to a national ticket",
+          "paragraphs": [
+            "Brown took office in 1871. During his two-year term Missouri repealed its income and poll taxes and made railroad taxation uniform. Brown backed education for Black students and the admission of women to the University of Missouri. He also pressed for a civil service that could outlast changes of party. [LOCAL_MO_LR_BROWN; LOCAL_MO_LR_GOVERNOR]",
+            "While still governor, Brown sought the Liberal Republican presidential nomination. In 1872 he ended up running for vice president alongside New York editor Horace Greeley. The Missouri alliance had unseated an incumbent governor. The national alliance failed to unseat Ulysses S. Grant. [LOCAL_MO_LR_GOVERNOR; LOCAL_MO_LR_PRINT; APH_AGR01; APH_AGR03]"
+          ],
+          "image": {
+            "src": "/assets/party-history/greeley-brown-merinsky-lithograph-1872.jpg",
+            "width": 640,
+            "height": 485,
+            "sourceId": "LOCAL_MO_LR_PRINT",
+            "alt": "George Washington crowns the print. Abraham Lincoln appears between Greeley and Brown below scenes of factories and battle.",
+            "caption": "In the national campaign print, the Missouri governor appears at lower right, across from his running mate Horace Greeley.",
+            "credit": "Henry Brueckner, artist, and Svobodin Merinsky, lithographer · Library of Congress, cph.3a16347 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MO_LR_BROWN",
+        "LOCAL_MO_LR_SITTING",
+        "LOCAL_MO_LR_MCCLURG",
+        "LOCAL_MO_LR_OATH",
+        "LOCAL_MO_LR_AMENDMENT",
+        "LOCAL_MO_LR_COMMITTEE",
+        "LOCAL_MO_LR_SPEECH",
+        "LOCAL_MO_LR_SCHURZ",
+        "LOCAL_MO_LR_RETURNS",
+        "LOCAL_MO_LR_GOVERNOR",
+        "LOCAL_MO_LR_PRINT",
+        "APH_AGR01",
+        "APH_AGR03"
+      ],
+      "relatedIds": [
+        "aph-liberal-republican-party"
+      ],
+      "timelineYear": 1870,
+      "indexedPeriod": {
+        "from": 1870,
+        "to": 1873
+      },
+      "coverage": {
+        "stateCodes": [
+          "MO"
+        ]
+      }
+    },
+    {
+      "id": "aph-municipal-ownership-league-of-new-york-city",
+      "title": "Municipal Ownership League of New York City",
+      "aliases": [
+        "New York Municipal Ownership League",
+        "Municipal Ownership Party of New York",
+        "William Randolph Hearst",
+        "William R. Hearst",
+        "New York mayoral election of 1905",
+        "Clarence Shearn"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The 1905 city campaign and the election dispute through 1908",
+      "scopeLabel": "New York City · Mayor, local offices and the state Assembly",
+      "summary": "Who should supply a household’s gas, ice and water? William Randolph Hearst took that question into a three-way race for mayor that led to years of litigation.",
+      "sections": [
+        {
+          "id": "aph-municipal-ownership-league-of-new-york-city-off-course-in-williamsburg",
+          "heading": "Off course in Williamsburg",
+          "paragraphs": [
+            "On October 13, 1905, William Randolph Hearst’s campaign team got lost in Williamsburg. The people trying to take charge of New York City had to ask a police officer for directions. Once the meetings began, the newspaper publisher and sitting congressman found a rhythm. He put questions to the crowd and let people call the answers back. [LOCAL_NY_MOL_CAMPAIGN; LOCAL_NY_MOL_PORTRAIT]",
+            "Hearst had sought the Democratic presidential nomination the year before. In the city contest he built a separate organization around public ownership, drawing in labor leaders and reformers. His Municipal Ownership League faced Mayor George B. McClellan Jr., the Democrat backed by Tammany Hall, and Republican William M. Ivins. [LOCAL_NY_MOL_BALLOT; LOCAL_NY_MOL_CAMPAIGN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-randolph-hearst-new-york-plate-1922.jpg",
+            "width": 1279,
+            "height": 2010,
+            "sourceId": "LOCAL_NY_MOL_PORTRAIT",
+            "alt": "A formal portrait shows Hearst in a dark suit above a short biography listing his newspapers and electoral tickets.",
+            "caption": "The biographical note under the portrait lists Hearst’s runs for mayor in 1905 and 1909 under different names on the ballot.",
+            "credit": "Portrait maker unidentified · Roscoe C. E. Brown, Syracuse Press, vol. IV, plate facing p. 176 · Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-municipal-ownership-league-of-new-york-city-gas-ice-and-a-ride-to-work",
+          "heading": "Gas, ice and a ride to work",
+          "paragraphs": [
+            "Several organizations spoke favorably of municipal ownership. A reporter covering the race in September pressed the practical question of how the city would acquire the existing gas and streetcar companies. Hearst argued that putting transportation, water, gas, electricity and even ice in public hands would deprive private suppliers of the means to buy political favors. [LOCAL_NY_MOL_OWNERSHIP; LOCAL_NY_MOL_CAMPAIGN; LOCAL_NY_MOL_MAP]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-subway-souvenir-uptown-1904.jpg",
+            "width": 960,
+            "height": 519,
+            "sourceId": "LOCAL_NY_MOL_MAP",
+            "alt": "The subway route divides near 96th Street. One line continues along Broadway and another turns toward Lenox Avenue and Harlem.",
+            "caption": "An uptown section of a subway souvenir map published a year before the election. Transportation was one of the services at the center of the ownership debate.",
+            "credit": "Burroughs & Co., The New York Subway Souvenir · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-municipal-ownership-league-of-new-york-city-one-endorsement-split-two-ways",
+          "heading": "One endorsement split two ways",
+          "paragraphs": [
+            "The League had candidates beyond City Hall. It ran Clarence J. Shearn for New York County district attorney. Yet in a November 4 appeal to insurance policyholders and savings bank depositors, Thomas W. Lawson urged support for Hearst for mayor and for Shearn’s opponent, William Travers Jerome, for district attorney. A Hearst endorsement could leave the rest of the ticket behind. [LOCAL_NY_MOL_LAWSON; LOCAL_NY_MOL_BALLOT]",
+            "Jerome won on his own ticket. In the state Assembly contests, Roscoe Brown’s history credits the League with four seats and records that Hearst also endorsed Republicans in some districts. Those contests gave the organization a legislative presence even as the mayoral count came under challenge. [LOCAL_NY_MOL_BALLOT]"
+          ]
+        },
+        {
+          "id": "aph-municipal-ownership-league-of-new-york-city-a-cartoon-and-a-tally-sheet",
+          "heading": "A cartoon and a tally sheet",
+          "paragraphs": [
+            "After the November 7 vote, Hearst’s supporters reported intimidation at the polls and irregularities in the count. Tad Dorgan drew Tammany leader Charles F. Murphy in prison stripes for Hearst’s Evening Journal. The cartoon shows the accusation the paper wanted readers to remember. The League’s lawyers, meanwhile, asked for the original tally sheets so the canvassers could check the returns. [LOCAL_NY_MOL_CAMPAIGN; LOCAL_NY_MOL_CARTOON; LOCAL_NY_MOL_TALLY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/tad-dorgan-murphy-election-cartoon-1905.jpg",
+            "width": 500,
+            "height": 790,
+            "sourceId": "LOCAL_NY_MOL_CARTOON",
+            "alt": "A caricature of Tammany leader Charles Murphy shows him stooped forward in a striped prison suit.",
+            "caption": "Dorgan’s drawing appeared three days after the vote. The prison uniform expressed the publisher’s charge against Murphy. It depicted no court judgment.",
+            "credit": "Thomas Aloysius “Tad” Dorgan, New York Evening Journal · Reprinted in Current Literature, 1906 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-municipal-ownership-league-of-new-york-city-a-decision-three-years-later",
+          "heading": "A decision three years later",
+          "paragraphs": [
+            "McClellan secured certification in December 1905. The state legislature subsequently passed a recount bill, which the Court of Appeals struck down. The attorney general brought a separate action asking by what right McClellan held office. In 1908 Justice Lambert directed the jury to find that McClellan had been lawfully elected. [LOCAL_NY_MOL_CAMPAIGN; LOCAL_NY_MOL_COURT; LOCAL_NY_MOL_VERDICT]",
+            "While the contest was still being fought, Hearst had already taken the ownership issue into state politics. In 1906 the Independence League debated cooperation with Democrats at Carnegie Hall. That year both organizations nominated Hearst for governor. The same publisher who had fought Tammany for City Hall now ran with Democratic backing for a different office. [LOCAL_NY_MOL_LEAGUE; LOCAL_NY_MOL_PORTRAIT; APH_AGR26]"
+          ],
+          "image": {
+            "src": "/assets/party-history/hearst-election-verdict-forest-grove-1908.jpg",
+            "width": 605,
+            "height": 523,
+            "sourceId": "LOCAL_NY_MOL_VERDICT",
+            "alt": "The headline “Hearst Is Defeated” reports that McClellan kept his majority after the count was challenged.",
+            "caption": "The date matters. This Oregon headline reported the outcome of litigation over the 1905 vote, almost three years after election day.",
+            "credit": "Washington County News, p. 3, headline detail · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_MOL_CAMPAIGN",
+        "LOCAL_NY_MOL_PORTRAIT",
+        "LOCAL_NY_MOL_BALLOT",
+        "LOCAL_NY_MOL_OWNERSHIP",
+        "LOCAL_NY_MOL_MAP",
+        "LOCAL_NY_MOL_LAWSON",
+        "LOCAL_NY_MOL_CARTOON",
+        "LOCAL_NY_MOL_TALLY",
+        "LOCAL_NY_MOL_COURT",
+        "LOCAL_NY_MOL_VERDICT",
+        "LOCAL_NY_MOL_LEAGUE",
+        "APH_AGR26"
+      ],
+      "relatedIds": [
+        "aph-independence-party-and-hearsts-independence-league",
+        "aph-municipal-ownership-party-of-seattle"
+      ],
+      "timelineYear": 1905,
+      "indexedPeriod": {
+        "from": 1905,
+        "to": 1908
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-california",
+      "title": "Progressive Party of California",
+      "aliases": [
+        "California Progressive Party of 1912",
+        "California Bull Moose Party",
+        "Hiram Johnson",
+        "Hiram W. Johnson",
+        "California Progressives",
+        "Lincoln-Roosevelt League"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The Bull Moose organization of the 1910s, with a look back to the 1910 election",
+      "scopeLabel": "California · Governor, party registration and U.S. Senate",
+      "summary": "California elected Hiram Johnson governor twice under different party names. In 1914 he won even though the Progressives ranked third in voter registration.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-california-before-there-was-a-separate-ticket",
+          "heading": "Before there was a separate ticket",
+          "paragraphs": [
+            "California’s official roster gives Hiram Johnson two consecutive entries as governor. The first, dated January 3, 1911, carries an R. The second, dated January 5, 1915, carries the abbreviation Prog. What changed between those two inaugurations? [LOCAL_CA_BM_ROSTER; LOCAL_CA_BM_BLUE]",
+            "The Lincoln-Roosevelt League recruited Johnson in 1910 to challenge the Southern Pacific Railroad’s influence inside the Republican Party. Women who wanted the vote organized for him in several counties. The Republican platform promised action on suffrage, and in 1911 the legislature sent the question to the men then eligible to vote. They approved Proposition 4. Women could vote in Johnson’s next race for governor. [LOCAL_CA_BM_GOVERNOR; LOCAL_CA_BM_WOMEN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/hiram-johnson-california-blue-book-1911.jpg",
+            "width": 836,
+            "height": 1017,
+            "sourceId": "LOCAL_CA_BM_BLUE",
+            "alt": "An oval portrait of Hiram Johnson with his name printed beneath the frame in the 1911 state roster.",
+            "caption": "The state published this portrait during Johnson’s first year in office, before he ran on a Progressive national ticket.",
+            "credit": "State of California, California Blue Book or State Roster · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-california-a-delegation-leaves-a-clue",
+          "heading": "A delegation leaves a clue",
+          "paragraphs": [
+            "In a 1912 group photograph, California supporters of Theodore Roosevelt gathered around banners protesting the outcome of a fight inside the Republican Party. Johnson sits in front. By November the two men were running together for president and vice president on a separate Progressive ticket. They lost to Woodrow Wilson and Thomas Marshall. Johnson still had a state government to run. [LOCAL_CA_BM_DELEGATION; LOCAL_CA_BM_NATIONAL; APH_AGR30]",
+            "The governor who had campaigned against railroad influence also helped write California’s 1913 Alien Land Law. Its restrictions on land purchases and long leases used eligibility for citizenship as a test. The law targeted Japanese immigrants. Johnson declined to veto it despite objections from the Wilson administration. [LOCAL_CA_BM_GOVERNOR]"
+          ],
+          "image": {
+            "src": "/assets/party-history/california-for-roosevelt-moffett-1912.jpg",
+            "width": 960,
+            "height": 737,
+            "sourceId": "LOCAL_CA_BM_DELEGATION",
+            "alt": "California’s delegation stands and sits beneath three banners. One backs Roosevelt and another disputes who can fairly judge a claim to property.",
+            "caption": "The center placard likens the dispute over delegates to asking a thief to decide who owns stolen property. The catalog places Johnson in the front row.",
+            "credit": "Moffett Studio · University of California, Berkeley, record 41613 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-california-fewer-than-one-voter-in-five",
+          "heading": "Fewer than one voter in five",
+          "paragraphs": [
+            "Johnson had no opponent for the Progressive nomination for governor in the August 1914 primary. In the registration table published by political scientist Arthur Holcombe, 184,675 of California’s 930,886 registered voters were Progressives. Republicans numbered 388,985 and Democrats 206,146. By enrollment the governor’s party stood third. [LOCAL_CA_BM_PRIMARY; LOCAL_CA_BM_ENROLLMENT]",
+            "In November Johnson won another term. The registration figures tell us how many people had declared a party preference. A voter could still choose someone else’s candidate in the general election. The rolls alone cannot tell us which voters crossed party lines for Johnson. [LOCAL_CA_BM_ENROLLMENT; LOCAL_CA_BM_VICTORY; LOCAL_CA_BM_ROSTER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/california-party-enrollment-holcombe-1914.jpg",
+            "width": 1080,
+            "height": 542,
+            "sourceId": "LOCAL_CA_BM_ENROLLMENT",
+            "alt": "California’s middle column lists 184,675 Progressive registrants, behind both Republicans and Democrats, out of 930,886 total.",
+            "caption": "Read down the middle column for California. Holcombe compared two states in 1914 with Oregon in 1912, so the columns cover different election calendars.",
+            "credit": "Arthur N. Holcombe, State Government in the United States, p. 177, table detail · Macmillan",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-california-a-republican-primary-for-a-progressive-governor",
+          "heading": "A Republican primary for a Progressive governor",
+          "paragraphs": [
+            "Johnson took his second oath as a Progressive in January 1915. The following year, seeking a seat in the U.S. Senate, he competed directly with Willis R. Booth for the Republican nomination. The Sunday Oregonian reported 161,403 Republican primary votes for Johnson and 146,339 for Booth. It counted Johnson’s Progressive votes separately. [LOCAL_CA_BM_OATH; LOCAL_CA_BM_ROSTER; LOCAL_CA_BM_BOOTH]",
+            "Johnson entered the Senate as a Republican in March 1917. California’s primary guide lists the Bull Moose party through 1918. It gives separate entries to a Progressive party in the 1930s and the Independent Progressive party of the postwar years. The repeated name can make three different organizations look like one. [LOCAL_040; LOCAL_CA_BM_QUALIFY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/johnson-california-oath-mccurry-1915.jpg",
+            "width": 960,
+            "height": 1201,
+            "sourceId": "LOCAL_CA_BM_OATH",
+            "alt": "Johnson raises his hand at the desk in the legislative chamber beneath a framed portrait between the national and California flags.",
+            "caption": "The inauguration for Johnson’s second term. The California roster records him as a Progressive on this date.",
+            "credit": "McCurry · California State Library, 990013872940205115 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CA_BM_ROSTER",
+        "LOCAL_CA_BM_BLUE",
+        "LOCAL_CA_BM_GOVERNOR",
+        "LOCAL_CA_BM_WOMEN",
+        "LOCAL_CA_BM_DELEGATION",
+        "LOCAL_CA_BM_NATIONAL",
+        "APH_AGR30",
+        "LOCAL_CA_BM_PRIMARY",
+        "LOCAL_CA_BM_ENROLLMENT",
+        "LOCAL_CA_BM_VICTORY",
+        "LOCAL_CA_BM_OATH",
+        "LOCAL_CA_BM_BOOTH",
+        "LOCAL_040",
+        "LOCAL_CA_BM_QUALIFY"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party"
+      ],
+      "timelineYear": 1914,
+      "indexedPeriod": {
+        "from": 1910,
+        "to": 1918
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-womens-ticket-of-umatilla",
+      "title": "Women’s Ticket of Umatilla",
+      "aliases": [
+        "Umatilla women’s ticket",
+        "Umatilla petticoat revolution",
+        "Laura Starcher",
+        "Laura Stockton Starcher",
+        "Stella Paulu",
+        "Umatilla municipal election of 1916"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "The December 1916 election and the councils that followed through 1920",
+      "scopeLabel": "Umatilla, Oregon · City offices",
+      "summary": "Umatilla voters could write a name beside each office. In 1916 seven women used that opening to win every seat up for election, including the mayor’s chair.",
+      "sections": [
+        {
+          "id": "aph-womens-ticket-of-umatilla-seven-names-to-write-in",
+          "heading": "Seven names to write in",
+          "paragraphs": [
+            "Mayor E. E. Starcher learned very late that he had an opponent for reelection. She was his wife, Laura Starcher. In Umatilla, candidates could stand without filing a public declaration. Voters wrote their choices on a secret ballot. Neighbors dissatisfied with cuts in city services could agree on a whole slate before the incumbent heard about the campaign. [LOCAL_OR_UM_HISTORY; LOCAL_OR_UM_MARGIN]",
+            "On December 5, 1916, the women won every office at stake. Gladys Spinning, Anna Means, Florence Brownell and Stella Paulu gave the new mayor a majority on the six-member council. Bertha Cherry won the recorder’s office and Lola Merrick the treasury. Two men still had time left on their council terms. The women’s ticket was a local arrangement for this election. [LOCAL_OR_UM_RESULT; LOCAL_OR_UM_OATH; LOCAL_OR_UM_MESSAGE; LOCAL_OR_UM_HISTORY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/umatilla-six-officials-december-1916.jpg",
+            "width": 1210,
+            "height": 1192,
+            "sourceId": "LOCAL_OR_UM_PORTRAITS",
+            "alt": "Laura Starcher in a wide-brimmed hat surrounded by portraits of Paulu, Means, Merrick, Spinning and Cherry.",
+            "caption": "The Sunday Oregonian pictured six of the seven winners. Florence Brownell, the fourth woman elected to the council, is missing from this arrangement.",
+            "credit": "Photographers unidentified · Sunday Oregonian, p. 10, detail · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-umatilla-how-the-story-traveled",
+          "heading": "How the story traveled",
+          "paragraphs": [
+            "After interviewing Montana’s newly elected congresswoman, Jeannette Rankin, a representative of a picture service came to Umatilla. Leslie’s Weekly wanted pictures of the other winners too. Readers of the Sunday Oregonian had already seen one version of the story in pictures, with the mayor at the center and five colleagues around her. [LOCAL_OR_UM_PORTRAITS; LOCAL_OR_UM_PRESS]",
+            "Accounts agree on the winner but give different figures. The Morning Oregonian reported a margin of 28 votes with 174 ballots cast, figures the city repeats. The Oregon Historical Society gives the mayoral vote as 26 to 8. Those margins cannot both be right. The total number of ballots alone cannot tell us how many people marked the mayor’s race. [LOCAL_OR_UM_MARGIN; LOCAL_OR_UM_CITY; LOCAL_OR_UM_HISTORY]"
+          ]
+        },
+        {
+          "id": "aph-womens-ticket-of-umatilla-the-cost-of-a-town-marshal",
+          "heading": "The cost of a town marshal",
+          "paragraphs": [
+            "In January 1917 a crowd filled city hall for the transfer of power. The mayor had considered whether a woman could serve as marshal. Once in office she declined to hire anyone for the job. A deputy sheriff was already on the streets, she reasoned, and the town could save the salary. She asked the council to take up street lighting. [LOCAL_OR_UM_PORTRAITS; LOCAL_OR_UM_OATH; LOCAL_OR_UM_MESSAGE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/umatilla-bertha-cherry-starcher-message-1917.jpg",
+            "width": 860,
+            "height": 891,
+            "sourceId": "LOCAL_OR_UM_MESSAGE",
+            "alt": "Two columns headed “Umatilla Women Now in Complete Control” report the first meeting and quote Starcher defending her council’s competence.",
+            "caption": "The report puts a limit on its own headline. Two male councilors remained in office alongside the four newly elected women.",
+            "credit": "The Hermiston Herald, p. 1, article detail · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-umatilla-the-work-outlasted-the-mayor",
+          "heading": "The work outlasted the mayor",
+          "paragraphs": [
+            "Starcher resigned after eight months for health reasons. The council appointed Helen T. Duncan, and in 1918 voters elected Stella Paulu mayor. Across these administrations Umatilla gained a library and monthly garbage collection. During the 1918 smallpox outbreak the council appointed a health officer. [LOCAL_OR_UM_SUCCESSOR; LOCAL_OR_UM_CITY; LOCAL_OR_UM_HISTORY]",
+            "When the remaining members of the original group stood down, no new slate of women came forward. The 1920 election returned an all-male government. The library the women helped establish gave residents a lasting reminder of what a single write-in campaign had set in motion. [LOCAL_OR_UM_HISTORY; LOCAL_OR_UM_CITY]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OR_UM_HISTORY",
+        "LOCAL_OR_UM_MARGIN",
+        "LOCAL_OR_UM_RESULT",
+        "LOCAL_OR_UM_OATH",
+        "LOCAL_OR_UM_MESSAGE",
+        "LOCAL_OR_UM_PORTRAITS",
+        "LOCAL_OR_UM_PRESS",
+        "LOCAL_OR_UM_CITY",
+        "LOCAL_OR_UM_SUCCESSOR"
+      ],
+      "relatedIds": [
+        "aph-national-woman-s-party",
+        "aph-womens-ticket-of-jackson"
+      ],
+      "timelineYear": 1916,
+      "indexedPeriod": {
+        "from": 1916,
+        "to": 1920
+      },
+      "coverage": {
+        "stateCodes": [
+          "OR"
+        ]
+      }
+    },
+    {
+      "id": "aph-womens-ticket-of-jackson",
+      "title": "Women’s Ticket of Jackson",
+      "aliases": [
+        "Jackson women’s ticket",
+        "Jackson petticoat rulers",
+        "Jackson Hole municipal election",
+        "Grace Miller",
+        "Rose Crabtree",
+        "Pearl Williams",
+        "Mae Deloney",
+        "Genevieve Van Vleck",
+        "Faustina Haight"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "From the May 1920 election through the change of mayors in 1922",
+      "scopeLabel": "Jackson, Wyoming · Mayor and town council",
+      "summary": "A slate of five women won the mayor’s office and every council seat in Jackson. Collecting back taxes gave them money to drain the streets and light the square.",
+      "sections": [
+        {
+          "id": "aph-womens-ticket-of-jackson-the-price-of-a-passable-street",
+          "heading": "The price of a passable street",
+          "paragraphs": [
+            "In Jackson, a wagon had to negotiate loose stones and ruts full of water. Cattle wandered into the town square. The women who agreed to run together in 1920 wanted ditches along the roads, a way to keep animals out of the square and a better road to the cemetery. For money to do the work they looked first to residents who owed the town back taxes. [LOCAL_WY_JH_RETURNS; LOCAL_WY_JH_MINUTES]",
+            "Wyoming’s legislature had voted in January to ratify the federal suffrage amendment. National ratification was still pending when Jackson went to the polls on May 11. Local women were already able to run as a ticket for mayor and all four places on the council. [LOCAL_WY_JH_VOTE; LOCAL_WY_JH_GROUP; LOCAL_WY_JH_CENTENNIAL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/jackson-wyoming-officers-underwood-1920.jpg",
+            "width": 1130,
+            "height": 736,
+            "sourceId": "LOCAL_WY_JH_GROUP",
+            "alt": "Five women wearing brimmed hats and coats stand shoulder to shoulder in the newspaper portrait of Jackson’s mayor and council.",
+            "caption": "Mayor Grace Miller and council members Mae Deloney, Rose Crabtree, Faustina Haight and Genevieve Van Vleck appeared together in the Sunday Oregonian a month after the vote.",
+            "credit": "Underwood & Underwood · Sunday Oregonian, p. 4, photograph detail · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-jackson-two-contests-for-four-seats",
+          "heading": "Two contests for four seats",
+          "paragraphs": [
+            "The mayoral tally was 56 for Grace Miller and 28 for Fred Lovejoy. The council results tell a more complicated story. For two-year terms, Rose Crabtree polled 50 and Mae Deloney 49. William Mercill received 34 and Henry Crabtree, Rose’s husband, 31. Rose and Henry competed in a field of four for two seats. [LOCAL_WY_JH_RETURNS; LOCAL_WY_JH_RACE; LOCAL_WY_JH_TICKETS; LOCAL_WY_JH_CENTENNIAL]",
+            "In the separate contest for one-year terms, Genevieve Van Vleck received 53 votes and Faustina Haight 51. Their opponents received 31 and 28. Dividing the council into terms meant that two of the winners would soon have to face the voters again. The museum records that both won reelection, as did Miller. [LOCAL_WY_JH_RETURNS; LOCAL_WY_JH_TICKETS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/jackson-wyoming-caucus-columns-1920.jpg",
+            "width": 1190,
+            "height": 1036,
+            "sourceId": "LOCAL_WY_JH_TICKETS",
+            "alt": "Three newspaper columns contrast Jackson’s reputation as an outlaw town with its election and list candidates by length of term.",
+            "caption": "The reporter described a women’s slate and a men’s slate chosen for one municipal election. The museum’s returns give the votes office by office.",
+            "credit": "Sunday Oregonian, magazine section, p. 2, article detail · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-jackson-a-marshal-with-her-own-horse",
+          "heading": "A marshal with her own horse",
+          "paragraphs": [
+            "Election day settled five jobs. The new administration filled four more by appointment. Marta Winger became clerk, Viola Lunbeck treasurer and Edna Huff health officer. Pearl Williams, a 22-year-old drugstore clerk who had a horse of her own, became marshal. [LOCAL_WY_JH_MARSHAL; LOCAL_WY_JH_RETURNS; LOCAL_WY_JH_CENTENNIAL]",
+            "Newspapers reached for stories about bandits. Williams had a different sort of job. Getting livestock out of the town center and dealing with manure and refuse in the streets gave the marshal a direct part in carrying out the ticket’s campaign promises. [LOCAL_WY_JH_TICKETS; LOCAL_WY_JH_MARSHAL; LOCAL_WY_JH_CENTENNIAL]"
+          ]
+        },
+        {
+          "id": "aph-womens-ticket-of-jackson-what-the-tax-money-bought",
+          "heading": "What the tax money bought",
+          "paragraphs": [
+            "The museum’s centennial account reports that collections raised the balance in the town treasury from $200 to $2,000. Within six months the town acquired land for Aspen Hill Cemetery, began grading streets and contracted for lighting. Dropping litter in town became a misdemeanor. [LOCAL_WY_JH_CENTENNIAL; LOCAL_WY_JH_MINUTES; LOCAL_WY_JH_SQUARE]",
+            "The five women did not leave public life together. When Charles Huff succeeded Miller as mayor, Van Vleck and Haight continued on the council and Miller took over the treasury. The slate had given Jackson a group of experienced officeholders who could serve under the next mayor. [LOCAL_WY_JH_CENTENNIAL; LOCAL_WY_JH_RETURNS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/jackson-town-square-sanborn-y1322.jpg",
+            "width": 960,
+            "height": 631,
+            "sourceId": "LOCAL_WY_JH_SQUARE",
+            "alt": "A rail fence borders a grassy town square with young trees, storefronts across the street and hills behind them.",
+            "caption": "Jackson’s square decades after the campaign. The postcard locates the public green where the candidates had promised to control wandering livestock.",
+            "credit": "Harold Sanborn, postcard Y-1322 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WY_JH_RETURNS",
+        "LOCAL_WY_JH_MINUTES",
+        "LOCAL_WY_JH_VOTE",
+        "LOCAL_WY_JH_GROUP",
+        "LOCAL_WY_JH_CENTENNIAL",
+        "LOCAL_WY_JH_RACE",
+        "LOCAL_WY_JH_TICKETS",
+        "LOCAL_WY_JH_MARSHAL",
+        "LOCAL_WY_JH_SQUARE"
+      ],
+      "relatedIds": [
+        "aph-equal-rights-and-national-equal-rights-presidential-tickets",
+        "aph-womens-ticket-of-umatilla"
+      ],
+      "timelineYear": 1920,
+      "indexedPeriod": {
+        "from": 1920,
+        "to": 1922
+      },
+      "coverage": {
+        "stateCodes": [
+          "WY"
         ]
       }
     }

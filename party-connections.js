@@ -926,6 +926,55 @@
       heading: "Why Texas delegates wanted Georgia’s Watson",
       text: "Texas organizers opposed turning their party’s presidential ticket over to the Democrats in 1896. Keeping Georgia’s Tom Watson in the race for vice president gave Populists a national nominee of their own even after they chose William Jennings Bryan for president.",
       sourceIds: ["LOCAL_TX_POP_BANNER","APH_AGR13","LOCAL_GA_POP_PARTY","LOCAL_GA_POP_HOUSE"]
+    },
+    {
+      profiles: ["aph-liberal-republican-party-of-missouri","aph-liberal-republican-party"],
+      kind: "Shared leadership",
+      heading: "A Missouri governor on the 1872 ticket",
+      text: "Benjamin Gratz Brown won the Missouri governorship in 1870 on a Liberal Republican ticket with Democratic support. Two years later the national Liberal Republicans chose Brown to run for vice president alongside Horace Greeley. The Missouri split over postwar voting rights came before the national convention.",
+      sourceIds: ["LOCAL_MO_LR_BROWN","LOCAL_MO_LR_SPEECH","LOCAL_MO_LR_PRINT","APH_AGR01"]
+    },
+    {
+      profiles: ["aph-municipal-ownership-league-of-new-york-city","aph-independence-party-and-hearsts-independence-league"],
+      kind: "Shared organizer",
+      heading: "Hearst changes tickets",
+      text: "The Municipal Ownership League was William Randolph Hearst’s vehicle for the 1905 city election. In 1906 the Independence League nominated him for governor with Democratic backing. A national Independence Party campaign followed in 1908, this time with Thomas Hisgen at the head of the ticket.",
+      sourceIds: ["LOCAL_NY_MOL_PORTRAIT","LOCAL_NY_MOL_LEAGUE","APH_AGR26","DIR_030A"]
+    },
+    {
+      profiles: ["aph-progressive-party-of-california","aph-progressive-party-of-1912-or-bull-moose-party"],
+      kind: "Shared candidate",
+      heading: "A state victory after the national defeat",
+      text: "Hiram Johnson was already California’s Republican governor when the national Progressives chose him as Theodore Roosevelt’s running mate in 1912. After that ticket lost, California voters gave Johnson a second term as governor under the Progressive label in 1914.",
+      sourceIds: ["LOCAL_CA_BM_NATIONAL","LOCAL_CA_BM_ROSTER","LOCAL_CA_BM_VICTORY","APH_AGR30"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-umatilla","aph-national-woman-s-party"],
+      kind: "Electoral comparison",
+      heading: "Two uses of the western vote in 1916",
+      text: "Oregon women had won the vote in 1912. In 1916 the National Woman’s Party organized voters in western states to press Congress for a federal amendment. In Umatilla, a separate group used the local write-in ballot to take responsibility for streets, lights and town finances.",
+      sourceIds: ["LOCAL_OR_UM_CITY","LOCAL_OR_UM_HISTORY","LOCAL_OR_UM_MESSAGE","APH_NWP01","APH_NWP04"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-jackson","aph-equal-rights-and-national-equal-rights-presidential-tickets"],
+      kind: "Electoral comparison",
+      heading: "Choosing women to stand for office",
+      text: "Belva Lockwood accepted the Equal Rights presidential nomination in 1884 after urging women to put forward candidates of their own. In Jackson in 1920, women organized a separate local ticket for five offices. The town’s election returns show how each candidate fared, down to the length of her council term.",
+      sourceIds: ["DIR_024A","DIR_024B","LOCAL_WY_JH_RETURNS","LOCAL_WY_JH_TICKETS"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-umatilla","aph-womens-ticket-of-jackson"],
+      kind: "Municipal comparison",
+      heading: "Two decisions about a town marshal",
+      text: "In Umatilla, Laura Starcher saw little reason to pay a marshal when a deputy sheriff was already on duty. In Jackson, Grace Miller’s administration appointed Pearl Williams. The two independent tickets faced the same practical question about who would enforce town rules and made different choices.",
+      sourceIds: ["LOCAL_OR_UM_MESSAGE","LOCAL_WY_JH_MARSHAL","LOCAL_WY_JH_CENTENNIAL"]
+    },
+    {
+      profiles: ["aph-municipal-ownership-league-of-new-york-city","aph-municipal-ownership-party-of-seattle"],
+      kind: "Municipal comparison",
+      heading: "One cause in two city elections",
+      text: "New York’s League took a program of public services into the 1905 race against Tammany Hall. In Seattle, a local league led by George Cotterill helped launch a municipal ticket in 1906 around water and power. The two campaigns shared an issue and a name, each with its own organizers.",
+      sourceIds: ["LOCAL_NY_MOL_CAMPAIGN","LOCAL_NY_MOL_OWNERSHIP","LOCAL_058","LOCAL_059","LOCAL_060"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));
