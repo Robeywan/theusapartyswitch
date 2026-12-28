@@ -7984,6 +7984,699 @@
       "profiles": [
         "People’s Party of Seattle"
       ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_RETURNS",
+      "title": "A First, Women Govern Oskaloosa, Kansas, 1888–89",
+      "publisher": "Jane Hoskinson · Jefferson County Jayhawkers and Forgotten Freestaters",
+      "kind": "Local history and newspaper transcriptions",
+      "url": "https://jeffersonjayhawkers.com/2020/12/29/a-first-women-govern-oskaloosa-kansas-1888-89/",
+      "description": "Includes the April 7, 1888 returns in note 2, the local debate over reelection, portraits from the Chicago Tribune and a retrospective by Ailee Decker Henry.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_LOCAL",
+      "title": "Kansas and the 19th Amendment",
+      "publisher": "National Park Service",
+      "kind": "Public history",
+      "url": "https://www.nps.gov/articles/kansas-and-the-19th-amendment.htm",
+      "description": "Distinguishes municipal suffrage in 1887 from the broader state vote Kansas women won in 1912.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_ARGONIA",
+      "title": "Susanna Salter House",
+      "publisher": "National Park Service",
+      "kind": "Historic site history",
+      "url": "https://www.nps.gov/places/susanna-salter-house.htm",
+      "description": "Locates the previous year’s mayoral election in Argonia and explains when Salter learned of her candidacy.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_PRESS",
+      "title": "Susanna Madora Salter, First Woman Mayor",
+      "publisher": "Monroe Billington · Kansas Historical Quarterly, Autumn 1954",
+      "kind": "Historical scholarship",
+      "url": "https://www.kansashistory.gov/p/kansas-historical-quarterly-susanna-madora-salter/13106",
+      "description": "Compares contemporary reactions to women governing Argonia, Syracuse and Oskaloosa, including criticism in the national press.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_SLATE",
+      "title": "Women Officeholders in Kansas, 1872–1912, p. 52 (PDF)",
+      "publisher": "Lorraine A. Gehring · Kansas History, Summer 1986",
+      "kind": "Historical scholarship",
+      "url": "https://www.kansashistory.gov/publicat/history/1986summer_gehring.pdf#page=5",
+      "description": "Discusses the coalition behind the ticket, the candidates’ affiliations and the return of a second council.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_LEAGUE",
+      "title": "Oskaloosa City Council, p. 143 (PDF)",
+      "publisher": "League of Kansas Municipalities · Kansas Government Journal, May 2012",
+      "kind": "Municipal history",
+      "url": "https://cdn.ymaws.com/www.lkm.org/resource/resmgr/Files/Kansas_Government_Journal/2012/2012-05.pdf#page=7",
+      "description": "Identifies the women in an 1888 group portrait and explains who stayed on the second ticket.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_PRINT",
+      "title": "The Latest Kansas Innovation, April 21, 1888",
+      "publisher": "Frank Leslie’s Illustrated Newspaper · Ann Lewis Women’s Suffrage Collection",
+      "kind": "Newspaper clipping",
+      "url": "https://lewissuffragecollection.omeka.net/items/show/930",
+      "description": "Catalog record ALMS.1888.02 describes the contemporary report, the six officeholders and the dispute over public improvements.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_VIEW",
+      "title": "Oskaloosa mayor, council and view of the town",
+      "publisher": "Frank Leslie’s Illustrated Newspaper · via Wikimedia Commons",
+      "kind": "Newspaper engraving",
+      "url": "https://commons.wikimedia.org/wiki/File%3AOskaloosa_Kansas_mayor_and_council_1888.jpg",
+      "description": "The April 21 illustration sets two rows of portraits around a view of Oskaloosa. The clipping catalog and local returns establish Lowman’s surname.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_LIFE",
+      "title": "Mary D. Lowman in A Woman of the Century",
+      "publisher": "Frances E. Willard and Mary A. Livermore, editors · 1893, via Wikisource",
+      "kind": "Contemporary biography",
+      "url": "https://en.wikisource.org/wiki/Woman_of_the_Century/Mary_D._Lowman",
+      "description": "Describes Lowman’s work before the election and the state of municipal finances at the beginning and end of the first year.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_KS_OSK_PORTRAIT",
+      "title": "Mary D. Lowman, A Woman of the Century, p. 476",
+      "publisher": "Charles Wells Moulton · 1893, via Wikimedia Commons",
+      "kind": "Biographical portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Mary_D._Loman_ca_1893.jpg",
+      "description": "Portrait published alongside the sketch of Lowman after her two terms in office.",
+      "profiles": [
+        "Women’s Ticket of Oskaloosa"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_ELECTION",
+      "title": "How Kanab’s 1911 all-women town council went from “disgusted” to making history",
+      "publisher": "Payton Davis and Lauren Fields · Deseret News",
+      "kind": "Historical reporting",
+      "url": "https://www.deseret.com/2018/3/23/20642137/how-kanab-s-1911-all-women-town-council-went-from-disgusted-to-making-history/",
+      "description": "Reproduces Chamberlain’s accounts of how men at the polls made up the ticket and how the women decided to serve.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_VOTE",
+      "title": "Women’s Suffrage in Utah",
+      "publisher": "Jean Bickmore White · Utah History Encyclopedia, History to Go",
+      "kind": "State history",
+      "url": "https://historytogo.utah.gov/post/womens-suffrage-utah/",
+      "description": "Traces the territorial franchise, its repeal by Congress and the state constitutional guarantee of voting and officeholding.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_DEBATE",
+      "title": "Women’s Suffrage Primary Source Set",
+      "publisher": "Utah Division of Archives and Records Service",
+      "kind": "Archival documents",
+      "url": "https://archives.utah.gov/get-involved/educator-resources/primary-suffrage/",
+      "description": "Includes petitions and opposing arguments over suffrage at the 1895 constitutional convention.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_CHAIR",
+      "title": "An Example of Women in Politics, p. 865 (PDF)",
+      "publisher": "Mary W. Howard · Improvement Era, July 1914, via Internet Archive",
+      "kind": "Published letter",
+      "url": "https://archive.org/download/improvementera1709unse/improvementera1709unse.pdf#page=63",
+      "description": "Opening of the October 19, 1913 letter to Susa Young Gates. The chair recalls the bonds, resistance at home and the board’s first action.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_NAMES",
+      "title": "Kanab Residents Chose Women to Run Their Town in 1912",
+      "publisher": "W. Paul Reeve · History Blazer, Utah History to Go",
+      "kind": "State history",
+      "url": "https://historytogo.utah.gov/post/kanab-residents-chose-women/",
+      "description": "Explains the chair’s two names, identifies the January 1912 administration and describes the change in membership.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_GROUP",
+      "title": "Mary Chamberlain and the Kanab town council, about 1912",
+      "publisher": "Church History Library · via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Mary_Chamberlain_council.png",
+      "description": "Identifies the five women from left to right. A print of the group appears on page 866 of the July 1914 Improvement Era.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_CIVIC",
+      "title": "Civic Minded Women of Kanab Make History",
+      "publisher": "Megan van Frank · Utah Humanities, Beehive Archive",
+      "kind": "Public history",
+      "url": "https://stories.utahhumanities.org/item/1277",
+      "description": "Discusses regulation of merchants, animals and games and documents the town’s return to an all-male board.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_WORK",
+      "title": "An Example of Women in Politics, p. 866 (PDF)",
+      "publisher": "Mary W. Howard · Improvement Era, July 1914, via Internet Archive",
+      "kind": "Photograph and published letter",
+      "url": "https://archive.org/download/improvementera1709unse/improvementera1709unse.pdf#page=64",
+      "description": "Items six through ten list cemetery deeds, bridges, the dike, forced relocation and prizes for street cleaning.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_MAIL",
+      "title": "An Example of Women in Politics, p. 867 (PDF)",
+      "publisher": "Mary W. Howard · Improvement Era, July 1914, via Internet Archive",
+      "kind": "Published letter",
+      "url": "https://archive.org/download/improvementera1709unse/improvementera1709unse.pdf#page=65",
+      "description": "Details the liquor cases, the appeal to federal postal authorities and the September 1913 fruit festival.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_FAMILY",
+      "title": "An Example of Women in Politics, p. 868 (PDF)",
+      "publisher": "Mary W. Howard · Improvement Era, July 1914, via Internet Archive",
+      "kind": "Photograph and published letter",
+      "url": "https://archive.org/download/improvementera1709unse/improvementera1709unse.pdf#page=66",
+      "description": "The chair closes her letter with a description of paid and domestic work and explains the age of the family portrait.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_UT_KAN_ROADS",
+      "title": "Historic and Architectural Resources of Kanab, Utah, section E (PDF)",
+      "publisher": "Korral Broschinsky · Kanab Heritage Council, National Park Service",
+      "kind": "National Register documentation",
+      "url": "https://npgallery.nps.gov/GetAsset/e46aa8ce-d470-4e83-bf99-1450c0167f03#page=4",
+      "description": "Places the council in a period of growing motor tourism, new services and road construction.",
+      "profiles": [
+        "Women’s Ticket of Kanab"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_PORCH",
+      "title": "Election Plan Kept Secret by Women, November 10, 1920, p. 4 (PDF)",
+      "publisher": "Morning Oregonian · University of Oregon Libraries",
+      "kind": "Newspaper interview and photograph",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1920-11-10/ed-1/seq-4.pdf",
+      "description": "The report at upper left quotes Burt and Lasswell. Peret’s group portrait in the adjoining columns identifies the women in seating order.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_EXHIBIT",
+      "title": "Yoncalla City Council, Oregon Women Vote!",
+      "publisher": "University of Oregon Libraries · Douglas County Museum",
+      "kind": "Archival exhibition",
+      "url": "https://expo.uoregon.edu/spotlight/100th-anniversary-of-suffrage/feature/yoncalla-city-council",
+      "description": "Includes another pose from the group sitting and summarizes the council’s work on sidewalks, lighting and temperance.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_SURVEY",
+      "title": "Oregon Women’s Labor History, p. 28 (PDF)",
+      "publisher": "Northwest Vernacular and SJM Cultural Resources · Oregon State Historic Preservation Office",
+      "kind": "Historical survey",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_WomensLaborHistory.pdf#page=32",
+      "description": "Reproduces the photograph and newspaper caption with the issue date and page number.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_VOTE",
+      "title": "The 1912 Election",
+      "publisher": "Oregon Secretary of State · Oregon State Archives",
+      "kind": "Election returns",
+      "url": "https://sos.oregon.gov/archives/exhibits/pages/1912-election.aspx",
+      "description": "The statewide measure table lists the votes for and against equal suffrage in November 1912.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_TIME",
+      "title": "Significant Events in the History of Oregon Women and Citizenship",
+      "publisher": "Kimberly Jensen · Century of Action, Oregon Women Vote",
+      "kind": "Historical chronology",
+      "url": "https://centuryofaction.org/timeline/",
+      "description": "Places Oregon’s ratification of the Nineteenth Amendment and the Yoncalla election in the same year.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_FRONT",
+      "title": "Women of Yoncalla Capture All Offices, November 6, 1920, p. 1 (PDF)",
+      "publisher": "Morning Oregonian · University of Oregon Libraries",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1920-11-06/ed-1/seq-1.pdf",
+      "description": "The Yoncalla dispatch lists the candidates and the grievances raised in women’s meetings before election day.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_SALEM",
+      "title": "Feminism Captures City of Yoncalla, November 6, 1920, p. 1 (PDF)",
+      "publisher": "Oregon Statesman · University of Oregon Libraries",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1920-11-06/ed-1/seq-1.pdf",
+      "description": "The Salem paper printed a similar account of the campaign, its complaints and the victorious ticket.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_HANDOVER",
+      "title": "Women Take Over Government Reins When Men Resign, December 8, 1920, p. 2 (PDF)",
+      "publisher": "Oregon Daily Journal · University of Oregon Libraries",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042444/1920-12-08/ed-1/seq-2.pdf",
+      "description": "Reports the early transfer of power, the departing officials’ offer of support and a different account of the contest.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_RECORDS",
+      "title": "We Can’t Do Much Worse Than the Men, October 9, 2016",
+      "publisher": "Kate Torgovnick May · The Atlantic, republished by Yahoo News",
+      "kind": "Historical reporting and interviews",
+      "url": "https://www.yahoo.com/news/t-much-worse-men-110000419.html",
+      "description": "Compares newspapers with local records, Yoncalla Historical Society recollections and interviews with Doris Means and Shannon Applegate.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_YON_LIST",
+      "title": "Oregon Women’s Labor History, chronology for 1920 (PDF)",
+      "publisher": "Northwest Vernacular and SJM Cultural Resources · Oregon State Historic Preservation Office",
+      "kind": "Historical chronology",
+      "url": "https://www.oregon.gov/oprd/OH/Documents/OR_WomensLaborHistory.pdf#page=156",
+      "description": "Lists the four council members and mayor, with the alternative spelling Hanan for one surname.",
+      "profiles": [
+        "Women’s Ticket of Yoncalla"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_SPLIT",
+      "title": "Roosevelt Returns",
+      "publisher": "Jacob K. Friefeld · Abraham Lincoln Presidential Library and Museum",
+      "kind": "Historical essay",
+      "url": "https://presidentlincoln.illinois.gov/Blog/Posts/26/Illinois-History/2020/8/Roosevelt-Returns/blog-post/",
+      "description": "Explains the Republican split and the Progressive presidential convention in Chicago in August 1912.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_FUNK",
+      "title": "Frank Hamilton Funk of Illinois",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/13513?current_search_qs=%3FCommand%3DState%26CurrentPage%3D162%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c%252cState%26ResultType%3DList%26SortOrder%3DState",
+      "description": "Records Funk’s campaign for governor, chairmanship of the 1912 and 1916 delegations and later election as a Republican.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_TRADE",
+      "title": "Frank H. Funk, August 15, 1912, p. 66",
+      "publisher": "American Elevator and Grain Trade · via Wikimedia Commons",
+      "kind": "Trade journal portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:American_Elevator_and_Grain_Trade,_August_15,_1912_p._66.jpg",
+      "description": "The center column features Funk just after the Chicago convention, with a portrait beneath his name.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_DUNNE",
+      "title": "Dunne Wins in Illinois, November 6, 1912, p. 4 (PDF)",
+      "publisher": "Morning Oregonian · University of Oregon Libraries",
+      "kind": "Election reporting",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1912-11-06/ed-1/seq-4.pdf",
+      "description": "Reports the Democratic victory for governor in Illinois alongside results from other states.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_WEEK",
+      "title": "Margaret Dreier Robins to Jane Addams, October 17, 1912",
+      "publisher": "Jane Addams Digital Edition · Ramapo College of New Jersey",
+      "kind": "Campaign correspondence",
+      "url": "https://digital.janeaddams.ramapo.edu/items/show/5473",
+      "description": "Lists speakers, wards, shop meetings and the appearance of Gifford Pinchot in Evanston.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_ROUTE",
+      "title": "Margaret Dreier Robins to Jane Addams, October 31, 1912",
+      "publisher": "Jane Addams Digital Edition · Ramapo College of New Jersey",
+      "kind": "Campaign correspondence",
+      "url": "https://digital.janeaddams.ramapo.edu/items/show/6827",
+      "description": "The itinerary for October 24–31 follows speakers between Chicago neighborhoods and towns elsewhere in Illinois.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_SKETCH",
+      "title": "Margaret Dreier Robins, May 19, 1910",
+      "publisher": "Marguerite Martyn · St. Louis Post-Dispatch, via Wikimedia Commons",
+      "kind": "Newspaper illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Sketch_by_Marguerite_Martyn_of_labor_leader_Margaret_Dreier_Robins,_1910.jpg",
+      "description": "Martyn’s signed sketch depicts the labor organizer two years before her letters from Progressive headquarters.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_REPORT",
+      "title": "Margaret Dreier Robins to Jane Addams, November 5, 1912",
+      "publisher": "Jane Addams Digital Edition · Ramapo College of New Jersey",
+      "kind": "Committee report",
+      "url": "https://digital.janeaddams.ramapo.edu/items/show/6921",
+      "description": "The election-day summary lists towns, speakers, staff, languages of campaign literature, fundraising methods and performances by a chorus.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_NEXT",
+      "title": "Margaret Dreier Robins and Ellida P. Bentley to Jane Addams, November 26, 1912",
+      "publisher": "Jane Addams Digital Edition · Ramapo College of New Jersey",
+      "kind": "Organizing circular",
+      "url": "https://digital.janeaddams.ramapo.edu/items/show/6131",
+      "description": "Invites women to plan a state bureau of education and a legislative program in the Red Room of the Hotel La Salle.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_ADDAMS",
+      "title": "Jane Addams, Bain News Service portrait",
+      "publisher": "George Grantham Bain Collection · Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Jane_Addams_-_Bain_News_Service.jpg",
+      "description": "The image record identifies Addams and discusses the uncertain year on the negative, cataloged as ggbain.39054.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_CITY",
+      "title": "Congressional Directory, December 1913, Illinois Tenth District (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1913-12-01/pdf/CDIR-1913-12-01.pdf#page=48",
+      "description": "Charles M. Thomson’s entry traces his Chicago council campaigns and gives the three leading vote totals for Congress.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_COUNTY",
+      "title": "Congressional Directory, December 1913, Illinois Twelfth District (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1913-12-01/pdf/CDIR-1913-12-01.pdf#page=49",
+      "description": "Lists six counties, Hinebaugh’s break with his former party and the vote for each of the three leading candidates.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_THOMSON",
+      "title": "Charles Marsh Thomson of Illinois",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/22910",
+      "description": "Documents Thomson’s service on the Chicago council, his Progressive term in Congress and his 1914 defeat.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_HINE",
+      "title": "William Henry Hinebaugh of Illinois",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/15067?current_search_qs=%3FCommand%3DLast%2BName%26CurrentPage%3D412%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c%252cLastName%26ResultType%3DGrid%26SearchIn%3DLastName%26ShowN%3D%26SortOrder%3DLastName%26Term%3DSearch",
+      "description": "Documents the county judge’s resignation from the Republican committee and his congressional service.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_JUDGE",
+      "title": "William H. Hinebaugh, studio portrait",
+      "publisher": "Harris & Ewing · Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:WilliamHHinebaugh.jpg",
+      "description": "The photograph identifies the former LaSalle County judge who represented the Twelfth District.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_LAW",
+      "title": "Illinois Suffrage Act, June 26, 1913",
+      "publisher": "Illinois State Archives · Illinois Secretary of State",
+      "kind": "Enrolled law and historical note",
+      "url": "https://www.ilsos.gov/departments/archives/online-exhibits/100-documents/1913-il-suffarge-act.html",
+      "description": "Explains which offices women could vote for and why state and federal legislative races remained beyond the act.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_BM_SENATE",
+      "title": "Official Vote of Illinois, November 3, 1914, summary of general vote (PDF)",
+      "publisher": "Lewis G. Stevenson · Illinois Secretary of State, Illinois State Board of Elections",
+      "kind": "Official returns",
+      "url": "https://www.elections.il.gov/DocDisplay.aspx?doc=Downloads/ElectionOperations/VoteTotals/Archived/1914/GE%201914.pdf#page=4",
+      "description": "The Senate table separates Cook County and downstate votes, lists the counties carried and records the plurality.",
+      "profiles": [
+        "Progressive Party of Illinois"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_NAME",
+      "title": "Adventure in Reform, Pennsylvania ballot names, p. 19 (PDF)",
+      "publisher": "John Allen Gable · Grey Towers Lecture Series, 1986, Forest History Society",
+      "kind": "Historical scholarship",
+      "url": "https://foresthistory.org/wp-content/uploads/2020/02/Pinchot_Gifford_3.pdf#page=86",
+      "description": "Explains why organizers adopted Washington and distinguishes that organization from related ballot names.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_PAIR",
+      "title": "Theodore Roosevelt with Gifford Pinchot, 1907",
+      "publisher": "National Archives and Library of Congress · via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Pinchot_Roosevelt.jpg",
+      "description": "The photograph pairs Roosevelt and his Forest Service chief before their later Progressive campaigns.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_SEVEN",
+      "title": "Congressional Directory, December 1913, Pennsylvania Seventh District, p. 98 (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1913-12-01/pdf/CDIR-1913-12-01.pdf#page=122",
+      "description": "Thomas S. Butler’s entry assigns his votes to three different lines and names Frederick A. Howard as the Washington candidate.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_ANSWER",
+      "title": "Butler’s answer to the Seventh District objection, February 15, 1913, p. 3217 (PDF)",
+      "publisher": "Congressional Record · U.S. House of Representatives",
+      "kind": "Contested election papers",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1913-pt4-v49/pdf/GPO-CRECB-1913-pt4-v49-3.pdf#page=13",
+      "description": "Prints Butler’s denial that ballot names were secured on his behalf to mislead Roosevelt voters.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_OBJECTION",
+      "title": "Objection to seating Thomas S. Butler, February 15, 1913, p. 3216 (PDF)",
+      "publisher": "Congressional Record · U.S. House of Representatives",
+      "kind": "Contested election papers",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1913-pt4-v49/pdf/GPO-CRECB-1913-pt4-v49-3.pdf#page=12",
+      "description": "Identifies Eugene C. Bonniwell’s challenge and distinguishes an objection to seating Butler from a claim to the seat.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_OIL",
+      "title": "Congressional Directory, December 1913, Pennsylvania Twenty-eighth District, p. 103 (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1913-12-01/pdf/CDIR-1913-12-01.pdf#page=127",
+      "description": "Names the five counties and lists the Washington Party affiliation and vote of Willis J. Hulings.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_HULINGS",
+      "title": "Willis James Hulings of Pennsylvania",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/H/HULINGS%2C-Willis-James-%28H000939%29/",
+      "description": "Records Hulings’s Progressive term, unsuccessful 1914 campaign and later return as a Republican.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_GENERAL",
+      "title": "Willis J. Hulings, Harris & Ewing glass negative",
+      "publisher": "Harris & Ewing Collection · Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:HULLINGS,_WILLIS_J._LCCN2016858467_(2)_(cropped).jpg",
+      "description": "Portrait from negative hec.17403, cataloged under the spelling Hullings. The House biography supplies the spelling Hulings.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_WEST",
+      "title": "Congressional Directory, December 1913, Pennsylvania Twenty-fourth District, p. 102 (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1913-12-01/pdf/CDIR-1913-12-01.pdf#page=126",
+      "description": "Records Temple’s college career and the size of his lead over his Republican and Democratic opponents.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_TEMPLE",
+      "title": "Henry Wilson Temple of Pennsylvania",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/22779?current_search_qs=%3FTerm%3DSearch%26SearchIn%3DLastName%26ShowNon%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c%252cLastName%26CurrentPage%3D863%26SortOrder%3DLastName%26ResultType%3DGrid%26Command%3DGrid",
+      "description": "Traces Temple’s return in a 1915 special election and his later chairmanship of the Foreign Affairs Committee.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_PROF",
+      "title": "Henry W. Temple, Harris & Ewing glass negative",
+      "publisher": "Harris & Ewing Collection · Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:TEMPLE,_HENRY_W._HONORABLE_LCCN2016858483_(2)_(3x4a).jpg",
+      "description": "Studio portrait from negative hec.17419, held in the Prints and Photographs Division.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_PACT",
+      "title": "Adventure in Reform, Pennsylvania nominations and fusion, p. 34 (PDF)",
+      "publisher": "John Allen Gable · Grey Towers Lecture Series, 1986, Forest History Society",
+      "kind": "Historical scholarship",
+      "url": "https://foresthistory.org/wp-content/uploads/2020/02/Pinchot_Gifford_3.pdf#page=94",
+      "description": "Reconstructs the three primaries, William Draper Lewis’s withdrawal and the different choices of the two Democratic nominees.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_RACE",
+      "title": "Adventure in Reform, election of 1914, p. 25 (PDF)",
+      "publisher": "John Allen Gable · Grey Towers Lecture Series, 1986, Forest History Society",
+      "kind": "Historical scholarship",
+      "url": "https://foresthistory.org/wp-content/uploads/2020/02/Pinchot_Gifford_3.pdf#page=89",
+      "description": "Discusses Pinchot’s campaign against Penrose and gives vote figures for the three leading Senate candidates in note 24.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_GIFFORD",
+      "title": "Gifford Pinchot, 1909",
+      "publisher": "Pirie MacDonald · Library of Congress, via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Gifford_Pinchot_3c03915u.jpg",
+      "description": "Portrait of Pinchot during his Forest Service years, Library of Congress reproduction 3c03915.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WASH_CITY",
+      "title": "Congressional Directory, January 1917, Pennsylvania delegation, p. 95 (PDF)",
+      "publisher": "U.S. Congress · Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1917-01-01/pdf/CDIR-1917-01-01.pdf#page=115",
+      "description": "The entries for George Scott Graham and George Washington Edmonds identify shared nominations in Philadelphia in 1912, 1914 and 1916.",
+      "profiles": [
+        "Washington Party of Pennsylvania"
+      ]
     }
   ];
   const additions = [
@@ -16174,6 +16867,689 @@
       "coverage": {
         "stateCodes": [
           "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-womens-ticket-of-oskaloosa",
+      "title": "Women’s Ticket of Oskaloosa",
+      "aliases": [
+        "Oskaloosa Petticoat Council",
+        "Mary D. Lowman",
+        "Hanna Morse",
+        "Hannah Morse",
+        "Sadie Balsley",
+        "Emma Hamilton",
+        "Carrie Johnson",
+        "Mittie Golden",
+        "Irena Kline",
+        "Maria Huddleston"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1888–1890 · Two annual elections",
+      "scopeLabel": "Kansas · Oskaloosa",
+      "summary": "Broken sidewalks helped a ticket of six women win the mayor’s office and the entire council in Oskaloosa, Kansas. A year later voters had a chance to judge the repairs and the way the council had paid for them.",
+      "sections": [
+        {
+          "id": "aph-womens-ticket-of-oskaloosa-six-names-for-a-street-repair-campaign",
+          "heading": "Six names for a street repair campaign",
+          "paragraphs": [
+            "On April 2, 1888, Oskaloosa voters gave Mary D. Lowman 110 votes for mayor to J. M. Dick’s 44. The five council seats went to Hanna Morse, Emma Hamilton, Carrie Johnson, Sadie Balsley and Mittie Golden. The result had limits. The same returns show W. A. Hamilton winning the separate election for police judge. [LOCAL_KS_OSK_RETURNS; LOCAL_KS_OSK_PRINT]",
+            "In the days before the election the Oskaloosa Independent pointed to the condition of the walks. Poor walks were a daily problem in a county seat that depended on visitors coming into town to do business. The paper thought a change at city hall might finally get the work done. [LOCAL_KS_OSK_RETURNS; LOCAL_KS_OSK_SLATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oskaloosa-council-town-1888.jpg",
+            "width": 1001,
+            "height": 993,
+            "sourceId": "LOCAL_KS_OSK_VIEW",
+            "alt": "Six engraved portraits frame a view of Oskaloosa with tree-lined streets, low buildings and horse-drawn vehicles.",
+            "caption": "Lowman, Johnson and Balsley appear above the street scene. Morse, Hamilton and Golden are below. The weekly carried news of their victory to a national audience.",
+            "credit": "Engraver unidentified, after photographs credited to C. G. Krune · Frank Leslie’s Illustrated Newspaper, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-oskaloosa-a-coalition-across-party-lines",
+          "heading": "A coalition across party lines",
+          "paragraphs": [
+            "Kansas opened municipal voting to women in 1887. That April, Susanna Salter had learned on election morning that her name was on the ballot in Argonia. She won the mayoralty. In Oskaloosa a year later, supporters wanted to elect a whole governing body together. [LOCAL_KS_OSK_LOCAL; LOCAL_KS_OSK_ARGONIA; LOCAL_KS_OSK_LEAGUE]",
+            "Dr. John Balsley helped assemble the slate. His wife Sadie, a Democrat, ran alongside Lowman, a Republican. A later biographical sketch emphasized the women’s own initiative. The two accounts give different people credit for organizing the campaign. [LOCAL_KS_OSK_SLATE; LOCAL_KS_OSK_RETURNS; LOCAL_KS_OSK_LIFE]",
+            "Sadie Balsley drew 114 votes, the most of any council candidate in the Independent’s tally. The newspaper returns give a better sense of the ticket’s strength than the cartoons and jokes that followed the election. [LOCAL_KS_OSK_RETURNS; LOCAL_KS_OSK_PRESS; LOCAL_KS_OSK_VIEW]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oskaloosa-sadie-balsley-1889.jpg",
+            "width": 640,
+            "height": 984,
+            "sourceId": "LOCAL_KS_OSK_RETURNS",
+            "alt": "Newspaper drawing of Sadie Balsley with short wavy hair, a high collar and her name printed beneath.",
+            "caption": "The Chicago Tribune pictured Balsley as the second election approached. She would be one of three council members who stood again.",
+            "credit": "Artist unidentified · Chicago Tribune, reproduced by Jane Hoskinson from Newspapers.com",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-oskaloosa-who-paid-for-the-walk-to-school",
+          "heading": "Who paid for the walk to school",
+          "paragraphs": [
+            "Ailee Decker Henry’s account describes a property owner who refused to put a sidewalk along his block. The council warned that the city could build it and charge him. A stretch along a widow’s property on the way to school presented the same need and a different problem. [LOCAL_KS_OSK_RETURNS]",
+            "The women collected private donations for that section so the cost would stay off the widow’s tax bill. In January 1889 the Independent printed her thanks. The clipping preserves the reaction of someone who used the improvements and would otherwise have had to pay for them. [LOCAL_KS_OSK_RETURNS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oskaloosa-sidewalk-letter-1889.jpg",
+            "width": 900,
+            "height": 1352,
+            "sourceId": "LOCAL_KS_OSK_RETURNS",
+            "alt": "Narrow newspaper clipping headed God Bless The Women, followed by a note of thanks and a list of the mayor and council.",
+            "caption": "A widow’s message of thanks explains how a private subscription paid for the sidewalk in front of her property.",
+            "credit": "Oskaloosa Independent, p. 3 · reproduced by Jane Hoskinson from Newspapers.com",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-oskaloosa-a-second-chance-at-the-polls",
+          "heading": "A second chance at the polls",
+          "paragraphs": [
+            "In 1889 Lowman won by a reported 68 votes. Morse, Balsley and Golden returned with her. Maria Huddleston and Irena Kline took the places of Hamilton and Johnson. The new members shared work on claims, streets and ordinances. [LOCAL_KS_OSK_RETURNS; LOCAL_KS_OSK_LEAGUE; LOCAL_KS_OSK_SLATE]",
+            "When township officials declined to share a road grader, the city bought its own and put up a shed to protect it. Henry also recalled an experiment that failed. Gasoline street lamps went back after a trial. [LOCAL_KS_OSK_RETURNS]",
+            "Lowman had served as deputy register of deeds before becoming mayor. An 1893 profile praised the administration for making improvements and still ending its first year with money in the treasury. After two terms the women chose to stand down. [LOCAL_KS_OSK_LIFE; LOCAL_KS_OSK_PORTRAIT; LOCAL_KS_OSK_RETURNS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oskaloosa-lowman-1893.jpg",
+            "width": 249,
+            "height": 348,
+            "sourceId": "LOCAL_KS_OSK_PORTRAIT",
+            "alt": "Portrait of Mary Lowman in a dark dress with a small pin at her throat and her hair swept back.",
+            "caption": "Lowman’s portrait accompanied a biographical sketch that emphasized her experience keeping public records and managing the city’s finances.",
+            "credit": "Portrait maker unidentified · A Woman of the Century, Charles Wells Moulton, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_KS_OSK_RETURNS",
+        "LOCAL_KS_OSK_PRINT",
+        "LOCAL_KS_OSK_SLATE",
+        "LOCAL_KS_OSK_LOCAL",
+        "LOCAL_KS_OSK_ARGONIA",
+        "LOCAL_KS_OSK_LEAGUE",
+        "LOCAL_KS_OSK_LIFE",
+        "LOCAL_KS_OSK_PRESS",
+        "LOCAL_KS_OSK_VIEW",
+        "LOCAL_KS_OSK_PORTRAIT"
+      ],
+      "relatedIds": [
+        "aph-womens-ticket-of-kanab",
+        "aph-womens-ticket-of-yoncalla",
+        "aph-womens-ticket-of-umatilla",
+        "aph-womens-ticket-of-jackson"
+      ],
+      "timelineYear": 1888,
+      "indexedPeriod": {
+        "from": 1888,
+        "to": 1890
+      },
+      "coverage": {
+        "stateCodes": [
+          "KS"
+        ]
+      }
+    },
+    {
+      "id": "aph-womens-ticket-of-kanab",
+      "title": "Women’s Ticket of Kanab",
+      "aliases": [
+        "Kanab Ladies’ Town Board",
+        "Kanab women’s town council",
+        "Mary Elizabeth Woolley Chamberlain",
+        "Mary W. Howard",
+        "Ada Seegmiller",
+        "Luella McAllister",
+        "Tamar Hamblin",
+        "Blanche Hamblin",
+        "Vinnie Jepson"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1911–1913 · Election and town board",
+      "scopeLabel": "Utah · Kanab",
+      "summary": "An election-day ticket put five women in charge of Kanab. Their chair left a detailed account of what it cost to protect the town from floods, how the board tried to stop liquor shipments and whom the board forced outside the town limits.",
+      "sections": [
+        {
+          "id": "aph-womens-ticket-of-kanab-an-empty-field-on-election-morning",
+          "heading": "An empty field on election morning",
+          "paragraphs": [
+            "Mary Elizabeth Woolley Chamberlain learned that she had won office before she agreed to serve. In a letter to Utah legislator Anna King, she said that three men at the polls had put together a ticket of women on election morning in 1911. The winners then had to decide whether to take office. Supporters offered to secure the bonds they needed to serve. [LOCAL_UT_KAN_ELECTION; LOCAL_UT_KAN_CHAIR]",
+            "Utah women had gained a territorial vote in 1870 and lost it by act of Congress in 1887. Delegates debated their political rights again in 1895. The state constitution protected both voting and eligibility for office when Utah entered the Union in 1896. [LOCAL_UT_KAN_VOTE; LOCAL_UT_KAN_DEBATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/kanab-town-board-chamberlain.png",
+            "width": 870,
+            "height": 462,
+            "sourceId": "LOCAL_UT_KAN_GROUP",
+            "alt": "Five women stand close together outside a building, with Mary Chamberlain in the center and two women slightly behind the others.",
+            "caption": "From left, Luella McAllister, Blanche Hamblin, Mary Chamberlain, Tamar Hamblin and Ada Seegmiller. This photograph shows the board after a change in membership.",
+            "credit": "Photographer unidentified · Church History Library, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-kanab-two-names-for-the-same-chair",
+          "heading": "Two names for the same chair",
+          "paragraphs": [
+            "The board took office in January 1912. Vinnie Jepson initially served alongside Chamberlain, Blanche Hamblin, Tamar Hamblin and Luella McAllister. Ada Seegmiller replaced Jepson. The clerk was Tamar Hamblin and the treasurer was McAllister. [LOCAL_UT_KAN_NAMES; LOCAL_UT_KAN_GROUP; LOCAL_UT_KAN_ELECTION]",
+            "A reader looking for the chair’s own account needs a second name. Chamberlain signed her letter to Susa Young Gates as Mary W. Howard. She described herself as chairman of the town board, the office often called mayor in later histories. [LOCAL_UT_KAN_CHAIR; LOCAL_UT_KAN_NAMES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/kanab-howard-letter-1913.jpg",
+            "width": 1221,
+            "height": 2010,
+            "sourceId": "LOCAL_UT_KAN_CHAIR",
+            "alt": "Opening page of Mary W. Howard’s account, with an editorial note above the text of her letter.",
+            "caption": "The introductory note gives the date and recipient of the letter. The chair recalls opposition to the women serving, sometimes inside their own homes.",
+            "credit": "Mary W. Howard · Improvement Era, p. 865, via Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-kanab-who-benefited-from-town-improvements",
+          "heading": "Who benefited from town improvements",
+          "paragraphs": [
+            "The board raised the license charge on traveling sellers to protect local merchants. It bought lumber for bridges across irrigation ditches and shared the expense of a dike with the irrigation company. Chamberlain put the price at $1,000 and the town’s share at half. [LOCAL_UT_KAN_CHAIR; LOCAL_UT_KAN_CIVIC; LOCAL_UT_KAN_WORK]",
+            "Between the dike and the prizes for clean sidewalks, Chamberlain recorded that the board had Indigenous people moved outside the town limits. She invoked sanitation to justify the removal. Her letter gives neither the names of the people displaced nor their account of what happened. [LOCAL_UT_KAN_WORK]"
+          ]
+        },
+        {
+          "id": "aph-womens-ticket-of-kanab-liquor-on-the-mail-route",
+          "heading": "Liquor on the mail route",
+          "paragraphs": [
+            "The council tried to stop liquor from reaching Kanab on vehicles that carried both mail and express parcels. Chamberlain said the board wrote to the postmaster general, and the contractors received orders to stop carrying liquor. Freight shipments continued. [LOCAL_UT_KAN_MAIL; LOCAL_UT_KAN_CIVIC]",
+            "Local officials also disagreed about enforcement. When the marshal seized twelve gallons, a justice of the peace accepted some recipients’ claims of medicinal use. Chamberlain doubted those claims. About six gallons went onto the ground in front of the courthouse. [LOCAL_UT_KAN_MAIL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/kanab-mail-contractors-1914.jpg",
+            "width": 1221,
+            "height": 2010,
+            "sourceId": "LOCAL_UT_KAN_MAIL",
+            "alt": "Printed page headed Women in Politics with the account of the liquor ordinance in the middle of a numbered list.",
+            "caption": "Item thirteen describes how a town ordinance brought the board into contact with federal mail contractors and a local justice of the peace.",
+            "credit": "Mary W. Howard · Improvement Era, p. 867, via Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-kanab-a-festival-for-better-roads",
+          "heading": "A festival for better roads",
+          "paragraphs": [
+            "The board wanted more road traffic of a different kind. When the Utah Automobile Club came through on September 10, 1913, the council served grapes, peaches and local melons to the whole town. Chamberlain welcomed the motorists’ advocacy for better roads as Kanab’s tourist trade grew. [LOCAL_UT_KAN_MAIL; LOCAL_UT_KAN_ROADS]",
+            "Chamberlain also worked in a store, put up fruit and taught Sunday school. She reported that three board members had babies during their term. The women declined to stand again together, and by 1914 men again held all the seats. [LOCAL_UT_KAN_FAMILY; LOCAL_UT_KAN_CHAIR; LOCAL_UT_KAN_NAMES; LOCAL_UT_KAN_CIVIC]"
+          ],
+          "image": {
+            "src": "/assets/party-history/kanab-howard-family-portrait.jpg",
+            "width": 1221,
+            "height": 2010,
+            "sourceId": "LOCAL_UT_KAN_FAMILY",
+            "alt": "An oval portrait of Chamberlain with her two children beside her letter, above a separate photograph of a group in Vernal.",
+            "caption": "Chamberlain told Gates that the family photograph was already six years old when she sent it in 1913. The lower photograph illustrates a separate event.",
+            "credit": "Photographer unidentified · Mary W. Howard, Improvement Era, p. 868, via Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_UT_KAN_ELECTION",
+        "LOCAL_UT_KAN_CHAIR",
+        "LOCAL_UT_KAN_VOTE",
+        "LOCAL_UT_KAN_DEBATE",
+        "LOCAL_UT_KAN_NAMES",
+        "LOCAL_UT_KAN_GROUP",
+        "LOCAL_UT_KAN_CIVIC",
+        "LOCAL_UT_KAN_WORK",
+        "LOCAL_UT_KAN_MAIL",
+        "LOCAL_UT_KAN_ROADS",
+        "LOCAL_UT_KAN_FAMILY"
+      ],
+      "relatedIds": [
+        "aph-womens-ticket-of-oskaloosa",
+        "aph-womens-ticket-of-umatilla",
+        "aph-womens-ticket-of-jackson"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1911,
+        "to": 1913
+      },
+      "coverage": {
+        "stateCodes": [
+          "UT"
+        ]
+      }
+    },
+    {
+      "id": "aph-womens-ticket-of-yoncalla",
+      "title": "Women’s Ticket of Yoncalla",
+      "aliases": [
+        "Yoncalla Petticoat Council",
+        "Mary Goodell Burt",
+        "Bernice Wilson",
+        "Jennie Lasswell",
+        "Nettie Hannan",
+        "Nettie Hanan",
+        "Edith Thompson"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1920–1922 · Women’s council majority",
+      "scopeLabel": "Oregon · Yoncalla",
+      "summary": "Mary Burt and four council candidates won in Yoncalla over complaints about broken walks, speeding cars and dark streets. The women took office early. The newspapers could barely agree on how they had won.",
+      "sections": [
+        {
+          "id": "aph-womens-ticket-of-yoncalla-five-women-on-the-city-hall-porch",
+          "heading": "Five women on the city hall porch",
+          "paragraphs": [
+            "The women who won Yoncalla’s November 2, 1920 election sat for two memorable pictures. In the photograph printed in Portland they face the camera. In the Douglas County Museum’s version they lean toward a paper in the lap of the new mayor, Mary Goodell Burt. [LOCAL_OR_YON_PORCH; LOCAL_OR_YON_EXHIBIT; LOCAL_OR_YON_RECORDS]",
+            "The newspaper caption names the four council members around Burt. It also helps track a variation in the records. The caption spells Nettie’s surname Hannan, while a state historical chronology lists her as Hanan. [LOCAL_OR_YON_PORCH; LOCAL_OR_YON_SURVEY; LOCAL_OR_YON_LIST]"
+          ],
+          "image": {
+            "src": "/assets/party-history/yoncalla-peret-porch-1920.jpg",
+            "width": 1300,
+            "height": 794,
+            "sourceId": "LOCAL_OR_YON_PORCH",
+            "alt": "Five women seated in a row on a porch, hands in their laps, looking directly at the camera.",
+            "caption": "From left, Bernice Wilson, Jennie Lasswell, Mayor Mary Burt, Nettie Hannan and Edith Thompson. The photographer’s credit appears under the right edge of the picture.",
+            "credit": "Photograph by Peret · Morning Oregonian, p. 4, University of Oregon Libraries, detail",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-yoncalla-the-issues-on-the-walk-home",
+          "heading": "The issues on the walk home",
+          "paragraphs": [
+            "Oregon’s voters had approved equal suffrage in 1912 by 61,265 votes to 57,104. The state legislature ratified the Nineteenth Amendment in January 1920. By the time of the November election, women in Yoncalla had years of experience as eligible voters. [LOCAL_OR_YON_VOTE; LOCAL_OR_YON_TIME]",
+            "Women met to discuss breaks in the sidewalks, scant street lighting and motorists who drove too fast. They agreed to put up candidates for mayor and all four council seats. Both Portland and Salem papers described a campaign conducted quietly enough to surprise the men in town. [LOCAL_OR_YON_FRONT; LOCAL_OR_YON_SALEM]"
+          ],
+          "image": {
+            "src": "/assets/party-history/yoncalla-office-ticket-1920.jpg",
+            "width": 855,
+            "height": 1927,
+            "sourceId": "LOCAL_OR_YON_FRONT",
+            "alt": "Newspaper column headed Women of Yoncalla Capture All Offices, with a list of the winners and the complaints raised at meetings.",
+            "caption": "The dispatch opens with the result. Its last paragraphs explain the connection between a ticket of women and the condition of the town’s streets.",
+            "credit": "Morning Oregonian, p. 1 · University of Oregon Libraries, Yoncalla dispatch",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-yoncalla-did-the-incumbents-contest-the-election",
+          "heading": "Did the incumbents contest the election?",
+          "paragraphs": [
+            "The Morning Oregonian first reported that male opponents had lost every race. Four days later it described Jennie Lasswell’s husband as the defeated mayor and attributed the outcome to men staying home. The Oregon Daily Journal subsequently said the men declined to run once the women put up a ticket. [LOCAL_OR_YON_FRONT; LOCAL_OR_YON_PORCH; LOCAL_OR_YON_HANDOVER]",
+            "Journalist Kate Torgovnick May found a further complication. Local records named C. H. Burkholder as outgoing mayor and put Jess Lasswell in the treasurer’s office during the women’s administration. A recollection collected by the historical society described resignations. The winners’ names are much better established than the identity of their opposition. [LOCAL_OR_YON_RECORDS; LOCAL_OR_YON_EXHIBIT; LOCAL_OR_YON_LIST]"
+          ]
+        },
+        {
+          "id": "aph-womens-ticket-of-yoncalla-the-council-started-in-december",
+          "heading": "The council started in December",
+          "paragraphs": [
+            "The outgoing officers stepped aside before January 1. On December 8 the Journal reported that Burt and the council had already taken office on Monday evening. The outgoing men promised support and the incoming officials announced a cleanup. [LOCAL_OR_YON_HANDOVER]",
+            "A 1921 follow-up described new walks replacing the broken ones. Temperance also mattered to the council. May found reports of a moonshining arrest in January 1922 and a $50 fine for public drunkenness the next month. [LOCAL_OR_YON_RECORDS; LOCAL_OR_YON_EXHIBIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/yoncalla-early-transfer-1920.jpg",
+            "width": 908,
+            "height": 1209,
+            "sourceId": "LOCAL_OR_YON_HANDOVER",
+            "alt": "Short news item headed Women Take Over Government Reins When Men Resign, listing the new officers and their first plans.",
+            "caption": "The Journal reported that the new council started several weeks early. Its closing sentence contradicts the first reports of a contested election.",
+            "credit": "Oregon Daily Journal, p. 2 · University of Oregon Libraries, detail",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-womens-ticket-of-yoncalla-what-changed-in-1922",
+          "heading": "What changed in 1922",
+          "paragraphs": [
+            "Burt, Lasswell and Wilson finished two-year terms in 1922. R. F. McKaig succeeded Burt and two men won council seats. The change prompted a fresh round of stories about men winning in Yoncalla. [LOCAL_OR_YON_RECORDS; LOCAL_OR_YON_EXHIBIT]",
+            "Two members of the original ticket still had work to do. Hannan and Thompson had won four-year terms. When they took their places beside the new councilmen, half the council still came from the women’s ticket of 1920. [LOCAL_OR_YON_RECORDS; LOCAL_OR_YON_PORCH]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OR_YON_PORCH",
+        "LOCAL_OR_YON_EXHIBIT",
+        "LOCAL_OR_YON_RECORDS",
+        "LOCAL_OR_YON_SURVEY",
+        "LOCAL_OR_YON_LIST",
+        "LOCAL_OR_YON_VOTE",
+        "LOCAL_OR_YON_TIME",
+        "LOCAL_OR_YON_FRONT",
+        "LOCAL_OR_YON_SALEM",
+        "LOCAL_OR_YON_HANDOVER"
+      ],
+      "relatedIds": [
+        "aph-womens-ticket-of-umatilla",
+        "aph-womens-ticket-of-jackson",
+        "aph-womens-ticket-of-oskaloosa"
+      ],
+      "timelineYear": 1920,
+      "indexedPeriod": {
+        "from": 1920,
+        "to": 1922
+      },
+      "coverage": {
+        "stateCodes": [
+          "OR"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-illinois",
+      "title": "Progressive Party of Illinois",
+      "aliases": [
+        "Illinois Bull Moose Party",
+        "Illinois Progressive Committee",
+        "Illinois Progressives of 1912",
+        "Frank H. Funk",
+        "Frank Hamilton Funk",
+        "Margaret Dreier Robins",
+        "Jane Addams",
+        "William Henry Hinebaugh",
+        "Charles Marsh Thomson",
+        "Raymond Robins"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1916 · Bull Moose campaigns",
+      "scopeLabel": "Illinois · Chicago and downstate districts",
+      "summary": "Illinois Progressives sent a Chicago alderman and a county judge to Congress. Letters to Jane Addams show how women kept the campaign running, from organizing ward meetings to selling hats, while state law still barred them from voting in those congressional races.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-illinois-a-state-ticket-takes-shape-in-chicago",
+          "heading": "A state ticket takes shape in Chicago",
+          "paragraphs": [
+            "Theodore Roosevelt accepted the new Progressive Party’s presidential nomination in Chicago in August 1912. Jane Addams seconded his nomination. The Illinois delegation was chaired by Frank Hamilton Funk, a former Republican state senator who became the new party’s candidate for governor. [LOCAL_IL_BM_SPLIT; DIR_031A; LOCAL_IL_BM_FUNK; LOCAL_IL_BM_TRADE]",
+            "Democrat Edward Dunne won the governorship and Woodrow Wilson took all 29 Illinois electoral votes. Two Illinois races farther down the ballot sent Progressives to Washington. Their winners came from very different kinds of local government. [LOCAL_IL_BM_DUNNE; APH_AGR31; LOCAL_IL_BM_CITY; LOCAL_IL_BM_COUNTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-frank-funk-trade-1912.jpg",
+            "width": 1700,
+            "height": 2364,
+            "sourceId": "LOCAL_IL_BM_TRADE",
+            "alt": "A portrait of Frank H. Funk in a light suit fills the center of a three-column trade journal page.",
+            "caption": "Funk appeared in a grain industry journal in the month of his campaign’s launch. The article and photograph occupy the center column.",
+            "credit": "Photographer unidentified · American Elevator and Grain Trade, p. 66, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-illinois-the-route-from-a-shop-to-a-ward-meeting",
+          "heading": "The route from a shop to a ward meeting",
+          "paragraphs": [
+            "Margaret Dreier Robins sent Jane Addams weekly accounts from the Illinois Progressive Committee at Chicago’s Hotel La Salle. On October 10 she listed herself, under the name Mrs. Raymond Robins, alongside Pennsylvania reformer Gifford Pinchot in Evanston. The next day’s schedule included a noon meeting at a Madison Street shop. [LOCAL_IL_BM_WEEK; LOCAL_IL_BM_SKETCH]",
+            "By late October the reports were tracking appearances at a Chicago theater, a ward meeting, a club and halls in other cities. The election-day report counted 49 places where women had spoken. A separate list counted 37 places where appeals had led to organizing work. The categories overlapped. [LOCAL_IL_BM_ROUTE; LOCAL_IL_BM_REPORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-martyn-margaret-robins-1910.jpg",
+            "width": 2400,
+            "height": 3427,
+            "sourceId": "LOCAL_IL_BM_SKETCH",
+            "alt": "Margaret Dreier Robins sits in an armchair with hands folded, framed by Marguerite Martyn’s handwritten observations.",
+            "caption": "Artist and reporter Marguerite Martyn drew Robins in 1910. In her later campaign reports Robins sometimes appears under her husband’s name.",
+            "credit": "Marguerite Martyn · St. Louis Post-Dispatch, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-illinois-what-the-committee-sold-and-printed",
+          "heading": "What the committee sold and printed",
+          "paragraphs": [
+            "The committee could put the whole ticket before readers every time it wrote a letter. The fourth page of Robins’s report carries Roosevelt and Hiram Johnson across the top, the state candidates down the left and a column of presidential electors on the right. [LOCAL_IL_BM_REPORT]",
+            "The women’s branch sent posters to labor and suffrage organizations. Robins reported distributing 5,000 pamphlets in Italian, 4,000 in Polish and 2,000 in Swedish in Chicago alone. Volunteers raised money by selling badges, songbooks, bandanas and Bull Moose hats. A chorus named for Addams sang at campaign meetings. [LOCAL_IL_BM_REPORT; LOCAL_IL_BM_ADDAMS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-robins-election-day-report-1912.jpg",
+            "width": 3216,
+            "height": 4112,
+            "sourceId": "LOCAL_IL_BM_REPORT",
+            "alt": "Illinois Progressive Committee letterhead above a typed list of pamphlets, sources of money and venues for the Jane Addams Chorus.",
+            "caption": "Page four of the election-day report records how organizers paid for the work. Below the list of souvenirs are venues where the Jane Addams Chorus performed.",
+            "credit": "Margaret Dreier Robins · Jane Addams Papers, JAPM-07-0374, p. 4, Jane Addams Digital Edition, Ramapo College of New Jersey",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-illinois-what-came-after-election-day",
+          "heading": "What came after election day",
+          "paragraphs": [
+            "Addams had spoken for Roosevelt at the national convention. She also appeared on the state committee’s list of speakers. Its reports went to her at Hull House, where she could follow the work in places as far apart as East St. Louis and Rockford. [LOCAL_IL_BM_REPORT; LOCAL_IL_BM_WEEK; DIR_031A; LOCAL_IL_BM_ADDAMS]",
+            "Three weeks after the election, Robins and Ellida Bentley invited women to the hotel’s Red Room on December 12. They proposed a state bureau to explain the platform, help prepare legislation and organize public support for bills. Their invitation gives a glimpse of the work they expected to continue between elections. [LOCAL_IL_BM_NEXT; LOCAL_IL_BM_REPORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-addams-bain-coat.jpg",
+            "width": 960,
+            "height": 1409,
+            "sourceId": "LOCAL_IL_BM_ADDAMS",
+            "alt": "Jane Addams wears a dark coat and hat and rests one hand on a railing in this later photograph.",
+            "caption": "Addams received the committee’s weekly schedules and election-day report. This portrait was taken more than a decade after the campaign.",
+            "credit": "Bain News Service · Library of Congress, ggbain.39054, restored by Adam Cuerden, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-illinois-two-roads-to-the-house",
+          "heading": "Two roads to the House",
+          "paragraphs": [
+            "Chicago alderman Charles Marsh Thomson had won another term in the city’s Twenty-fifth Ward that April. In November he led the Tenth Congressional District with 21,028 votes. Republican George Foss had 17,325 and Democrat Frank Fowler 15,515. [LOCAL_IL_BM_CITY; LOCAL_IL_BM_THOMSON]",
+            "In the six-county Twelfth District, Judge William Henry Hinebaugh resigned as Republican county chairman in July to join the Progressives. He beat Republican Charles Fuller by 18,312 votes to 16,788. Democrat Jacob Rauch received 12,615. Both Illinois Progressives lost their seats in 1914. [LOCAL_IL_BM_COUNTY; LOCAL_IL_BM_HINE; LOCAL_IL_BM_JUDGE; LOCAL_IL_BM_THOMSON]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-hinebaugh-harris-ewing.jpg",
+            "width": 1646,
+            "height": 2020,
+            "sourceId": "LOCAL_IL_BM_JUDGE",
+            "alt": "William Henry Hinebaugh seated in a wooden armchair, wearing a dark suit and tie.",
+            "caption": "Hinebaugh had chaired the county Republican committee. In 1912 his former party supplied his closest opponent.",
+            "credit": "Harris & Ewing · Library of Congress, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-illinois-who-could-vote-for-senator",
+          "heading": "Who could vote for senator?",
+          "paragraphs": [
+            "Dunne signed the Illinois suffrage law in June 1913. It opened presidential voting to women but excluded elections for state and federal legislators. A woman who had organized a Progressive meeting could still have no vote in the 1914 U.S. Senate contest. [LOCAL_IL_BM_LAW; LOCAL_IL_BM_REPORT]",
+            "Progressive Raymond Robins carried three counties and received 203,027 votes. Of those, 88,487 came from Cook County and 114,540 from the rest of Illinois. Republican Lawrence Sherman won with 390,661 votes to Democrat Roger Sullivan’s 373,403. [LOCAL_IL_BM_SENATE]",
+            "Funk still chaired the Illinois delegation to the Progressive convention in 1916. By 1920 he was a delegate to the Republican convention and won a House seat as a Republican that year. [LOCAL_IL_BM_FUNK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/illinois-senate-summary-1914.jpg",
+            "width": 1300,
+            "height": 556,
+            "sourceId": "LOCAL_IL_BM_SENATE",
+            "alt": "Official table of six Senate candidates with statewide totals, downstate and Cook County votes and counties carried.",
+            "caption": "Sherman’s 17,258-vote plurality appears beside his name. The Progressive row shows that most of Robins’s support came from outside Cook County.",
+            "credit": "Lewis G. Stevenson, Illinois Secretary of State · Illinois State Board of Elections, Senate table detail",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IL_BM_SPLIT",
+        "DIR_031A",
+        "LOCAL_IL_BM_FUNK",
+        "LOCAL_IL_BM_TRADE",
+        "LOCAL_IL_BM_DUNNE",
+        "APH_AGR31",
+        "LOCAL_IL_BM_CITY",
+        "LOCAL_IL_BM_COUNTY",
+        "LOCAL_IL_BM_WEEK",
+        "LOCAL_IL_BM_SKETCH",
+        "LOCAL_IL_BM_ROUTE",
+        "LOCAL_IL_BM_REPORT",
+        "LOCAL_IL_BM_ADDAMS",
+        "LOCAL_IL_BM_NEXT",
+        "LOCAL_IL_BM_THOMSON",
+        "LOCAL_IL_BM_HINE",
+        "LOCAL_IL_BM_JUDGE",
+        "LOCAL_IL_BM_LAW",
+        "LOCAL_IL_BM_SENATE"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-washington-party-of-pennsylvania",
+        "aph-progressive-party-of-california"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-washington-party-of-pennsylvania",
+      "title": "Washington Party of Pennsylvania",
+      "aliases": [
+        "Pennsylvania Washington Party",
+        "Pennsylvania Progressives of 1912",
+        "Progressive Party of Pennsylvania (1912)",
+        "Pennsylvania Bull Moose campaign",
+        "Willis J. Hulings",
+        "Henry Wilson Temple",
+        "Gifford Pinchot",
+        "Frederick A. Howard",
+        "William Draper Lewis"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1916 · Roosevelt and Pinchot campaigns",
+      "scopeLabel": "Pennsylvania · State and congressional tickets",
+      "summary": "Pennsylvania supporters of Theodore Roosevelt organized as the Washington Party in 1912. A voter looking for their congressional candidate could encounter two other Roosevelt labels on the ballot, both backing a rival.",
+      "sections": [
+        {
+          "id": "aph-washington-party-of-pennsylvania-why-pennsylvania-used-washington",
+          "heading": "Why Pennsylvania used Washington",
+          "paragraphs": [
+            "By the time Theodore Roosevelt’s supporters organized a new party in 1912, their opponents had already claimed several promising names. Historian John Allen Gable traces the maneuver to allies of Pennsylvania’s Republican senator Boies Penrose. The new organization settled on Washington. [LOCAL_PA_WASH_NAME]",
+            "Roosevelt and his running mate Hiram Johnson won all 38 Pennsylvania electoral votes. Gifford Pinchot, who had headed the Forest Service under Roosevelt, became a leader of the state organization. His influence also reached Illinois, where an October schedule put him on the program with Margaret Dreier Robins in Evanston. [APH_AGR31; LOCAL_PA_WASH_NAME; LOCAL_PA_WASH_PAIR; LOCAL_IL_BM_WEEK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-roosevelt-pinchot-1907.jpg",
+            "width": 267,
+            "height": 338,
+            "sourceId": "LOCAL_PA_WASH_PAIR",
+            "alt": "Theodore Roosevelt and Gifford Pinchot stand together outdoors, one in a top hat and the other facing away from the camera.",
+            "caption": "Roosevelt and Pinchot in 1907, five years before they campaigned together in the new party.",
+            "credit": "Photographer unidentified · National Archives and Library of Congress, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-washington-party-of-pennsylvania-three-labels-and-two-candidates",
+          "heading": "Three labels and two candidates",
+          "paragraphs": [
+            "In Chester and Delaware counties, Frederick A. Howard received 7,648 votes as the Washington Party candidate for Congress. Thomas S. Butler, the Republican incumbent, also appeared on the Bull Moose and Roosevelt Progressive lines. Voters marking either of those two lines helped Butler against Howard. [LOCAL_PA_WASH_SEVEN; LOCAL_PA_WASH_NAME]",
+            "Eugene Bonniwell, who ran with Democratic and Keystone support, objected to seating Butler. He alleged that the names could mislead Roosevelt voters. Butler denied engineering the nominations or misleading voters. The Congressional Record prints the opposing arguments, and the directory records Butler in the seat. [LOCAL_PA_WASH_OBJECTION; LOCAL_PA_WASH_ANSWER; LOCAL_PA_WASH_SEVEN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-seventh-district-lines-1912.jpg",
+            "width": 1300,
+            "height": 415,
+            "sourceId": "LOCAL_PA_WASH_SEVEN",
+            "alt": "Printed entry for Chester and Delaware counties listing Butler’s votes by ticket and Howard separately on the Washington line.",
+            "caption": "In the final lines of Butler’s entry, Bull Moose and Roosevelt Progressive votes appear beside his Republican vote. Howard appears at the end of the list.",
+            "credit": "U.S. Congress · Congressional Directory, p. 98, Government Publishing Office, Seventh District entry",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-washington-party-of-pennsylvania-a-victory-in-the-oil-region",
+          "heading": "A victory in the oil region",
+          "paragraphs": [
+            "The entry for Willis J. Hulings of Oil City gives his affiliation as Washington Party with Progressive in parentheses. His district included Elk, Forest, Mercer, Venango and Warren counties. Hulings brought experience in both houses of the state legislature to the contest. [LOCAL_PA_WASH_OIL; LOCAL_PA_WASH_HULINGS; LOCAL_PA_WASH_GENERAL]",
+            "Hulings polled 10,363 votes to Democrat John Hines’s 9,741. The Republican candidate, P. M. Speer, ran third with 7,136. In a field that also included Socialist and Prohibition candidates, a lead of 622 votes put Hulings in the House. [LOCAL_PA_WASH_OIL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-willis-hulings-portrait.jpg",
+            "width": 960,
+            "height": 1189,
+            "sourceId": "LOCAL_PA_WASH_GENERAL",
+            "alt": "Studio portrait of Willis Hulings with a curled mustache, wearing a three-piece suit against a dark background.",
+            "caption": "The congressional directory gives both party names for Hulings. The House historian lists the same term under Progressive.",
+            "credit": "Harris & Ewing · Library of Congress, hec.17403, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-washington-party-of-pennsylvania-a-bargain-that-stopped-halfway",
+          "heading": "A bargain that stopped halfway",
+          "paragraphs": [
+            "In 1914 the Washington Party backed Pinchot for the U.S. Senate and William Draper Lewis for governor. The three Progressive lines agreed on Pinchot. For governor, Judge Charles Brumm beat Lewis in the Bull Moose primary while Lewis took the other two nominations. [LOCAL_PA_WASH_PACT; LOCAL_PA_WASH_GIFFORD]",
+            "Lewis withdrew in favor of Democrat Vance McCormick. The hope was that Democrat A. Mitchell Palmer would clear the way for Pinchot in the Senate race. Palmer stayed in, McCormick declined to endorse Pinchot and Brumm kept running for governor. [LOCAL_PA_WASH_PACT]",
+            "Penrose secured another Senate term. Pinchot finished fewer than 3,000 votes ahead of Palmer for second place. The failed bargain left voters with a different set of choices for each statewide office. [LOCAL_PA_WASH_RACE; LOCAL_PA_WASH_PACT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-pirie-macdonald-pinchot-1909.jpg",
+            "width": 2189,
+            "height": 2860,
+            "sourceId": "LOCAL_PA_WASH_GIFFORD",
+            "alt": "Portrait by Pirie MacDonald of Gifford Pinchot with a thick mustache, dark jacket and high white collar.",
+            "caption": "MacDonald photographed Pinchot in 1909. Five years later he was the Senate candidate acceptable to all three Pennsylvania Progressive lines.",
+            "credit": "Pirie MacDonald · Library of Congress, 3c03915, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-washington-party-of-pennsylvania-the-label-outlasted-some-loyalties",
+          "heading": "The label outlasted some loyalties",
+          "paragraphs": [
+            "In Philadelphia, George Washington Edmonds had won in 1912 with Republican, Keystone, Lincoln and Washington endorsements. The next election gave him 22,165 Republican votes and another 5,965 Washington votes. In 1916 George Scott Graham also won on the Republican and Washington tickets. [LOCAL_PA_WASH_CITY]",
+            "In western Pennsylvania, professor Henry W. Temple had won as a Progressive in 1912 by 698 votes over his Republican opponent. He and Hulings both lost in 1914. Temple returned as a Republican at a special election in 1915 and eventually chaired the House Foreign Affairs Committee. Hulings returned as a Republican in 1919. [LOCAL_PA_WASH_WEST; LOCAL_PA_WASH_PROF; LOCAL_PA_WASH_TEMPLE; LOCAL_PA_WASH_HULINGS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-temple-harris-ewing.jpg",
+            "width": 2904,
+            "height": 3871,
+            "sourceId": "LOCAL_PA_WASH_PROF",
+            "alt": "Close portrait of Henry Temple wearing pince-nez glasses and a dark suit, his face turned slightly to one side.",
+            "caption": "Temple taught at Washington and Jefferson College before representing Beaver, Lawrence and Washington counties in Congress.",
+            "credit": "Harris & Ewing · Library of Congress, hec.17419, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_PA_WASH_NAME",
+        "APH_AGR31",
+        "LOCAL_PA_WASH_PAIR",
+        "LOCAL_IL_BM_WEEK",
+        "LOCAL_PA_WASH_SEVEN",
+        "LOCAL_PA_WASH_OBJECTION",
+        "LOCAL_PA_WASH_ANSWER",
+        "LOCAL_PA_WASH_OIL",
+        "LOCAL_PA_WASH_HULINGS",
+        "LOCAL_PA_WASH_GENERAL",
+        "LOCAL_PA_WASH_PACT",
+        "LOCAL_PA_WASH_GIFFORD",
+        "LOCAL_PA_WASH_RACE",
+        "LOCAL_PA_WASH_CITY",
+        "LOCAL_PA_WASH_WEST",
+        "LOCAL_PA_WASH_PROF",
+        "LOCAL_PA_WASH_TEMPLE"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-progressive-party-of-illinois",
+        "aph-progressive-party-of-california",
+        "aph-keystone-party-of-pennsylvania"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
         ]
       }
     }

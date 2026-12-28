@@ -104,6 +104,11 @@ const archiveViews = new Map([
   ['Weaver campaign button', ['aph-peoples-party-of-idaho', 'LOCAL_ID_POP_BUTTON']],
   ['Ella Knowles portrait', ['aph-peoples-party-of-montana', 'LOCAL_MT_POP_PORTRAIT']],
   ['On the Wharf in Seattle', ['aph-peoples-party-of-seattle', 'LOCAL_WA_SEA_PP_DOCK']],
+  ['Oskaloosa council engraving', ['aph-womens-ticket-of-oskaloosa', 'LOCAL_KS_OSK_VIEW']],
+  ['Kanab board portrait', ['aph-womens-ticket-of-kanab', 'LOCAL_UT_KAN_GROUP']],
+  ['Yoncalla officials on the porch', ['aph-womens-ticket-of-yoncalla', 'LOCAL_OR_YON_PORCH']],
+  ['Frank Funk trade journal', ['aph-progressive-party-of-illinois', 'LOCAL_IL_BM_TRADE']],
+  ['Roosevelt and Pinchot together', ['aph-washington-party-of-pennsylvania', 'LOCAL_PA_WASH_PAIR']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -210,7 +215,12 @@ const historySections = [
   ['aph-peoples-party-of-oregon', 'the-governor-and-the-farm-alliance'],
   ['aph-peoples-party-of-idaho', 'a-state-for-weaver-but-no-seat-for-gunn'],
   ['aph-peoples-party-of-montana', 'a-candidate-who-could-not-vote-for-herself'],
-  ['aph-peoples-party-of-seattle', 'a-deadline-to-leave-seattle']
+  ['aph-peoples-party-of-seattle', 'a-deadline-to-leave-seattle'],
+  ['aph-womens-ticket-of-oskaloosa', 'six-names-for-a-street-repair-campaign'],
+  ['aph-womens-ticket-of-kanab', 'an-empty-field-on-election-morning'],
+  ['aph-womens-ticket-of-yoncalla', 'five-women-on-the-city-hall-porch'],
+  ['aph-progressive-party-of-illinois', 'a-state-ticket-takes-shape-in-chicago'],
+  ['aph-washington-party-of-pennsylvania', 'why-pennsylvania-used-washington']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -758,6 +768,11 @@ async function exercise(page, name, label) {
       ['James Gunn', 'aph-peoples-party-of-idaho'],
       ['Ella Knowles', 'aph-peoples-party-of-montana'],
       ['William H. Shoudy', 'aph-peoples-party-of-seattle'],
+      ['Mary D. Lowman', 'aph-womens-ticket-of-oskaloosa'],
+      ['Mary Elizabeth Woolley Chamberlain', 'aph-womens-ticket-of-kanab'],
+      ['Mary Goodell Burt', 'aph-womens-ticket-of-yoncalla'],
+      ['Margaret Dreier Robins', 'aph-progressive-party-of-illinois'],
+      ['Willis J. Hulings', 'aph-washington-party-of-pennsylvania'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';

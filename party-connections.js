@@ -1213,6 +1213,83 @@
       heading: "Mining in the statehouse and in Congress",
       text: "Montana Populists campaigned to make mines safer. In Congress, Charles Hartman, who had defeated Montana Populist Robert Smith, served on the same mining committee as Idaho Populist James Gunn. That committee received Idaho’s request for a federal mining secretary.",
       sourceIds: ["LOCAL_MT_POP_COPPER","LOCAL_MT_POP_HOUSE","LOCAL_ID_POP_COMMITTEE","LOCAL_ID_POP_MEMORIAL"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-oskaloosa","aph-womens-ticket-of-umatilla"],
+      kind: "Street lighting",
+      heading: "What a street lamp could cost a town",
+      text: "Oskaloosa tried gasoline lamps and rejected them. In Umatilla, Laura Starcher used her first mayoral message to make the case for street lighting. Both tickets had to turn a campaign for improvements into a practical choice about equipment.",
+      sourceIds: ["LOCAL_KS_OSK_RETURNS","LOCAL_OR_UM_MESSAGE"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-kanab","aph-womens-ticket-of-jackson"],
+      kind: "Town government",
+      heading: "What the chair and the clerk recorded",
+      text: "Kanab’s chair described a joint investment in flood protection in a personal letter. Jackson’s town minutes allow readers to follow another council through decisions about roads, electricity and taxes.",
+      sourceIds: ["LOCAL_UT_KAN_WORK","LOCAL_WY_JH_MINUTES"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-yoncalla","aph-womens-ticket-of-umatilla"],
+      kind: "Oregon elections",
+      heading: "Two changes of government along the Columbia and in Douglas County",
+      text: "In Umatilla the retiring council finished its business before the new officers took their oaths. Yoncalla’s officials resigned so that Mary Burt’s ticket could begin work before the new year.",
+      sourceIds: ["LOCAL_OR_YON_HANDOVER","LOCAL_OR_UM_OATH"]
+    },
+    {
+      profiles: ["aph-progressive-party-of-illinois","aph-progressive-party-of-1912-or-bull-moose-party"],
+      kind: "Campaign organization",
+      heading: "From the convention floor to Hull House",
+      text: "Jane Addams spoke for Roosevelt at the national convention. Back at Hull House, she received reports from the state committee listing Illinois speaking engagements, pamphlets and the money raised from campaign souvenirs.",
+      sourceIds: ["LOCAL_IL_BM_REPORT","DIR_031A"]
+    },
+    {
+      profiles: ["aph-washington-party-of-pennsylvania","aph-keystone-party-of-pennsylvania"],
+      kind: "Overlapping tickets",
+      heading: "Two reform labels in one district",
+      text: "The Keystone Party had challenged the established organizations in 1910. Two years later its name appeared with Democratic backing for Eugene Bonniwell in the Seventh District, where the Washington Party ran Frederick Howard.",
+      sourceIds: ["LOCAL_PA_WASH_SEVEN","LOCAL_PA_KEYSTONE_CONVENTION"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-oskaloosa","aph-womens-ticket-of-kanab"],
+      kind: "Ticket formation",
+      heading: "Who put the names forward?",
+      text: "Dr. Balsley promoted a slate before Oskaloosa went to the polls. Mary Chamberlain recalled that men in Kanab made up their ticket on election day and the women only later agreed to serve.",
+      sourceIds: ["LOCAL_KS_OSK_SLATE","LOCAL_UT_KAN_ELECTION","LOCAL_UT_KAN_CHAIR"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-yoncalla","aph-womens-ticket-of-oskaloosa"],
+      kind: "Municipal campaigns",
+      heading: "A sidewalk as an election issue",
+      text: "Oskaloosa’s campaign raised the question of who should pay for the walk to school. In Yoncalla, women met over repairs, lighting and speeding cars before they put forward their own candidates.",
+      sourceIds: ["LOCAL_OR_YON_FRONT","LOCAL_KS_OSK_RETURNS"]
+    },
+    {
+      profiles: ["aph-womens-ticket-of-yoncalla","aph-womens-ticket-of-jackson"],
+      kind: "Terms of office",
+      heading: "Which seats came up again?",
+      text: "Jackson’s tickets distinguished one-year and two-year council seats. In Yoncalla, a change of mayor after two years still left two women serving four-year terms.",
+      sourceIds: ["LOCAL_OR_YON_RECORDS","LOCAL_WY_JH_TICKETS"]
+    },
+    {
+      profiles: ["aph-progressive-party-of-illinois","aph-washington-party-of-pennsylvania"],
+      kind: "Campaign speakers",
+      heading: "Pinchot on an Illinois speaking schedule",
+      text: "The Illinois committee listed Gifford Pinchot with Margaret Dreier Robins in Evanston in October 1912. Two years later he was the common Senate choice of three Progressive ballot lines in Pennsylvania.",
+      sourceIds: ["LOCAL_IL_BM_WEEK","LOCAL_PA_WASH_PACT"]
+    },
+    {
+      profiles: ["aph-washington-party-of-pennsylvania","aph-progressive-party-of-1912-or-bull-moose-party"],
+      kind: "Ballot names",
+      heading: "When a familiar nickname could mislead",
+      text: "Pennsylvania supplied Roosevelt and Johnson with 38 electoral votes. In the Seventh District the congressional candidate on the Bull Moose line was Thomas Butler, while Frederick Howard carried the Washington label.",
+      sourceIds: ["LOCAL_PA_WASH_SEVEN","LOCAL_PA_WASH_NAME","APH_AGR31"]
+    },
+    {
+      profiles: ["aph-progressive-party-of-illinois","aph-progressive-party-of-california"],
+      kind: "State elections",
+      heading: "Different fortunes in 1914",
+      text: "California voters returned Progressive governor Hiram Johnson. In Illinois that same year, Progressives Charles Thomson and William Hinebaugh both lost their bids for another term in Congress.",
+      sourceIds: ["LOCAL_IL_BM_THOMSON","LOCAL_IL_BM_HINE","LOCAL_CA_BM_VICTORY"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

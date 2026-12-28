@@ -523,6 +523,7 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-1912-or-bull-moose-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-california.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-henry-a-wallace.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-illinois.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-wisconsin.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-prohibition-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-puerto-rican-autonomist-party-and-its-divided-successors.html</loc></url>
@@ -591,10 +592,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-unity-party-of-america.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-vermont-progressive-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-washington-commonwealth-federation.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-washington-party-of-pennsylvania.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-we-the-people-party-of-north-carolina.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-whig-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-womens-ticket-of-jackson.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-womens-ticket-of-kanab.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-womens-ticket-of-oskaloosa.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-womens-ticket-of-umatilla.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-womens-ticket-of-yoncalla.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-workers-world-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-working-class-party-of-michigan.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-working-families-party.html</loc></url>
@@ -1856,6 +1861,23 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_REES.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_ROLL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_ID_SR_WILSON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_ADDAMS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_CITY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_COUNTY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_DUNNE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_FUNK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_HINE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_JUDGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_LAW.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_NEXT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_REPORT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_ROUTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_SENATE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_SKETCH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_SPLIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_THOMSON.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_TRADE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_BM_WEEK.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_LIB_BUST.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_LIB_CARPENTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_LIB_CHANGE.html</loc></url>
@@ -1895,6 +1917,16 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_TEXT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LO_CONSTITUTIONS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_ARGONIA.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_LEAGUE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_LIFE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_LOCAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_PRESS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_PRINT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_RETURNS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_SLATE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_OSK_VIEW.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_CARD.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_GOVERNOR.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_MOVEMENT.html</loc></url>
@@ -2149,6 +2181,16 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_UM_PRESS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_UM_RESULT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_UM_SUCCESSOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_EXHIBIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_FRONT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_HANDOVER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_LIST.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_PORCH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_RECORDS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_SALEM.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_SURVEY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_TIME.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_OR_YON_VOTE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_BERRY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_COST.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_CAPITOL_PHOTO.html</loc></url>
@@ -2168,6 +2210,21 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_RD_STUMP_BIO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_RD_WILSON.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_RD_WIN_1927.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_ANSWER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_CITY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_GENERAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_GIFFORD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_HULINGS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_NAME.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_OBJECTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_OIL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_PACT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_PAIR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_PROF.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_RACE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_SEVEN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_TEMPLE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_PA_WASH_WEST.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_APPEAL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_BUTLER_BIO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_SC_UNION_REFORM_BUTLER_PORTRAIT.html</loc></url>
@@ -2226,6 +2283,17 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_SPT_TABLE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_SPT_TILL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_TX_SPT_TYLER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_CHAIR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_CIVIC.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_DEBATE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_ELECTION.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_FAMILY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_GROUP.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_MAIL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_NAMES.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_ROADS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_VOTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_UT_KAN_WORK.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_CANVASS_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_ELECT_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_GRANGE.html</loc></url>
@@ -3235,6 +3303,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-238.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-239.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-24.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-240.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-241.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-242.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-243.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-244.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-245.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-25.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-26.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-27.html</loc></url>
