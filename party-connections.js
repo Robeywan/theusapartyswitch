@@ -1087,6 +1087,62 @@
       heading: "Two Senate seats chosen in state capitols",
       text: "In Ohio, antislavery legislators negotiated with Democrats over repeal of the Black Laws and the election of Salmon P. Chase. In Massachusetts, local alliances gave Free Soilers the opportunity to nominate Charles Sumner. The state House still took twenty-six ballots to elect him.",
       sourceIds: ["LOCAL_MA_FS_BALLOT","LOCAL_MA_FS_MEMOIR","LOCAL_OH_FS_REPEAL","LOCAL_OH_FS_LETTER"]
+    },
+    {
+      profiles: ["aph-social-democratic-party-of-haverhill","aph-socialist-labor-party"],
+      kind: "Local break",
+      heading: "A council office divides a party",
+      text: "James Carey accepted the presidency of Haverhill’s Common Council over the objections of Socialist Labor leaders. The local section moved to withdraw. Carey and John Chase later helped build the Social Democratic campaign in the city.",
+      sourceIds: ["LOCAL_MA_HAV_SPLIT","APH_LFT01","LOCAL_MA_HAV_LETTER"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-minneapolis","aph-social-democratic-party-of-milwaukee"],
+      kind: "Municipal comparison",
+      heading: "How many allies did the mayor have?",
+      text: "Emil Seidel’s 1910 Milwaukee victory came with a council majority. When Thomas Van Lear took office in Minneapolis in 1917, only eight of the twenty-six councilors were Socialists. The difference mattered when a mayor needed votes for public ownership.",
+      sourceIds: ["LOCAL_MN_MPLS_MAYOR","LOCAL_MN_MPLS_PROFILE","LOCAL_WI_SDP_ELECTION","DIR_053A"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-los-angeles","aph-good-government-organization-of-los-angeles"],
+      kind: "Election opponents",
+      heading: "Two campaigns for the same new voters",
+      text: "The Socialist Women’s Union and the Women’s Progressive League both worked to register Los Angeles women after California adopted woman suffrage in 1911. The first backed Job Harriman and the second helped George Alexander. Their organizers concentrated on different neighborhoods.",
+      sourceIds: ["LOCAL_CA_LA_SP_VOTE","LOCAL_CA_LA_SP_NOVEMBER","LOCAL_LA_GGO_CAMPAIGN_CARD","LOCAL_LA_GGO_WOMEN_VOTERS"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-new-york-city","aph-socialist-party-of-schenectady"],
+      kind: "Municipal comparison",
+      heading: "Two routes to city office in New York",
+      text: "Schenectady Socialists elected George Lunn mayor in 1911. Six years later Morris Hillquit finished third in New York City, where Socialist voters elected seven aldermen. The records of those aldermen show what a party could take up without winning the mayor’s office.",
+      sourceIds: ["LOCAL_NY_NYC_SP_COUNT","LOCAL_NY_NYC_SP_FILES","LOCAL_NY_SCH_COUNTY_HISTORY","LOCAL_NY_SCH_ELECTED"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-texas","aph-socialist-party-of-oklahoma"],
+      kind: "Organizing methods",
+      heading: "Socialist gatherings on both sides of the Red River",
+      text: "A photograph preserves an Oklahoma Socialist encampment in 1910. In East Texas, Tyler hosted three such gatherings and had a Socialist reading room. Both state organizations reached farm communities that lay beyond their regular meeting places.",
+      sourceIds: ["LOCAL_TX_SPT_TYLER","LOCAL_TX_SPT_DUE","LOCAL_OK_SOC_CAMP_1910","LOCAL_OK_SOC_OVERVIEW"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-minneapolis","aph-socialist-party-of-new-york-city"],
+      kind: "Shared party press",
+      heading: "Two portraits on one election front page",
+      text: "The American Socialist put Meyer London and Thomas Van Lear side by side on November 18, 1916. New Yorkers had returned a congressman to Washington. Minneapolis voters had chosen a mayor who would need to negotiate with a council where his party held fewer than a third of the seats.",
+      sourceIds: ["LOCAL_MN_MPLS_DOUBLE","LOCAL_MN_MPLS_MAYOR","LOCAL_NY_NYC_SP_HOUSE"]
+    },
+    {
+      profiles: ["aph-social-democratic-party-of-haverhill","aph-socialist-party-of-los-angeles"],
+      kind: "Campaign comparison",
+      heading: "Two plans for the city’s utility bills",
+      text: "Haverhill Social Democrats won lower gas rates during John Chase’s time in office. In Los Angeles, Job Harriman’s campaign asked who would benefit from the new aqueduct. One city’s record shows what a mayor could secure, the other what challengers hoped to change.",
+      sourceIds: ["LOCAL_MA_HAV_COUNCIL","LOCAL_CA_LA_SP_SLATE","LOCAL_CA_LA_SP_PAPER"]
+    },
+    {
+      profiles: ["aph-socialist-party-of-texas","aph-socialist-party-of-los-angeles"],
+      kind: "Campaign comparison",
+      heading: "A newspaper takes a position",
+      text: "In Los Angeles The Coming Victory attacked the interests that its writers thought would profit from the aqueduct. The Rebel in Texas gave a renters’ petition space beside a campaign appeal from Eugene Debs. The two papers made arguments about land and water part of election campaigns.",
+      sourceIds: ["LOCAL_TX_SPT_ISSUE","LOCAL_TX_SPT_REBEL","LOCAL_CA_LA_SP_PAPER"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

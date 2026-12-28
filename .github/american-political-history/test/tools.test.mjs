@@ -119,6 +119,14 @@ test('public plugin tools and transport', async t => {
         ['aph-barnburner-democrats-of-new-york', 'free-soil-party-of-massachusetts', 'John Van Buren'],
         ['aph-liberty-party-of-chicago', 'free-soil-party-of-ohio', 'Philo Carpenter'],
         ['aph-free-soil-party-of-massachusetts', 'free-soil-party-of-ohio', 'Charles Sumner'],
+        ['aph-social-democratic-party-of-haverhill', 'socialist-labor-party', 'John C. Chase'],
+        ['aph-socialist-party-of-minneapolis', 'social-democratic-party-of-milwaukee', 'Thomas Van Lear'],
+        ['aph-socialist-party-of-los-angeles', 'good-government-organization-of-los-angeles', 'Job Harriman'],
+        ['aph-socialist-party-of-new-york-city', 'socialist-party-of-schenectady', 'Morris Hillquit'],
+        ['aph-socialist-party-of-texas', 'socialist-party-of-oklahoma', 'Reddin Andrews'],
+        ['aph-socialist-party-of-minneapolis', 'socialist-party-of-new-york-city', 'Thomas Van Lear'],
+        ['aph-social-democratic-party-of-haverhill', 'socialist-party-of-los-angeles', 'John C. Chase'],
+        ['aph-socialist-party-of-texas', 'socialist-party-of-los-angeles', 'Reddin Andrews'],
       ];
       for (const [id, other, candidate] of records) {
         const party = await call('fetch',{id:'party:' + id});

@@ -94,6 +94,11 @@ const archiveViews = new Map([
   ['Adams portrait', ['aph-free-soil-party-of-massachusetts', 'LOCAL_MA_FS_ADAMS']],
   ['Cleveland from Ohio City', ['aph-free-soil-party-of-ohio', 'LOCAL_OH_FS_CITY']],
   ['Milwaukee County map', ['aph-free-soil-party-of-wisconsin', 'LOCAL_WI_FS_COUNTYMAP']],
+  ['Haverhill shoe district', ['aph-social-democratic-party-of-haverhill', 'LOCAL_MA_HAV_SHOES']],
+  ['Van Lear portrait', ['aph-socialist-party-of-minneapolis', 'LOCAL_MN_MPLS_PORTRAIT']],
+  ['Debs and Harriman ticket', ['aph-socialist-party-of-los-angeles', 'LOCAL_CA_LA_SP_TICKET']],
+  ['Maurer, Hillquit and London', ['aph-socialist-party-of-new-york-city', 'LOCAL_NY_NYC_SP_THREE']],
+  ['The Rebel land headline', ['aph-socialist-party-of-texas', 'LOCAL_TX_SPT_FRONT']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -190,7 +195,12 @@ const historySections = [
   ['aph-barnburner-democrats-of-new-york', 'why-set-fire-to-a-barn'],
   ['aph-free-soil-party-of-massachusetts', 'a-meeting-for-voters-without-a-nominee'],
   ['aph-free-soil-party-of-ohio', 'a-whig-newspaper-backs-a-democrat'],
-  ['aph-free-soil-party-of-wisconsin', 'send-a-delegate-and-find-a-substitute']
+  ['aph-free-soil-party-of-wisconsin', 'send-a-delegate-and-find-a-substitute'],
+  ['aph-social-democratic-party-of-haverhill', 'a-strike-in-the-shoe-district'],
+  ['aph-socialist-party-of-minneapolis', 'two-machinists-on-the-council'],
+  ['aph-socialist-party-of-los-angeles', 'a-party-looks-for-allies'],
+  ['aph-socialist-party-of-new-york-city', 'whose-vote-was-it-in-congress'],
+  ['aph-socialist-party-of-texas', 'a-weekly-for-a-scattered-party']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -728,6 +738,11 @@ async function exercise(page, name, label) {
       ['Charles Sumner', 'aph-free-soil-party-of-massachusetts'],
       ['Norton Strange Townshend', 'aph-free-soil-party-of-ohio'],
       ['Charles Durkee', 'aph-free-soil-party-of-wisconsin'],
+      ['John C. Chase', 'aph-social-democratic-party-of-haverhill'],
+      ['Thomas Van Lear', 'aph-socialist-party-of-minneapolis'],
+      ['Job Harriman', 'aph-socialist-party-of-los-angeles'],
+      ['Morris Hillquit', 'aph-socialist-party-of-new-york-city'],
+      ['Reddin Andrews', 'aph-socialist-party-of-texas'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';

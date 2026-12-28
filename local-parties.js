@@ -6333,6 +6333,809 @@
       "profiles": [
         "Free Soil Party of Wisconsin"
       ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_STRIKE",
+      "title": "The People’s City, Haverhill’s Socialist Experiment",
+      "publisher": "Eleanor Martinez-Proctor · Historic New England",
+      "kind": "Local history",
+      "url": "https://www.historicnewengland.org/the-peoples-city-haverhills-socialist-experiment/",
+      "description": "Traces the 1895 strike, Carey’s work in the shoe trade and the city’s labor press. Includes a contemporary illustration of the march.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_SHOES",
+      "title": "Shoe Factory District, Haverhill, Massachusetts",
+      "publisher": "Unidentified postcard maker · Wikimedia Commons",
+      "kind": "Postcard",
+      "url": "https://commons.wikimedia.org/wiki/File%3AShoe_Factory_District%2C_Haverhill_-_postcard.jpg",
+      "description": "A later view of the manufacturing district. The catalog dates the card to about 1915–1930, after Chase’s administration.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_SPLIT",
+      "title": "The Socialist Movement in Haverhill, pp. 36–38",
+      "publisher": "Henry F. Bedford · Essex Institute Historical Collections 99, January 1963",
+      "kind": "Historical study",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Essex_Institute_historical_collections_%28IA_essexinstitutehi99esse%29.pdf#page=48",
+      "description": "Follows the 1897 council election, the dispute with the Socialist Labor Party and the local shift to political action with Debs.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_LETTER",
+      "title": "To Members of the Social Democracy of America, June 16, 1898",
+      "publisher": "Social Democratic Party of America · Marxists Internet Archive",
+      "kind": "Party circular",
+      "url": "https://www.marxists.org/archive/debs/works/1898/X-980616-sdpa-tomembersofthesda.pdf",
+      "description": "The breakaway group explains why it favored political action over establishing a cooperative colony. Read as one side of the dispute.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_COUNCIL",
+      "title": "The Socialist Movement in Haverhill, pp. 39–44",
+      "publisher": "Henry F. Bedford · Essex Institute Historical Collections 99, January 1963",
+      "kind": "Historical study",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Essex_Institute_historical_collections_%28IA_essexinstitutehi99esse%29.pdf#page=51",
+      "description": "Compares the platforms, the street railway dispute, the two elections and the limits on the mayor’s powers. Page 44 distinguishes measures adopted from proposals blocked.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_WIN",
+      "title": "The Social Democrats report the Haverhill victory, December 10, 1898",
+      "publisher": "Social Democratic Herald · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/social-democratic-herald-us/981210-socdemherald-v01n23.pdf#page=1",
+      "description": "The party presented its city and state victories to delegates of the American Federation of Labor. Compare the claim of control with the actual seats won.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_PORTRAIT",
+      "title": "John C. Chase, January 1903",
+      "publisher": "The Comrade · scan by Tim Davenport",
+      "kind": "Magazine portrait",
+      "url": "https://en.wikipedia.org/wiki/File:Chase-john-c-1903.jpg",
+      "description": "A portrait published in New York after Chase’s two mayoral terms. The record identifies the publication and digitizer.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_SPEECH",
+      "title": "John C. Chase inaugurated at Haverhill, January 6, 1899, p. 2",
+      "publisher": "Dayton Herald · University of Oregon Libraries",
+      "kind": "Newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/2024240272/1899-01-06/ed-1/seq-2.pdf#page=1",
+      "description": "An Oregon paper reprinted passages from the new mayor’s address, including his view of how a city could apply socialist principles.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_RETURN",
+      "title": "Haverhill reelects Chase, December 9, 1899",
+      "publisher": "Social Democratic Herald · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/social-democratic-herald-us/991209-socdemherald-v02n25w075.pdf#page=1",
+      "description": "The front page announces a second term and describes the balance of power on a joint vote.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_HALL",
+      "title": "City Hall, Haverhill, Massachusetts, about 1910",
+      "publisher": "Unidentified postcard maker · Wikimedia Commons",
+      "kind": "Postcard",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACity_hall_Haverhill_Massachusetts_postcard.jpg",
+      "description": "An exterior view of the city government’s meeting place from the decade after the Social Democratic victories.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_LOSS",
+      "title": "The Massachusetts Elections, December 15, 1900, p. 2",
+      "publisher": "Social Democratic Herald · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/social-democratic-herald-us/001215-socdemherald-v03n26w128.pdf#page=2",
+      "description": "The editorial compares the 1899 and 1900 returns and counts the two remaining councilmen. Its authors were participants in a party dispute.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_AFTER",
+      "title": "The Socialist Movement in Haverhill, pp. 46–47",
+      "publisher": "Henry F. Bedford · Essex Institute Historical Collections 99, January 1963",
+      "kind": "Historical study",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Essex_Institute_historical_collections_%28IA_essexinstitutehi99esse%29.pdf#page=58",
+      "description": "Identifies Isaac Poor, the withdrawal of the Democratic candidate and the different fortunes of Chase and Debs in Haverhill.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_HAV_AD",
+      "title": "John C. Chase’s newsstand advertisement, May 11, 1901, p. 4",
+      "publisher": "Haverhill Social Democrat · digital copy by Tim Davenport",
+      "kind": "Newspaper advertisement",
+      "url": "https://en.wikipedia.org/wiki/File:Chase-ad-010511.jpg",
+      "description": "A notice for papers and magazines at 38 Locust Street places the former mayor in the local trade in print.",
+      "profiles": [
+        "Social Democratic Party of Haverhill"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_ORGANIZE",
+      "title": "Minneapolis and the Pragmatic Socialism of Thomas Van Lear, pp. 4–5",
+      "publisher": "David Paul Nord · Minnesota History 45, Minnesota Historical Society",
+      "kind": "Historical study",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/45/v45i01p002-010.pdf#page=4",
+      "description": "Names the first Socialist aldermen and explains how the nonpartisan primary and petition campaigns affected local party competition.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_PRESS",
+      "title": "The New Times, a Frustrated Voice of Socialism, 1910–1919",
+      "publisher": "John E. Haynes · Minnesota History 52, Minnesota Historical Society",
+      "kind": "Press history",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/52/v52i05p183-194.pdf",
+      "description": "Identifies the Georgian editors and distinguishes their local allies from competing groups in the state party. See especially pp. 183–186.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_PORTRAIT",
+      "title": "Thomas Van Lear in 1917",
+      "publisher": "Bain · Library of Congress via Wikimedia Commons",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Van_Lear_in_1917.jpg",
+      "description": "A portrait dated to Van Lear’s first year as mayor. The file record credits Bain and identifies the Library of Congress as the source.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_PROFILE",
+      "title": "Van Lear, Thomas, 1869–1931",
+      "publisher": "Christian Bjornson · MNopedia, Minnesota Historical Society",
+      "kind": "Biography",
+      "url": "https://www.mnhs.org/mnopedia/search/index/person/van-lear-thomas-1869-1931",
+      "description": "Places the machinist’s campaigns, appointments and disputes with the council in sequence. Includes pointers to manuscripts and labor newspapers.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_VALUATION",
+      "title": "Minneapolis and the Pragmatic Socialism of Thomas Van Lear, p. 8",
+      "publisher": "David Paul Nord · Minnesota History 45, Minnesota Historical Society",
+      "kind": "Historical study",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/45/v45i01p002-010.pdf#page=8",
+      "description": "Explains why the railway sought an extension before 1923 and describes the conflict over the appraisal.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_MAYOR",
+      "title": "Thomas Van Lear, City Hall’s Working-Class Champion, pp. 225–227",
+      "publisher": "Iric Nathanson · Minnesota History 64, Summer 2015",
+      "kind": "Historical study",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/64/v64i06p224-233.pdf#page=2",
+      "description": "Follows the machinists’ strike, the vote against Langum, the balance in the council and the mayor’s account of the franchise.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_DOUBLE",
+      "title": "Two Smashing Victories!, November 18, 1916, front page",
+      "publisher": "The American Socialist, Chicago · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/american-socialist/v3n19-nov-18-1916-TAS.pdf#page=1",
+      "description": "Paired portraits of Meyer London and Thomas Van Lear show how the national weekly presented two different offices as part of one election story.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_HALL",
+      "title": "Minneapolis City Hall and Hennepin County Courthouse, about 1900",
+      "publisher": "Sweet Photos, Minneapolis · Historic American Buildings Survey via Wikimedia Commons",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMinneapolis_City_Hall_circa_1900.jpg",
+      "description": "An early exterior view of the shared building where Van Lear took the oath in 1917.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_STRIKE",
+      "title": "Twin Cities Streetcar Strike, 1917",
+      "publisher": "Linda A. Cameron · MNopedia, Minnesota Historical Society",
+      "kind": "Labor history",
+      "url": "https://www.mnhs.org/mnopedia/search/index/event/twin-cities-streetcar-strike-1917",
+      "description": "Reconstructs the dismissals, walkout, dispute over union buttons and state intervention, with a chronology and contemporary pictures.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_STREET",
+      "title": "Street Railway Company strike, 1917",
+      "publisher": "Minnesota Historical Society · Wikimedia Commons",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3A1917_Street_Railway_Company_strike.jpg",
+      "description": "The archive identifies the strike but leaves open whether the pedestrians are workers walking off the job.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_SPEECH",
+      "title": "Socialists Cheer Van Lear, July 21, 1917",
+      "publisher": "The Labor World, Duluth · Marxists Internet Archive",
+      "kind": "Convention coverage",
+      "url": "https://www.marxists.org/history/usa/parties/spusa/1917/0718-laborworld-redsboltmnconv.pdf#page=3",
+      "description": "The newspaper’s report of the state labor convention records Van Lear’s July 17 remarks on civil government in wartime.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_VETO",
+      "title": "Thomas Van Lear, City Hall’s Working-Class Champion, pp. 230–232",
+      "publisher": "Iric Nathanson · Minnesota History 64, Summer 2015",
+      "kind": "Historical study",
+      "url": "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/64/v64i06p224-233.pdf#page=7",
+      "description": "Documents the veto, the override, the loyalty issue and the close election against Meyers.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_ALLIANCE",
+      "title": "Mayor Van Lear Joins American Labor Alliance, July 6, 1918",
+      "publisher": "The Labor World, Duluth · Marxists Internet Archive",
+      "kind": "Newspaper report",
+      "url": "https://www.marxists.org/history/usa/parties/spusa/1918/0704-laborworld-vanlearjoinsala.pdf",
+      "description": "An alliance official describes Van Lear’s appearance with Samuel Gompers. The account reflects the organization’s recruitment campaign.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_MPLS_WARD",
+      "title": "Minnesota Socialists Expel Van Lear for War Stand, July 9, 1919, p. 6",
+      "publisher": "New York Call · transcription edited by Tim Davenport, Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/parties/spusa/1919/0708-nycall-vanlearexpelled.pdf",
+      "description": "Reports the statewide referendum, its approximate vote and the dispute over which party body could hear charges.",
+      "profiles": [
+        "Socialist Party of Minneapolis"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_ROOTS",
+      "title": "Red Flags Over Los Angeles, Part I, Socialism and the Election of 1911",
+      "publisher": "D. J. Waldie · PBS SoCal, Lost LA",
+      "kind": "Local history",
+      "url": "https://www.pbssocal.org/shows/lost-la/red-flags-over-los-angeles-part-i-socialism-and-the-election-of-1911",
+      "description": "Traces the 1902 ticket, disputes over cooperation with organized labor and the arrests of street speakers in 1908.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_TICKET",
+      "title": "Eugene V. Debs and Job Harriman, 1900 ticket",
+      "publisher": "San Francisco Call · Wikimedia Commons",
+      "kind": "Campaign illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Debs%E2%80%93Harriman_1900_ticket.jpeg",
+      "description": "Paired portraits from the presidential campaign identify Harriman before his Los Angeles mayoral bids.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_MAY",
+      "title": "Los Angeles Socialists nominate a city ticket, May 22, 1911, p. 1",
+      "publisher": "Chicago Daily Socialist · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/chicago-daily-socialist/1911/110522-chicagodailysocialist-v05n177.pdf#page=1",
+      "description": "Reports the Socialists’ choice of Harriman and identifies his role in the McNamara case months before the primary.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_SLATE",
+      "title": "The Socialist Municipal Campaign in Los Angeles, 1911, pp. 31–32",
+      "publisher": "Daniel J. Johnson · Labor History 41, 2000, via Friedrich Ebert Foundation",
+      "kind": "Historical study",
+      "url": "https://library.fes.de/libalt/journals/swetsfulltext/7242322.pdf#page=7",
+      "description": "Names the nine council candidates, identifies their occupations and affiliations, and examines the aqueduct controversy.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_PAPER",
+      "title": "Read All About It in The Coming Victory, 1911",
+      "publisher": "Paul R. Spitzzeri · Homestead Museum",
+      "kind": "Campaign newspaper collection",
+      "url": "https://homesteadmuseum.blog/2016/08/12/read-all-about-it-in-the-coming-victory-1911/",
+      "description": "Reproduces parts of the November 25 campaign issue, including cartoons about water and the harbor.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_FACE",
+      "title": "Job Harriman, glass negative",
+      "publisher": "Bain News Service · Library of Congress, item 2014686407",
+      "kind": "Press photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Job_Harriman_LCCN2014686407.jpg",
+      "description": "A studio view preserved in the Bain collection. The reproduction includes the edges of the negative.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_PRIMARY",
+      "title": "The Socialist Municipal Campaign in Los Angeles, 1911, pp. 36–37",
+      "publisher": "Daniel J. Johnson · Labor History 41, 2000, via Friedrich Ebert Foundation",
+      "kind": "Election study",
+      "url": "https://library.fes.de/libalt/journals/swetsfulltext/7242322.pdf#page=12",
+      "description": "Describes the hall rentals and speeches and gives later primary totals. Table 1 uses a sample of 42 precincts.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_EARLY",
+      "title": "Socialist leads in Los Angeles, November 1, 1911, p. 1",
+      "publisher": "Daily Capital Journal, Salem · University of Oregon Libraries",
+      "kind": "Newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn99063957/1911-11-01/ed-1/seq-1.pdf#page=1",
+      "description": "The morning count printed here was still preliminary. The headline asks readers to consider the influence of newly enfranchised women.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_NOVEMBER",
+      "title": "Los Angeles women and the mayoral campaign, November 4, 1911, p. 2",
+      "publisher": "New York Call · Marxists Internet Archive",
+      "kind": "Party newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/the-new-york-call/1911/111104-newyorkcall-v04n308.pdf#page=2",
+      "description": "Reports interest among suffrage organizers and the real estate and banking interests working for Alexander.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_BOMB",
+      "title": "Los Angeles Times building after the bombing, October 1910",
+      "publisher": "Unidentified photographer · postcard via Wikimedia Commons",
+      "kind": "Photographic postcard",
+      "url": "https://commons.wikimedia.org/wiki/File%3APhoto-los-angeles-times-building-post-bombing.jpg",
+      "description": "A street view of the damage at the newspaper offices. The bombing occurred more than a year before the runoff.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_VOTE",
+      "title": "The Socialist Municipal Campaign in Los Angeles, 1911, pp. 40–43",
+      "publisher": "Daniel J. Johnson · Labor History 41, 2000, via Friedrich Ebert Foundation",
+      "kind": "Election study",
+      "url": "https://library.fes.de/libalt/journals/swetsfulltext/7242322.pdf#page=16",
+      "description": "Documents registration drives, final vote totals on p. 42 and the limits of using precinct returns to explain the result.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_RESULT",
+      "title": "Socialism Beaten in Los Angeles, December 6, 1911, p. 1",
+      "publisher": "Morning Oregonian · University of Oregon Libraries",
+      "kind": "Newspaper report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1911-12-06/ed-1/seq-1.pdf#page=1",
+      "description": "The morning after the election, this paper attributed the result in part to the McNamara case. Read alongside later precinct research.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_LLANO",
+      "title": "Llano del Rio, From Utopia to Ghost Town",
+      "publisher": "Paul Greenstein · PBS SoCal, Lost LA",
+      "kind": "Community history",
+      "url": "https://www.pbssocal.org/shows/lost-la/llano-del-rio-from-utopia-to-ghost-town",
+      "description": "Follows Harriman from electoral politics to the Antelope Valley settlement and describes the first arrivals in May 1914.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_LA_SP_NOTICE",
+      "title": "Colonists Wanted, July 1914, p. 31",
+      "publisher": "Mescal Water and Land Company · The Western Comrade",
+      "kind": "Advertisement",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHarriman-ad-1914.jpg",
+      "description": "The full-page notice identifies Harriman as company president and invites prospective shareholders to write to his Los Angeles office.",
+      "profiles": [
+        "Socialist Party of Los Angeles"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_HOUSE",
+      "title": "Meyer London, New York representative",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/17099",
+      "description": "Records London’s work in the garment strike of 1910 and distinguishes his two consecutive terms from his return in 1921.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_BOUDIN",
+      "title": "Socialist Congressional Responsibility, January 15, 1916",
+      "publisher": "Louis B. Boudin · The New Review via Marxists Internet Archive",
+      "kind": "Political commentary",
+      "url": "https://www.marxists.org/archive/boudin/1916/01/15.html",
+      "description": "A Socialist critic asks how far the party should be able to direct London’s votes. His examples include the war tax and a peace resolution.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_THREE",
+      "title": "James Maurer, Morris Hillquit and Meyer London, January 1916",
+      "publisher": "New York Call · scan by Tim Davenport via Wikimedia Commons",
+      "kind": "Press photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Maurer-hillquit-london-1916.jpg",
+      "description": "The file identifies the three men and the month of publication. It gives no photographer’s name.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_CALL",
+      "title": "Hillquit opens the campaign at Madison Square Garden, September 24, 1917",
+      "publisher": "New York Call · Marxists Internet Archive",
+      "kind": "Campaign speech",
+      "url": "https://www.marxists.org/history/usa/parties/spusa/1917/0923-nycall-hillquitatmsg.pdf",
+      "description": "The party paper’s account of the September 23 meeting includes Hillquit’s proposals for schools, apartments and municipal food purchasing. See especially PDF page 5.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_PORTRAIT",
+      "title": "Morris Hillquit, about 1910–1920",
+      "publisher": "Underwood & Underwood · Library of Congress, cph.3c32339",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Morris_Hillquit_NYWTS.jpg",
+      "description": "A studio portrait cataloged within a decade. The record does not identify a specific campaign occasion.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_TRIBUNE",
+      "title": "14,000 Cheer Hillquit and Early Peace, November 1, 1917, p. 16",
+      "publisher": "New York Tribune · Marxists Internet Archive",
+      "kind": "Newspaper report",
+      "url": "https://www.marxists.org/history/usa/parties/spusa/1917/1031-nytribune-hillquitatmsg.pdf",
+      "description": "Describes the October 31 rally, including federal observers and a call for woman suffrage. This was a different meeting from the September campaign opening.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_CARTOON",
+      "title": "A wartime election cartoon, November 4, 1917",
+      "publisher": "Marcus · The New York Times via Wikimedia Commons",
+      "kind": "Political cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Times_cartoon_4_Nov_1917_-_Crown_Prince_-_Any_more_victories,_Papa_-_Kaiser_-_I_can't_tell_until_Tuesday.png",
+      "description": "The cartoon links an imagined exchange between the German emperor and his son to the mayoral vote two days later. It records an accusation made during the campaign.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_COUNT",
+      "title": "Outcomes of New York Mayor’s Race, 1897–1937, table C1, p. 45",
+      "publisher": "Paul W. Rhode and Koleman S. Strumpf · NBER conference paper, February 2006",
+      "kind": "Election table",
+      "url": "https://conference.nber.org/confer/2006/daes06/rhode.pdf#page=46",
+      "description": "The historical appendix to a study of political betting lists Hylan, Mitchel, Hillquit and Bennett separately in the 1917 row.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_HERALD",
+      "title": "Credit for Women’s Victory Claimed by Morris Hillquit, November 26, 1917, p. 11",
+      "publisher": "New York Herald · Library of Congress",
+      "kind": "Newspaper report",
+      "url": "https://tile.loc.gov/storage-services/service/sgp/sgpbatches/batch_dlc_1genovia_ver01/data/2004540423/print00192512451/1917112501/0038.pdf",
+      "description": "A hostile account of the postelection meeting at Madison Square Garden describes the Socialist aldermen and municipal judge among the winners.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_FILES",
+      "title": "Socialist Aldermen Papers, TAM.056.007",
+      "publisher": "Tamiment Library and Robert F. Wagner Labor Archives · New York University",
+      "kind": "Archival finding aid",
+      "url": "https://findingaids.library.nyu.edu/tamwag/tam_056_007/",
+      "description": "Names the seven aldermen and the researchers who worked with them. The collection includes subject files and correspondence.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_REEL",
+      "title": "Socialist Collections in the Tamiment Library, Collection VII, reel 11",
+      "publisher": "Microfilm guide · ProQuest",
+      "kind": "Archival inventory",
+      "url": "https://pq-static-content.proquest.com/collateral/media2/documents/tamiment.pdf#page=45",
+      "description": "File 13 lists the delegation’s minutes. Files 5, 17 and 18 identify material on coal, school lunches and public ownership of the subways.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_PAMPHLET",
+      "title": "The Socialists in the New York Board of Aldermen, 1918",
+      "publisher": "Evans Clark and Charles Solomon · Rand School of Social Science, cataloged by Revolution’s Newsstand",
+      "kind": "Pamphlet description",
+      "url": "https://revolutionsnewsstand.com/2023/06/07/the-socialists-in-the-new-york-board-of-aldermen-a-record-of-six-months-activity-by-evans-clark-and-charles-solomon-published-by-the-rand-school-of-social-science-new-york-1918/",
+      "description": "The contents of the delegation’s first six-month account identify issues ranging from the price of ice to rents and day nurseries.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_FIRST",
+      "title": "The five Socialists and the New York State Assembly, January 1920",
+      "publisher": "Henry M. Greenberg · Historical Society of the New York Courts",
+      "kind": "Legislative history",
+      "url": "https://history.nycourts.gov/about_period/20-stories-assemblymen/",
+      "description": "An excerpt reconstructs the opening-day exchange with Speaker Thaddeus Sweet and the 140–6 vote to suspend the members.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_DAILY",
+      "title": "Five suspended Socialist assemblymen, January 21, 1920",
+      "publisher": "Daily News, New York · Wikimedia Commons",
+      "kind": "Newspaper photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3A5_Socialist_assemblymen_1920%2C_cropped_Daily_News_Wed_Jan_21_1920.jpg",
+      "description": "A newspaper photograph published after the January suspension and before the April expulsions. The file record supplies the order of the men.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_RULING",
+      "title": "New York’s Assembly Indicts a Political Party, p. 34",
+      "publisher": "Henry M. Greenberg · Judicial Notice 8, Historical Society of the New York Courts",
+      "kind": "Legislative history",
+      "url": "https://history.nycourts.gov/wp-content/uploads/2019/01/Judicial-Notice-08.pdf#page=35",
+      "description": "Describes Charles Evans Hughes’s intervention, the April expulsions, the special election and two different September votes in the Assembly.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_NYC_SP_DISTRICTS",
+      "title": "Socialists Face Ouster, September 18, 1920, p. 2",
+      "publisher": "Morning Oregonian · University of Oregon Libraries",
+      "kind": "Election coverage",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1920-09-18/ed-1/seq-2.pdf",
+      "description": "Lists the returning legislators and their districts in Manhattan, Brooklyn and the Bronx. The report preceded the Assembly’s next decision.",
+      "profiles": [
+        "Socialist Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_PARTY",
+      "title": "Socialist Party in Texas",
+      "publisher": "Alwyn Barr · Handbook of Texas, Texas State Historical Association",
+      "kind": "State history",
+      "url": "https://www.tshaonline.org/handbook/entries/socialist-party",
+      "description": "Distinguishes the Socialist Party of Texas from Socialist Labor and Socialist Workers candidates. For precise election totals use the Texas Almanac returns.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_EDITOR",
+      "title": "Thomas Aloysius Hickey",
+      "publisher": "William R. Hunt · Handbook of Texas, Texas State Historical Association",
+      "kind": "Biography",
+      "url": "https://www.tshaonline.org/handbook/entries/hickey-thomas-aloysius",
+      "description": "Traces Hickey’s organizing, his 1912 run for lieutenant governor, his appeal to tenant farmers and the loss of mailing privileges in 1917.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_REBEL",
+      "title": "The Rebel, Hallettsville",
+      "publisher": "Jeff Carroll · Handbook of Texas, Texas State Historical Association",
+      "kind": "Press history",
+      "url": "https://www.tshaonline.org/handbook/entries/rebel",
+      "description": "Identifies the Socialist Printing Company, the concurrent New Era and estimated circulation of the weekly.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_SHELF",
+      "title": "Hallettsville Rebel newspaper collection",
+      "publisher": "Portal to Texas History · University of North Texas Libraries",
+      "kind": "Newspaper archive",
+      "url": "https://texashistory.unt.edu/explore/collections/HALLE/",
+      "description": "Provides access to digitized issues from the University of Texas at San Antonio Libraries collection. Select a year to follow the campaign across successive issues.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_FRONT",
+      "title": "The Rebel, February 15, 1913, p. 1",
+      "publisher": "T. A. Hickey · University of Texas at San Antonio Libraries via DPLA",
+      "kind": "Newspaper front page",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_Rebel_%28Hallettsville%2C_Tex.%29%2C_Vol._%282%29%2C_No._84%2C_Ed._1_Saturday%2C_February_15%2C_1913_-_DPLA_-_e7ccd566ac3e63bb57ab3b5e60353a1c_%28page_1%29.jpg",
+      "description": "The front page sets an attack on a land deal beside an argument about prohibition. The masthead identifies the editor and subscription terms.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_TILL",
+      "title": "A renters’ union proposed in Texas, August 21, 1911, p. 5",
+      "publisher": "New York Call · Marxists Internet Archive",
+      "kind": "Newspaper dispatch",
+      "url": "https://www.marxists.org/history/usa/pubs/the-new-york-call/1911/110821-newyorkcall-v04n233.pdf#page=5",
+      "description": "A dispatch from Hallettsville describes Hickey’s proposal for an organization of tenant farmers before the Waco convention.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_HINE",
+      "title": "Renters, a farm family in Texas, 1913",
+      "publisher": "Lewis Wickes Hine · National Child Labor Committee Collection, Library of Congress",
+      "kind": "Documentary photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3A%27Renters.%27_Itinerant_Texas_farmers_who_rent_a_farm_for_a_year_or_so_and_then_move_on%2C_giving_them_nomadic_habits_and_everything_is_temporary._House_unpainted_and_ill-cared_for._The_children_from_LOC_cph.3a29822.jpg",
+      "description": "Hine’s notes describe the family’s rented acreage and children’s work. The photograph documents conditions and gives no information about party membership.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_RENT",
+      "title": "The Land Renters’ Union in Texas, pp. 242–243",
+      "publisher": "T. A. Hickey · International Socialist Review, September 1912",
+      "kind": "Participant account",
+      "url": "https://www.marxists.org/history/usa/pubs/isr/v13n03-sep-1912-ISR-gog-ocr.pdf#page=53",
+      "description": "Explains customary crop shares and added cash charges, then describes the convention in Waco. Hickey attended and helped draft the rules.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_DUE",
+      "title": "The Land Renters’ Union in Texas, p. 244",
+      "publisher": "T. A. Hickey · International Socialist Review, September 1912",
+      "kind": "Illustrated article",
+      "url": "https://www.marxists.org/history/usa/pubs/isr/v13n03-sep-1912-ISR-gog-ocr.pdf#page=55",
+      "description": "Lists dues, officers and the limits sought on rent. A field photograph runs across the foot of the page. Hickey gives his view of the union’s value to Socialists.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_TYLER",
+      "title": "Socialists of Smith County, 1900–1917",
+      "publisher": "Vicki Betts · University of Texas at Tyler",
+      "kind": "Local history",
+      "url": "https://scholarworks.uttyler.edu/pres_pubs/52/",
+      "description": "Locates a reading room in Tyler and describes three encampments and differences in support between town and rural precincts.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_ANDREWS",
+      "title": "Reddin Andrews Jr.",
+      "publisher": "Keith L. King · Handbook of Texas, Texas State Historical Association",
+      "kind": "Biography",
+      "url": "https://www.tshaonline.org/handbook/entries/andrews-reddin-jr",
+      "description": "Connects the Baptist minister and former Baylor president to the Tyler press and the Socialist gubernatorial campaigns of 1910 and 1912.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_COLUMN",
+      "title": "Note and Comment, November 2, 1912, p. 4",
+      "publisher": "Reddin Andrews · The Rebel, University of Texas at San Antonio Libraries via DPLA",
+      "kind": "Candidate’s column",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_Rebel_%28Hallettsville%2C_Tex.%29%2C_Vol._%282%29%2C_No._70%2C_Ed._1_Saturday%2C_November_2%2C_1912_-_DPLA_-_c0d9e9c2ddbf90284d303caef80a65a4_%28page_4%29.jpg",
+      "description": "The gubernatorial candidate sets out his position on woman suffrage and voting qualifications. A correspondence school advertises below.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_RETURNS",
+      "title": "Election of Texas Governors, 1900–1948",
+      "publisher": "Texas Almanac · Texas State Historical Association",
+      "kind": "Election returns",
+      "url": "https://www.texasalmanac.com/articles/election-of-texas-governors-1900-1948",
+      "description": "The general election tables for 1912, 1914 and 1916 give separate totals and percentages by candidate. Primary results appear above each general election.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_RULES",
+      "title": "Instructions for precinct and county conventions, May 16, 1914, p. 2",
+      "publisher": "The Rebel · University of North Texas, Portal to Texas History",
+      "kind": "Organizing instructions",
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth394722/m1/2/",
+      "description": "Explains the meeting dates, selection of precinct chairs, notices for the local press and poll-tax requirement or exemption.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_ISSUE",
+      "title": "The Rebel election edition, October 31, 1914, p. 1",
+      "publisher": "T. A. Hickey, editor · Marxists Internet Archive",
+      "kind": "Campaign newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/rebel/1914/oct-31-1914-rebel.pdf#page=1",
+      "description": "Pairs Eugene V. Debs’s appeal with a petition signed by E. O. Meitzen. The lower right column identifies E. R. Meitzen as the Socialist nominee and a printer.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_SPT_TABLE",
+      "title": "Texas gubernatorial elections, 1912 and 1914, PDF p. 5",
+      "publisher": "Texas Almanac · Texas State Historical Association",
+      "kind": "Historical election tables",
+      "url": "https://www.texasalmanac.com/drupal-backup/images/uploads/gov1845-2010table.pdf#page=5",
+      "description": "The printed table lists the two Socialist tickets separately and gives each election’s total vote. Page 6 continues with the 1916 result.",
+      "profiles": [
+        "Socialist Party of Texas"
+      ]
     }
   ];
   const additions = [
@@ -13126,6 +13929,685 @@
       "coverage": {
         "stateCodes": [
           "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-social-democratic-party-of-haverhill",
+      "title": "Social Democratic Party of Haverhill",
+      "aliases": [
+        "Haverhill Social Democrats",
+        "Haverhill Social Democrat",
+        "Haverhill socialists",
+        "John C. Chase",
+        "James F. Carey",
+        "Louis M. Scates",
+        "Isaac Poor",
+        "Haverhill shoe strike"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1895–1901 · from the shoe strike to two terms in City Hall",
+      "scopeLabel": "Massachusetts · Haverhill",
+      "summary": "A year after losing a race for mayor, John C. Chase won it. He and his neighbors put gas bills, railroad crossings and a day’s pay for city workers at the center of a national debate over socialism.",
+      "sections": [
+        {
+          "id": "aph-social-democratic-party-of-haverhill-a-strike-in-the-shoe-district",
+          "heading": "A strike in the shoe district",
+          "paragraphs": [
+            "On New Year’s Day in 1895, shoe workers marched past the factories on River Street. More than 3,000 workers took part in the Haverhill strike. Workers protested lockouts and what they called ironclad contracts. James F. Carey, a shoe worker and local politician, urged women in the trade to join the protest. [LOCAL_MA_HAV_STRIKE; LOCAL_MA_HAV_SHOES]",
+            "Carey won a seat on the Common Council in 1897. John C. Chase, who worked at a cooperative grocery, lost his bid for mayor. When the major parties deadlocked, councilors chose Carey to preside. His own Socialist Labor Party had told him to turn down the job. The quarrel over who could decide what a Haverhill socialist should do in office helped push the local group out of the party. [LOCAL_MA_HAV_SPLIT; APH_LFT01]"
+          ],
+          "image": {
+            "src": "/assets/party-history/haverhill-shoe-factory-district.jpg",
+            "width": 960,
+            "height": 607,
+            "sourceId": "LOCAL_MA_HAV_SHOES",
+            "alt": "Color postcard of long brick factory buildings behind a water tower, with a curved street in the foreground.",
+            "caption": "This later postcard shows the concentration of factories in the district where so many Haverhill families earned their living.",
+            "credit": "Maker unidentified · Haverhill postcard via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-haverhill-from-a-streetcar-dispute-to-city-hall",
+          "heading": "From a streetcar dispute to City Hall",
+          "paragraphs": [
+            "Chase organized locally for the Social Democracy of America. When that organization split in 1898 over whether to build a cooperative colony or concentrate on elections, he and Carey joined the new Social Democratic Party. Its Haverhill program called for city ownership of utilities and more ways for voters to put questions directly on the ballot. [LOCAL_MA_HAV_SPLIT; LOCAL_MA_HAV_LETTER; LOCAL_MA_HAV_COUNCIL]",
+            "A dispute over working conditions on the street railway gave voters an immediate reason to listen. Carey and former conductor Louis M. Scates won seats in the Massachusetts legislature. In December, with his opponents divided, Chase won the mayoralty by a plurality. The party also won three places on the Common Council and three of the seven seats on the Board of Aldermen. [LOCAL_MA_HAV_COUNCIL; LOCAL_MA_HAV_WIN; LOCAL_MA_HAV_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/haverhill-chase-comrade.jpg",
+            "width": 482,
+            "height": 672,
+            "sourceId": "LOCAL_MA_HAV_PORTRAIT",
+            "alt": "John C. Chase with a mustache, bow tie and round lapel pin, turned slightly to his right.",
+            "caption": "The Comrade published this portrait of Chase four years after he took office in Haverhill.",
+            "credit": "Photographer unidentified · The Comrade, New York, digitized by Tim Davenport",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-haverhill-what-a-mayor-could-change",
+          "heading": "What a mayor could change",
+          "paragraphs": [
+            "In his inaugural address Chase promised to use the powers available to a mayor. Those powers soon proved narrow. His allies helped bring down gas rates, but opponents blocked their plan to pay city laborers two dollars for an eight-hour day. The unguarded railroad crossings that the party wanted removed stayed in place. [LOCAL_MA_HAV_SPEECH; LOCAL_MA_HAV_COUNCIL; LOCAL_MA_HAV_HALL]",
+            "In 1899 opponents joined forces on a Citizens’ ticket. Its members agreed on defeating Chase but had trouble taking a common position on two questions that went before voters, the eight-hour day and the crossings. Chase backed both reforms. This time he won an outright majority. [LOCAL_MA_HAV_RETURN; LOCAL_MA_HAV_COUNCIL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/haverhill-city-hall-postcard.jpg",
+            "width": 672,
+            "height": 424,
+            "sourceId": "LOCAL_MA_HAV_HALL",
+            "alt": "Red brick City Hall with arched windows and a tall central tower beside a tree-lined street.",
+            "caption": "Haverhill City Hall about a decade later. The mayor shared authority with two elected branches of the city council.",
+            "credit": "Maker unidentified · Haverhill City Hall postcard via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-social-democratic-party-of-haverhill-a-shoe-worker-defeats-a-shoe-worker",
+          "heading": "A shoe worker defeats a shoe worker",
+          "paragraphs": [
+            "Republicans nominated shoe worker Isaac Poor in 1900. The Democratic candidate withdrew, leaving opponents free to unite again. Chase lost his bid for a third term and only two Social Democrats held on to Common Council seats. The party newspaper put the mayor’s margin of defeat at 1,077 votes. [LOCAL_MA_HAV_LOSS; LOCAL_MA_HAV_AFTER]",
+            "Even in defeat, Chase drew about twice as many votes in Haverhill as Eugene V. Debs drew for president that year. A reader of the local party paper could still find Chase the following spring, this time advertising his newsstand on Locust Street. [LOCAL_MA_HAV_AFTER; LOCAL_MA_HAV_AD]"
+          ],
+          "image": {
+            "src": "/assets/party-history/haverhill-chase-newsstand.jpg",
+            "width": 753,
+            "height": 990,
+            "sourceId": "LOCAL_MA_HAV_AD",
+            "alt": "Bordered ad for John C. Chase at 38 Locust Street offering cigars, tobacco, daily and Sunday papers, periodicals and magazines.",
+            "caption": "Chase’s advertisement appeared on page four of the Haverhill Social Democrat after he left City Hall.",
+            "credit": "Designer unidentified · Haverhill Social Democrat, p. 4, digital copy by Tim Davenport",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MA_HAV_STRIKE",
+        "LOCAL_MA_HAV_SHOES",
+        "LOCAL_MA_HAV_SPLIT",
+        "APH_LFT01",
+        "LOCAL_MA_HAV_LETTER",
+        "LOCAL_MA_HAV_COUNCIL",
+        "LOCAL_MA_HAV_WIN",
+        "LOCAL_MA_HAV_PORTRAIT",
+        "LOCAL_MA_HAV_SPEECH",
+        "LOCAL_MA_HAV_HALL",
+        "LOCAL_MA_HAV_RETURN",
+        "LOCAL_MA_HAV_LOSS",
+        "LOCAL_MA_HAV_AFTER",
+        "LOCAL_MA_HAV_AD"
+      ],
+      "relatedIds": [
+        "aph-socialist-labor-party",
+        "aph-socialist-party-of-america",
+        "aph-social-democratic-party-of-milwaukee"
+      ],
+      "timelineYear": 1898,
+      "indexedPeriod": {
+        "from": 1895,
+        "to": 1901
+      },
+      "coverage": {
+        "stateCodes": [
+          "MA"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-minneapolis",
+      "title": "Socialist Party of Minneapolis",
+      "aliases": [
+        "Minneapolis Socialists",
+        "Thomas Van Lear",
+        "Thomas H. Van Lear",
+        "Stella Campbell Georgian",
+        "Alexis Georgian",
+        "New Times",
+        "Alfred Voelker",
+        "Charles Johnson",
+        "Minneapolis Thirteenth Ward"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1910–1919 · the Van Lear campaigns",
+      "scopeLabel": "Minnesota · Minneapolis",
+      "summary": "What should a streetcar ride cost? In Minneapolis the answer depended partly on what the railway was worth. A machinist and his fellow Socialists turned that argument over the company’s books into a winning campaign for mayor.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-minneapolis-two-machinists-on-the-council",
+          "heading": "Two machinists on the council",
+          "paragraphs": [
+            "In 1910 all thirteen Socialist candidates for alderman in Minneapolis finished third. Two years later Alfred Voelker and Charles Johnson became the city’s first Socialist aldermen. Both men were machinists running for office for the first time. Their better-known fellow machinist Thomas Van Lear lost the mayoral race both years. [LOCAL_MN_MPLS_ORGANIZE; LOCAL_MN_MPLS_PROFILE; LOCAL_MN_MPLS_PORTRAIT]",
+            "The party’s supporters could follow municipal business in the New Times. Alexis Georgian edited the weekly and Stella Campbell Georgian moved from literary editor to assistant editor. Their paper backed Van Lear and often criticized Minnesota’s Socialist leadership. A reader of this local paper heard one side of an argument within the party. [LOCAL_MN_MPLS_PRESS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minneapolis-van-lear-bain.jpg",
+            "width": 500,
+            "height": 688,
+            "sourceId": "LOCAL_MN_MPLS_PORTRAIT",
+            "alt": "Thomas Van Lear in a dark jacket, white shirt and patterned bow tie, facing the camera.",
+            "caption": "A machinist and union negotiator, Thomas Van Lear took office in January 1917 after two earlier campaigns for mayor.",
+            "credit": "Bain · Library of Congress via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-minneapolis-putting-a-price-on-a-streetcar-ride",
+          "heading": "Putting a price on a streetcar ride",
+          "paragraphs": [
+            "The company’s right to operate the street railway ran until 1923. It wanted an early extension to help it borrow for improvements. The value assigned to its property would help determine the return it could earn and the fares passengers would pay. Van Lear charged that the company had inflated its valuation by more than $20 million. [LOCAL_MN_MPLS_VALUATION; LOCAL_MN_MPLS_MAYOR]",
+            "During a bitter machinists’ strike he promised to keep the police out of strikebreaking. In the nonpartisan election on November 7, 1916, Van Lear won about 54 percent against Sheriff Otto Langum. The national party press gave his victory equal billing with a New York congressional race. [LOCAL_MN_MPLS_MAYOR; LOCAL_MN_MPLS_PROFILE; LOCAL_MN_MPLS_DOUBLE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minneapolis-london-van-lear-1916.jpg",
+            "width": 1450,
+            "height": 1877,
+            "sourceId": "LOCAL_MN_MPLS_DOUBLE",
+            "alt": "Two Smashing Victories! heads a page with Meyer London, reelected to Congress, at left and Thomas Van Lear, elected mayor, at right.",
+            "caption": "The American Socialist paired a returning congressman with a new mayor. Minneapolis voters had elected Van Lear on a ballot without party labels.",
+            "credit": "Portrait makers unidentified · The American Socialist, Chicago, p. 1, via Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-minneapolis-an-impasse-at-city-hall",
+          "heading": "An impasse at City Hall",
+          "paragraphs": [
+            "Van Lear took the oath in the City Hall rotunda on January 2, 1917. Eight of the twenty-six council members were Socialists. He could appoint a new police chief, Lewis Harthill, but could not persuade the council to accept his plans for a municipal food market or a new streetcar agreement. [LOCAL_MN_MPLS_MAYOR; LOCAL_MN_MPLS_PROFILE; LOCAL_MN_MPLS_HALL]",
+            "That fall the street railway became the scene of a separate fight. Drivers wanted better conditions and another three cents an hour. The company granted the raise and dismissed fifty-seven men it identified as union organizers. The walkout that followed spread across Minneapolis and St. Paul. [LOCAL_MN_MPLS_STRIKE; LOCAL_MN_MPLS_STREET]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minneapolis-city-hall-sweet.jpg",
+            "width": 960,
+            "height": 737,
+            "sourceId": "LOCAL_MN_MPLS_HALL",
+            "alt": "View from above street level of the stone city and county building, with pitched roofs and a tall clock tower.",
+            "caption": "Minneapolis City Hall and the county courthouse shared this building. Van Lear’s 1917 inaugural address devoted much of its attention to the street railway.",
+            "credit": "Sweet Photos, Minneapolis · Historic American Buildings Survey via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-minneapolis-who-could-speak-for-labor-in-wartime",
+          "heading": "Who could speak for labor in wartime?",
+          "paragraphs": [
+            "At a union convention in July 1917, Van Lear warned that fighting abroad could cost Americans liberties at home. In December he vetoed a measure that would have made certain antiwar statements punishable as vagrancy. The council overrode him. By the summer of 1918 he had also appeared with labor leader Samuel Gompers in support of the war effort. [LOCAL_MN_MPLS_SPEECH; LOCAL_MN_MPLS_VETO; LOCAL_MN_MPLS_ALLIANCE]",
+            "His position cost him support in both directions. J. E. Meyers campaigned as the loyalist candidate and beat him by about 1,200 votes in 1918. In July 1919 the New York Call reported that Minnesota Socialists had voted to expel Van Lear for backing the war. The decision also removed the members of his Thirteenth Ward local, which had declined to try him. [LOCAL_MN_MPLS_VETO; LOCAL_MN_MPLS_WARD]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minneapolis-street-railway-strike.jpg",
+            "width": 500,
+            "height": 400,
+            "sourceId": "LOCAL_MN_MPLS_STREET",
+            "alt": "Pedestrians in coats and hats walk beside streetcars on tracks bordered by tall buildings.",
+            "caption": "The streetcar dispute unfolded during the same months as the debate over wartime speech. The photograph does not establish which people in the street were on strike.",
+            "credit": "Photographer unidentified · Minnesota Historical Society via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MN_MPLS_ORGANIZE",
+        "LOCAL_MN_MPLS_PROFILE",
+        "LOCAL_MN_MPLS_PORTRAIT",
+        "LOCAL_MN_MPLS_PRESS",
+        "LOCAL_MN_MPLS_VALUATION",
+        "LOCAL_MN_MPLS_MAYOR",
+        "LOCAL_MN_MPLS_DOUBLE",
+        "LOCAL_MN_MPLS_HALL",
+        "LOCAL_MN_MPLS_STRIKE",
+        "LOCAL_MN_MPLS_STREET",
+        "LOCAL_MN_MPLS_SPEECH",
+        "LOCAL_MN_MPLS_VETO",
+        "LOCAL_MN_MPLS_ALLIANCE",
+        "LOCAL_MN_MPLS_WARD"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-new-york-city",
+        "aph-social-democratic-party-of-milwaukee",
+        "aph-minnesota-farmer-labor-party"
+      ],
+      "timelineYear": 1916,
+      "indexedPeriod": {
+        "from": 1910,
+        "to": 1919
+      },
+      "coverage": {
+        "stateCodes": [
+          "MN"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-los-angeles",
+      "title": "Socialist Party of Los Angeles",
+      "aliases": [
+        "Los Angeles Socialists",
+        "Job Harriman",
+        "Fred C. Wheeler",
+        "Fred Knerr",
+        "G. W. Whitley",
+        "The Coming Victory",
+        "Socialist Women’s Union",
+        "Llano del Rio"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1902–1914 · organizing for city elections",
+      "scopeLabel": "California · Los Angeles",
+      "summary": "Los Angeles Socialists rented as many as forty meeting halls a week in 1911. They gave a waiter, a mill worker and a former labor council president places on their ticket. Their candidate for mayor, Job Harriman, led the primary. Then the electorate changed.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-los-angeles-a-party-looks-for-allies",
+          "heading": "A party looks for allies",
+          "paragraphs": [
+            "Job Harriman’s face had appeared beside Eugene V. Debs’s on a national ticket in 1900. Building an alliance in Los Angeles took longer. A Union Labor slate with many Socialist candidates fared poorly in 1902. By 1905 local Socialist leaders had pulled back from cooperation with the unions. [LOCAL_CA_LA_SP_TICKET; LOCAL_CA_LA_SP_ROOTS]",
+            "Restrictions on street meetings gave the two groups a common cause. Police arrested Socialist speaker Jack Wood at Seventh and Grand on July 1, 1908. Later that month union members joined Socialists and Democrats on a march to City Hall. Harriman, a lawyer who represented arrested speakers, addressed the crowd. The next March, Socialist Fred C. Wheeler challenged George Alexander in a recall election. Alexander won. [LOCAL_CA_LA_SP_ROOTS; LOCAL_LA_GGO_RECALL_NEWS; LOCAL_LA_GGO_RECALL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/los-angeles-debs-harriman-ticket.jpg",
+            "width": 330,
+            "height": 261,
+            "sourceId": "LOCAL_CA_LA_SP_TICKET",
+            "alt": "Oval portraits labeled Eugene V. Debs and Job Harriman sit side by side inside a patterned border.",
+            "caption": "Harriman, at right, ran for vice president with Debs in 1900. Eleven years later he led a city ticket in Los Angeles.",
+            "credit": "Illustrator unidentified · San Francisco Call via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-los-angeles-who-would-get-the-water",
+          "heading": "Who would get the water?",
+          "paragraphs": [
+            "In May 1911 the Chicago Daily Socialist announced Harriman’s nomination for mayor. The slate that emerged with labor support included Wheeler, a carpenter, and Alexander Kane, a mill worker in San Pedro. The German-language branch selected waiter Fred Knerr. G. W. Whitley, a Black dealer in scrap goods, was another of the nine council candidates. [LOCAL_CA_LA_SP_MAY; LOCAL_CA_LA_SP_SLATE; LOCAL_CA_LA_SP_FACE]",
+            "The campaign rented 35 to 40 halls a week. Harriman sometimes spoke at four in one evening. One subject was the unfinished aqueduct from the Owens Valley. Socialists wanted city customers to benefit from the water and accused land speculators of standing to gain at public expense. Their campaign paper, The Coming Victory, illustrated the charge in cartoons. [LOCAL_CA_LA_SP_PRIMARY; LOCAL_CA_LA_SP_PAPER; LOCAL_CA_LA_SP_SLATE; LOCAL_LA_GGO_HARRIMAN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/los-angeles-harriman-bain.jpg",
+            "width": 960,
+            "height": 1330,
+            "sourceId": "LOCAL_CA_LA_SP_FACE",
+            "alt": "Job Harriman in a dark suit with a high white collar, shown in three-quarter profile in a glass negative.",
+            "caption": "Harriman’s campaign brought the fight over union organizing into a debate over who would benefit from public construction.",
+            "credit": "Bain News Service · Library of Congress, item 2014686407, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-los-angeles-a-different-electorate-in-december",
+          "heading": "A different electorate in December",
+          "paragraphs": [
+            "An Oregon newspaper reported 19,833 votes for Harriman at ten on the morning after the October 31 primary. Historian Daniel Johnson gives the later count as 20,183 for Harriman and 16,790 for Alexander. Harriman led but fell short of a majority. The two men would face each other again in five weeks. [LOCAL_CA_LA_SP_EARLY; LOCAL_CA_LA_SP_PRIMARY]",
+            "California voters had approved woman suffrage in October. The Socialist Women’s Union helped women register for the December election. On the other side, the Women’s Progressive League sent organizers door to door, especially in the western precincts where Alexander was strong. Both campaigns knew that thousands of people who had missed the primary could now vote. [LOCAL_CA_LA_SP_NOVEMBER; LOCAL_CA_LA_SP_VOTE; LOCAL_LA_GGO_WOMEN_VOTERS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/los-angeles-harriman-primary-1911.jpg",
+            "width": 1433,
+            "height": 2010,
+            "sourceId": "LOCAL_CA_LA_SP_EARLY",
+            "alt": "The upper right headline reports the Socialist lead in Los Angeles and suggests that women may elect him in December.",
+            "caption": "The Daily Capital Journal printed an early count alongside its speculation about women voters. The two candidates still had a registration campaign to run.",
+            "credit": "Daily Capital Journal, Salem, Oregon, p. 1 · University of Oregon Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-los-angeles-four-days-before-the-runoff",
+          "heading": "Four days before the runoff",
+          "paragraphs": [
+            "Harriman was one of the lawyers for the McNamara brothers. On December 1, James admitted setting the bomb that destroyed the Los Angeles Times building in 1910. John admitted bombing the Llewellyn Iron Works. The pleas stunned union supporters who had raised money for the defense. [LOCAL_CA_LA_SP_BOMB; LOCAL_CA_LA_SP_MAY; LOCAL_LA_GGO_HARRIMAN]",
+            "On December 5 Alexander won. Johnson counts 85,739 votes for the incumbent and 51,796 for Harriman. Reporters pointed to the guilty pleas. Johnson also found differences in registration between neighborhoods as well as differences in turnout. Precinct totals alone cannot tell us how individual women voted or who changed a vote in the last four days. [LOCAL_CA_LA_SP_RESULT; LOCAL_CA_LA_SP_VOTE; LOCAL_LA_GGO_ELECTION_ROSTER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/los-angeles-times-rubble-1910.jpg",
+            "width": 500,
+            "height": 285,
+            "sourceId": "LOCAL_CA_LA_SP_BOMB",
+            "alt": "Rubble fills part of the street beside the damaged Times building. A ladder leans against the surviving corner.",
+            "caption": "This postcard shows the site of the October 1910 bombing. The guilty pleas came fourteen months later, in the final week of the 1911 election.",
+            "credit": "Photographer unidentified · contemporary postcard via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-los-angeles-a-second-campaign-and-a-cooperative",
+          "heading": "A second campaign and a cooperative",
+          "paragraphs": [
+            "Harriman tried for mayor once more in 1913. This time he finished third in the primary. He then helped launch a cooperative community at Llano del Rio in the Antelope Valley. The first settlers arrived in May 1914 and lived in tents. [LOCAL_LA_GGO_CAMPAIGN_CARD; LOCAL_CA_LA_SP_LLANO]",
+            "A July advertisement sought 900 recruits. The Mescal Water and Land Company promised a share in the enterprise to every member and invited replies to its president, Job Harriman. Its address was still in downtown Los Angeles. [LOCAL_CA_LA_SP_NOTICE; LOCAL_CA_LA_SP_LLANO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/los-angeles-llano-colonists-wanted.jpg",
+            "width": 960,
+            "height": 1241,
+            "sourceId": "LOCAL_CA_LA_SP_NOTICE",
+            "alt": "Colonists Wanted ad for Llano del Rio seeks 900 recruits, offers shares to members and names Job Harriman as president of the company.",
+            "caption": "The appeal for settlers appeared in The Western Comrade. Llano del Rio was a separate cooperative venture that drew on Harriman’s political contacts.",
+            "credit": "Mescal Water and Land Company · The Western Comrade, p. 31, digital preparation by Tim Davenport via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CA_LA_SP_TICKET",
+        "LOCAL_CA_LA_SP_ROOTS",
+        "LOCAL_LA_GGO_RECALL_NEWS",
+        "LOCAL_LA_GGO_RECALL",
+        "LOCAL_CA_LA_SP_MAY",
+        "LOCAL_CA_LA_SP_SLATE",
+        "LOCAL_CA_LA_SP_FACE",
+        "LOCAL_CA_LA_SP_PRIMARY",
+        "LOCAL_CA_LA_SP_PAPER",
+        "LOCAL_LA_GGO_HARRIMAN",
+        "LOCAL_CA_LA_SP_EARLY",
+        "LOCAL_CA_LA_SP_NOVEMBER",
+        "LOCAL_CA_LA_SP_VOTE",
+        "LOCAL_LA_GGO_WOMEN_VOTERS",
+        "LOCAL_CA_LA_SP_BOMB",
+        "LOCAL_CA_LA_SP_RESULT",
+        "LOCAL_LA_GGO_ELECTION_ROSTER",
+        "LOCAL_LA_GGO_CAMPAIGN_CARD",
+        "LOCAL_CA_LA_SP_LLANO",
+        "LOCAL_CA_LA_SP_NOTICE"
+      ],
+      "relatedIds": [
+        "aph-good-government-organization-of-los-angeles",
+        "aph-socialist-party-of-america",
+        "aph-social-democratic-party-of-haverhill"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1902,
+        "to": 1914
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-new-york-city",
+      "title": "Socialist Party of New York City",
+      "aliases": [
+        "New York City Socialists",
+        "Local New York",
+        "Meyer London",
+        "Morris Hillquit",
+        "Algernon Lee",
+        "B. Charney Vladeck",
+        "Charles Solomon",
+        "August Claessens",
+        "Samuel Orr",
+        "Louis Waldman",
+        "Samuel DeWitt",
+        "Socialist aldermen"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1914–1920 · Congress, City Hall and the Assembly",
+      "scopeLabel": "New York · New York City",
+      "summary": "Morris Hillquit lost the 1917 race for mayor, but seven Socialists won places on the Board of Aldermen. Their files tell a story of school lunches, housing and coal deliveries. In Albany, five other New York City Socialists had to fight for the right to take their seats.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-new-york-city-whose-vote-was-it-in-congress",
+          "heading": "Whose vote was it in Congress?",
+          "paragraphs": [
+            "Meyer London had helped lead New York’s garment workers in their 1910 strike. Elected to Congress in 1914, the lawyer faced a question his supporters could not settle at the ballot box. When a bill came up in Washington, how closely did a Socialist representative have to follow the party’s instructions? [LOCAL_NY_NYC_SP_HOUSE; LOCAL_NY_NYC_SP_BOUDIN]",
+            "Writing in January 1916, Louis B. Boudin criticized London’s independence over a war tax and a peace resolution. Party newspapers could celebrate the same man at election time. That November The American Socialist shared its front page between London’s reelection and the election of a machinist as mayor of Minneapolis. [LOCAL_NY_NYC_SP_BOUDIN; LOCAL_NY_NYC_SP_THREE; LOCAL_MN_MPLS_DOUBLE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-socialists-maurer-hillquit-london.jpg",
+            "width": 330,
+            "height": 290,
+            "sourceId": "LOCAL_NY_NYC_SP_THREE",
+            "alt": "James Maurer, Morris Hillquit and Meyer London stand outdoors in long dark coats, with a low hedge behind them.",
+            "caption": "James Maurer, Morris Hillquit and Meyer London, from left, in a photograph published by the New York Call in January 1916.",
+            "credit": "Photographer unidentified · New York Call, scanned by Tim Davenport via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-new-york-city-two-nights-at-madison-square-garden",
+          "heading": "Two nights at Madison Square Garden",
+          "paragraphs": [
+            "At his September 23, 1917 campaign opening, Socialist mayoral nominee Morris Hillquit called for peace in Europe. His speech also offered an answer to rising food prices in New York. He wanted the city to buy directly from producers. He proposed building apartments at affordable rents and hiring enough teachers to give children individual attention. [LOCAL_NY_NYC_SP_CALL; LOCAL_NY_NYC_SP_PORTRAIT]",
+            "Hillquit returned to the Garden on October 31. The New York Tribune reported that federal agents and stenographers attended. The crowd applauded calls for peace and for woman suffrage. As the election approached, an opponent could turn even the question of when peace would come into an attack on a candidate’s loyalty. [LOCAL_NY_NYC_SP_TRIBUNE; LOCAL_NY_NYC_SP_CARTOON]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-hillquit-underwood.jpg",
+            "width": 960,
+            "height": 1554,
+            "sourceId": "LOCAL_NY_NYC_SP_PORTRAIT",
+            "alt": "Studio portrait of Morris Hillquit with short dark hair and a mustache, in a dark suit and tie.",
+            "caption": "The Library of Congress dates this portrait to the decade in which Hillquit campaigned for mayor.",
+            "credit": "Underwood & Underwood · Library of Congress, cph.3c32339, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-new-york-city-a-third-place-finish-and-seven-other-victories",
+          "heading": "A third-place finish and seven other victories",
+          "paragraphs": [
+            "Two days before the election, a New York Times cartoon imagined the German emperor waiting for the result. The drawing implied that a defeat for incumbent John Purroy Mitchel would please Germany. It targeted both Hillquit and his Democratic rival, John Hylan. [LOCAL_NY_NYC_SP_CARTOON; LOCAL_NY_NYC_SP_COUNT]",
+            "Hylan won on November 6. In a historical table compiled by Paul Rhode and Koleman Strumpf, Mitchel took second place with 155,497 votes and Hillquit third with 145,332. The party still had an election night to celebrate. It won seven seats on the Board of Aldermen, and Jacob Panken won a municipal judgeship. [LOCAL_NY_NYC_SP_COUNT; LOCAL_NY_NYC_SP_HERALD; LOCAL_NY_NYC_SP_FILES; LOCAL_NY_NYC_SP_PAMPHLET]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-marcus-election-cartoon.png",
+            "width": 960,
+            "height": 734,
+            "sourceId": "LOCAL_NY_NYC_SP_CARTOON",
+            "alt": "The Kaiser lifts a calendar page to New York’s November 6 election. A poster behind him favors Hillquit or Hylan. Papers on his desk announce victories in Italy.",
+            "caption": "In the original caption, the crown prince asks about more victories. His father says he will have to wait until Tuesday. Marcus drew the cartoon for the Sunday New York Times.",
+            "credit": "Marcus · The New York Times via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-new-york-city-what-the-aldermen-did-with-seven-seats",
+          "heading": "What the aldermen did with seven seats",
+          "paragraphs": [
+            "The Socialist delegation included Algernon Lee and B. Charney Vladeck. It employed Charles Solomon as executive secretary and Evans Clark as director. Clark and Solomon published a report on the first six months, covering the ice trade, rents, community gardens and day nurseries. [LOCAL_NY_NYC_SP_FILES; LOCAL_NY_NYC_SP_PAMPHLET]",
+            "The delegation’s surviving papers let readers follow the work behind those headings. On reel 11 of the Tamiment collection, file 5 covers coal distribution in the winter and spring of 1918. File 13 holds meeting minutes, file 17 covers school lunches and file 18 takes up the question of who should own the subways. [LOCAL_NY_NYC_SP_REEL; LOCAL_NY_NYC_SP_FILES]"
+          ]
+        },
+        {
+          "id": "aph-socialist-party-of-new-york-city-five-districts-vote-twice",
+          "heading": "Five districts vote twice",
+          "paragraphs": [
+            "The struggle in the state Assembly involved a different set of seats. On January 7, 1920, the Assembly voted 140 to 6 to suspend five Socialists elected by city districts. Former governor Charles Evans Hughes challenged the decision. After hearings, the Assembly expelled all five on April 1. [LOCAL_NY_NYC_SP_FIRST; LOCAL_NY_NYC_SP_RULING; LOCAL_NY_NYC_SP_DAILY]",
+            "On September 16, voters in Manhattan, Brooklyn and the Bronx returned all five in a special election. The Assembly refused to seat Louis Waldman, August Claessens and Charles Solomon. It admitted Samuel Orr and Samuel DeWitt, who resigned in solidarity with the other three. [LOCAL_NY_NYC_SP_DISTRICTS; LOCAL_NY_NYC_SP_RULING]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-five-suspended-assemblymen.jpg",
+            "width": 960,
+            "height": 348,
+            "sourceId": "LOCAL_NY_NYC_SP_DAILY",
+            "alt": "From left, Samuel Orr, August Claessens, Samuel DeWitt, Charles Solomon and Louis Waldman stand in overcoats. Four wear hats.",
+            "caption": "The Daily News published this photograph during the hearings. The five had been suspended in January. The Assembly voted to expel them in April.",
+            "credit": "Photographer unidentified · Daily News, New York, cropped newspaper image via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_NYC_SP_HOUSE",
+        "LOCAL_NY_NYC_SP_BOUDIN",
+        "LOCAL_NY_NYC_SP_THREE",
+        "LOCAL_MN_MPLS_DOUBLE",
+        "LOCAL_NY_NYC_SP_CALL",
+        "LOCAL_NY_NYC_SP_PORTRAIT",
+        "LOCAL_NY_NYC_SP_TRIBUNE",
+        "LOCAL_NY_NYC_SP_CARTOON",
+        "LOCAL_NY_NYC_SP_COUNT",
+        "LOCAL_NY_NYC_SP_HERALD",
+        "LOCAL_NY_NYC_SP_FILES",
+        "LOCAL_NY_NYC_SP_PAMPHLET",
+        "LOCAL_NY_NYC_SP_REEL",
+        "LOCAL_NY_NYC_SP_FIRST",
+        "LOCAL_NY_NYC_SP_RULING",
+        "LOCAL_NY_NYC_SP_DAILY",
+        "LOCAL_NY_NYC_SP_DISTRICTS"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-minneapolis",
+        "aph-socialist-party-of-schenectady",
+        "aph-socialist-party-of-reading"
+      ],
+      "timelineYear": 1917,
+      "indexedPeriod": {
+        "from": 1914,
+        "to": 1920
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-texas",
+      "title": "Socialist Party of Texas",
+      "aliases": [
+        "Texas Socialists",
+        "Reddin Andrews",
+        "E. R. Meitzen",
+        "E. O. Meitzen",
+        "Thomas A. Hickey",
+        "Red Tom Hickey",
+        "The Rebel",
+        "Hallettsville Socialists",
+        "Smith County Socialists"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1904–1917 · farm organizing and the vote for governor",
+      "scopeLabel": "Texas · Hallettsville, Waco, Tyler and the statewide ticket",
+      "summary": "A Baptist preacher and a printer each finished second for governor of Texas on the Socialist ticket. Readers of a fifty-cent weekly in Hallettsville could follow the campaigns and learn what to do when a landlord wanted another share of their cotton.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-texas-a-weekly-for-a-scattered-party",
+          "heading": "A weekly for a scattered party",
+          "paragraphs": [
+            "Former Populists helped organize a Social Democratic convention in Texas in 1904. By 1906 the group used the name Socialist Party of Texas. A separate Socialist Labor Party also ran for governor. The two labels would appear side by side in the returns. [LOCAL_TX_SPT_PARTY; LOCAL_TX_SPT_TABLE]",
+            "Thomas A. Hickey and E. O. Meitzen put out The Rebel in Hallettsville beginning in 1911. The paper offered a year’s subscription for fifty cents. Land disputes shared space with arguments over prohibition, election instructions and reports from distant locals. The Handbook of Texas puts circulation at 17,000 in 1912. [LOCAL_TX_SPT_REBEL; LOCAL_TX_SPT_EDITOR; LOCAL_TX_SPT_SHELF; LOCAL_TX_SPT_FRONT; LOCAL_TX_SPT_ISSUE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-rebel-land-front.jpg",
+            "width": 960,
+            "height": 1514,
+            "sourceId": "LOCAL_TX_SPT_FRONT",
+            "alt": "On the front page of The Rebel, the headline Gigantic Land Graft runs beside a column about prohibition.",
+            "caption": "This February 1913 issue gave the largest headline to an accusation of land fraud. Hickey listed single and club subscription prices in the masthead.",
+            "credit": "T. A. Hickey, editor · The Rebel, p. 1, University of Texas at San Antonio Libraries via DPLA and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-texas-one-bale-in-four-or-one-in-three",
+          "heading": "One bale in four or one in three",
+          "paragraphs": [
+            "On a farm where rent came out of the harvest, the difference between a quarter and a third mattered. Hickey described a customary arrangement in which tenants gave up a third of their grain and a quarter of their cotton. Some owners now wanted a third of the cotton too, or extra cash for each acre. [LOCAL_TX_SPT_RENT; LOCAL_TX_SPT_HINE]",
+            "Hickey used his newspaper to call for a renters’ organization. On November 4, 1911, he joined delegates from twenty-four counties at a labor hall in Waco. In his account, some delegates paid a dollar for a hotel room and others slept in wagon yards. He helped draft the rules. [LOCAL_TX_SPT_TILL; LOCAL_TX_SPT_RENT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-tenant-family-hine.jpg",
+            "width": 960,
+            "height": 657,
+            "sourceId": "LOCAL_TX_SPT_HINE",
+            "alt": "Adults and children stand beside a wooden farmhouse. A rider on a horse is at left and a second horse is at right.",
+            "caption": "Hine documented a family working a rented Texas farm in 1913. Their voting preferences are unknown.",
+            "credit": "Lewis Wickes Hine · National Child Labor Committee Collection, Library of Congress, cph.3a29822, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-texas-fifteen-cents-a-quarter",
+          "heading": "Fifteen cents a quarter",
+          "paragraphs": [
+            "The Renters’ Union of North America charged fifty cents to join and fifteen cents a quarter. It wanted to cap rent at the older crop shares and end extra charges. The union and the Socialist Party were separate organizations. Hickey thought that helping Democratic tenants organize made them more willing to listen to a Socialist. [LOCAL_TX_SPT_DUE; LOCAL_TX_SPT_RENT]",
+            "In Tyler, the party sponsored a reading room on the south side of the square. The town hosted three Socialist encampments. Historian Vicki Betts found some of the strongest support elsewhere in Smith County, in rural precincts where the Socialist vote sometimes reached half the total. [LOCAL_TX_SPT_TYLER; LOCAL_TX_SPT_DUE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-renters-dues-cotton.jpg",
+            "width": 1386,
+            "height": 2010,
+            "sourceId": "LOCAL_TX_SPT_DUE",
+            "alt": "A photograph of workers bending over rows of cotton sits below two columns describing the union’s rent demands and dues.",
+            "caption": "The journal printed the union’s terms above a photograph of the harvest. Hickey identified E. O. Meitzen as secretary-treasurer in Hallettsville.",
+            "credit": "Text by T. A. Hickey, photographer unidentified · International Socialist Review, p. 244, Google scan via Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-texas-a-minister-runs-for-governor",
+          "heading": "A minister runs for governor",
+          "paragraphs": [
+            "Reddin Andrews had been a Baptist minister and president of Baylor University. He saw a common ethic in Christianity and socialism. On the eve of the 1912 election, he used his column in The Rebel to defend votes for women and oppose poll taxes. Hickey ran for lieutenant governor. [LOCAL_TX_SPT_ANDREWS; LOCAL_TX_SPT_COLUMN; LOCAL_TX_SPT_EDITOR]",
+            "Democrat O. B. Colquitt won the governor’s race. Andrews took second with 25,258 votes, ahead of Republican C. W. Johnson’s 23,089. Another 308 votes went to K. E. Choate, the Socialist Labor candidate. The Almanac lists the two tickets on separate lines. [LOCAL_TX_SPT_TABLE; LOCAL_TX_SPT_RETURNS; LOCAL_TX_SPT_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-andrews-note-comment.jpg",
+            "width": 960,
+            "height": 1499,
+            "sourceId": "LOCAL_TX_SPT_COLUMN",
+            "alt": "Reddin Andrews’s Note and Comment column wraps around an advertisement headed Socialists! offering law study at home.",
+            "caption": "Andrews’s comments on suffrage share the page with an offer of correspondence courses directed at Socialist readers.",
+            "credit": "Column by Reddin Andrews · The Rebel, p. 4, University of Texas at San Antonio Libraries via DPLA and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-texas-two-meitzens-on-the-same-page",
+          "heading": "Two Meitzens on the same page",
+          "paragraphs": [
+            "In May 1914 The Rebel instructed organizers to publish their precinct chairmen’s names. Precinct meetings would take place on July 25 and county conventions on August 1. Participants had to have paid the poll tax or qualify for an exemption. In October, E. O. Meitzen signed a renters’ petition for relief from debt. The same page named printer E. R. Meitzen as the candidate for governor. [LOCAL_TX_SPT_RULES; LOCAL_TX_SPT_ISSUE]",
+            "Democrat James Ferguson won. E. R. Meitzen finished second with 24,977 votes. Although that was 281 fewer than Andrews had received, the Socialist share rose from 8.39 to 11.59 percent as the total vote fell from 301,157 to 215,490. Meitzen drew 14,580 votes in 1916. The next year the federal government denied The Rebel access to the mail, ending the weekly’s run. [LOCAL_TX_SPT_TABLE; LOCAL_TX_SPT_RETURNS; LOCAL_TX_SPT_EDITOR; LOCAL_TX_SPT_REBEL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-rebel-election-edition.jpg",
+            "width": 1224,
+            "height": 1961,
+            "sourceId": "LOCAL_TX_SPT_ISSUE",
+            "alt": "The Rebel prints Eugene V. Debs’s campaign appeal beside a Renters’ Union petition asking Governor Colquitt for a six-month stay on debt collection.",
+            "caption": "Debs made the case for voting Socialist. In the adjoining column E. O. Meitzen asked the governor to call legislators together for immediate relief.",
+            "credit": "Eugene V. Debs and E. O. Meitzen · The Rebel, election edition, p. 1, edited by T. A. Hickey, via Marxists Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_TX_SPT_PARTY",
+        "LOCAL_TX_SPT_TABLE",
+        "LOCAL_TX_SPT_REBEL",
+        "LOCAL_TX_SPT_EDITOR",
+        "LOCAL_TX_SPT_SHELF",
+        "LOCAL_TX_SPT_FRONT",
+        "LOCAL_TX_SPT_ISSUE",
+        "LOCAL_TX_SPT_RENT",
+        "LOCAL_TX_SPT_HINE",
+        "LOCAL_TX_SPT_TILL",
+        "LOCAL_TX_SPT_DUE",
+        "LOCAL_TX_SPT_TYLER",
+        "LOCAL_TX_SPT_ANDREWS",
+        "LOCAL_TX_SPT_COLUMN",
+        "LOCAL_TX_SPT_RETURNS",
+        "LOCAL_TX_SPT_RULES"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-of-texas",
+        "aph-socialist-party-of-oklahoma",
+        "aph-socialist-party-of-america",
+        "aph-socialist-labor-party"
+      ],
+      "timelineYear": 1914,
+      "indexedPeriod": {
+        "from": 1904,
+        "to": 1917
+      },
+      "coverage": {
+        "stateCodes": [
+          "TX"
         ]
       }
     }
