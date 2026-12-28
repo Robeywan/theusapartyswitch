@@ -690,9 +690,10 @@
       "publisher": "Seattle Municipal Archives",
       "kind": "Party history research",
       "url": "https://seattle.gov/city-archives/seattle-facts/historical-election-results",
-      "description": "The March 1906 returns show the final count for mayor and the other city offices.",
+      "description": "See the July 1886 and 1887 entries for the two races involving William Shoudy and the March 1906 entry for the Municipal Ownership ticket. The city lists votes by office and candidate.",
       "profiles": [
-        "Municipal Ownership Party of Seattle"
+        "Municipal Ownership Party of Seattle",
+        "People’s Party of Seattle"
       ]
     },
     {
@@ -7135,6 +7136,853 @@
       "description": "The printed table lists the two Socialist tickets separately and gives each election’s total vote. Page 6 continues with the 1916 result.",
       "profiles": [
         "Socialist Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_SEATS",
+      "title": "The changing meaning of the People’s Party label in Washington, p. 103 (PDF)",
+      "publisher": "Carroll H. Wooddy · Washington Historical Quarterly, University of Washington",
+      "kind": "Legislative history",
+      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/download/7742/6778#page=1",
+      "description": "Opening page of Populism in Washington. Compares the early legislators with the fusion tickets of 1896 and 1898.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_SCHOOL",
+      "title": "The Barefoot Schoolboy Act and the school census",
+      "publisher": "Washington State Legislature · Oral History Program",
+      "kind": "Legislative exhibit",
+      "url": "https://app.leg.wa.gov/oralhistory/timeline_event.aspx?e=10",
+      "description": "Explains why school funding varied between counties, what the state counted and how the six-dollar figure changed.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_ACT",
+      "title": "Session Laws of Washington, 1895, chapter 68, pp. 122–123 (PDF)",
+      "publisher": "Washington State Legislature",
+      "kind": "Session law",
+      "url": "https://apps.leg.wa.gov/oralhistory/pdf/OH64.pdf#page=1",
+      "description": "House Bill 67. The chapter begins in the middle of page 122. The next page sets the six-dollar target and the tax ceiling.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_CITIES",
+      "title": "John Rankin Rogers and the cities’ school taxes, p. 85 (PDF)",
+      "publisher": "Edmond S. Meany · Governors of Washington, Washington State Library",
+      "kind": "Early state history",
+      "url": "https://www.sos.wa.gov/sites/default/files/2025-05/SL_meanygovernors.pdf#page=88",
+      "description": "Meany’s 1915 account describes objections in three cities and connects the school campaign with Rogers’s nomination.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_ELLENSBURG",
+      "title": "Three conventions in Ellensburg, p. 51 (PDF)",
+      "publisher": "Don Brazier · History of the Washington Legislature, Washington State Senate",
+      "kind": "Legislative history",
+      "url": "https://www.sos.wa.gov/sites/default/files/2025-05/SL_brazierhistory.pdf#page=60",
+      "description": "Explains the debate within the Populist movement over running alone and the arrangements for separate conventions.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_AGREEMENT",
+      "title": "Fusion Agreed Upon, August 20, 1896, front page (PDF)",
+      "publisher": "Moro Observer · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Newspaper dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088414/1896-08-20/ed-1/seq-1.pdf",
+      "description": "A report dated August 17 in Ellensburg describes the negotiations over a House nomination and the choice of party name.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_PLATFORM",
+      "title": "The Populist program at Ellensburg, p. 106 (PDF)",
+      "publisher": "Carroll H. Wooddy · Washington Historical Quarterly",
+      "kind": "Platform history",
+      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/download/7742/6778#page=4",
+      "description": "Lists specific promises on freight charges, schoolbooks, suffrage, taxation and debt. Distinguishes the three conventions’ platforms.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_FUSION",
+      "title": "Fusionists win Washington’s statewide elections, November 3, 1896",
+      "publisher": "David Wilma · HistoryLink, essay 5564",
+      "kind": "Election history",
+      "url": "https://historylink.org/File/5564",
+      "description": "Identifies the candidates for governor and Congress, the legislature’s Senate choice and the Republican return in 1898.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_ROGERS",
+      "title": "Portrait of John Rankin Rogers published in 1902",
+      "publisher": "Washington State Archives · Wikimedia Commons",
+      "kind": "Printed portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Rankin_Rogers.jpg",
+      "description": "Traces the image to the American Monthly Review of Reviews, volume 25, and the state collection of governors’ portraits.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_FREIGHT",
+      "title": "The school bill and the divided vote on freight rates, p. 113 (PDF)",
+      "publisher": "Carroll H. Wooddy · Washington Historical Quarterly",
+      "kind": "Legislative history",
+      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/download/7742/6778#page=11",
+      "description": "Follows the failure of the Stafford proposal and the division in the Senate that helped defeat it.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_RATES",
+      "title": "The substitute freight ceiling, p. 114 (PDF)",
+      "publisher": "Carroll H. Wooddy · Washington Historical Quarterly",
+      "kind": "Legislative history",
+      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/download/7742/6778#page=12",
+      "description": "Completes the account of the substitute bill on the previous page and explains what became of passenger fare proposals.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_REVERSE",
+      "title": "The 1898 election and proposed amendments, p. 118 (PDF)",
+      "publisher": "Carroll H. Wooddy · Washington Historical Quarterly",
+      "kind": "Election history",
+      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/download/7742/6778#page=16",
+      "description": "Records the outcome of the suffrage and taxation proposals. Wooddy also offers his own interpretation of why support fell.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_RETURN",
+      "title": "Rogers and the 1900 state ticket, p. 86 (PDF)",
+      "publisher": "Edmond S. Meany · Washington State Library",
+      "kind": "Early state history",
+      "url": "https://www.sos.wa.gov/sites/default/files/2025-05/SL_meanygovernors.pdf#page=89",
+      "description": "Compares the governor’s second victory with Republican wins in the other statewide races.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_OBIT",
+      "title": "Gov. Rogers Is Dead, December 27, 1901, front page (PDF)",
+      "publisher": "Morning Oregonian · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Illustrated obituary",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1901-12-27/ed-1/seq-1.pdf",
+      "description": "The Portland newspaper recounts two campaigns, calls Rogers a Democrat at his death and reports the succession of Henry McBride.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_POP_DESKS",
+      "title": "Where senators sat on December 13, 1897, pp. 182–183 (PDF)",
+      "publisher": "L. A. Coolidge, compiler · Official Congressional Directory, U.S. Senate",
+      "kind": "Chamber plan and roster",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/senate-chamber-desks/maps/SC55_2_December131897_1sted.pdf#page=2",
+      "description": "The numbered plan and its printed key connect desks 70 and 71 with Washington’s George Turner and Idaho’s Henry Heitfeld. Compare the Senate’s retrospective party list.",
+      "profiles": [
+        "People’s Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_HISTORY",
+      "title": "Oregon’s Political Landscape",
+      "publisher": "William G. Robbins · Oregon History Project, Oregon Historical Society",
+      "kind": "State history",
+      "url": "https://www.oregonhistoryproject.org/narratives/this-land-oregon/political-and-economic-culture-1870-1920/oregons-political-landscape/",
+      "description": "Connects the Union Party, the Farmers’ Alliance and the Knights of Labor with the emergence of the People’s Party in 1892.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_PENNOYER",
+      "title": "Sylvester Pennoyer, governor of Oregon from 1887 to 1895",
+      "publisher": "Hannon Library, Southern Oregon University · Wikimedia Commons",
+      "kind": "Portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASylvester_Pennoyer%2C_Governor_of_Oregon_1887-95%2C_portrait.png",
+      "description": "A portrait made before 1903. The catalog does not identify the photographer.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_ROLL",
+      "title": "Oregon governors and election years, p. 3 (PDF)",
+      "publisher": "Oregon Secretary of State · Oregon Blue Book",
+      "kind": "Office register",
+      "url": "https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf#page=3",
+      "description": "Lists Pennoyer’s terms and the election years of William Paine Lord and T. T. Geer. The register records officeholders rather than every candidate.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_TICKET",
+      "title": "The People’s Party ticket in Medford, September 30, 1892, p. 2 (PDF)",
+      "publisher": "Southern Oregon Mail · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Campaign newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071086/1892-09-30/ed-1/seq-2.pdf",
+      "description": "The first column names the presidential and vice-presidential candidates, lists four Oregon electors and prints two portraits.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_COUNTY",
+      "title": "Lane County Populist convention, March 17, 1894, p. 5 (PDF)",
+      "publisher": "Eugene City Guard · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Convention report",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn84022653/1894-03-17/ed-1/seq-5.pdf",
+      "description": "The county platform demands direct election of public officials and calls for the initiative and an obligatory referendum.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_BALLOT",
+      "title": "Oregon City precinct 1, facsimile ballot for June 4, 1894 (PDF)",
+      "publisher": "Oregon City Enterprise, June 1, p. 8 · University of Oregon Libraries",
+      "kind": "Sample ballot",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1894-06-01/ed-1/seq-8.pdf",
+      "description": "A two-column sample with instructions to cancel names. Look for Nathan Pierce under governor and R. P. Boise under supreme judge.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_MILWAUKIE",
+      "title": "Oregon House roster, Clackamas County, printed p. 160 (PDF)",
+      "publisher": "Oregon Legislative Assembly · Chronological List of Oregon’s Legislatures",
+      "kind": "Legislative roster",
+      "url": "https://www.oregonlegislature.gov/lpro/Publications/Chronological.pdf#page=164",
+      "description": "Lists W. S. U’Ren of Milwaukie under Clackamas County and identifies his district as number four.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_BASEMENT",
+      "title": "A People’s Party conference at the statehouse, January 9, 1897 (PDF)",
+      "publisher": "Daily Capital Journal, Salem · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Newspaper account",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn99063955/1897-01-09/ed-1/seq-1.pdf",
+      "description": "The front page places U’Ren and fellow party members in a basement room as legislators negotiated over organization of the House.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_HOUSE",
+      "title": "Oregon’s 1897 regular session, printed p. 158 (PDF)",
+      "publisher": "Oregon Legislative Assembly · Chronological List of Oregon’s Legislatures",
+      "kind": "Session register",
+      "url": "https://www.oregonlegislature.gov/lpro/Publications/Chronological.pdf#page=162",
+      "description": "The state record gives the dates of the 19th Assembly and flags the failure of the House to organize.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_UREN",
+      "title": "William S. U’Ren and the politics of the Oregon System",
+      "publisher": "Oregon History Project · Oregon Historical Society",
+      "kind": "Biography",
+      "url": "https://www.oregonhistoryproject.org/articles/historical-records/william-s-u39ren-1859-1949/",
+      "description": "Traces U’Ren’s work with the Farmers’ Alliance, his position in the legislative impasse and his work on the rules for making laws.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_KING",
+      "title": "The Union convention and Will R. King, March 26, 1898, front page (PDF)",
+      "publisher": "Daily Eugene Guard · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Convention dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088106/1898-03-26/ed-1/seq-1.pdf",
+      "description": "The Portland report describes how the partners proposed to divide nominations and gives the name selected for governor.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_ARGUMENT",
+      "title": "A defense of the Union ticket, April 28, 1898, p. 2 (PDF)",
+      "publisher": "The People’s Republic · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Partisan editorial",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088420/1898-04-28/ed-1/seq-2.pdf",
+      "description": "The paper lists the ticket and challenges an opponent’s use of John C. Luce’s objections to the alliance.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_PROCESS",
+      "title": "Initiative, referendum and recall in Oregon",
+      "publisher": "Oregon Secretary of State · Oregon Blue Book",
+      "kind": "Institutional history",
+      "url": "https://sos.oregon.gov/blue-book/government/pages/history-introduction.aspx",
+      "description": "Distinguishes measures proposed by voters, laws challenged by petition and questions referred by the legislature. Dates the Direct Legislation League to 1898.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_VOTE",
+      "title": "June 2, 1902, measure 1 and the 1904 primary vote, p. 2 (PDF)",
+      "publisher": "Oregon Secretary of State · Oregon Blue Book",
+      "kind": "Ballot measure returns",
+      "url": "https://sos.oregon.gov/blue-book/government/Documents/initiative.pdf#page=2",
+      "description": "The first line gives the official yes and no totals for the amendment. The rows below show the first uses of the new procedure.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_OR_POP_PRINT",
+      "title": "William Simon U’Ren in The Centennial History of Oregon",
+      "publisher": "Joseph Gaston · S. J. Clarke Publishing Company · Wikimedia Commons",
+      "kind": "Printed portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Simon_U'Ren_002.jpg",
+      "description": "Published in 1912 in the history of Oregon covering the century from 1811. The catalog does not identify the photographer.",
+      "profiles": [
+        "People’s Party of Oregon"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_COUNTIES",
+      "title": "Idaho presidential vote by county in 1892 and 1896 (PDF)",
+      "publisher": "Idaho State Historical Society · Reference Series 457",
+      "kind": "Election returns",
+      "url": "https://history.idaho.gov/wp-content/uploads/0457_Idaho-Presidential-Vote_1892_1896.pdf",
+      "description": "The table prints only major party columns. Its 1892 totals distinguish the Republican and Populist votes. The table leaves some county entries blank.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_BUTTON",
+      "title": "People’s Party rising-sun campaign button, 1892",
+      "publisher": "People’s Party · Wikimedia Commons",
+      "kind": "Campaign object",
+      "url": "https://commons.wikimedia.org/wiki/File%3APeople%27s_Party_button.png",
+      "description": "The catalog associates the button with Weaver’s presidential campaign. Its place of manufacture and its original wearer are unknown.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_EDITOR",
+      "title": "James Gunn of Idaho",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/14223?current_search_qs=%3FCommand%2525%3D%26Command%3D499%26CurrentPage%3D497%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c%252cCongress%26ResultType%3DList%26SortOrder%3DCongress",
+      "description": "Follows Gunn from the Wood River Valley to his Boise newspaper, his state Senate service and four consecutive bids for Congress.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_FUSION",
+      "title": "The Idaho silver negotiations, September 11, 1896, front page (PDF)",
+      "publisher": "Medford Mail · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Newspaper dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/2010260127/1896-09-11/ed-1/seq-1.pdf",
+      "description": "A contemporary report on attempts to bring Fred Dubois and his supporters into the Democratic and Populist combination.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_RESULT",
+      "title": "Idaho’s congressional election of 1896 by county (PDF)",
+      "publisher": "Idaho State Historical Society · Reference Series 429",
+      "kind": "Election returns",
+      "url": "https://history.idaho.gov/wp-content/uploads/0429_Idahos-Congressional-Election_1896.pdf",
+      "description": "Transcribes the state abstract for the three House candidates and notes Gunn’s appearance on the Democratic ticket. Read the Ada, Latah and Nez Perce rows separately.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_DIRECTORY",
+      "title": "Idaho’s delegation in the Fifty-fifth Congress, printed p. 32 (PDF)",
+      "publisher": "Official Congressional Directory · December 13, 1897, U.S. Government Publishing Office",
+      "kind": "Contemporary register",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1897-12-13/pdf/CDIR-1897-12-13.pdf#page=36",
+      "description": "The entries for Heitfeld and Gunn explain their routes to Congress. Gunn’s entry gives totals for all three candidates.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_GUNN",
+      "title": "James Gunn in an 1899 album of the Fifty-fifth Congress",
+      "publisher": "The Neale Company · Wikimedia Commons",
+      "kind": "Printed portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Gunn_(Idaho_Congressman).jpg",
+      "description": "The second volume of Autobiographies and Portraits places the Idaho representative between Galusha Grow and A. L. Hager.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_CAUCUS",
+      "title": "A Boise dispatch on the Idaho Senate contest, February 4, 1897 (PDF)",
+      "publisher": "Moro Observer · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Legislative reporting",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088414/1897-02-04/ed-1/seq-1.pdf",
+      "description": "The front page reports divisions over W. H. Clagett and support from members of other parties for Heitfeld. The official directory supplies the date of election.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_BIO",
+      "title": "Henry Heitfeld of Lewiston, pp. 6–7 (PDF)",
+      "publisher": "Idaho State Historical Society · United States Senators from Idaho, Reference Series 17",
+      "kind": "Biographical register",
+      "url": "https://history.idaho.gov/wp-content/uploads/2018/08/0017.pdf#page=6",
+      "description": "The account continues on page seven with the state Senate, the January 1897 election, the 1904 governor’s race and service as mayor.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_HEITFELD",
+      "title": "Senator Henry Heitfeld in the C. M. Bell collection",
+      "publisher": "C. M. Bell studio · Library of Congress, 2016696221 · Wikimedia Commons",
+      "kind": "Studio photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Heitfeld,_Sen._Henry_Crop.jpg",
+      "description": "A cropped view from the Bell studio negative. The catalog dates the sitting to the period from 1894 to 1901.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_COMMITTEE",
+      "title": "House Committee on Mines and Mining, printed p. 163 (PDF)",
+      "publisher": "Official Congressional Directory · December 13, 1897",
+      "kind": "Committee roster",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1897-12-13/pdf/CDIR-1897-12-13.pdf#page=167",
+      "description": "Lists James Gunn of Idaho alongside members including Charles Hartman of Montana.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_MEMORIAL",
+      "title": "A request for a secretary of mines and mining, January 18, 1898, p. 744 (PDF)",
+      "publisher": "Congressional Record · U.S. House of Representatives",
+      "kind": "Congressional proceedings",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1898-pt1-v31/pdf/GPO-CRECB-1898-pt1-v31-23-2.pdf#page=22",
+      "description": "The entry under Gunn’s name records the Idaho legislature’s memorial and its referral to committee. It documents a request, with no enactment recorded here.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_DEAL",
+      "title": "Fusion Work in Idaho, September 15, 1900, p. 4 (PDF)",
+      "publisher": "Morning Oregonian · Historic Oregon Newspapers, University of Oregon",
+      "kind": "Newspaper dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn83025138/1900-09-15/ed-1/seq-4.pdf",
+      "description": "A report from Boise lists the nominations allotted to Populists and explains how the state committee would handle candidates unwilling to withdraw.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_GLENN",
+      "title": "Thomas Louis Glenn of Montpelier",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/G/GLENN%2C-Thomas-Louis-%28G000239%29/",
+      "description": "Identifies Glenn as a Populist in the Fifty-seventh Congress and records his decision to forgo renomination in 1902.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_TOTAL",
+      "title": "Idaho’s fusion victory in the 1900 House race, printed p. 18 (PDF)",
+      "publisher": "Official Congressional Directory · November 26, 1902",
+      "kind": "Contemporary register",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1902-11-26/pdf/CDIR-1902-11-26.pdf#page=32",
+      "description": "Glenn’s entry lists his party, calls his candidacy a fusion ticket and records the totals for Glenn and Morrison.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_ID_POP_DESKS",
+      "title": "The Senate seating plan for December 5, 1901, pp. 164–165 (PDF)",
+      "publisher": "A. J. Halford, compiler · Official Congressional Directory, U.S. Senate",
+      "kind": "Chamber plan and roster",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/senate-chamber-desks/maps/SC57_1_December51901_1sted.pdf#page=2",
+      "description": "The first row includes desk 10, assigned to Heitfeld. The legend distinguishes the type used for Democrats from that used for Populists and Fusionists.",
+      "profiles": [
+        "People’s Party of Idaho"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_COPPER",
+      "title": "Politics and the Copper Kings, p. 197 (PDF)",
+      "publisher": "Montana Historical Society · Montana, Stories of the Land",
+      "kind": "State history",
+      "url": "https://mhs.mt.gov/education/Textbook/Chapter10/chapter10.pdf#page=10",
+      "description": "Places the Populist demands for safer mines, votes for women and direct election of senators in the setting of corporate rivalry and miners’ unions.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_LAW",
+      "title": "Ella Knowles, Portia of the People",
+      "publisher": "Montana Historical Society · Montana Women’s History",
+      "kind": "Biography",
+      "url": "https://montanawomenshistory.mt.gov/News/news-articles/Ella-Knowles-Portia-of-the-People",
+      "description": "Describes the legal barriers to admission to the bar, travel during the campaign and work in the attorney general’s office. For the election margin see the vote studies.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_PORTRAIT",
+      "title": "Ella L. Knowles in A Woman of the Century, 1893",
+      "publisher": "Charles Wells Moulton, publisher · Internet Archive, via Wikimedia Commons",
+      "kind": "Printed portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:ELLA_L._KNOWLES_A_woman_of_the_century_(page_450_crop).jpg",
+      "description": "A detail from the collection edited by Frances E. Willard and Mary A. Livermore, published the year after the state election.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_GUARD",
+      "title": "Montana election report in the Daily Eugene Guard, November 23, 1892 (PDF)",
+      "publisher": "Daily Eugene Guard · University of Oregon Libraries, Historic Oregon Newspapers",
+      "kind": "Newspaper dispatch",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088106/1892-11-23/ed-1/seq-1.pdf",
+      "description": "The Helena item on the front page claims Knowles had beaten both opponents. That report was wrong. Compare Ward’s figures and the Montana Historical Society biography.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_INTELLIGENCER",
+      "title": "A Woman for Attorney General, November 23, 1892, p. 2 (PDF)",
+      "publisher": "Anderson Intelligencer · University of South Carolina Libraries",
+      "kind": "Newspaper account",
+      "url": "https://historicnewspapers.sc.edu/lccn/sn84026965/1892-11-23/ed-1/seq-2.pdf",
+      "description": "A story datelined Helena, November 12, incorrectly describes Knowles as the winner. Its reported lead differs from the Oregon newspaper’s account.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_TALLY",
+      "title": "The Winning of Woman Suffrage in Montana, 1892 vote comparison (PDF)",
+      "publisher": "Doris Buck Ward · Montana State University, 1974",
+      "kind": "Historical scholarship",
+      "url": "https://scholarworks.montana.edu/server/api/core/bitstreams/b087bf2b-8f68-48c3-ac61-57c692222a47/content#page=46",
+      "description": "Read PDF pages 46–47 together. Ward compares conflicting reports with the results in Ellis Waldron’s study and gives the order of finish and votes for all three candidates.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_BATES",
+      "title": "Meet Ella Knowles, Class of 1884",
+      "publisher": "Jay Burns · Bates College",
+      "kind": "Biographical research",
+      "url": "https://www.bates.edu/news/2018/03/21/meet-ella-knowles-bates-most-dangerous-alumna/",
+      "description": "The college compares her vote with that of the candidate for governor. Its count for Knowles exceeds Ward’s by one vote. Both place her third.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_DELEGATE",
+      "title": "Ella Knowles Haskell and the St. Louis convention (PDF)",
+      "publisher": "Montana Historical Society",
+      "kind": "Biographical sketch",
+      "url": "https://mths.mt.gov/education/Montanans/Haskell.pdf",
+      "description": "A short account of her legal work, her role in the attorney general’s office and her selection as a national convention delegate.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_HOUSE",
+      "title": "The at-large House race in Montana in 1894 (PDF)",
+      "publisher": "Official Congressional Directory · January 15, 1896",
+      "kind": "Congressional election record",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1896-01-15/pdf/CDIR-1896-01-15.pdf#page=82",
+      "description": "Charles Hartman’s Montana entry gives the count for Smith and the other challengers. The state’s register of governors supplies Smith’s full name.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_SMITH",
+      "title": "Robert B. Smith, governor from 1897 to 1901",
+      "publisher": "Montana Historical Society · Former Montana Governors",
+      "kind": "Executive register",
+      "url": "https://mhs.mt.gov/education/capitol/governors",
+      "description": "The entry distinguishes Smith’s 1894 run for Congress from his Democratic nomination and Populist backing for governor.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_PICTURE",
+      "title": "Robert Burns Smith in the Montana Horticultural Society proceedings",
+      "publisher": "Rocky Mountain Husbandman, Great Falls · Wikimedia Commons",
+      "kind": "Printed portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Burns_Smith_(Montana_Governor).jpg",
+      "description": "A portrait printed after page eight of the 1907 proceedings. The catalog identifies the publisher but leaves the photographer unnamed.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_SEATS",
+      "title": "Montana House and Senate party numbers since 1889",
+      "publisher": "Montana Legislature",
+      "kind": "Legislative statistics",
+      "url": "https://www.legmt.gov/statistics/party/",
+      "description": "Compare 1893, 1895 and 1897. The legislature’s table uses both Populist and People’s for the members of the party.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_GUIDE",
+      "title": "Montana legislative timeline, 1893–1899, p. 27 (PDF)",
+      "publisher": "Montana Legislature · 2019 Guide to the Montana Legislature",
+      "kind": "Legislative history",
+      "url": "https://archive.legmt.gov/content/about-the-legislature/2019guide-montana-legislature.pdf#page=27",
+      "description": "The timeline combines both houses for the 1897 session, counting 50 Democrats, 20 Republicans and 21 Populists.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_MINES",
+      "title": "Populists and mine safety in Montana, printed p. 84 (PDF)",
+      "publisher": "Tammie Adams, editor · Bureau of Land Management, The Road to Garnet’s Gold",
+      "kind": "Regional history",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I53-PURL-gpo159395/pdf/GOVPUB-I53-PURL-gpo159395.pdf#page=92",
+      "description": "Describes the alliance’s policy interests and introduces an 1898 letter from the Garnet Mining News.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_LETTER",
+      "title": "A Garnet reader sizes up the political parties, printed p. 85 (PDF)",
+      "publisher": "Garnet Mining News · reprinted by the Bureau of Land Management",
+      "kind": "Newspaper letter",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I53-PURL-gpo159395/pdf/GOVPUB-I53-PURL-gpo159395.pdf#page=93",
+      "description": "An unidentified correspondent lampoons the Populists, Silver Republicans and other parties. It is a partisan impression of the campaigns.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_MT_POP_RALLY",
+      "title": "Governor Smith at the miners’ union hall, printed p. 86 (PDF)",
+      "publisher": "Tammie Adams, editor · Bureau of Land Management, The Road to Garnet’s Gold",
+      "kind": "Local history",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I53-PURL-gpo159395/pdf/GOVPUB-I53-PURL-gpo159395.pdf#page=94",
+      "description": "Recounts a visit to Garnet in 1898, the size of the precinct and the decision of mine operators to let employees attend.",
+      "profiles": [
+        "People’s Party of Montana"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_LEGATION",
+      "title": "Cheng Tsao Ju to Thomas F. Bayard, October 17, 1885",
+      "publisher": "Chinese Legation · U.S. Department of State, Office of the Historian",
+      "kind": "Diplomatic correspondence",
+      "url": "https://history.state.gov/historicaldocuments/frus1885/d137",
+      "description": "Foreign Relations, 1885, document 137. The Chinese minister relays merchants’ warnings about a public deadline for leaving Washington Territory.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_PLEA",
+      "title": "Owyang Ming’s telegram of November 6, 1885",
+      "publisher": "Chinese consulate in San Francisco · U.S. Department of State",
+      "kind": "Diplomatic correspondence",
+      "url": "https://history.state.gov/historicaldocuments/frus1885/d144",
+      "description": "Enclosed in document 144 the following day. The consul reports demands that people leave Seattle and appeals for protection.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_PAPER",
+      "title": "The Seattle Daily Post-Intelligencer reports on the roundup, February 9, 1886 (PDF)",
+      "publisher": "Seattle Daily Post-Intelligencer · HistoryLink waterfront curriculum",
+      "kind": "Newspaper account",
+      "url": "https://www.historylink.org/Content/education/downloads/WaterfrontCurriculum.pdf#page=44",
+      "description": "Text set 2, document C. A newspaper account of the wagons, the steamer and the officers at the dock. The headline reflects the newspaper’s interpretation.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_DOCK",
+      "title": "On the Wharf, March 1886",
+      "publisher": "The West Shore · Wikimedia Commons",
+      "kind": "Period illustration",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAnti_Chinese_riot_-_Seattle%2C_On_the_Wharf.jpg",
+      "description": "One panel of a sequence published the following month. The scene shows people and bundles beside a vessel at Seattle’s waterfront.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_SQUIRE",
+      "title": "Ida Remington Squire’s account, February 7–14, 1886 (PDF)",
+      "publisher": "Ida Remington Squire · HistoryLink and University of Washington Libraries",
+      "kind": "Eyewitness account",
+      "url": "https://www.historylink.org/Content/education/downloads/WaterfrontCurriculum.pdf#page=45",
+      "description": "Text set 2, document D. The territorial governor’s wife describes the crowd and what she could see from the Occidental Hotel.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_STREET",
+      "title": "The anti-Chinese riot at Seattle, Washington Territory",
+      "publisher": "Harper’s Weekly · Museum of History & Industry, 7160 · Wikimedia Commons",
+      "kind": "Period illustration",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAnti-Chinese_riots_in_Seattle%2C_1886_%28MOHAI_7160%29.jpg",
+      "description": "Three scenes published March 6, 1886. The museum reproduction omits the printed artist line, preserved on the full page.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_BYLINE",
+      "title": "Harper’s Weekly, page 157 with the original artist credit (PDF)",
+      "publisher": "City of Seattle · Chinese American Legacy Art Project",
+      "kind": "Illustrated newspaper page",
+      "url": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/HistoricDistricts/PioneerSquare/MeetingDocuments/Chinese_America_Legacy_Art_Project.pdf#page=3",
+      "description": "The caption names W. P. Snyder and credits the Seattle sketches to J. F. Whiting. It identifies the ship and courthouse scenes.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_ORDER",
+      "title": "Proclamation 275, Washington Territory, February 9, 1886",
+      "publisher": "Grover Cleveland · American Presidency Project, UC Santa Barbara",
+      "kind": "Presidential proclamation",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-275-intent-use-force-against-unlawful-assemblages-the-territory-washington",
+      "description": "The president directs unlawful assemblies to disperse by the evening of February 10.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_EVENTS",
+      "title": "Anti-Chinese Activism in Seattle",
+      "publisher": "Walt Crowley · HistoryLink, essay 1057",
+      "kind": "Local history",
+      "url": "https://www.historylink.org/File/1057",
+      "description": "Traces Seattle’s Chinese community, the drive to expel its residents and the violence when guards escorted people back from the dock.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_CHIN",
+      "title": "Chin Gee Hee and the protection of Seattle’s Chinese community",
+      "publisher": "Lina Chen · HistoryLink, essay 23547",
+      "kind": "Biography",
+      "url": "https://historylink.org/File/23547",
+      "description": "Reconstructs the merchant’s efforts to feed refugees, document losses and seek protection through Chinese diplomatic channels.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_OFFICE",
+      "title": "Chin Gee Hee at the Quong Tuck Company, about 1904",
+      "publisher": "Asahel Curtis · University of Washington Libraries, Special Collections · Wikimedia Commons",
+      "kind": "Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Chin_Gee_Hee_(CURTIS_1435).jpeg",
+      "description": "Curtis collection, 1435. A later view of the Seattle merchant who helped residents make claims after the expulsion.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_RACE",
+      "title": "William H. Shoudy defeats Arthur A. Denny, July 12, 1886",
+      "publisher": "Cassandra Tate · HistoryLink, essay 2786",
+      "kind": "Election history",
+      "url": "https://www.historylink.org/File/2786",
+      "description": "Identifies the two organizations, their positions on expulsion and the council contest. Its reported margin differs from the city’s tabulation.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_SHOUDY",
+      "title": "William H. Shoudy, Seattle mayor",
+      "publisher": "Seattle Municipal Archives · portrait reproduced via Wikimedia Commons",
+      "kind": "Portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:William_H_Shoudy.jpg",
+      "description": "Seattle Municipal Archives 12265, also reproduced in Cassandra Tate’s account. The Commons record supplies the license for this copy.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_DENNY",
+      "title": "Arthur A. Denny, engraved portrait published in 1903",
+      "publisher": "Henry Taylor, Jr. · Lewis Publishing Company · Wikimedia Commons",
+      "kind": "Engraving",
+      "url": "https://commons.wikimedia.org/wiki/File%3AArthur_Denny_01.jpg",
+      "description": "From a volume of memoirs and biographies of Seattle and King County residents. The source names the engraver and leaves the photographer unidentified.",
+      "profiles": [
+        "People’s Party of Seattle"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_SEA_PP_TERMS",
+      "title": "Seattle mayors from 1869 to 1890",
+      "publisher": "Seattle Municipal Archives",
+      "kind": "City register",
+      "url": "https://www.seattle.gov/city-archives/seattle-facts/city-officials/mayors/mayors-1869-1890",
+      "description": "Lists party affiliations and dates when terms began, including the transition from Shoudy to Thomas Minor.",
+      "profiles": [
+        "People’s Party of Seattle"
       ]
     }
   ];
@@ -14608,6 +15456,724 @@
       "coverage": {
         "stateCodes": [
           "TX"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-washington",
+      "title": "People’s Party of Washington",
+      "aliases": [
+        "Washington State Populists",
+        "Washington Populist Party",
+        "People’s Party of Washington State",
+        "John Rankin Rogers",
+        "John R. Rogers",
+        "Barefoot Schoolboy Act",
+        "Ellensburg fusion conventions",
+        "Washington fusion ticket of 1896"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1893–1901 · school finance, fusion and the election of John Rogers",
+      "scopeLabel": "Washington · Puyallup, Ellensburg and Olympia",
+      "summary": "How much should a child’s schooling depend on the wealth of the county? A Puyallup legislator won a statewide school tax, then headed a ticket that brought three parties to power in Olympia.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-washington-six-dollars-for-each-child",
+          "heading": "Six dollars for each child",
+          "paragraphs": [
+            "In the 1890s two counties could tax themselves to support schools and come up with very different amounts per child. John R. Rogers of Puyallup was one of a growing group of Populists in the legislature. He wanted the state to put some of its taxing power behind children in districts with little taxable property. [LOCAL_WA_POP_SEATS; LOCAL_WA_POP_SCHOOL]",
+            "Rogers sponsored House Bill 67 in 1895. The state would add a property levy to interest from its school fund with a target of six dollars for each child of school age. The law capped the levy at four mills, or four dollars per thousand dollars of assessed value. County officials counted children of school age, including those who did not attend. [LOCAL_WA_POP_ACT; LOCAL_WA_POP_SCHOOL]",
+            "Seattle, Tacoma and Spokane resisted paying more toward schools outside the cities, according to historian Edmond Meany. By the time Rogers ran for governor, the Barefoot Schoolboy Act gave him a concrete example of what the state could do for rural districts. [LOCAL_WA_POP_CITIES; LOCAL_WA_POP_SCHOOL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-school-fund-chapter-68.jpg",
+            "width": 1450,
+            "height": 1121,
+            "sourceId": "LOCAL_WA_POP_ACT",
+            "alt": "Two pages of session laws. Chapter 68 begins on the left and the six-dollar figure appears at the top of the right page.",
+            "caption": "The amount applied to the statewide calculation. The same law limited how much the state could levy to reach it.",
+            "credit": "Washington State Legislature · Session Laws of 1895, chapter 68",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-washington-a-nomination-to-bargain-with",
+          "heading": "A nomination to bargain with",
+          "paragraphs": [
+            "As the 1896 election approached, some Populists wanted their own ticket. Others saw a chance to defeat the Republicans by working with Democrats and with Republicans who had broken away over the coinage of silver. All three groups held conventions in Ellensburg. Each still had its own delegates and its own platform. [LOCAL_WA_POP_ELLENSBURG; LOCAL_WA_POP_PLATFORM]",
+            "An August dispatch from Ellensburg describes the bargain in terms of one seat. Populists agreed that the Democrats could nominate a candidate for Congress. The allies put their shared slate on the ballot as the People’s Party. A count of offices won under that heading would include allies who had never joined the Populist organization. [LOCAL_WA_POP_AGREEMENT; LOCAL_WA_POP_SEATS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/moro-observer-ellensburg-fusion.jpg",
+            "width": 1450,
+            "height": 1947,
+            "sourceId": "LOCAL_WA_POP_AGREEMENT",
+            "alt": "The Moro Observer front page, with a short Ellensburg dispatch set among columns of regional news.",
+            "caption": "Readers across the Columbia River learned how a congressional nomination helped settle the dispute over the Washington ticket.",
+            "credit": "Moro Observer · University of Oregon Libraries, Historic Oregon Newspapers",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-washington-where-the-coalition-split-on-freight-rates",
+          "heading": "Where the coalition split on freight rates",
+          "paragraphs": [
+            "On November 3 the alliance elected John Rankin Rogers governor, sent James Hamilton Lewis and William Carey Jones to the U.S. House and took the state legislature. At the time legislators chose U.S. senators. They selected George Turner, a Silver Republican from Spokane. [LOCAL_WA_POP_FUSION; LOCAL_WA_POP_ROGERS]",
+            "The Populists had promised cheaper shipping, free textbooks and a vote on women’s suffrage. The school bill passed without the promised books. In the state Senate ten members of the coalition joined Republicans to defeat a proposal for a railroad commission and a maximum freight rate of $3.75 a ton. The substitute allowed $4.25 and left out the commission. [LOCAL_WA_POP_PLATFORM; LOCAL_WA_POP_FREIGHT; LOCAL_WA_POP_RATES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-john-rankin-rogers-1902.jpg",
+            "width": 960,
+            "height": 1180,
+            "sourceId": "LOCAL_WA_POP_ROGERS",
+            "alt": "Printed portrait of John Rankin Rogers in a dark coat, with a high collar, gray hair and a short beard.",
+            "caption": "Rogers could count on his allies for the election. Their votes on a freight bill were a different matter.",
+            "credit": "American Monthly Review of Reviews · Washington State Archives, via Wikimedia Commons · photographer unidentified",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-washington-two-neighboring-desks-in-washington-d-c",
+          "heading": "Two neighboring desks in Washington, D.C.",
+          "paragraphs": [
+            "Look at the right edge of the Senate plan for December 1897. The third curved row of desks ends with numbers 70 and 71. The alphabetical key puts George Turner of Washington at 70 and Henry Heitfeld of Idaho at 71. Two state legislatures had sent men from different political backgrounds to sit side by side. [LOCAL_WA_POP_DESKS; LOCAL_WA_POP_FUSION; LOCAL_ID_SR_ROLL]",
+            "The printer used small capitals for both men, the style the key assigns to Populists. The Senate’s later list of minor parties distinguishes Turner as a Silver Republican and Heitfeld as a Populist. The seating plan tells us how Congress grouped them that winter. The separate labels help explain who sent them there. [LOCAL_WA_POP_DESKS; APH_SYS03; LOCAL_WA_POP_FUSION]"
+          ],
+          "image": {
+            "src": "/assets/party-history/senate-1897-turner-heitfeld.jpg",
+            "width": 1450,
+            "height": 1875,
+            "sourceId": "LOCAL_WA_POP_DESKS",
+            "alt": "Numbered semicircles of Senate desks above a roster. George Turner at 70 and Henry Heitfeld at 71 sit together on the right.",
+            "caption": "Find Turner in the right column and Heitfeld in the middle. Their desk numbers meet at the end of the same row.",
+            "credit": "Official Congressional Directory, compiled by L. A. Coolidge · U.S. Government Printing Office, via the U.S. Senate",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-washington-rogers-wins-again-as-his-allies-lose-ground",
+          "heading": "Rogers wins again as his allies lose ground",
+          "paragraphs": [
+            "In 1898 the allies ran under the Democratic name. Republicans regained the state House, and voters rejected both the suffrage amendment and the proposed change in taxation. Looking for the words People’s Party on the ballot that year would miss the continuing cooperation between the three groups. [LOCAL_WA_POP_SEATS; LOCAL_WA_POP_REVERSE; LOCAL_WA_POP_FUSION]",
+            "Rogers won a second term in 1900 while Republicans won the other state offices. When he died in December 1901, the Morning Oregonian identified him as a Democrat and described his renomination by the fusion convention. His career lasted longer than the coalition’s control of Olympia. [LOCAL_WA_POP_RETURN; LOCAL_WA_POP_OBIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oregonian-rogers-obituary-1901.jpg",
+            "width": 1450,
+            "height": 1942,
+            "sourceId": "LOCAL_WA_POP_OBIT",
+            "alt": "The headline Gov. Rogers Is Dead appears near the top left of the news columns, with a large portrait to the right.",
+            "caption": "The newspaper looked back at the elections of 1896 and 1900 as it reported the governor’s death.",
+            "credit": "Morning Oregonian · University of Oregon Libraries, Historic Oregon Newspapers · portrait maker unidentified",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WA_POP_SEATS",
+        "LOCAL_WA_POP_SCHOOL",
+        "LOCAL_WA_POP_ACT",
+        "LOCAL_WA_POP_CITIES",
+        "LOCAL_WA_POP_ELLENSBURG",
+        "LOCAL_WA_POP_PLATFORM",
+        "LOCAL_WA_POP_AGREEMENT",
+        "LOCAL_WA_POP_FUSION",
+        "LOCAL_WA_POP_ROGERS",
+        "LOCAL_WA_POP_FREIGHT",
+        "LOCAL_WA_POP_RATES",
+        "LOCAL_WA_POP_DESKS",
+        "LOCAL_ID_SR_ROLL",
+        "APH_SYS03",
+        "LOCAL_WA_POP_REVERSE",
+        "LOCAL_WA_POP_RETURN",
+        "LOCAL_WA_POP_OBIT"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-peoples-party-of-seattle",
+        "aph-peoples-party-of-idaho",
+        "aph-peoples-party-of-oregon"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1893,
+        "to": 1901
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-oregon",
+      "title": "People’s Party of Oregon",
+      "aliases": [
+        "Oregon Populists",
+        "Oregon Populist Party",
+        "Oregon People’s Party",
+        "Nathan Pierce",
+        "William S. U’Ren",
+        "William Simon U'Ren",
+        "W. S. U'Ren",
+        "Lane County Populists",
+        "Will R. King",
+        "Oregon hold-up legislature"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1892–1902 · from the county platform to the initiative and referendum",
+      "scopeLabel": "Oregon · Medford, Eugene, Oregon City and Salem",
+      "summary": "A Medford newspaper printed Nathan Pierce’s name among four candidates for presidential elector. Two years later he was running for governor. Another demand on the Populist ticket outlasted both campaigns and changed how Oregonians make laws.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-oregon-the-governor-and-the-farm-alliance",
+          "heading": "The governor and the farm alliance",
+          "paragraphs": [
+            "Oregon’s Populists could claim a sitting governor as a supporter before they ever ran a candidate of their own for that office. Sylvester Pennoyer had won reelection as a Democrat in 1890 with the backing of the Union Party. He supported a secret ballot and an investigation of the way the state handled its land. [LOCAL_OR_POP_HISTORY; LOCAL_OR_POP_ROLL; LOCAL_OR_POP_PENNOYER]",
+            "By 1892 Pennoyer had moved toward the Populists. Farmers’ Alliance members and the Knights of Labor helped form the Oregon People’s Party. Its organizers could draw on farm and labor meetings where members already knew how to adopt a platform, choose delegates and carry an argument into print. [LOCAL_OR_POP_HISTORY; LOCAL_OR_POP_COUNTY; LOCAL_OR_POP_TICKET]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oregon-sylvester-pennoyer-hannon.png",
+            "width": 317,
+            "height": 423,
+            "sourceId": "LOCAL_OR_POP_PENNOYER",
+            "alt": "Sylvester Pennoyer sits in a dark suit and bow tie, his face turned slightly to the left.",
+            "caption": "Pennoyer won his two terms as a Democrat. His later support for Populism helps explain why party labels alone can miss a change of allegiance.",
+            "credit": "Photographer unidentified · Hannon Library, Southern Oregon University, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oregon-four-electors-and-two-portraits",
+          "heading": "Four electors and two portraits",
+          "paragraphs": [
+            "In September 1892 the Southern Oregon Mail gave James B. Weaver of Iowa and James G. Field of Virginia the top of its first editorial column. Beneath the candidates for president and vice president, the paper listed the four men seeking to represent Oregon in the Electoral College. The first was Nathan Pierce of Umatilla County. [LOCAL_OR_POP_TICKET]",
+            "Oregon split its four electoral votes. Three went to Republican Benjamin Harrison and one to Weaver. Across the state line, Weaver carried all three of Idaho’s votes. A national ticket could produce very different outcomes in neighboring states. [APH_AGR49]"
+          ],
+          "image": {
+            "src": "/assets/party-history/medford-mail-weaver-field-1892.jpg",
+            "width": 1450,
+            "height": 1892,
+            "sourceId": "LOCAL_OR_POP_TICKET",
+            "alt": "Two printed portraits of Weaver and Field appear one above the other below the first column’s list of Oregon electors.",
+            "caption": "The portraits made the national candidates recognizable. The list above them told Medford readers who would represent the ticket in Oregon.",
+            "credit": "Southern Oregon Mail · University of Oregon Libraries, Historic Oregon Newspapers · portrait artists unidentified",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oregon-how-to-vote-for-nathan-pierce",
+          "heading": "How to vote for Nathan Pierce",
+          "paragraphs": [
+            "Two years later Pierce appeared on a different line. A sample ballot printed in Oregon City gave voters four names for governor and told them to cancel three. A voter backing Pierce would strike out William Galloway, James Kennedy and William P. Lord. Lord, the Republican, won statewide. [LOCAL_OR_POP_BALLOT; LOCAL_OR_POP_ROLL]",
+            "Farther south, delegates meeting at the courthouse in Eugene put a different question to their neighbors. Why should electing an official exhaust a citizen’s say in public affairs? The Lane County platform called for direct election of officials and for voters to be able to propose and decide measures themselves. [LOCAL_OR_POP_COUNTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oregon-city-precinct-ballot-1894.jpg",
+            "width": 1281,
+            "height": 2010,
+            "sourceId": "LOCAL_OR_POP_BALLOT",
+            "alt": "Facsimile headed Official Ballot for Oregon City Precinct No. 1, with offices in two columns and four names under governor.",
+            "caption": "This newspaper sample appeared three days before the election. It tells voters how many names to cross out in each contest.",
+            "credit": "Oregon City Enterprise · University of Oregon Libraries, Historic Oregon Newspapers",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oregon-a-meeting-in-the-statehouse-basement",
+          "heading": "A meeting in the statehouse basement",
+          "paragraphs": [
+            "In January 1897 the Daily Capital Journal reported that William S. U’Ren had called the People’s Party members into a basement room at the statehouse. A Milwaukie lawyer with ties to the Farmers’ Alliance, U’Ren represented Clackamas County. The two major parties were divided, and the Populists had votes that could decide who organized the House. [LOCAL_OR_POP_BASEMENT; LOCAL_OR_POP_MILWAUKIE; LOCAL_OR_POP_UREN]",
+            "U’Ren withheld his group’s support. The official record of the regular session carries an extraordinary heading announcing that the House failed to organize. The impasse made it easy to explain why someone might want a way to put a proposal before voters without first winning a majority in Salem. [LOCAL_OR_POP_HOUSE; LOCAL_OR_POP_UREN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/salem-journal-populist-conference.jpg",
+            "width": 1450,
+            "height": 1816,
+            "sourceId": "LOCAL_OR_POP_BASEMENT",
+            "alt": "The Salem newspaper’s front page has a large masthead above narrow columns of legislative news and advertising.",
+            "caption": "The Journal reported the hour and location of the Populist conference before the regular session formally began.",
+            "credit": "Daily Capital Journal · University of Oregon Libraries, Historic Oregon Newspapers",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oregon-the-ticket-lost-and-the-amendment-passed",
+          "heading": "The ticket lost and the amendment passed",
+          "paragraphs": [
+            "In 1898 Populists negotiated over nominations with Democrats and silver supporters. Will R. King of Baker headed the Union ticket for governor. Even a paper supporting the ticket had to answer the argument of Populists who wanted to run independently. Republican T. T. Geer won. [LOCAL_OR_POP_KING; LOCAL_OR_POP_ARGUMENT; LOCAL_OR_POP_ROLL]",
+            "That year U’Ren founded the Direct Legislation League. In 1902 the legislature referred a constitutional amendment to voters, who approved it by 62,024 to 5,668. An initiative lets voters put their own proposal on the ballot by petition. A referendum petition lets them challenge a law the legislature has passed. In 1904 Oregonians used the initiative to adopt a direct primary. [LOCAL_OR_POP_PROCESS; LOCAL_OR_POP_VOTE; LOCAL_OR_POP_UREN; LOCAL_OR_POP_PRINT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oregon-uren-centennial.jpg",
+            "width": 1017,
+            "height": 1475,
+            "sourceId": "LOCAL_OR_POP_PRINT",
+            "alt": "William S. U’Ren faces the camera in a dark three-piece suit and a bow tie.",
+            "caption": "The portrait appeared a decade after voters approved the procedures that U’Ren had worked to put in their hands.",
+            "credit": "Photographer unidentified · Joseph Gaston, The Centennial History of Oregon, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OR_POP_HISTORY",
+        "LOCAL_OR_POP_ROLL",
+        "LOCAL_OR_POP_PENNOYER",
+        "LOCAL_OR_POP_COUNTY",
+        "LOCAL_OR_POP_TICKET",
+        "APH_AGR49",
+        "LOCAL_OR_POP_BALLOT",
+        "LOCAL_OR_POP_BASEMENT",
+        "LOCAL_OR_POP_MILWAUKIE",
+        "LOCAL_OR_POP_UREN",
+        "LOCAL_OR_POP_HOUSE",
+        "LOCAL_OR_POP_KING",
+        "LOCAL_OR_POP_ARGUMENT",
+        "LOCAL_OR_POP_PROCESS",
+        "LOCAL_OR_POP_VOTE",
+        "LOCAL_OR_POP_PRINT"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-peoples-party-of-washington",
+        "aph-peoples-party-of-idaho"
+      ],
+      "timelineYear": 1894,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1902
+      },
+      "coverage": {
+        "stateCodes": [
+          "OR"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-idaho",
+      "title": "People’s Party of Idaho",
+      "aliases": [
+        "Idaho People’s Party",
+        "Populist Party of Idaho",
+        "Idaho Populists",
+        "James Gunn",
+        "Henry Heitfeld",
+        "Thomas Louis Glenn",
+        "Idaho fusion ticket",
+        "Boise Sentinel"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1892–1903 · fusion campaigns for Idaho’s House and Senate seats",
+      "scopeLabel": "Idaho · Boise, Lewiston and Montpelier",
+      "summary": "James Gunn twice lost Idaho’s only U.S. House seat before winning with Democratic support. County returns show why a shared interest in silver did not put everyone on the same ticket.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-idaho-a-state-for-weaver-but-no-seat-for-gunn",
+          "heading": "A state for Weaver but no seat for Gunn",
+          "paragraphs": [
+            "In 1892 Idaho gave all three of its electoral votes to James B. Weaver. The Idaho State Historical Society’s county table gives the Populist presidential column 9,196 votes and the Republican column 8,350. In Ada County alone the Populists led by 403. The button shown here carried the party’s name and a rising sun, an emblem voters could recognize across state lines. [APH_AGR49; LOCAL_ID_POP_COUNTIES; LOCAL_ID_POP_BUTTON]",
+            "Success at the top of the ticket did not carry through to Idaho’s one seat in the U.S. House. James Gunn, who had served in the first state Senate and edited the Boise Sentinel, lost as a Populist in 1892 and again in 1894. For his third try he had another party campaigning for him. [LOCAL_ID_POP_EDITOR; LOCAL_ID_POP_DIRECTORY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/weaver-peoples-party-sun-button.png",
+            "width": 436,
+            "height": 377,
+            "sourceId": "LOCAL_ID_POP_BUTTON",
+            "alt": "A black sun rises over the words People’s Party on a small round cream-colored campaign button.",
+            "caption": "This is a national Weaver campaign object. The catalog gives no evidence that this particular button circulated in Idaho.",
+            "credit": "People’s Party · maker unidentified · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-idaho-three-candidates-for-one-seat",
+          "heading": "Three candidates for one seat",
+          "paragraphs": [
+            "In 1896 Democrats and Populists agreed on Gunn. A September report described efforts to bring Senator Fred Dubois and his Silver Republican allies into the arrangement. The returns show the limits of that effort. Silver Republican William E. Borah stayed in the House race, alongside Gunn and Republican John T. Morrison. [LOCAL_ID_POP_FUSION; LOCAL_ID_POP_RESULT; LOCAL_ID_POP_GUNN]",
+            "Borah led Gunn by 72 votes in Ada County. In Latah County, Gunn drew 1,440 to Borah’s 389. The gap was wider still in proportional terms in Nez Perce County, where Gunn drew 918 and Borah 122. Statewide Gunn won 13,487 votes, Borah 8,984 and Morrison 6,054. The state table gives Gunn a single column and notes the Democratic endorsement beside his name. [LOCAL_ID_POP_RESULT; LOCAL_ID_POP_DIRECTORY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/idaho-james-gunn-neale.jpg",
+            "width": 1097,
+            "height": 1243,
+            "sourceId": "LOCAL_ID_POP_GUNN",
+            "alt": "James Gunn wears a mustache and a dark three-piece suit in a printed portrait from the congressional album.",
+            "caption": "The album places Gunn among the representatives elected in 1896. He took his seat in March 1897.",
+            "credit": "The Neale Company, Washington, D.C. · photographer unidentified · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-idaho-getting-a-senator-through-the-legislature",
+          "heading": "Getting a senator through the legislature",
+          "paragraphs": [
+            "Idaho voters chose the House member directly. State legislators decided who would succeed Dubois in the Senate. The Moro Observer reported that William Clagett, the choice of the Populist caucus, could not get enough Democratic votes. Fourteen Democrats and the legislature’s lone Republican joined Populists in voting for Henry Heitfeld instead. [LOCAL_ID_POP_CAUCUS; LOCAL_ID_SR_ROLL]",
+            "Heitfeld farmed and raised livestock near Lewiston and had won election to the state Senate twice. The congressional directory dates his election to the U.S. Senate to January 28, 1897. He began his term on March 4, the day Gunn entered the House. [LOCAL_ID_POP_BIO; LOCAL_ID_POP_DIRECTORY; LOCAL_ID_POP_HEITFELD]"
+          ],
+          "image": {
+            "src": "/assets/party-history/idaho-henry-heitfeld-bell.jpg",
+            "width": 960,
+            "height": 1281,
+            "sourceId": "LOCAL_ID_POP_HEITFELD",
+            "alt": "Henry Heitfeld sits in a dark suit with a patterned tie, turned slightly toward the camera.",
+            "caption": "Heitfeld served one Senate term and later returned to local politics as mayor of Lewiston.",
+            "credit": "C. M. Bell studio · Library of Congress, 2016696221 · cropped copy via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-idaho-a-place-for-mining-in-the-cabinet",
+          "heading": "A place for mining in the Cabinet",
+          "paragraphs": [
+            "Gunn sat on the House Committee on Mines and Mining. On January 18, 1898, he presented a memorial, a formal request from the Idaho legislature, asking Congress to create a Cabinet post for a secretary of mines and mining. The clerk recorded the request and sent it to the very committee on which Gunn served. [LOCAL_ID_POP_COMMITTEE; LOCAL_ID_POP_MEMORIAL]",
+            "Gunn lost his bid for reelection that fall. In 1900 another bargain reserved the House nomination for a Populist. A Boise correspondent reported that the party would withdraw most of its other nominees, while keeping a place for a mining inspector and one presidential elector. [LOCAL_ID_POP_EDITOR; LOCAL_ID_POP_DEAL]",
+            "Thomas Louis Glenn, a Montpelier lawyer, won the House seat by 28,087 to 26,860 over Morrison. Glenn’s congressional entry calls the ticket fusion and identifies him as a Populist. He declined to run again in 1902. His term and Heitfeld’s ended together in March 1903. [LOCAL_ID_POP_TOTAL; LOCAL_ID_POP_GLENN; LOCAL_ID_POP_BIO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/idaho-gunn-mining-memorial.jpg",
+            "width": 1450,
+            "height": 1906,
+            "sourceId": "LOCAL_ID_POP_MEMORIAL",
+            "alt": "Page 744 of the House proceedings lists Gunn’s request for a secretary of mines and mining among petitions and memorials.",
+            "caption": "The short entry under Gunn’s name tells us what Idaho legislators asked for and where the request went next.",
+            "credit": "Congressional Record · U.S. Government Publishing Office, p. 744",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-idaho-a-change-in-the-senate-directory",
+          "heading": "A change in the Senate directory",
+          "paragraphs": [
+            "In December 1897 Henry Heitfeld occupied desk 71, beside George Turner of Washington. The directory put Heitfeld’s name in small capitals for a Populist. Four years later, find him at desk 10, beside the center aisle in the front row. His name now appears in the ordinary upright type the directory used for Democrats. [LOCAL_WA_POP_DESKS; LOCAL_ID_POP_DESKS]",
+            "Heitfeld had changed parties in the course of one Senate term. The Senate’s list of minor-party members ends his Populist service in 1901. The Idaho roster gives both affiliations and shows him serving until 1903. The party label changed two years before the seat changed hands. [APH_SYS03; LOCAL_ID_SR_ROLL; LOCAL_ID_POP_BIO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/senate-1901-heitfeld-idaho.jpg",
+            "width": 1450,
+            "height": 1875,
+            "sourceId": "LOCAL_ID_POP_DESKS",
+            "alt": "The directory lists Heitfeld of Idaho at desk 10 in the innermost arc, on the right side of the central aisle.",
+            "caption": "The middle column lists Henry Heitfeld. The type used for his name and the key just above it identify him as a Democrat by December 1901.",
+            "credit": "Official Congressional Directory, compiled by A. J. Halford · U.S. Government Printing Office, via the U.S. Senate",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "APH_AGR49",
+        "LOCAL_ID_POP_COUNTIES",
+        "LOCAL_ID_POP_BUTTON",
+        "LOCAL_ID_POP_EDITOR",
+        "LOCAL_ID_POP_DIRECTORY",
+        "LOCAL_ID_POP_FUSION",
+        "LOCAL_ID_POP_RESULT",
+        "LOCAL_ID_POP_GUNN",
+        "LOCAL_ID_POP_CAUCUS",
+        "LOCAL_ID_SR_ROLL",
+        "LOCAL_ID_POP_BIO",
+        "LOCAL_ID_POP_HEITFELD",
+        "LOCAL_ID_POP_COMMITTEE",
+        "LOCAL_ID_POP_MEMORIAL",
+        "LOCAL_ID_POP_DEAL",
+        "LOCAL_ID_POP_TOTAL",
+        "LOCAL_ID_POP_GLENN",
+        "LOCAL_WA_POP_DESKS",
+        "LOCAL_ID_POP_DESKS",
+        "APH_SYS03"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-silver-republican-party-of-idaho",
+        "aph-peoples-party-of-washington",
+        "aph-peoples-party-of-oregon",
+        "aph-peoples-party-of-montana"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1903
+      },
+      "coverage": {
+        "stateCodes": [
+          "ID"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-montana",
+      "title": "People’s Party of Montana",
+      "aliases": [
+        "Montana Populist Party",
+        "Montana People’s Party",
+        "Montana Populists",
+        "Ella Knowles",
+        "Ella Knowles Haskell",
+        "Robert Burns Smith",
+        "Robert B. Smith",
+        "Montana fusion ticket of 1896"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1892–1901 · a statewide race for a woman lawyer and a coalition governor",
+      "scopeLabel": "Montana · Helena, Butte and the mining town of Garnet",
+      "summary": "Two newspapers announced that Ella Knowles had won office. She finished third, yet drew thousands more votes than the Populist running for governor. Four years later her party helped elect a governor in alliance with the Democrats.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-montana-a-candidate-who-could-not-vote-for-herself",
+          "heading": "A candidate who could not vote for herself",
+          "paragraphs": [
+            "Butte miners knew that the men who controlled the copper mines also had the money to influence legislators. Montana Populists wanted laws to make mines safer and to let voters choose U.S. senators directly. They also wanted to change who could vote. In 1892 they put a woman on the statewide ticket for attorney general. [LOCAL_MT_POP_COPPER; LOCAL_MT_POP_MINES; LOCAL_MT_POP_LAW]",
+            "Ella Knowles had already helped change who could practice law in Montana. Once legislators removed the restriction on women, she passed the bar examination in 1889. Three years later she traveled some 3,000 miles campaigning for an office that she could legally hold even though she could not cast a ballot for it. [LOCAL_MT_POP_LAW; LOCAL_MT_POP_PORTRAIT; LOCAL_MT_POP_DELEGATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/montana-ella-knowles-1893.jpg",
+            "width": 749,
+            "height": 1045,
+            "sourceId": "LOCAL_MT_POP_PORTRAIT",
+            "alt": "Ella Knowles wears a high collar and flowers at the front of her dress in a printed portrait.",
+            "caption": "This portrait appeared the year after Knowles campaigned across Montana as the Populist candidate for attorney general.",
+            "credit": "A Woman of the Century · Charles Wells Moulton, publisher · portrait maker unidentified · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-montana-the-wrong-winner-in-two-newspapers",
+          "heading": "The wrong winner in two newspapers",
+          "paragraphs": [
+            "On November 23, 1892, a reader in Eugene, Oregon, could open the Daily Eugene Guard and read that the official count had given Knowles a victory. On the same date the Anderson Intelligencer in South Carolina ran an earlier dispatch calling her attorney general-elect. Both reports got the winner wrong. [LOCAL_MT_POP_GUARD; LOCAL_MT_POP_INTELLIGENCER]",
+            "Historian Doris Buck Ward puts Republican Henri Haskell first with 16,606 votes, Democrat Edward Day second with 15,377 and Knowles third with 11,464. A Bates College account gives Knowles one more vote. Both accounts put her more than 3,600 votes ahead of her own party’s candidate for governor. Even in defeat, Knowles attracted support well beyond the vote for the head of the ticket. [LOCAL_MT_POP_TALLY; LOCAL_MT_POP_BATES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/eugene-guard-knowles-returns-1892.jpg",
+            "width": 1342,
+            "height": 2010,
+            "sourceId": "LOCAL_MT_POP_GUARD",
+            "alt": "Front page of the Daily Eugene Guard with narrow columns of dispatches, including an erroneous report of victory for Knowles.",
+            "caption": "The Oregon report claimed an official count. Its confident wording helps explain why the actual returns matter.",
+            "credit": "Daily Eugene Guard · University of Oregon Libraries, Historic Oregon Newspapers",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-montana-the-winner-hired-his-opponent",
+          "heading": "The winner hired his opponent",
+          "paragraphs": [
+            "Haskell invited Knowles to work as assistant attorney general. The two married in 1895. The next year Montana Populists chose her as a delegate to their national convention in St. Louis. Four years after voters turned her down, she had a voice in choosing her party’s presidential candidate. [LOCAL_MT_POP_LAW; LOCAL_MT_POP_DELEGATE; LOCAL_MT_POP_TALLY]",
+            "Another statewide candidate drew more votes than his Democratic rival. In the 1894 contest for Montana’s single U.S. House seat, Robert Burns Smith received 15,240 votes as a Populist. Democrat Hal Corbett received 10,369. Republican Charles Hartman beat both with 23,140. [LOCAL_MT_POP_HOUSE; LOCAL_MT_POP_SMITH]"
+          ],
+          "image": {
+            "src": "/assets/party-history/anderson-knowles-dispatch-1892.jpg",
+            "width": 1450,
+            "height": 1928,
+            "sourceId": "LOCAL_MT_POP_INTELLIGENCER",
+            "alt": "A column of the Anderson newspaper carries a story headed A Woman for Attorney General among short articles and advertisements.",
+            "caption": "The South Carolina paper printed a report datelined November 12. Knowles entered the office as Haskell’s assistant.",
+            "credit": "Anderson Intelligencer · University of South Carolina Libraries, Historical Newspapers of South Carolina",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-montana-a-different-ticket-for-governor",
+          "heading": "A different ticket for governor",
+          "paragraphs": [
+            "In 1896 Smith ran for governor on the Democratic ticket with Populist support and won. Montana’s register gives his administration the joint label Democrat-Populist and describes how the two organizations backed one candidate. [LOCAL_MT_POP_SMITH; LOCAL_MT_POP_PICTURE]",
+            "The Populists also had legislators of their own. They went from three representatives in the 1893 session to fourteen in 1895. In 1897 the legislature recorded eighteen People’s Party members in the House and three in the Senate. Democrats held 42 of the 68 House seats, enough for a majority even without their allies. [LOCAL_MT_POP_SEATS; LOCAL_MT_POP_GUIDE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/montana-robert-burns-smith-1907.jpg",
+            "width": 267,
+            "height": 422,
+            "sourceId": "LOCAL_MT_POP_PICTURE",
+            "alt": "Robert Burns Smith in a dark jacket and bow tie, his face turned toward the viewer in a printed portrait.",
+            "caption": "Smith led a coalition government from 1897 to 1901 after campaigning for Congress under the Populist label.",
+            "credit": "Rocky Mountain Husbandman, publisher · Montana Horticultural Society proceedings, via Wikimedia Commons · photographer unidentified",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-montana-a-governor-at-the-miners-union-hall",
+          "heading": "A governor at the miners’ union hall",
+          "paragraphs": [
+            "Garnet’s 252 registered voters made it the second-largest precinct in its county in 1898. Smith traveled from Bearmouth for a Democratic rally in the miners’ union hall. Several operators closed their mines so workers could attend. A local driver named Eddie Lannon brought Smith up to town and took him back down after the meeting. [LOCAL_MT_POP_RALLY]",
+            "A letter printed in the Garnet Mining News that October gives another view of the alliance. Its unnamed writer poked fun at the Populists for quarreling with one another and unnerving Democrats. A governor could have the support of both parties while local readers still took pleasure in telling them apart. [LOCAL_MT_POP_MINES; LOCAL_MT_POP_LETTER]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MT_POP_COPPER",
+        "LOCAL_MT_POP_MINES",
+        "LOCAL_MT_POP_LAW",
+        "LOCAL_MT_POP_PORTRAIT",
+        "LOCAL_MT_POP_DELEGATE",
+        "LOCAL_MT_POP_GUARD",
+        "LOCAL_MT_POP_INTELLIGENCER",
+        "LOCAL_MT_POP_TALLY",
+        "LOCAL_MT_POP_BATES",
+        "LOCAL_MT_POP_HOUSE",
+        "LOCAL_MT_POP_SMITH",
+        "LOCAL_MT_POP_PICTURE",
+        "LOCAL_MT_POP_SEATS",
+        "LOCAL_MT_POP_GUIDE",
+        "LOCAL_MT_POP_RALLY",
+        "LOCAL_MT_POP_LETTER"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-peoples-party-of-colorado",
+        "aph-peoples-party-of-idaho"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1901
+      },
+      "coverage": {
+        "stateCodes": [
+          "MT"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-seattle",
+      "title": "People’s Party of Seattle",
+      "aliases": [
+        "Seattle People’s Party of 1886",
+        "Seattle anti-Chinese ticket",
+        "William H. Shoudy",
+        "William Shoudy",
+        "Loyal League of Seattle",
+        "Arthur A. Denny",
+        "Chin Gee Hee",
+        "Seattle municipal election of 1886"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1885–1887 · the expulsion campaign and the contest for mayor",
+      "scopeLabel": "Washington Territory · Seattle and King County",
+      "summary": "In July 1886, Seattle elected a mayor on a ticket that backed the expulsion of Chinese residents. The city returns put just 43 votes between William H. Shoudy and his opponent, Arthur A. Denny.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-seattle-a-deadline-to-leave-seattle",
+          "heading": "A deadline to leave Seattle",
+          "paragraphs": [
+            "Months before anyone voted for mayor, Chinese merchants were trying to get word to Washington, D.C. In October 1885 the Chinese minister forwarded their warning to Secretary of State Thomas F. Bayard. Notices in Seattle papers demanded that Chinese residents leave the territory by November 1. On November 6 the consul in San Francisco telegraphed that new orders to leave Seattle had gone out and people were appealing for protection. [LOCAL_WA_SEA_PP_LEGATION; LOCAL_WA_SEA_PP_PLEA]",
+            "On Sunday, February 7, 1886, groups went door to door and told Chinese residents to pack for the steamer Queen of the Pacific. Wagons took their belongings to Ocean Dock. The Seattle Daily Post-Intelligencer reported that guards kept people there and prevented them from going home. [LOCAL_WA_SEA_PP_PAPER; LOCAL_WA_SEA_PP_DOCK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/seattle-west-shore-wharf-1886.jpg",
+            "width": 766,
+            "height": 400,
+            "sourceId": "LOCAL_WA_SEA_PP_DOCK",
+            "alt": "People carrying bundles gather beside a ship while others look down from the deck in a brown-toned illustration.",
+            "caption": "The West Shore called this scene On the Wharf. The people at the dock had been driven there from their homes.",
+            "credit": "The West Shore · artist unidentified · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-seattle-what-happened-beyond-the-dock",
+          "heading": "What happened beyond the dock",
+          "paragraphs": [
+            "From the Occidental Hotel, Ida Squire watched a group march to court. She recorded that most said they wished to go. That observation needs to be read alongside the newspaper’s account of guards and forced removal. People were being asked about leaving after a mob had already taken them to the waterfront. [LOCAL_WA_SEA_PP_SQUIRE; LOCAL_WA_SEA_PP_PAPER]",
+            "When guards tried to escort the people who had remained ashore back to their homes, a crowd attacked. Deputies fired, fatally wounding one of the attackers. On February 9 President Grover Cleveland ordered the unlawful assemblies in Washington Territory to disperse by six the following evening. [LOCAL_WA_SEA_PP_EVENTS; LOCAL_WA_SEA_PP_ORDER; LOCAL_WA_SEA_PP_STREET; LOCAL_WA_SEA_PP_BYLINE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/seattle-snyder-whiting-1886.jpg",
+            "width": 489,
+            "height": 700,
+            "sourceId": "LOCAL_WA_SEA_PP_STREET",
+            "alt": "Two small scenes show the march under guard and the dock. Below, armed men face a crowd and people lie in the street.",
+            "caption": "Snyder combined several moments in one drawing. The full magazine page credits Whiting, who made sketches in Seattle.",
+            "credit": "W. P. Snyder after sketches by J. F. Whiting · Harper’s Weekly · Museum of History & Industry, 7160, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-seattle-a-merchant-puts-losses-on-the-record",
+          "heading": "A merchant puts losses on the record",
+          "paragraphs": [
+            "Chin Gee Hee saw the business he worked in, Wa Chong Company, lose tenants, customers and contracts. He provided free meals for displaced people. In April he helped merchants and laborers prepare claims so that losses could be presented to officials. [LOCAL_WA_SEA_PP_CHIN; LOCAL_WA_SEA_PP_OFFICE]",
+            "In May the Chinese minister forwarded Bayard a warning from Chin Gee Hee that removing federal troops could expose the remaining residents to another expulsion. That was the question of public safety facing the city as its July election approached. [LOCAL_WA_SEA_PP_CHIN; LOCAL_WA_SEA_PP_RACE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/seattle-chin-gee-hee-curtis.jpg",
+            "width": 768,
+            "height": 606,
+            "sourceId": "LOCAL_WA_SEA_PP_OFFICE",
+            "alt": "Chin Gee Hee sits at a desk by a safe and shelves of papers in the Quong Tuck Company office.",
+            "caption": "Curtis photographed Chin Gee Hee years after he helped Seattle residents document their losses in 1886.",
+            "credit": "Asahel Curtis · University of Washington Libraries, Special Collections, CURTIS 1435 · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-seattle-two-tickets-in-july",
+          "heading": "Two tickets in July",
+          "paragraphs": [
+            "The People’s Party supported driving Chinese residents out of the city. It nominated William H. Shoudy, a longtime Seattle merchant. Supporters of the sheriff organized the Loyal League, opposed expulsion and put forward Arthur A. Denny, one of the city’s founders. [LOCAL_WA_SEA_PP_RACE; LOCAL_WA_SEA_PP_SHOUDY; LOCAL_WA_SEA_PP_DENNY]",
+            "On July 12 the city counted 1,221 votes for Shoudy and 1,178 for Denny, a margin of 43. Cassandra Tate’s later history reports a margin of 41. The figures here follow the city archives, while Tate’s account supplies the party labels and describes an even division of council seats. [LOCAL_063; LOCAL_WA_SEA_PP_RACE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/seattle-william-shoudy.jpg",
+            "width": 260,
+            "height": 329,
+            "sourceId": "LOCAL_WA_SEA_PP_SHOUDY",
+            "alt": "William H. Shoudy, wearing a jacket and a long full beard, looks to one side in a head-and-shoulders portrait.",
+            "caption": "Shoudy won the July election and began his term on August 2. The city lists him under the People’s Party.",
+            "credit": "Seattle Municipal Archives, 12265 · photographer unidentified · Commons credits Cassandra Tate for this copy",
+            "rights": "CC BY-SA 4.0. Unchanged copy. License and attribution at the image source."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-seattle-a-year-in-office",
+          "heading": "A year in office",
+          "paragraphs": [
+            "Shoudy faced a different opponent the next July. Thomas T. Minor defeated him by 705 votes to 623. Seattle’s roster records Minor taking office on August 1, 1887, as a Republican. The returns record votes for individuals, so the smaller totals alone cannot tell us how many voters switched sides. [LOCAL_WA_SEA_PP_TERMS; LOCAL_063]",
+            "The expulsion campaign explains what the party name meant to Seattle voters in 1886. A decade later, the same words on a statewide ballot identified an alliance of Populists, Democrats and Silver Republicans. Its candidate for governor had built his reputation on school finance. [LOCAL_WA_SEA_PP_RACE; LOCAL_WA_POP_FUSION; LOCAL_WA_POP_SCHOOL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/seattle-arthur-denny-taylor.jpg",
+            "width": 960,
+            "height": 1280,
+            "sourceId": "LOCAL_WA_SEA_PP_DENNY",
+            "alt": "Engraved profile of Arthur A. Denny in a dark jacket, with white hair and a long white beard.",
+            "caption": "The Loyal League chose Denny to face Shoudy. This engraving appeared in a volume of Seattle and King County biographies.",
+            "credit": "Henry Taylor, Jr., engraver · Lewis Publishing Company · via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WA_SEA_PP_LEGATION",
+        "LOCAL_WA_SEA_PP_PLEA",
+        "LOCAL_WA_SEA_PP_PAPER",
+        "LOCAL_WA_SEA_PP_DOCK",
+        "LOCAL_WA_SEA_PP_SQUIRE",
+        "LOCAL_WA_SEA_PP_EVENTS",
+        "LOCAL_WA_SEA_PP_ORDER",
+        "LOCAL_WA_SEA_PP_STREET",
+        "LOCAL_WA_SEA_PP_BYLINE",
+        "LOCAL_WA_SEA_PP_CHIN",
+        "LOCAL_WA_SEA_PP_OFFICE",
+        "LOCAL_WA_SEA_PP_RACE",
+        "LOCAL_WA_SEA_PP_SHOUDY",
+        "LOCAL_WA_SEA_PP_DENNY",
+        "LOCAL_063",
+        "LOCAL_WA_SEA_PP_TERMS",
+        "LOCAL_WA_POP_FUSION",
+        "LOCAL_WA_POP_SCHOOL"
+      ],
+      "relatedIds": [
+        "aph-workingmens-party-of-california",
+        "aph-peoples-party-of-washington"
+      ],
+      "timelineYear": 1886,
+      "indexedPeriod": {
+        "from": 1885,
+        "to": 1887
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
         ]
       }
     }

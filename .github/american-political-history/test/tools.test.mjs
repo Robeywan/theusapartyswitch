@@ -127,6 +127,16 @@ test('public plugin tools and transport', async t => {
         ['aph-socialist-party-of-minneapolis', 'socialist-party-of-new-york-city', 'Thomas Van Lear'],
         ['aph-social-democratic-party-of-haverhill', 'socialist-party-of-los-angeles', 'John C. Chase'],
         ['aph-socialist-party-of-texas', 'socialist-party-of-los-angeles', 'Reddin Andrews'],
+        ['aph-peoples-party-of-washington', 'peoples-party-or-populist-party', 'John Rankin Rogers'],
+        ['aph-peoples-party-of-oregon', 'peoples-party-or-populist-party', 'Nathan Pierce'],
+        ['aph-peoples-party-of-idaho', 'silver-republican-party-of-idaho', 'James Gunn'],
+        ['aph-peoples-party-of-montana', 'peoples-party-of-colorado', 'Ella Knowles'],
+        ['aph-peoples-party-of-seattle', 'workingmens-party-of-california', 'William H. Shoudy'],
+        ['aph-peoples-party-of-seattle', 'peoples-party-of-washington', 'William H. Shoudy'],
+        ['aph-peoples-party-of-idaho', 'peoples-party-of-washington', 'James Gunn'],
+        ['aph-peoples-party-of-oregon', 'peoples-party-of-idaho', 'Nathan Pierce'],
+        ['aph-peoples-party-of-oregon', 'peoples-party-of-washington', 'Nathan Pierce'],
+        ['aph-peoples-party-of-montana', 'peoples-party-of-idaho', 'Ella Knowles'],
       ];
       for (const [id, other, candidate] of records) {
         const party = await call('fetch',{id:'party:' + id});
@@ -135,6 +145,25 @@ test('public plugin tools and transport', async t => {
         assert(party.metadata.images.length >= 2 && party.metadata.images.every(img=>img.alt && img.credit && img.rights),id);
         const link = party.metadata.connections.find(c=>c.id==='party:aph-'+other);
         assert(link && link.citations.length >= 2 && link.explanation, id);
+      }
+    });
+    await t.test('People’s Party names resolve by jurisdiction with their own primary evidence', async () => {
+      for (const [place, evidence, detail] of [
+        ['Washington', 'WA_POP_DESKS', /Turner at 70/],
+        ['Oregon', 'OR_POP_BALLOT', /Precinct No\. 1/],
+        ['Idaho', 'ID_POP_DESKS', /desk 10/],
+        ['Montana', 'MT_POP_GUARD', /erroneous report/],
+        ['Seattle', 'WA_SEA_PP_STREET', /dock/],
+      ]) {
+        const id = 'party:aph-peoples-party-of-' + place.toLowerCase();
+        const search = await call('search', {query: 'People’s Party of ' + place});
+        assert.equal(search.results[0].id, id);
+        const record = await call('fetch', {id});
+        const source = atlas + 'atlas/sources/LOCAL_' + evidence + '.html';
+        const item = record.metadata.images.find(image => image.sourceUrl === source);
+        assert(item && item.credit && item.rights && item.caption, place);
+        assert.match(item.alt, detail);
+        assert(record.metadata.sources.some(ref => ref.url === source), place);
       }
     });
     await t.test('sitting presidents, vice presidents and vacancies by year', async () => {

@@ -1143,6 +1143,76 @@
       heading: "A newspaper takes a position",
       text: "In Los Angeles The Coming Victory attacked the interests that its writers thought would profit from the aqueduct. The Rebel in Texas gave a renters’ petition space beside a campaign appeal from Eugene Debs. The two papers made arguments about land and water part of election campaigns.",
       sourceIds: ["LOCAL_TX_SPT_ISSUE","LOCAL_TX_SPT_REBEL","LOCAL_CA_LA_SP_PAPER"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-washington","aph-peoples-party-or-populist-party"],
+      kind: "Party platform",
+      heading: "Who should run the railroads?",
+      text: "The national Omaha platform called for public ownership of the railroads. In Washington a Populist governor also pursued a more immediate change. His bill would have set a freight ceiling and created a commission. His own allies divided over how far to go.",
+      sourceIds: ["APH_AGR12","LOCAL_WA_POP_FREIGHT","LOCAL_WA_POP_RATES"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-oregon","aph-peoples-party-or-populist-party"],
+      kind: "Presidential ticket",
+      heading: "A national campaign in a Medford newspaper",
+      text: "Medford’s Southern Oregon Mail put portraits of James Weaver and James Field below the names of the state’s four prospective electors. One of Oregon’s four electoral votes went to the national People’s Party ticket in 1892.",
+      sourceIds: ["LOCAL_OR_POP_TICKET","APH_AGR49"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-idaho","aph-silver-republican-party-of-idaho"],
+      kind: "Rival candidates",
+      heading: "Two supporters of silver on opposing tickets",
+      text: "In 1896 Populists and Democrats backed James Gunn for Idaho’s House seat. Senator Fred Dubois’s Silver Republicans ran William Borah against him. The dispute appears in the county returns as two separate columns for candidates on the silver side.",
+      sourceIds: ["LOCAL_ID_POP_FUSION","LOCAL_ID_POP_RESULT","LOCAL_ID_SR_DUBOIS"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-montana","aph-peoples-party-of-colorado"],
+      kind: "Voting rights",
+      heading: "Running for office and voting for a candidate",
+      text: "Montana Populists nominated Ella Knowles for attorney general in 1892 when women could not vote for that office. Colorado voters approved equal suffrage in 1893 during Populist governor Davis Waite’s first year in office. The two campaigns show how eligibility for office and eligibility to vote could change at different times.",
+      sourceIds: ["LOCAL_MT_POP_LAW","LOCAL_MT_POP_DELEGATE","LOCAL_CO_POP_GOVERNOR","LOCAL_CO_POP_SUFFRAGE"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-seattle","aph-workingmens-party-of-california"],
+      kind: "Exclusion politics",
+      heading: "Two campaigns to drive Chinese residents out",
+      text: "The Workingmen’s Party of California campaigned against Chinese labor in the 1870s. Seattle’s People’s Party backed expulsion in the mayoral race of 1886. The comparison concerns the use of anti-Chinese organizing in elections. The sources identify separate organizations.",
+      sourceIds: ["LOCAL_WA_SEA_PP_RACE","REF_400","LOCAL_WA_SEA_PP_EVENTS"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-seattle","aph-peoples-party-of-washington"],
+      kind: "Party names",
+      heading: "The same words on two Washington ballots",
+      text: "The People’s Party backed William Shoudy in Seattle after the anti-Chinese violence of 1886. In 1896 the statewide label covered candidates from three organizations. The place, office and date tell us which coalition a voter encountered.",
+      sourceIds: ["LOCAL_WA_SEA_PP_TERMS","LOCAL_WA_SEA_PP_RACE","LOCAL_WA_POP_SEATS","LOCAL_WA_POP_AGREEMENT"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-idaho","aph-peoples-party-of-washington"],
+      kind: "Coalition politics",
+      heading: "A congressional seat could settle or divide an alliance",
+      text: "In Washington in 1896 the offer of a House nomination helped Democrats and Populists reach an agreement that included Silver Republicans. In Idaho the same year, the Silver Republican candidate stayed in the race against the shared Democratic and Populist nominee.",
+      sourceIds: ["LOCAL_ID_POP_RESULT","LOCAL_ID_POP_FUSION","LOCAL_WA_POP_AGREEMENT","LOCAL_WA_POP_FUSION"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-oregon","aph-peoples-party-of-idaho"],
+      kind: "Electoral votes",
+      heading: "Weaver’s votes on either side of the state line",
+      text: "In 1892 the People’s Party won a single presidential elector in Oregon and all three in Idaho. The Medford ticket lists the people seeking the job. Idaho’s county table measures popular votes, while the National Archives table counts the votes cast by electors.",
+      sourceIds: ["LOCAL_OR_POP_TICKET","APH_AGR49","LOCAL_ID_POP_COUNTIES"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-oregon","aph-peoples-party-of-washington"],
+      kind: "State legislatures",
+      heading: "The power to organize a legislature",
+      text: "Washington’s allies used their 1896 victory to send George Turner to the U.S. Senate. In Oregon the following winter, U’Ren and the Populists helped keep the House from organizing at all. Legislators in both states held a power voters would later exercise directly, choosing U.S. senators.",
+      sourceIds: ["LOCAL_OR_POP_HOUSE","LOCAL_OR_POP_UREN","LOCAL_WA_POP_FUSION"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-montana","aph-peoples-party-of-idaho"],
+      kind: "Mining policy",
+      heading: "Mining in the statehouse and in Congress",
+      text: "Montana Populists campaigned to make mines safer. In Congress, Charles Hartman, who had defeated Montana Populist Robert Smith, served on the same mining committee as Idaho Populist James Gunn. That committee received Idaho’s request for a federal mining secretary.",
+      sourceIds: ["LOCAL_MT_POP_COPPER","LOCAL_MT_POP_HOUSE","LOCAL_ID_POP_COMMITTEE","LOCAL_ID_POP_MEMORIAL"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));
