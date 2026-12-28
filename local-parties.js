@@ -5629,6 +5629,710 @@
       "profiles": [
         "United Labor Party of Chicago"
       ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_CONVENTION",
+      "title": "The Illinois Liberty and Free Soil parties, Chicago convention, pp. 148–149",
+      "publisher": "Norman Dwight Harris · 1906 edition via Wikimedia Commons",
+      "kind": "State history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/History_of_negro_slavery_in_Illinois_and_of_the_slavery_agitation_in_that_state_.._%28IA_historyofnegrosl00harr%29.pdf#page=180",
+      "description": "Identifies the Chicago delegates, the 1842 platform and the financing of the Western Citizen. The notes point to contemporary press accounts.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_PAPER",
+      "title": "Western Citizen, Chicago, 1842–1852, OCLC 08814479",
+      "publisher": "University of Illinois · Illinois Newspaper Project",
+      "kind": "Newspaper archive guide",
+      "url": "https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=08814479",
+      "description": "The directory identifies the paper, lists the surviving issues and links to digitized copies. Holdings have gaps.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_OFFICE",
+      "title": "Directory of the City of Chicago for 1843, newspapers, p. 10",
+      "publisher": "Robert Fergus · Fergus Historical Series 28, 1896 edition",
+      "kind": "City directory",
+      "url": "https://www.rfrajola.com/City/Chicago%201843.pdf#page=12",
+      "description": "The list of publications gives the day, editors and Lake Street office of the Western Citizen. Fergus compiled this retrospective directory in the nineteenth century.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_EASTMAN",
+      "title": "Zebina Eastman, portrait published in 1904",
+      "publisher": "Norman Dwight Harris, author · Wikimedia Commons",
+      "kind": "Book portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AZebina_Eastman_%281815%E2%80%931883%29.png",
+      "description": "Likeness of the antislavery editor published between pages 124 and 125 of Harris’s Illinois history. The portrait maker is unidentified.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_PLEDGE",
+      "title": "Liberty associations and Chicago’s municipal election, pp. 153–154",
+      "publisher": "Norman Dwight Harris · 1906 edition via Wikimedia Commons",
+      "kind": "Election history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/History_of_negro_slavery_in_Illinois_and_of_the_slavery_agitation_in_that_state_.._%28IA_historyofnegrosl00harr%29.pdf#page=185",
+      "description": "Describes the local membership pledge and credits the Liberty ticket with an aldermanic victory. The footnotes cite the Western Citizen.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_GARRETT",
+      "title": "Augustus Garrett, mayoral elections of 1843, 1844 and 1845",
+      "publisher": "Chicago Public Library · Chicago’s Mayors",
+      "kind": "Municipal election record",
+      "url": "https://www.chipublib.org/mayor-augustus-garrett-biography/",
+      "description": "Names Henry Smith as the Liberty candidate and distinguishes the invalidated March 1844 result from Garrett’s two terms.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_WARD",
+      "title": "Directory of the City of Chicago for 1843, Ira Miltimore, p. 77",
+      "publisher": "Robert Fergus · Fergus Historical Series 28, 1896 edition",
+      "kind": "City directory",
+      "url": "https://www.rfrajola.com/City/Chicago%201843.pdf#page=79",
+      "description": "Records the spelling of Miltimore’s name, his trade and his ward in the year before the Liberty victory.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_MAP",
+      "title": "Map of Chicago and Vicinity, 1849",
+      "publisher": "Rees & Rucker and William Clogher · Chicago Historical Society via Wikimedia Commons",
+      "kind": "City map",
+      "url": "https://commons.wikimedia.org/wiki/File%3A1849_Rees_%26_Rucker_Map_of_Chicago_and_Vicinity.jpg",
+      "description": "A view of Chicago’s streets, river branches and lakeshore shortly after the municipal campaigns. It gives geographical context without reporting votes.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_BUST",
+      "title": "Philo Carpenter bust, image 0006407",
+      "publisher": "University of Illinois Archives · Lorado Taft collection",
+      "kind": "Archival catalog",
+      "url": "https://archon.library.illinois.edu/archives/index.php?id=7818&p=digitallibrary%2Fdigitalcontent",
+      "description": "Identifies Carpenter’s occupation and abolitionism in the record for Lorado Taft’s bust.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_CHAPIN",
+      "title": "John Putnam Chapin, Chicago election of March 3, 1846",
+      "publisher": "Chicago Public Library · Chicago’s Mayors",
+      "kind": "Municipal election record",
+      "url": "https://www.chipublib.org/mayor-john-putnam-chapin-biography/",
+      "description": "Records the Whig victory over Liberty candidate Philo Carpenter and Democrat Charles Follansbee.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_CURTISS",
+      "title": "James Curtiss, Chicago election of March 2, 1847",
+      "publisher": "Chicago Public Library · Chicago’s Mayors",
+      "kind": "Municipal election record",
+      "url": "https://www.chipublib.org/mayor-james-curtiss-biography/",
+      "description": "Identifies Carpenter’s second run and the rival Democratic and Whig candidates.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_CARPENTER",
+      "title": "Philo Carpenter, portrait from an 1888 memorial sketch",
+      "publisher": "H. D. Hull & Sons · Wikimedia Commons",
+      "kind": "Engraving",
+      "url": "https://commons.wikimedia.org/wiki/File:Philo_Carpenter_p1888.png",
+      "description": "Published likeness of the Chicago organizer named in the 1846 and 1847 city election records.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_HALL",
+      "title": "The Chicago Liberty Association’s campaign hall, p. 158",
+      "publisher": "Norman Dwight Harris · 1906 edition via Wikimedia Commons",
+      "kind": "Campaign history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/History_of_negro_slavery_in_Illinois_and_of_the_slavery_agitation_in_that_state_.._%28IA_historyofnegrosl00harr%29.pdf#page=190",
+      "description": "Identifies the meeting hall and the musicians and cites spring 1846 issues of the Western Citizen.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_LIB_CHANGE",
+      "title": "Illinois Liberty organizers and the 1848 elections, pp. 174–176",
+      "publisher": "Norman Dwight Harris · 1906 edition via Wikimedia Commons",
+      "kind": "Political history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/History_of_negro_slavery_in_Illinois_and_of_the_slavery_agitation_in_that_state_.._%28IA_historyofnegrosl00harr%29.pdf#page=206",
+      "description": "Describes the uneven transfer of organizers and voters into the broader Free Soil movement.",
+      "profiles": [
+        "Liberty Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_PARK",
+      "title": "The Election of 1848, Free Soil, Free Labor, Free Men",
+      "publisher": "Martin Van Buren National Historic Site · National Park Service",
+      "kind": "Historical essay",
+      "url": "https://www.nps.gov/mava/learn/historyculture/the-election-of-1848-free-soil-free-labor-free-men.htm",
+      "description": "Traces the New York dispute over canal spending, the annexation of Texas and slavery in the territories. It also weighs possible reasons for Van Buren’s candidacy.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_CAM",
+      "title": "C. C. Cambreleng, historical marker B-36",
+      "publisher": "North Carolina Department of Natural and Cultural Resources",
+      "kind": "Biographical study",
+      "url": "https://www.dncr.nc.gov/blog/2023/12/05/c-c-cambreleng-b-36",
+      "description": "Follows Cambreleng’s role among New York Barnburners and his return to the Democrats in 1852.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_SMOKE",
+      "title": "Smoking Him Out, 1848, cph.3a40411",
+      "publisher": "Nathaniel Currier · Library of Congress via Wikimedia Commons",
+      "kind": "Political cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File:Smoking_him_out.jpg",
+      "description": "A burning barn gives visual form to the faction’s nickname. The catalog identifies Martin and John Van Buren in the satire.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_RIVAL",
+      "title": "National Party Platforms, Democratic convention of 1848, pp. 104–105",
+      "publisher": "Walter W. Spooner · History of the State of New York, 1922",
+      "kind": "Convention history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/History_of_the_state_of_New_York%2C_political_and_governmental%3B_%28IA_historyofstateof06smitiala%29.pdf#page=118",
+      "description": "Describes the two New York delegations and the proposal to seat them equally. The account continues on printed page 105 after the plates.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_GILPINS",
+      "title": "The Modern Gilpins, 1848, cph.3a19493",
+      "publisher": "John L. Magee · Library of Congress via Wikimedia Commons",
+      "kind": "Political cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File:The_modern_Gilpins.jpg",
+      "description": "A print about rival Democrats before the national convention plays on the familiar comic figure of a rider who loses control of his mount.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_JOHN",
+      "title": "John Van Buren",
+      "publisher": "Martin Van Buren National Historic Site · National Park Service",
+      "kind": "Biographical essay",
+      "url": "https://www.nps.gov/mava/learn/historyculture/john-van-buren.htm",
+      "description": "Identifies John’s leadership among the Barnburners and his part in persuading his father to run.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_TICKETS",
+      "title": "National Party Platforms, Utica and Buffalo nominations, pp. 113–114",
+      "publisher": "Walter W. Spooner · History of the State of New York, 1922",
+      "kind": "Convention record",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/History_of_the_state_of_New_York%2C_political_and_governmental%3B_%28IA_historyofstateof06smitiala%29.pdf#page=129",
+      "description": "Gives the two slates in sequence, notes Henry Dodge’s decision and prints the Buffalo platform.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_BANNER",
+      "title": "Grand Democratic Free Soil Banner, 1848, cph.3b50339",
+      "publisher": "Nathaniel Currier · Library of Congress via Wikimedia Commons",
+      "kind": "Campaign lithograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFree_Soil_Party.jpg",
+      "description": "Pairs Van Buren and Charles Francis Adams under the same heading. The illustration includes the names of both nominees.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_STATE",
+      "title": "A Political History of the State of New York, vol. II, pp. 138–144 and note 103",
+      "publisher": "DeAlva Stanwood Alexander · Project Gutenberg",
+      "kind": "State election history",
+      "url": "https://www.gutenberg.org/files/22591/22591-h/22591-h.htm#vol2Page_ii.139",
+      "description": "The account identifies the Dix and Gates ticket, compares presidential returns and cites the state Civil List for the governor’s vote.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_BARN_DIX",
+      "title": "John A. Dix in civilian dress, Library of Congress item 2004663928",
+      "publisher": "Mathew Brady · Library of Congress via Wikimedia Commons",
+      "kind": "Portrait photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:John_A._Dix,_half-length_portrait,_three-quarters_to_the_left,_in_civilian_dress,_with_long_hair_Trim.jpg",
+      "description": "A portrait of the New Yorker who headed the Free Soil state ticket. The catalog gives a range of 1844–60.",
+      "profiles": [
+        "Barnburner Democrats of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_WORCESTER",
+      "title": "Union among Men of All Parties, Worcester, June 28, 1848",
+      "publisher": "Charles Sumner · Complete Works, vol. II, Project Gutenberg",
+      "kind": "Convention speech",
+      "url": "https://www.gutenberg.org/files/45473/45473-h/45473-h.htm#UNION_AMONG_MEN_OF_ALL_PARTIES_AGAINST_THE_SLAVE_POWER_AND_THE",
+      "description": "Sumner’s appeal for cooperation across party lines and the accompanying account explain the break with the presidential nominees.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_HOAR",
+      "title": "Autobiography of Seventy Years, the call to Worcester",
+      "publisher": "George F. Hoar · Project Gutenberg",
+      "kind": "Political memoir",
+      "url": "https://www.gutenberg.org/cache/epub/19548/pg19548.html#id00171",
+      "description": "Hoar describes Samuel Hoar’s chairmanship and the choice of delegates to the Buffalo convention.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_ADAMS",
+      "title": "C. F. Adams, Warren, Library of Congress item 2013651550",
+      "publisher": "George Kendall Warren · Library of Congress via Wikimedia Commons",
+      "kind": "Portrait photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:C._F._Adams_-_Warren._LCCN2013651550_(cropped_closein_3x4).jpg",
+      "description": "A later portrait of the Massachusetts politician who chaired the 1848 Buffalo convention and joined the ticket.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_ADDRESS",
+      "title": "The Free-Soil Party Explained and Vindicated, September 12, 1849",
+      "publisher": "Massachusetts Free Soil convention · Charles Sumner, Complete Works, vol. III",
+      "kind": "Party address",
+      "url": "https://www.gutenberg.org/files/45637/old/45637-h/45637-h.htm#THE_FREE-SOIL_PARTY_EXPLAINED_AND",
+      "description": "Records the county committee and the Worcester convention’s adoption of a statement distinguishing its central antislavery demands from other reforms.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_HALL",
+      "title": "Our Immediate Antislavery Duties, Boston, November 6, 1850",
+      "publisher": "Charles Sumner · Complete Works, vol. III, Project Gutenberg",
+      "kind": "Campaign speech",
+      "url": "https://www.gutenberg.org/files/45637/old/45637-h/45637-h.htm#OUR_IMMEDIATE_ANTISLAVERY_DUTIES",
+      "description": "The Faneuil Hall text records demands for repeal of the Fugitive Slave Act and congressional action in the District of Columbia and the territories.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_WATER",
+      "title": "Faneuil Hall, from the water",
+      "publisher": "Boston Public Library · Digital Public Library of America via Wikimedia Commons",
+      "kind": "Engraving",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFaneuil_Hall%2C_from_the_water_-_DPLA_-_a0cad3000cb974369af4814cd2ced194.jpg",
+      "description": "The catalog credits E. Prentis and A. L. Dick and identifies a view after William Henry Bartlett. The harbor view provides setting for the meeting.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_MEMOIR",
+      "title": "Reminiscences of Sixty Years in Public Affairs, vol. I, the coalition",
+      "publisher": "George S. Boutwell · Project Gutenberg",
+      "kind": "Participant memoir",
+      "url": "https://www.gutenberg.org/cache/epub/19828/pg19828.html#id00327",
+      "description": "The Democratic candidate describes the 1849 and 1850 contests and which party chose each official. His recollection distinguishes local election agreements from legislative decisions.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_GOV",
+      "title": "George Sewall Boutwell, governor of Massachusetts",
+      "publisher": "National Governors Association",
+      "kind": "Biographical reference",
+      "url": "https://www.nga.org/governor/george-sewall-boutwell/",
+      "description": "Provides the dates of Boutwell’s two terms and background on his later Republican career. His memoir identifies his affiliation in the coalition.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_PLATE",
+      "title": "George Sewall Boutwell, about 1851",
+      "publisher": "Southworth & Hawes · restored by Beao, Wikimedia Commons",
+      "kind": "Restored photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Sewall_Boutwell_by_Southworth_&_Hawes,_c1851_restored.png",
+      "description": "This version of the portrait credits the original Boston studio and identifies the digital restoration.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_BALLOT",
+      "title": "Acceptance of the Office of Senator of the United States, May 14, 1851",
+      "publisher": "Charles Sumner · Complete Works, vol. III, Project Gutenberg",
+      "kind": "Letter and election account",
+      "url": "https://www.gutenberg.org/files/45637/old/45637-h/45637-h.htm#ACCEPTANCE_OF_THE_OFFICE_OF_SENATOR_OF_THE_UNITED_STATES",
+      "description": "The account preceding Sumner’s letter gives the final ballot and the envelope rule. His letter gives the dates when each chamber elected him.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_JULY",
+      "title": "Union against the Sectionalism of Slavery, July 6, 1852",
+      "publisher": "Charles Sumner · Complete Works, vol. III, Project Gutenberg",
+      "kind": "Convention letter",
+      "url": "https://www.gutenberg.org/files/45637/old/45637-h/45637-h.htm#UNION_AGAINST_THE_SECTIONALISM_OF_SLAVERY",
+      "description": "The editorial introduction lists Stephen C. Phillips as president of the Worcester convention that received Sumner’s letter.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_MA_FS_PHOTO",
+      "title": "Charles Sumner, glass negative cwpbh.00477",
+      "publisher": "Brady-Handy Photograph Collection · Library of Congress via Wikimedia Commons",
+      "kind": "Photographic portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Sumner_Brady-Handy.jpg",
+      "description": "A later view of the Massachusetts senator, cataloged between 1860 and 1875.",
+      "profiles": [
+        "Free Soil Party of Massachusetts"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_TRUE",
+      "title": "Daily True Democrat, Cleveland",
+      "publisher": "Case Western Reserve University · Encyclopedia of Cleveland History",
+      "kind": "Newspaper history",
+      "url": "https://case.edu/ech/articles/d/daily-true-democrat",
+      "description": "Traces the paper from its beginnings among antislavery Whigs to its support for Van Buren and later work as Cleveland’s official paper.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_BOLTON",
+      "title": "Thomas Bolton",
+      "publisher": "Case Western Reserve University · Encyclopedia of Cleveland History",
+      "kind": "Biographical reference",
+      "url": "https://case.edu/ech/articles/b/bolton-thomas",
+      "description": "Records Bolton’s departure from the Democrats, his Free Soil activity and his later role in Republican organizing.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_CITY",
+      "title": "Cleveland, 1853, seen from Ohio City",
+      "publisher": "John William Hill · Cleveland Public Library via DPLA and Wikimedia Commons",
+      "kind": "City view",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACleveland%2C_1853_-_DPLA_-_2b1e8d8d2e48334e8a6e02a36fa36987.jpg",
+      "description": "A view across the Cuyahoga toward the commercial center of Cleveland, showing the river and the developing street grid.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_LETTER",
+      "title": "Salmon P. Chase to Norton Strange Townshend, January 23, 1849",
+      "publisher": "William L. Clements Library · University of Michigan",
+      "kind": "Political correspondence",
+      "url": "https://clements.umich.edu/exhibit/townshend/salmon-chase/chase-letter-1849-01-23/",
+      "description": "Chase discusses the contested Hamilton County seats, the limits of working with Taylor supporters and his own prospects for the Senate.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_TOWN",
+      "title": "Norton Strange Townshend of Ohio",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/T/TOWNSHEND%2C-Norton-Strange-%28T000338%29/",
+      "description": "Documents Townshend’s medical career, service in the Ohio House in 1848 and 1849 and subsequent election to Congress as a Democrat.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_PORTRAIT",
+      "title": "Norton Strange Townshend, portrait",
+      "publisher": "William L. Clements Library · University of Michigan via Wikimedia Commons",
+      "kind": "Historical portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Norton_Strange_Townshend.jpg",
+      "description": "The file traces the likeness to the Clements Library exhibit. The maker and precise date are unknown.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_REPEAL",
+      "title": "The Color Line in Ohio, chapter III, pp. 38–40",
+      "publisher": "Frank U. Quillin · University of Michigan dissertation, 1913, via Wikimedia Commons",
+      "kind": "Legislative history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_color_line_in_Ohio%3B_a_history_of_race_prejudice_in_a_typical_northern_state_%28IA_colorlineohio00quilrich%29.pdf#page=56",
+      "description": "Reconstructs the proposals to Whigs and Democrats and identifies the officials at stake. The historical account uses variant spellings of Townshend’s name.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_LAW",
+      "title": "The Color Line in Ohio, chapter III, pp. 36–37",
+      "publisher": "Frank U. Quillin · University of Michigan dissertation, 1913, via Wikimedia Commons",
+      "kind": "Statutory history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_color_line_in_Ohio%3B_a_history_of_race_prejudice_in_a_typical_northern_state_%28IA_colorlineohio00quilrich%29.pdf#page=54",
+      "description": "Quotes the repeal provisions and identifies the civil rights that the changes still left out of reach.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_BLACK",
+      "title": "Black Laws in Ohio and Cleveland",
+      "publisher": "Case Western Reserve University · Encyclopedia of Cleveland History",
+      "kind": "Legal history",
+      "url": "https://case.edu/ech/articles/b/black-laws",
+      "description": "Explains the bond and registration rules and the role of local petition campaigns in seeking repeal.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_CHASE",
+      "title": "Salmon P. Chase, about 1850–55",
+      "publisher": "Jesse Harrison Whitehurst · Chicago History Museum image via Wikimedia Commons",
+      "kind": "Portrait photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Salmon_Portland_Chase_circa_1850-1855.jpg",
+      "description": "A photographic portrait from the period of Chase’s first term in the Senate.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_WADE",
+      "title": "Edward Wade of Cleveland",
+      "publisher": "Case Western Reserve University · Encyclopedia of Cleveland History",
+      "kind": "Biographical reference",
+      "url": "https://case.edu/ech/articles/w/wade-edward",
+      "description": "Follows Wade from the county antislavery society and Liberty organizing into the House of Representatives.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_OH_FS_PRINT",
+      "title": "Edward Wade, Representative from Ohio, 35th Congress, 1859",
+      "publisher": "Julian Vannerson · Library of Congress via Wikimedia Commons",
+      "kind": "Salted paper photograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AEdward_Wade%2C_Representative_from_Ohio%2C_Thirty-fifth_Congress%2C_half-length_portrait_LCCN2010649350.jpg",
+      "description": "The Library of Congress catalogs this album portrait as item 2010649350. It shows Wade during a later Congress.",
+      "profiles": [
+        "Free Soil Party of Ohio"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_COUNTY",
+      "title": "Milwaukee County Free Soil convention, September 23, 1848, p. 152",
+      "publisher": "James S. Buck · Milwaukee under the Charter, vol. III, 1884",
+      "kind": "Reprinted proceedings",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pioneer_history_of_Milwaukee_%28IA_cu31924070693951%29.pdf#page=166",
+      "description": "The minutes name a chair, a secretary, the delegates and a five-member county committee. They direct delegates to arrange substitutes if necessary.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_SLATE",
+      "title": "Milwaukee County nominations and November returns, p. 153",
+      "publisher": "James S. Buck · Milwaukee under the Charter, vol. III, 1884",
+      "kind": "Election record",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pioneer_history_of_Milwaukee_%28IA_cu31924070693951%29.pdf#page=167",
+      "description": "The closing minutes and accompanying lists distinguish the county candidates from the officeholders elected in November.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_COUNTYMAP",
+      "title": "Map of the County of Milwaukee, Wisconsin, 1858",
+      "publisher": "Henry Francis Walling · Library of Congress via Wikimedia Commons",
+      "kind": "County map",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMap_of_the_county_of_Milwaukee%2C_Wisconsin_LOC_2012593643.jpg",
+      "description": "The county and its urban center appear side by side on this later map, Library of Congress item 2012593643.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_HOUSE",
+      "title": "Charles Durkee of Wisconsin",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/12539",
+      "description": "Traces Durkee’s work at Southport, his two Free Soil terms and his subsequent election to the Senate as a Republican.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_DISTRICT",
+      "title": "Wisconsin Blue Book, 2019–2020, historical lists, p. 510",
+      "publisher": "Wisconsin Legislative Reference Bureau · Wisconsin Digital Archives",
+      "kind": "Congressional roster",
+      "url": "https://www.wistatedocuments.org/digital/api/collection/p267601coll4/id/25123/download#page=36",
+      "description": "The entry for Durkee gives his affiliation, district, dates of service and home city.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_DURKEE",
+      "title": "Charles Durkee, congressional portrait, cwpbh.02096",
+      "publisher": "Library of Congress · via Wikimedia Commons",
+      "kind": "Portrait photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Durkee.jpg",
+      "description": "The cataloged portrait shows the representative and senator from Wisconsin. The file gives no individual photographer or exact sitting date.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_NEWS",
+      "title": "Southport Telegraph, October 26, 1849, front page",
+      "publisher": "Southport Telegraph · Library of Congress, Chronicling America",
+      "kind": "Campaign address",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/whi/batch_whi_dynamite_ver01/data/sn85040303/00514151337/1849102601/0485.pdf#page=1",
+      "description": "A communication to Wisconsin voters presents Warren Chase and Edward D. Holton and defends the choices made in the state campaign.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_HISTORY",
+      "title": "The History of Waukesha County, political conventions of 1849",
+      "publisher": "Western Historical Company · transcription hosted by LDS Genealogy",
+      "kind": "County history",
+      "url": "https://ldsgenealogy.com/WI/books/The-History-of-Waukesha-County-Wisconsin-Containing-an-account-of-its-settlement-growth-development-and-resources-an-extensive-and-minute-sketch-of-its-cities-towns-and-villages-etc-part-94.htm",
+      "description": "Recounts contention over nominations and the use of the Free Democratic name as well as Free Soil.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_RETURNS",
+      "title": "Wisconsin Blue Book, 2019–2020, gubernatorial results, p. 476",
+      "publisher": "Wisconsin Legislative Reference Bureau · Wisconsin Digital Archives",
+      "kind": "Election returns",
+      "url": "https://www.wistatedocuments.org/digital/api/collection/p267601coll4/id/25123/download#page=2",
+      "description": "Gives the totals for Nelson Dewey, Alexander Collins and Warren Chase and uses the independent code for Chase.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_STATE",
+      "title": "A New Map of the State of Wisconsin, 1852",
+      "publisher": "Thomas, Cowperthwait & Co. · Library of Congress via Wikimedia Commons",
+      "kind": "State map",
+      "url": "https://commons.wikimedia.org/wiki/File%3AA_new_map_of_the_state_of_Wisconsin._LOC_2012593317.jpg",
+      "description": "The printed map, item 2012593317, shows the southeastern counties and lakeshore communities where Free Soil papers circulated.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_EDITORS",
+      "title": "The Wisconsin Press and Slavery, pp. 425–426",
+      "publisher": "Kate Everest Levi · Wisconsin Magazine of History, July 1926",
+      "kind": "Newspaper history",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Wisconsin_Magazine_of_History%2C_Volume_9%2C_Number_4.pdf#page=59",
+      "description": "Identifies Sherman Booth’s role at Buffalo and the Wisconsin newspapers that supported the Free Soil platform.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_TITLES",
+      "title": "Guide to Wisconsin Newspapers, Wisconsin Free Democrat entry",
+      "publisher": "Wisconsin Historical Society · newspaper collections",
+      "kind": "Newspaper catalog",
+      "url": "https://cdn.wisconsinhistory.org/cdm/Guide%20to%20Wisconsin%20Newspapers%20May2025%201.pdf#page=209",
+      "description": "Traces the weekly through its American Freeman and Wisconsin Freeman titles, including the changes in 1848.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_BOOTH",
+      "title": "Sherman Booth, portrait",
+      "publisher": "Wisconsin Historical Society · via Wikimedia Commons",
+      "kind": "Historical portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:Sherman_Booth.png",
+      "description": "A likeness of the newspaper editor. The file gives a date before 1904 and identifies no photographer.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_GLOVER",
+      "title": "Joshua Glover",
+      "publisher": "Encyclopedia of Milwaukee · University of Wisconsin–Milwaukee",
+      "kind": "Local history",
+      "url": "https://emke.uwm.edu/entry/joshua-glover/",
+      "description": "Follows Glover from the Racine area to the county jail, the rescue in Milwaukee, his escape to Canada and the case against Booth.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_RIPON",
+      "title": "The Antislavery Movement in Milwaukee and Vicinity, 1842–1860, pp. 41–42",
+      "publisher": "William James Maher · Marquette University, 1954",
+      "kind": "Historical study",
+      "url": "https://www.marquette.edu/library/theses/already_uploaded_to_IR/maher_w_1954.pdf#page=44",
+      "description": "Describes cross-party organizing at Ripon and Milwaukee editors’ opposition to the Kansas–Nebraska bill.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_FS_CITY",
+      "title": "Milwaukee, Wisconsin, lakeshore panorama, 1854",
+      "publisher": "George J. Robertson and David William Moody · Library of Congress via Wikimedia Commons",
+      "kind": "Lithograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMilwaukee_1858.jpg",
+      "description": "The catalog dates the print to 1854 despite the later year in the file name. Library of Congress map identifier g4124m.pm010443.",
+      "profiles": [
+        "Free Soil Party of Wisconsin"
+      ]
     }
   ];
   const additions = [
@@ -11787,6 +12491,641 @@
       "coverage": {
         "stateCodes": [
           "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-liberty-party-of-chicago",
+      "title": "Liberty Party of Chicago",
+      "aliases": [
+        "Chicago Liberty Association",
+        "Chicago Liberty ticket",
+        "Chicago abolitionists",
+        "Zebina Eastman",
+        "Ira Miltimore",
+        "Ira Miltmore",
+        "Philo Carpenter",
+        "Western Citizen"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1842–1848 · organizing and city tickets",
+      "scopeLabel": "Illinois · Chicago and Cook County",
+      "summary": "Chicago abolitionists sold five-dollar shares to start a newspaper, won a Third Ward council seat and ran a pharmacist for mayor. Their meetings filled a rented hall with speakers, a choir and a brass band.",
+      "sections": [
+        {
+          "id": "aph-liberty-party-of-chicago-five-dollars-a-share",
+          "heading": "Five dollars a share",
+          "paragraphs": [
+            "In May 1842 106 delegates met in Chicago to organize the Liberty campaign in Illinois. They adopted the national party’s stand against slavery and added a state demand to repeal the Black Laws, restrictions that Illinois imposed on free Black residents. Chicago’s delegation included two future mayoral candidates, Henry Smith and Philo Carpenter. [LOCAL_IL_CHI_LIB_CONVENTION; LOCAL_IL_CHI_LIB_GARRETT; LOCAL_IL_CHI_LIB_CHAPIN]",
+            "The convention wanted a Chicago newspaper and set out to sell $1,000 in shares at $5 each. Subscribers pledged $800. Only $500 came in. Editor Zebina Eastman started the Western Citizen with a list of 400 subscribers inherited from an earlier abolitionist paper. By the end of the first year the circulation had reached a thousand. [LOCAL_IL_CHI_LIB_CONVENTION; LOCAL_IL_CHI_LIB_PAPER; LOCAL_IL_CHI_LIB_EASTMAN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-liberty-eastman.jpg",
+            "width": 654,
+            "height": 820,
+            "sourceId": "LOCAL_IL_CHI_LIB_EASTMAN",
+            "alt": "Portrait of Western Citizen editor Zebina Eastman with a full dark beard and a bow tie.",
+            "caption": "Zebina Eastman edited the Chicago paper that carried Liberty notices and reported the results of local campaigns.",
+            "credit": "Portrait maker unidentified · Norman Dwight Harris, Illinois history, plate after p. 124, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberty-party-of-chicago-a-thursday-paper-and-a-promise",
+          "heading": "A Thursday paper and a promise",
+          "paragraphs": [
+            "Robert Fergus’s directory for 1843 puts the Western Citizen at 124 Lake Street and lists Eastman and Asa B. Brown as editors. Readers could expect it on Thursdays. An aspiring political party now had a regular way to reach people between elections. [LOCAL_IL_CHI_LIB_OFFICE; LOCAL_IL_CHI_LIB_PAPER]",
+            "In October a Chicago association tried to turn that readership into a dependable vote. Members pledged to withhold support from slaveholders and defenders of slavery and to urge their neighbors to do the same. The plan called for quarterly meetings and money for the state campaign. [LOCAL_IL_CHI_LIB_PLEDGE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-liberty-newspaper-directory.jpg",
+            "width": 1420,
+            "height": 2010,
+            "sourceId": "LOCAL_IL_CHI_LIB_OFFICE",
+            "alt": "Chicago directory page listing newspapers, including the Western Citizen on Thursdays at 124 Lake Street.",
+            "caption": "Look for the Western Citizen among the city’s newspapers. Robert Fergus reconstructed the 1843 directory decades later.",
+            "credit": "Robert Fergus, compiler · Fergus Printing Company, Chicago, p. 10, scan hosted by Richard Frajola",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberty-party-of-chicago-a-victory-in-the-third-ward",
+          "heading": "A victory in the Third Ward",
+          "paragraphs": [
+            "Henry Smith ran for mayor in 1843, 1844 and 1845. The Chicago Public Library flags the March 1844 mayoral election as invalidated. The result that mattered most to the Liberty organizers that spring came further down the ticket. [LOCAL_IL_CHI_LIB_GARRETT; LOCAL_IL_CHI_LIB_PLEDGE]",
+            "Historian Norman Dwight Harris credits the party with electing Ira Miltimore alderman in the Third Ward. Harris spells the surname Miltmore. The city directory lists Miltimore as a millwright and machinist in that ward. A neighborhood victory put an abolitionist on the council even while the mayor’s office remained out of reach. [LOCAL_IL_CHI_LIB_PLEDGE; LOCAL_IL_CHI_LIB_WARD; LOCAL_IL_CHI_LIB_MAP]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-liberty-rees-rucker-1849.jpg",
+            "width": 960,
+            "height": 1274,
+            "sourceId": "LOCAL_IL_CHI_LIB_MAP",
+            "alt": "Street grid of Chicago beside Lake Michigan, crossed by the branching Chicago River, with outlying land divided into larger plots.",
+            "caption": "Rees & Rucker mapped Chicago in 1849. The map shows the city just after the Liberty campaigns and contains no election returns.",
+            "credit": "Rees & Rucker, compilers · William Clogher, artist · Chicago Historical Society via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-liberty-party-of-chicago-the-pharmacist-and-the-brass-band",
+          "heading": "The pharmacist and the brass band",
+          "paragraphs": [
+            "Philo Carpenter, a pharmacist and abolitionist, took the Liberty nomination in 1846. Whig John Putnam Chapin won that March. During the wider campaign that year, the Chicago Liberty Association rented the City Saloon at Lake and Clark for six months. Speakers shared the hall with the Liberty Choir and the Chicago Brass Band. [LOCAL_IL_CHI_LIB_BUST; LOCAL_IL_CHI_LIB_CHAPIN; LOCAL_IL_CHI_LIB_HALL; LOCAL_IL_CHI_LIB_CARPENTER]",
+            "Carpenter tried again in March 1847. This time a Democrat, James Curtiss, won. The following year many Illinois Liberty activists joined the wider Free Soil campaign against slavery’s expansion. Harris records how slowly a new organization took shape once voters returned to familiar party loyalties in state races. [LOCAL_IL_CHI_LIB_CURTISS; LOCAL_IL_CHI_LIB_CHANGE; APH_EAR18]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-liberty-carpenter-engraving.jpg",
+            "width": 1434,
+            "height": 1744,
+            "sourceId": "LOCAL_IL_CHI_LIB_CARPENTER",
+            "alt": "Engraved bust of Philo Carpenter with white hair, dark coat and bow tie against fine horizontal shading.",
+            "caption": "Philo Carpenter took part in the Chicago convention, then ran twice for mayor on the Liberty ticket.",
+            "credit": "H. D. Hull & Sons, engravers · 1888 memorial sketch of Philo Carpenter, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IL_CHI_LIB_CONVENTION",
+        "LOCAL_IL_CHI_LIB_GARRETT",
+        "LOCAL_IL_CHI_LIB_CHAPIN",
+        "LOCAL_IL_CHI_LIB_PAPER",
+        "LOCAL_IL_CHI_LIB_EASTMAN",
+        "LOCAL_IL_CHI_LIB_OFFICE",
+        "LOCAL_IL_CHI_LIB_PLEDGE",
+        "LOCAL_IL_CHI_LIB_WARD",
+        "LOCAL_IL_CHI_LIB_MAP",
+        "LOCAL_IL_CHI_LIB_BUST",
+        "LOCAL_IL_CHI_LIB_HALL",
+        "LOCAL_IL_CHI_LIB_CARPENTER",
+        "LOCAL_IL_CHI_LIB_CURTISS",
+        "LOCAL_IL_CHI_LIB_CHANGE",
+        "APH_EAR18"
+      ],
+      "relatedIds": [
+        "aph-liberty-party",
+        "aph-free-soil-party",
+        "aph-free-soil-party-of-ohio"
+      ],
+      "timelineYear": 1844,
+      "indexedPeriod": {
+        "from": 1842,
+        "to": 1848
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-barnburner-democrats-of-new-york",
+      "title": "Barnburner Democrats of New York",
+      "aliases": [
+        "New York Barnburners",
+        "Barn Burners",
+        "Barnburner faction",
+        "New York Free Democrats",
+        "John Van Buren",
+        "Churchill C. Cambreleng",
+        "John A. Dix",
+        "Utica convention"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1840s–1852 · Democratic split and reunion",
+      "scopeLabel": "New York · Utica, Buffalo and the statewide ticket",
+      "summary": "New York Democrats split over canals, party nominations and the expansion of slavery. In 1848 the Barnburners took a former president out of the party he had helped build and put him on a rival ticket.",
+      "sections": [
+        {
+          "id": "aph-barnburner-democrats-of-new-york-why-set-fire-to-a-barn",
+          "heading": "Why set fire to a barn?",
+          "paragraphs": [
+            "The nickname came from a joke about a farmer so determined to get rid of rats that he burned down his barn. In a cartoon published in 1848, Martin Van Buren and his son John feed the flames. Their critics saw men willing to wreck the Democratic Party to defeat its presidential nominee, Lewis Cass. [LOCAL_NY_BARN_SMOKE; LOCAL_NY_BARN_PARK]",
+            "The Barnburners began as a faction of New York Democrats. Canal spending and the public debt had divided them from their rivals, the Hunkers. Disagreement over the annexation of Texas and the future of slavery in western territories gave the New York quarrel national consequences. [LOCAL_NY_BARN_PARK; LOCAL_NY_BARN_CAM]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-barnburners-smoking-him-out.jpg",
+            "width": 960,
+            "height": 674,
+            "sourceId": "LOCAL_NY_BARN_SMOKE",
+            "alt": "Two men feed a fire at the barn wall while rats flee and a man climbs through the smoking roof.",
+            "caption": "Smoking Him Out turns a political nickname into a scene of destruction. The catalog identifies the men feeding the fire as the Van Burens.",
+            "credit": "Nathaniel Currier · Library of Congress, American Cartoon Prints, cph.3a40411, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-barnburner-democrats-of-new-york-two-delegations-from-one-state",
+          "heading": "Two delegations from one state",
+          "paragraphs": [
+            "The Wilmot Proviso would have barred slavery in land acquired from Mexico. Barnburners backed it. They wanted to stop slavery’s expansion, a position that left room for people who opposed abolition in states where slavery already existed. [LOCAL_NY_BARN_PARK; APH_EAR38]",
+            "In 1848 both New York factions sent delegations to the Democratic national convention in Baltimore. The Hunkers were prepared to support the nominee. The Barnburners reserved the right to decide afterward. A proposal to seat both delegations on equal terms satisfied neither side. Cass emerged as the national candidate. [LOCAL_NY_BARN_RIVAL; LOCAL_NY_BARN_PARK; LOCAL_NY_BARN_GILPINS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-barnburners-modern-gilpins.jpg",
+            "width": 960,
+            "height": 766,
+            "sourceId": "LOCAL_NY_BARN_GILPINS",
+            "alt": "Three men ride a hog down Salt River Lane. Another pulls its tail under a banner for the Northern Democracy.",
+            "caption": "John L. Magee pictured the struggle before the Democratic convention. The riders include Lewis Cass, Thomas Hart Benton and Levi Woodbury.",
+            "credit": "John L. Magee · Library of Congress, American Cartoon Prints, cph.3a19493, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-barnburner-democrats-of-new-york-two-running-mates-in-seven-weeks",
+          "heading": "Two running mates in seven weeks",
+          "paragraphs": [
+            "John Van Buren helped persuade his father to run. At Utica on June 22 the Barnburners nominated the former president alongside Henry Dodge of Wisconsin. Dodge declined. A reader looking only at the June proceedings might wonder why his name disappears from the campaign prints. [LOCAL_NY_BARN_JOHN; LOCAL_NY_BARN_TICKETS; LOCAL_NY_BARN_CAM]",
+            "The answer came at Buffalo on August 9 and 10. The larger gathering brought in former Liberty Party supporters and antislavery Whigs. Charles Francis Adams of Massachusetts presided, then joined Van Buren as the vice presidential nominee. At the foot of the print a farmer guides a plow. The word “Democratic” still appears on Currier’s Free Soil banner. [LOCAL_NY_BARN_TICKETS; LOCAL_NY_BARN_BANNER; APH_EAR18]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-barnburners-currier-free-soil.jpg",
+            "width": 500,
+            "height": 716,
+            "sourceId": "LOCAL_NY_BARN_BANNER",
+            "alt": "An eagle and flags frame Van Buren and Adams. Below, a farmer plows a field above the words Grand Democratic Free Soil Banner.",
+            "caption": "This campaign banner carries the Buffalo ticket. The New York convention at Utica had first proposed Henry Dodge for the second spot.",
+            "credit": "Nathaniel Currier · Library of Congress, cph.3b50339, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-barnburner-democrats-of-new-york-the-race-beneath-the-presidential-ticket",
+          "heading": "The race beneath the presidential ticket",
+          "paragraphs": [
+            "New York Free Soilers also ran John A. Dix for governor with Seth M. Gates for lieutenant governor. Historian DeAlva Alexander reports 122,811 votes for Dix, ahead of Democrat Reuben Walworth’s 116,811. Whig Hamilton Fish won with 218,776. The order was the same in the presidential race in New York. Taylor led, Van Buren came second and Cass finished third. [LOCAL_NY_BARN_STATE; LOCAL_NY_BARN_DIX]",
+            "Van Buren carried no state. His allies then had to decide where to go next. The Free Soil Party ran another presidential ticket in 1852, but New York organizer Churchill Cambreleng backed Democrat Franklin Pierce. Van Buren himself resumed endorsing Democratic candidates. [LOCAL_NY_BARN_JOHN; LOCAL_NY_BARN_CAM; LOCAL_NY_BARN_PARK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-barnburners-brady-dix.jpg",
+            "width": 960,
+            "height": 1251,
+            "sourceId": "LOCAL_NY_BARN_DIX",
+            "alt": "John A. Dix seated in a dark coat and white shirt, his hair parted in the middle and his face turned slightly left.",
+            "caption": "John A. Dix led the Free Soil campaign for governor while the Van Buren–Adams ticket contested the presidency.",
+            "credit": "Mathew Brady · Library of Congress, item 2004663928, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_BARN_SMOKE",
+        "LOCAL_NY_BARN_PARK",
+        "LOCAL_NY_BARN_CAM",
+        "APH_EAR38",
+        "LOCAL_NY_BARN_RIVAL",
+        "LOCAL_NY_BARN_GILPINS",
+        "LOCAL_NY_BARN_JOHN",
+        "LOCAL_NY_BARN_TICKETS",
+        "LOCAL_NY_BARN_BANNER",
+        "APH_EAR18",
+        "LOCAL_NY_BARN_STATE",
+        "LOCAL_NY_BARN_DIX"
+      ],
+      "relatedIds": [
+        "aph-democratic-party-institutional-origins",
+        "aph-free-soil-party",
+        "aph-free-soil-party-of-massachusetts"
+      ],
+      "timelineYear": 1848,
+      "indexedPeriod": {
+        "from": 1840,
+        "to": 1852
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-free-soil-party-of-massachusetts",
+      "title": "Free Soil Party of Massachusetts",
+      "aliases": [
+        "Massachusetts Free Soilers",
+        "Massachusetts Free Democrats",
+        "Charles Sumner",
+        "Stephen C. Phillips",
+        "George S. Boutwell",
+        "Free Soil and Democratic coalition",
+        "Worcester convention"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1848–1852 · conventions and legislative coalition",
+      "scopeLabel": "Massachusetts · Worcester, Boston and the General Court",
+      "summary": "Massachusetts Free Soilers ran against Democrats for governor while cooperating with them in races for the legislature. The coalition sent Charles Sumner to Washington after twenty-six ballots in the state House.",
+      "sections": [
+        {
+          "id": "aph-free-soil-party-of-massachusetts-a-meeting-for-voters-without-a-nominee",
+          "heading": "A meeting for voters without a nominee",
+          "paragraphs": [
+            "At Worcester on June 28, 1848, Samuel Hoar presided over a meeting open to people who could support neither Democrat Lewis Cass nor Whig Zachary Taylor. Charles Sumner urged them to act together against the spread of slavery. The meeting chose delegates to a national gathering in Buffalo. [LOCAL_MA_FS_WORCESTER; LOCAL_MA_FS_HOAR]",
+            "At Buffalo in August, Massachusetts supplied both the presiding officer and the vice presidential candidate. They were the same man, Charles Francis Adams. He joined former Democratic president Martin Van Buren, whose first nomination that year had come from New York’s Barnburners. [LOCAL_NY_BARN_TICKETS; LOCAL_MA_FS_ADAMS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/massachusetts-free-soil-adams-warren.jpg",
+            "width": 500,
+            "height": 666,
+            "sourceId": "LOCAL_MA_FS_ADAMS",
+            "alt": "Charles Francis Adams with white hair and side whiskers, wearing a dark jacket and bow tie.",
+            "caption": "Warren photographed Adams in 1861. Thirteen years earlier Adams had presided at Buffalo and taken second place on the Free Soil ticket.",
+            "credit": "George Kendall Warren · Library of Congress, item 2013651550, cropped portrait via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-massachusetts-from-the-convention-floor-to-faneuil-hall",
+          "heading": "From the convention floor to Faneuil Hall",
+          "paragraphs": [
+            "In September 1849 the state convention at Worcester appointed one member from each county to draft an address. Charles Sumner and the poet John Greenleaf Whittier served together. The delegates wanted Congress to bar slavery in the territories. They also found room for cheaper postage, better rivers and harbors, and grants of land to settlers. [LOCAL_MA_FS_ADDRESS]",
+            "The following autumn brought an immediate question for Massachusetts voters. A new federal law authorized the return of people who had escaped slavery. At a Free Soil meeting in Boston’s Faneuil Hall on November 6, 1850, Sumner called for its repeal and for Congress to end slavery in the District of Columbia. [LOCAL_MA_FS_HALL; LOCAL_MA_FS_WATER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/massachusetts-free-soil-faneuil-water.jpg",
+            "width": 960,
+            "height": 694,
+            "sourceId": "LOCAL_MA_FS_WATER",
+            "alt": "Engraved view across the water toward Faneuil Hall and the market, with sailing vessels beside the wharves.",
+            "caption": "Faneuil Hall and the market seen from the waterfront. Sumner spoke inside the hall a few days before the 1850 state election.",
+            "credit": "Painted by E. Prentis after William Henry Bartlett, engraved by A. L. Dick · Boston Public Library via DPLA and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-massachusetts-rivals-for-governor-partners-in-town-elections",
+          "heading": "Rivals for governor, partners in town elections",
+          "paragraphs": [
+            "In 1849 Free Soiler Stephen C. Phillips and Democrat George S. Boutwell together drew more than half the vote for governor. Neither could win alone. The legislature chose Whig George Briggs. The next year the parties nominated the same candidates for governor and put more effort into electing allies to the legislature. [LOCAL_MA_FS_MEMOIR]",
+            "When the General Court assembled, Free Soiler Henry Wilson became president of the state Senate and Democrat Nathaniel Banks became House speaker. Boutwell took office as governor in January 1851. By his own account, legislators left the choice of a candidate for the U.S. Senate to the Free Soilers. Some Democrats balked when they chose Sumner. [LOCAL_MA_FS_MEMOIR; LOCAL_MA_FS_GOV; LOCAL_MA_FS_PLATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/massachusetts-free-soil-boutwell-studio.jpg",
+            "width": 500,
+            "height": 753,
+            "sourceId": "LOCAL_MA_FS_PLATE",
+            "alt": "George Boutwell seated with one arm resting on the chair, wearing a dark three-piece suit.",
+            "caption": "George Boutwell became governor as a Democrat in the coalition. He later helped organize the Massachusetts Republican Party.",
+            "credit": "Southworth & Hawes · digital restoration by Beao, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-massachusetts-the-envelope-rule-on-the-final-ballot",
+          "heading": "The envelope rule on the final ballot",
+          "paragraphs": [
+            "The state Senate chose Sumner on January 22, 1851. The House took until April 24. On the decisive ballot members used uniform envelopes. Two slips naming the same person counted as one vote. Two different names in an envelope canceled each other. [LOCAL_MA_FS_BALLOT]",
+            "The House counted 384 votes. Sumner needed 193 and got exactly 193 on the twenty-sixth ballot. Robert Winthrop received 166, with the rest divided among other men. Sumner wrote to the legislature accepting the seat on May 14. Phillips, the earlier candidate for governor, presided over the state Free Soil convention at Worcester in July 1852. [LOCAL_MA_FS_BALLOT; LOCAL_MA_FS_JULY; LOCAL_MA_FS_PHOTO; APH_SYS03]"
+          ],
+          "image": {
+            "src": "/assets/party-history/massachusetts-free-soil-sumner-portrait.jpg",
+            "width": 500,
+            "height": 688,
+            "sourceId": "LOCAL_MA_FS_PHOTO",
+            "alt": "Seated portrait of Charles Sumner in a dark coat over a light waistcoat, facing slightly left.",
+            "caption": "Charles Sumner in a later portrait. His acceptance letter records separate votes by the two chambers of the Massachusetts legislature.",
+            "credit": "Brady-Handy Photograph Collection · Library of Congress, cwpbh.00477, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MA_FS_WORCESTER",
+        "LOCAL_MA_FS_HOAR",
+        "LOCAL_NY_BARN_TICKETS",
+        "LOCAL_MA_FS_ADAMS",
+        "LOCAL_MA_FS_ADDRESS",
+        "LOCAL_MA_FS_HALL",
+        "LOCAL_MA_FS_WATER",
+        "LOCAL_MA_FS_MEMOIR",
+        "LOCAL_MA_FS_GOV",
+        "LOCAL_MA_FS_PLATE",
+        "LOCAL_MA_FS_BALLOT",
+        "LOCAL_MA_FS_JULY",
+        "LOCAL_MA_FS_PHOTO",
+        "APH_SYS03"
+      ],
+      "relatedIds": [
+        "aph-free-soil-party",
+        "aph-barnburner-democrats-of-new-york",
+        "aph-free-soil-party-of-ohio"
+      ],
+      "timelineYear": 1851,
+      "indexedPeriod": {
+        "from": 1848,
+        "to": 1852
+      },
+      "coverage": {
+        "stateCodes": [
+          "MA"
+        ]
+      }
+    },
+    {
+      "id": "aph-free-soil-party-of-ohio",
+      "title": "Free Soil Party of Ohio",
+      "aliases": [
+        "Ohio Free Soilers",
+        "Cuyahoga County Free Soil Party",
+        "Ohio Free Territory Convention",
+        "Norton Strange Townshend",
+        "John F. Morse",
+        "Edward Wade",
+        "Salmon P. Chase",
+        "Daily True Democrat"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1848–1854 · Free Soil and the Ohio legislature",
+      "scopeLabel": "Ohio · Cleveland, the Western Reserve and Columbus",
+      "summary": "A disputed election in Hamilton County gave Ohio antislavery legislators a chance to bargain. The outcome put Salmon P. Chase in the U.S. Senate and removed some of the legal barriers facing free Black Ohioans.",
+      "sections": [
+        {
+          "id": "aph-free-soil-party-of-ohio-a-whig-newspaper-backs-a-democrat",
+          "heading": "A Whig newspaper backs a Democrat",
+          "paragraphs": [
+            "Edward Stowe Hamlin started the Daily True Democrat as a voice for antislavery Whigs. At the Ohio Free Territory Convention in Columbus on June 21, 1848, he helped secure a resolution opposing slavery’s spread. That year his paper backed Martin Van Buren, a former Democratic president, for the Free Soil ticket. [LOCAL_OH_FS_TRUE; REF_029]",
+            "In Cleveland, former Democrat Thomas Bolton and Huron Beebe organized the county party. They went to Buffalo with abolitionist lawyer Edward Wade. Two days after the national convention ended, Clevelanders met on Public Square to endorse Van Buren. He narrowly carried Cuyahoga County that fall. [LOCAL_OH_FS_BOLTON; REF_029; LOCAL_OH_FS_WADE; LOCAL_OH_FS_CITY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/ohio-free-soil-cleveland-hill.jpg",
+            "width": 960,
+            "height": 683,
+            "sourceId": "LOCAL_OH_FS_CITY",
+            "alt": "View over the Cuyahoga River from Ohio City, with bridges, vessels along the banks and Cleveland rising beyond.",
+            "caption": "Hill looked across the river toward Cleveland five years after the Free Soil meeting on Public Square.",
+            "credit": "John William Hill · Cleveland Public Library via the Digital Public Library of America and Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-ohio-two-delegations-arrive-for-the-same-seats",
+          "heading": "Two delegations arrive for the same seats",
+          "paragraphs": [
+            "On December 4, 1848, both Whigs and Democrats from Hamilton County arrived in Columbus claiming seats in the Ohio House. Each side swore in its own men. With control in doubt, a small bloc of Free Soilers suddenly had influence over which side could organize the chamber. [REF_030]",
+            "Physician Norton Strange Townshend chaired the committee that had to report on the competing claims. His correspondence shows what else was on the table. On January 23, 1849, Salmon P. Chase wrote to him about the disputed election and argued that sending Chase to the U.S. Senate would strengthen the Free Soil cause. [REF_030; LOCAL_OH_FS_LETTER; LOCAL_OH_FS_TOWN; LOCAL_OH_FS_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/ohio-free-soil-townshend.jpg",
+            "width": 330,
+            "height": 612,
+            "sourceId": "LOCAL_OH_FS_PORTRAIT",
+            "alt": "Portrait of Norton Strange Townshend with dark swept-back hair, a bow tie and a patterned waistcoat.",
+            "caption": "Townshend heard the rival claims from Hamilton County. Chase’s January letter lets readers see the pressure on a legislator with a deciding vote.",
+            "credit": "Maker unidentified · William L. Clements Library, University of Michigan, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-ohio-what-changed-for-black-ohioans",
+          "heading": "What changed for Black Ohioans",
+          "paragraphs": [
+            "John F. Morse of Lake County preferred Joshua Giddings for the Senate. Townshend of Lorain County preferred Chase. The two men, who kept some independence from the Free Soil caucus, wanted support for repealing Ohio’s Black Laws. After the Whigs turned down a proposal involving Giddings, Townshend found Democratic support for a bargain involving Chase and a state Supreme Court seat. [LOCAL_OH_FS_REPEAL; LOCAL_OH_FS_LETTER; REF_030; LOCAL_OH_FS_CHASE]",
+            "Chase went to the Senate. In February 1849 Ohio dropped restrictions that had required Black newcomers to post a $500 bond and had barred Black witnesses from testifying against white people. Black Ohioans still could not serve on juries or vote. Schooling remained segregated. Black residents and their allies had pressed for repeal years before that winter’s bargaining. [LOCAL_OH_FS_LAW; LOCAL_OH_FS_REPEAL; LOCAL_OH_FS_BLACK; REF_030; APH_SYS03]"
+          ],
+          "image": {
+            "src": "/assets/party-history/ohio-free-soil-chase-whitehurst.jpg",
+            "width": 500,
+            "height": 651,
+            "sourceId": "LOCAL_OH_FS_CHASE",
+            "alt": "Salmon P. Chase wearing spectacles and a dark bow tie, framed by the rounded edges of a photographic plate.",
+            "caption": "Chase argued for his own candidacy in a private letter. The Ohio legislature elected him to the Senate in 1849.",
+            "credit": "Jesse Harrison Whitehurst · Chicago History Museum image via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-ohio-a-county-win-did-not-guarantee-a-state-victory",
+          "heading": "A county win did not guarantee a state victory",
+          "paragraphs": [
+            "At their Cleveland convention on August 22, 1850, Ohio Free Soilers chose the Reverend Edward Smith for governor. He failed to secure a majority even in Cuyahoga County. Local strength still mattered in a congressional district. Wade, who had helped organize the Liberty Party, entered the U.S. House as a Free Soiler in 1853. [REF_029; LOCAL_OH_FS_WADE; LOCAL_OH_FS_PRINT]",
+            "The Kansas–Nebraska Act gave opponents of slavery’s expansion another cause around which to organize in 1854. Cleveland Free Soilers joined that movement. Wade stayed in Congress through 1861, while Bolton attended the Pittsburgh meeting to organize the Republican Party in 1856. [REF_029; LOCAL_OH_FS_WADE; LOCAL_OH_FS_BOLTON; APH_EAR10]"
+          ],
+          "image": {
+            "src": "/assets/party-history/ohio-free-soil-wade-vannerson.jpg",
+            "width": 960,
+            "height": 1246,
+            "sourceId": "LOCAL_OH_FS_PRINT",
+            "alt": "Oval portrait of bearded Edward Wade mounted on an album page with his name written below.",
+            "caption": "Vannerson photographed Wade during the 35th Congress, six years after the Cleveland lawyer first took his seat as a Free Soiler.",
+            "credit": "Julian Vannerson · Library of Congress, item 2010649350, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OH_FS_TRUE",
+        "REF_029",
+        "LOCAL_OH_FS_BOLTON",
+        "LOCAL_OH_FS_WADE",
+        "LOCAL_OH_FS_CITY",
+        "REF_030",
+        "LOCAL_OH_FS_LETTER",
+        "LOCAL_OH_FS_TOWN",
+        "LOCAL_OH_FS_PORTRAIT",
+        "LOCAL_OH_FS_REPEAL",
+        "LOCAL_OH_FS_CHASE",
+        "LOCAL_OH_FS_LAW",
+        "LOCAL_OH_FS_BLACK",
+        "APH_SYS03",
+        "LOCAL_OH_FS_PRINT",
+        "APH_EAR10"
+      ],
+      "relatedIds": [
+        "aph-anti-nebraska-coalitions-of-1854",
+        "aph-free-soil-party",
+        "aph-liberty-party-of-chicago",
+        "aph-free-soil-party-of-massachusetts"
+      ],
+      "timelineYear": 1849,
+      "indexedPeriod": {
+        "from": 1848,
+        "to": 1854
+      },
+      "coverage": {
+        "stateCodes": [
+          "OH"
+        ]
+      }
+    },
+    {
+      "id": "aph-free-soil-party-of-wisconsin",
+      "title": "Free Soil Party of Wisconsin",
+      "aliases": [
+        "Wisconsin Free Soilers",
+        "Wisconsin Free Democrats",
+        "Milwaukee County Free Soil Party",
+        "Charles Durkee",
+        "Sherman Booth",
+        "Warren Chase",
+        "Wisconsin Free Democrat"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1848–1854 · county conventions and state campaigns",
+      "scopeLabel": "Wisconsin · Milwaukee County, Southport, Madison and Ripon",
+      "summary": "Wisconsin Free Soilers chose delegates by ward and township, ran a full Milwaukee County ticket and sent Charles Durkee to Congress twice. The county minutes show how organizers kept a new party running even when a delegate could not travel.",
+      "sections": [
+        {
+          "id": "aph-free-soil-party-of-wisconsin-send-a-delegate-and-find-a-substitute",
+          "heading": "Send a delegate and find a substitute",
+          "paragraphs": [
+            "On September 23, 1848, Milwaukee County Free Soilers met at the courthouse. Their congressional convention in Mukwonago was two days away. The state convention in Madison would follow two days after that. The county had to send two sets of delegates and gave the delegates a practical instruction. Anyone unable to go had to find an alternate. [LOCAL_WI_FS_COUNTY]",
+            "City wards and outlying towns took part. Lake and Greenfield shared representation, as did Oak Creek and Franklin. The delegates chose a county committee and the party fielded candidates for offices from sheriff to surveyor. Its nominee for sheriff, Dr. E. B. Wolcott, lost to Egbert Moseley. [LOCAL_WI_FS_COUNTY; LOCAL_WI_FS_SLATE; LOCAL_WI_FS_COUNTYMAP]"
+          ],
+          "image": {
+            "src": "/assets/party-history/wisconsin-free-soil-walling-county.jpg",
+            "width": 960,
+            "height": 772,
+            "sourceId": "LOCAL_WI_FS_COUNTYMAP",
+            "alt": "Two panels show the large blocks of land in Milwaukee County and the much finer street grid of the city beside Lake Michigan.",
+            "caption": "Walling’s map appeared ten years after the convention. Its two scales help explain why both city wards and rural communities appear in the minutes.",
+            "credit": "Henry Francis Walling · Library of Congress, item 2012593643, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-wisconsin-a-lakeshore-district-sends-durkee-to-congress",
+          "heading": "A lakeshore district sends Durkee to Congress",
+          "paragraphs": [
+            "Charles Durkee had helped found Southport, the community now called Kenosha. He worked in farming and lumbering and served in the territorial legislature. In 1848, the year Wisconsin became a state, he campaigned for a seat in the U.S. House. [LOCAL_WI_FS_HOUSE; LOCAL_WI_FS_DURKEE]",
+            "Durkee won the First District in 1848 and again in 1850. The Wisconsin Blue Book lists him as a Free Soiler for the entire stretch from 1849 through 1853. Readers searching the old newspapers will find the name Southport where the modern roster gives Kenosha. [LOCAL_WI_FS_DISTRICT; LOCAL_WI_FS_HOUSE; LOCAL_WI_FS_NEWS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/wisconsin-free-soil-durkee.jpg",
+            "width": 960,
+            "height": 1569,
+            "sourceId": "LOCAL_WI_FS_DURKEE",
+            "alt": "Full-length portrait of Charles Durkee in a long coat with one hand resting on a small table.",
+            "caption": "Durkee served two terms as a Free Soil representative. He later returned to Washington as a Republican senator.",
+            "credit": "Photographer unidentified · Library of Congress, cwpbh.02096, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-wisconsin-one-nomination-several-labels",
+          "heading": "One nomination, several labels",
+          "paragraphs": [
+            "A state campaign could be harder to follow. In 1849 Wisconsin organizers debated whether to share candidates with the Democrats. An address printed in the Southport Telegraph on October 26 defended Warren Chase of Fond du Lac for governor and Milwaukee’s Edward D. Holton for secretary of state. Holton had been a delegate to the state convention the previous year. [LOCAL_WI_FS_NEWS; LOCAL_WI_FS_HISTORY; LOCAL_WI_FS_COUNTY]",
+            "The history of Waukesha County uses both Free Soil and Free Democratic. The Wisconsin Blue Book lists Chase as an independent. It credits him with 3,761 votes against 11,317 for Whig Alexander Collins and 16,649 for the winning Democrat, Nelson Dewey. Looking up the candidate’s name as well as the party brings the two records together. [LOCAL_WI_FS_HISTORY; LOCAL_WI_FS_RETURNS; LOCAL_WI_FS_STATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/wisconsin-free-soil-state-map.jpg",
+            "width": 960,
+            "height": 1386,
+            "sourceId": "LOCAL_WI_FS_STATE",
+            "alt": "Map of Wisconsin with counties shaded in different colors and Lake Michigan along the eastern edge.",
+            "caption": "The campaign linked inland communities such as Fond du Lac with the Lake Michigan ports. The map colors mark counties.",
+            "credit": "Thomas, Cowperthwait & Co. · Library of Congress, item 2012593317, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-wisconsin-three-titles-for-one-weekly-paper",
+          "heading": "Three titles for one weekly paper",
+          "paragraphs": [
+            "Sherman Booth helped prepare the Free Soil platform at Buffalo in 1848. Back in Wisconsin, papers supporting the new movement included the Racine Advocate and Nordlyset, a Norwegian-language paper. Newspapers gave the party a way to argue its case among voters who had previously read different party papers in different languages. [LOCAL_WI_FS_EDITORS; LOCAL_WI_FS_BOOTH]",
+            "The Wisconsin Historical Society’s guide gives a useful clue for following Booth’s weekly through the campaign. Look for the American Freeman until August 1848, the Wisconsin Freeman from August into November, then the Wisconsin Free Democrat. A search under just the last title can miss the debates before election day. [LOCAL_WI_FS_TITLES; LOCAL_WI_FS_EDITORS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/wisconsin-free-soil-booth.jpg",
+            "width": 250,
+            "height": 347,
+            "sourceId": "LOCAL_WI_FS_BOOTH",
+            "alt": "Oval portrait of Sherman Booth with a long dark beard and a dark coat.",
+            "caption": "Booth worked on the national platform and brought the argument over slavery back to Wisconsin’s newspaper readers.",
+            "credit": "Photographer unidentified · Wisconsin Historical Society, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-free-soil-party-of-wisconsin-two-responses-to-slavery-in-1854",
+          "heading": "Two responses to slavery in 1854",
+          "paragraphs": [
+            "In March 1854 federal officers and their companions seized Joshua Glover, a man who had escaped slavery in Missouri and settled in Racine. They took him to Milwaukee. Booth helped rally opposition. On March 11 a crowd broke into the jail and freed Glover, who eventually reached Canada. [LOCAL_WI_FS_GLOVER; LOCAL_WI_FS_CITY]",
+            "That spring opponents of slavery’s expansion also met at Ripon. A committee of three Whigs, one Democrat and one Free Soiler set to work organizing a new party. The Kansas–Nebraska controversy brought similar groups together elsewhere. Durkee entered the U.S. Senate as a Republican in 1855. [LOCAL_WI_FS_RIPON; APH_EAR10; LOCAL_WI_FS_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/wisconsin-free-soil-milwaukee-robertson.jpg",
+            "width": 960,
+            "height": 648,
+            "sourceId": "LOCAL_WI_FS_CITY",
+            "alt": "Panoramic lithograph of Milwaukee with buildings stretching toward Lake Michigan and ships offshore.",
+            "caption": "Milwaukee in the year of Glover’s rescue. The panorama shows the setting, without depicting the events at the jail.",
+            "credit": "David William Moody after George J. Robertson · Smith Brothers & Co., printed by Endicott & Co. · Library of Congress via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WI_FS_COUNTY",
+        "LOCAL_WI_FS_SLATE",
+        "LOCAL_WI_FS_COUNTYMAP",
+        "LOCAL_WI_FS_HOUSE",
+        "LOCAL_WI_FS_DURKEE",
+        "LOCAL_WI_FS_DISTRICT",
+        "LOCAL_WI_FS_NEWS",
+        "LOCAL_WI_FS_HISTORY",
+        "LOCAL_WI_FS_RETURNS",
+        "LOCAL_WI_FS_STATE",
+        "LOCAL_WI_FS_EDITORS",
+        "LOCAL_WI_FS_BOOTH",
+        "LOCAL_WI_FS_TITLES",
+        "LOCAL_WI_FS_GLOVER",
+        "LOCAL_WI_FS_CITY",
+        "LOCAL_WI_FS_RIPON",
+        "APH_EAR10"
+      ],
+      "relatedIds": [
+        "aph-republican-party-institutional-origins",
+        "aph-free-soil-party"
+      ],
+      "timelineYear": 1848,
+      "indexedPeriod": {
+        "from": 1848,
+        "to": 1854
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
         ]
       }
     }

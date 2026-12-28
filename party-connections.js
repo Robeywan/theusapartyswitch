@@ -1031,6 +1031,62 @@
       heading: "Two Great Lakes campaigns for shorter hours",
       text: "The eight-hour movement brought Chicago workers into the streets in May 1886 and Milwaukee workers to the Bay View mills. That autumn Milwaukee’s Henry Smith won a seat in Congress while Chicago organizers ran a Cook County ticket. The campaigns shared an issue and drew on the Knights of Labor in each city.",
       sourceIds: ["LOCAL_WI_MKE_PP_BAY","LOCAL_WI_MKE_PP_PARADE","LOCAL_WI_MKE_PP_HOUSE","LOCAL_IL_CHI_UL_NOMINATION","LOCAL_IL_CHI_UL_HILLQUIT"]
+    },
+    {
+      profiles: ["aph-liberty-party-of-chicago","aph-liberty-party"],
+      kind: "Local organization",
+      heading: "A national platform and a state demand",
+      text: "The Chicago convention of 1842 adopted the Liberty Party’s antislavery program and added a demand to repeal Illinois’s Black Laws. A local association then asked members to carry their convictions into city elections. The 1843 national platform gives readers a point of comparison for the pledge.",
+      sourceIds: ["LOCAL_IL_CHI_LIB_CONVENTION","LOCAL_IL_CHI_LIB_PLEDGE","DIR_009A"]
+    },
+    {
+      profiles: ["aph-barnburner-democrats-of-new-york","aph-democratic-party-institutional-origins"],
+      kind: "Party division",
+      heading: "A party organizer becomes a rival nominee",
+      text: "Martin Van Buren helped organize the Democrats behind Andrew Jackson and became their vice presidential nominee in 1832. In 1848 a dispute over whom to seat from New York helped take him to the head of a rival presidential ticket. New York’s Barnburners supplied the first nomination.",
+      sourceIds: ["LOCAL_NY_BARN_RIVAL","LOCAL_NY_BARN_TICKETS","APH_EAR05","APH_EAR08"]
+    },
+    {
+      profiles: ["aph-free-soil-party-of-massachusetts","aph-free-soil-party"],
+      kind: "State organization",
+      heading: "What Massachusetts delegates added at Worcester",
+      text: "The 1848 national platform put the territories at the center of Free Soil campaigning. The next year Massachusetts delegates adopted a state address that also took up the cost of postage, improvements to waterways and land grants for settlers. Sumner later carried the antislavery campaign into the Senate.",
+      sourceIds: ["LOCAL_MA_FS_ADDRESS","LOCAL_MA_FS_BALLOT","APH_EAR18","DIR_010B"]
+    },
+    {
+      profiles: ["aph-free-soil-party-of-ohio","aph-anti-nebraska-coalitions-of-1854"],
+      kind: "Coalition building",
+      heading: "A new issue for the Western Reserve",
+      text: "The Free Soil Party had carried Cuyahoga County for Martin Van Buren in 1848. Six years later the Kansas–Nebraska Act brought local Free Soilers into a campaign that also drew Whigs and dissenting Democrats. Ohio senator Salmon P. Chase helped organize opposition in Washington.",
+      sourceIds: ["REF_029","APH_EAR10","REF_360"]
+    },
+    {
+      profiles: ["aph-free-soil-party-of-wisconsin","aph-republican-party-institutional-origins"],
+      kind: "Political realignment",
+      heading: "From a Free Soil district to a Republican Senate seat",
+      text: "Charles Durkee served Wisconsin’s First District as a Free Soiler. As opponents of the Kansas–Nebraska bill organized, a Free Soiler joined Whigs and a Democrat on the committee at Ripon. Durkee’s next term in Washington began in the Senate in 1855 as a Republican.",
+      sourceIds: ["LOCAL_WI_FS_HOUSE","LOCAL_WI_FS_DISTRICT","LOCAL_WI_FS_RIPON","APH_EAR10"]
+    },
+    {
+      profiles: ["aph-barnburner-democrats-of-new-york","aph-free-soil-party-of-massachusetts"],
+      kind: "Shared ticket",
+      heading: "How Utica and Worcester met in Buffalo",
+      text: "New York’s Barnburners nominated Martin Van Buren in June 1848. Six days later opponents of both major nominees met in Worcester and chose delegates to go to Buffalo. There the two efforts produced a ticket pairing Van Buren with Massachusetts’s Charles Francis Adams.",
+      sourceIds: ["LOCAL_NY_BARN_TICKETS","LOCAL_NY_BARN_BANNER","LOCAL_MA_FS_WORCESTER","LOCAL_MA_FS_HOAR"]
+    },
+    {
+      profiles: ["aph-liberty-party-of-chicago","aph-free-soil-party-of-ohio"],
+      kind: "Parallel campaigns",
+      heading: "Taking state restrictions to the polls",
+      text: "Illinois Liberty delegates demanded repeal of their state’s Black Laws in Chicago in 1842. Ohio activists pursued a similar demand through petitions and legislative bargaining. Ohio’s partial repeal in 1849 changed testimony and settlement rules while leaving jury service and voting restricted.",
+      sourceIds: ["LOCAL_IL_CHI_LIB_CONVENTION","LOCAL_OH_FS_BLACK","LOCAL_OH_FS_LAW","LOCAL_OH_FS_REPEAL"]
+    },
+    {
+      profiles: ["aph-free-soil-party-of-massachusetts","aph-free-soil-party-of-ohio"],
+      kind: "Parallel coalitions",
+      heading: "Two Senate seats chosen in state capitols",
+      text: "In Ohio, antislavery legislators negotiated with Democrats over repeal of the Black Laws and the election of Salmon P. Chase. In Massachusetts, local alliances gave Free Soilers the opportunity to nominate Charles Sumner. The state House still took twenty-six ballots to elect him.",
+      sourceIds: ["LOCAL_MA_FS_BALLOT","LOCAL_MA_FS_MEMOIR","LOCAL_OH_FS_REPEAL","LOCAL_OH_FS_LETTER"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

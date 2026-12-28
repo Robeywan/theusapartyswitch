@@ -89,6 +89,11 @@ const archiveViews = new Map([
   ['Waco convention roll', ['aph-greenback-party-of-texas', 'LOCAL_TX_GB_WACO']],
   ['Bay View rolling mills', ['aph-peoples-party-of-milwaukee', 'LOCAL_WI_MKE_PP_MILLS']],
   ['Haymarket handbill', ['aph-united-labor-party-of-chicago', 'LOCAL_IL_CHI_UL_NOTICE']],
+  ['Eastman portrait', ['aph-liberty-party-of-chicago', 'LOCAL_IL_CHI_LIB_EASTMAN']],
+  ['Barnburner cartoon', ['aph-barnburner-democrats-of-new-york', 'LOCAL_NY_BARN_SMOKE']],
+  ['Adams portrait', ['aph-free-soil-party-of-massachusetts', 'LOCAL_MA_FS_ADAMS']],
+  ['Cleveland from Ohio City', ['aph-free-soil-party-of-ohio', 'LOCAL_OH_FS_CITY']],
+  ['Milwaukee County map', ['aph-free-soil-party-of-wisconsin', 'LOCAL_WI_FS_COUNTYMAP']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -180,7 +185,12 @@ const historySections = [
   ['aph-greenback-party-of-iowa', 'a-bargain-made-after-the-conventions'],
   ['aph-greenback-party-of-texas', 'what-a-dollar-should-buy'],
   ['aph-peoples-party-of-milwaukee', 'from-the-rolling-mills-to-a-milwaukee-march'],
-  ['aph-united-labor-party-of-chicago', 'two-languages-on-one-handbill']
+  ['aph-united-labor-party-of-chicago', 'two-languages-on-one-handbill'],
+  ['aph-liberty-party-of-chicago', 'five-dollars-a-share'],
+  ['aph-barnburner-democrats-of-new-york', 'why-set-fire-to-a-barn'],
+  ['aph-free-soil-party-of-massachusetts', 'a-meeting-for-voters-without-a-nominee'],
+  ['aph-free-soil-party-of-ohio', 'a-whig-newspaper-backs-a-democrat'],
+  ['aph-free-soil-party-of-wisconsin', 'send-a-delegate-and-find-a-substitute']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -713,6 +723,11 @@ async function exercise(page, name, label) {
       ['William Harrison Hamman', 'aph-greenback-party-of-texas'],
       ['Henry Smith', 'aph-peoples-party-of-milwaukee'],
       ['Robert Nelson', 'aph-united-labor-party-of-chicago'],
+      ['Philo Carpenter', 'aph-liberty-party-of-chicago'],
+      ['John Van Buren', 'aph-barnburner-democrats-of-new-york'],
+      ['Charles Sumner', 'aph-free-soil-party-of-massachusetts'],
+      ['Norton Strange Townshend', 'aph-free-soil-party-of-ohio'],
+      ['Charles Durkee', 'aph-free-soil-party-of-wisconsin'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';
