@@ -1290,6 +1290,90 @@
       heading: "Different fortunes in 1914",
       text: "California voters returned Progressive governor Hiram Johnson. In Illinois that same year, Progressives Charles Thomson and William Hinebaugh both lost their bids for another term in Congress.",
       sourceIds: ["LOCAL_IL_BM_THOMSON","LOCAL_IL_BM_HINE","LOCAL_CA_BM_VICTORY"]
+    },
+    {
+      profiles: ["aph-working-mens-party-of-philadelphia","aph-workingmen-s-parties-of-the-1820s-and-1830s"],
+      kind: "District organization",
+      heading: "Four district meetings in Philadelphia",
+      text: "The Mechanics’ Union gave trades a place to act together. The August 1828 resolutions added a second way to organize, by the districts where workers voted. Each meeting could send delegates to make the city ticket.",
+      sourceIds: ["LOCAL_PA_WORK_MEETING","REF_037"]
+    },
+    {
+      profiles: ["aph-working-mens-party-of-new-york-city","aph-working-mens-party-of-philadelphia"],
+      kind: "Choosing candidates",
+      heading: "A written pledge or a draw from a box",
+      text: "Philadelphia delegates asked for written answers before endorsing a legislator. New York’s committee found 22 willing candidates and let a draw settle which eleven would stand for Assembly. Each system settled a different question about who could speak for working people.",
+      sourceIds: ["LOCAL_NYC_WORK_DRAW","LOCAL_PA_WORK_QUESTIONS"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-new-york","aph-anti-masonic-party"],
+      kind: "Convention delegates",
+      heading: "Counting allies at Baltimore",
+      text: "At the 1831 national convention, a report credited the New York ticket with about 120,000 votes while acknowledging that some came from allies. The district totals in Hammond’s account show just how much of that coalition came from western New York.",
+      sourceIds: ["LOCAL_NY_ANTI_BALT","LOCAL_NY_ANTI_VOTE"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-vermont","aph-anti-masonic-party-of-new-york"],
+      kind: "Election rules",
+      heading: "Where a lead in votes took a candidate",
+      text: "Granger’s large western majority could not overcome Throop’s lead statewide. Palmer led across Vermont in 1831 but still needed nine ballots in joint assembly. The national convention report catches the moment when its authors expected Vermont to give them their first governor.",
+      sourceIds: ["LOCAL_VT_ANTI_NINTH","LOCAL_VT_ANTI_JOINT","LOCAL_NY_ANTI_VOTE","LOCAL_NY_ANTI_BALT"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-pennsylvania","aph-anti-masonic-party"],
+      kind: "State organization",
+      heading: "A statewide test in Pennsylvania",
+      text: "A report to the 1831 national convention treated recent Pennsylvania returns as only a partial test of support. The next statewide race put a number on the challenge. Ritner finished just 3,170 votes behind Wolf in 1832.",
+      sourceIds: ["LOCAL_PA_ANTI_VOTE32","LOCAL_PA_ANTI_REPORT"]
+    },
+    {
+      profiles: ["aph-working-mens-party-of-new-york-city","aph-workingmen-s-parties-of-the-1820s-and-1830s"],
+      kind: "Hours of work",
+      heading: "Two campaigns for a ten-hour day",
+      text: "Philadelphia carpenters struck to win a shorter day. Two years later New York mechanics organized to keep employers from lengthening the day they already had. Both efforts produced a committee or union able to turn a workplace dispute into a ticket.",
+      sourceIds: ["LOCAL_NYC_WORK_APRIL","LOCAL_PA_WORK_HOURS","APH_EAR27"]
+    },
+    {
+      profiles: ["aph-working-mens-party-of-new-york-city","aph-anti-masonic-party-of-new-york"],
+      kind: "Local coalition",
+      heading: "Allies in a spring election",
+      text: "The New York labor ticket split into factions. In the spring of 1831 the group around the Journal combined with Anti-Masons and other opponents of Tammany in city contests. The Sentinel and Skidmore groups had their own electoral histories.",
+      sourceIds: ["LOCAL_NYC_WORK_TICKETS","LOCAL_NY_ANTI_CITY"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-pennsylvania","aph-working-mens-party-of-philadelphia"],
+      kind: "Public schools",
+      heading: "Who would pay to educate a child",
+      text: "Philadelphia’s workingmen asked legislative candidates to promise a school for every child in 1829. Six years later Stevens defended free schools alongside Governor Wolf. A shared interest in public education brought different coalitions to Harrisburg at different times.",
+      sourceIds: ["LOCAL_PA_ANTI_STUDY","LOCAL_PA_WORK_QUESTIONS"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-pennsylvania","aph-anti-masonic-party-of-vermont"],
+      kind: "Three-way elections",
+      heading: "Two very different outcomes in 1835",
+      text: "Ritner took office with 46.91 percent of Pennsylvania’s vote. Palmer led in Vermont with 46.4 percent, but the joint assembly could not give him another term. The difference lay in how the two states settled a race in which nobody reached half.",
+      sourceIds: ["LOCAL_PA_ANTI_VOTE35","LOCAL_VT_ANTI_LATE","LOCAL_VT_ANTI_JOINT"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-vermont","aph-anti-masonic-party"],
+      kind: "National convention",
+      heading: "A forecast from Baltimore",
+      text: "The party’s 1831 convention celebrated a Vermont ticket with more than 15,000 votes and predicted it would govern. The state returns give Palmer 15,258 votes in all. The joint assembly still had to elect him.",
+      sourceIds: ["LOCAL_VT_ANTI_EARLY","LOCAL_VT_ANTI_NINTH","LOCAL_NY_ANTI_BALT"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-new-york","aph-whig-party"],
+      kind: "Party transition",
+      heading: "A new place for former rivals",
+      text: "Weed recalled losing confidence in Anti-Masonry as an independent force after 1833. Granger’s congressional biography shows where one former nominee went next, first to an Anti-Jacksonian seat and later to a Whig one.",
+      sourceIds: ["LOCAL_NY_ANTI_WHIG","LOCAL_NY_ANTI_HOUSE"]
+    },
+    {
+      profiles: ["aph-anti-masonic-party-of-vermont","aph-whig-party"],
+      kind: "Combined ticket",
+      heading: "Two labels in one year and one in the next",
+      text: "The Vermont returns list Jenison under a joint Whig and Anti-Masonic label in 1836 and under the Whig name alone in 1837. William Slade crossed the same divide during an uninterrupted run in the U.S. House.",
+      sourceIds: ["LOCAL_VT_ANTI_LATE","LOCAL_VT_ANTI_UNION","LOCAL_VT_ANTI_FEDERAL"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

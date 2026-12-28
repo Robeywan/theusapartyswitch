@@ -8677,6 +8677,820 @@
       "profiles": [
         "Washington Party of Pennsylvania"
       ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_NOTICE",
+      "title": "A subscription notice for the Mechanics’ Free Press, 1828",
+      "publisher": "The Reformer · Encyclopedia of Greater Philadelphia via Google Books",
+      "kind": "Period advertisement",
+      "url": "https://philadelphiaencyclopedia.org/wp-content/uploads/2016/10/tradeunions3.png",
+      "description": "The notice names the printers, gives the George Street address and quotes the annual price. Patrick Grubbs identifies the publication in his illustrated essay on the party.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_HOURS",
+      "title": "Philadelphia carpenters and their employers, June 1827 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=92",
+      "description": "Pages 80–81 pair the journeymen’s resolution in the Democratic Press with a response published in Poulson’s American Daily Advertiser.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_ORIGIN",
+      "title": "The Philadelphia workingmen organize in 1828",
+      "publisher": "Samuel Gompers Papers · University of Maryland",
+      "kind": "Document introduction",
+      "url": "https://www.gompers.umd.edu/workies%201828.htm",
+      "description": "Follows the move from a building trades strike to ward organization and identifies the reforms behind the tickets.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_MEETING",
+      "title": "Preamble and resolutions of August 11, 1828",
+      "publisher": "Mechanics’ Free Press · Samuel Gompers Papers, University of Maryland",
+      "kind": "Meeting transcript",
+      "url": "https://www.gompers.umd.edu/Workies%201828%20doc.htm",
+      "description": "Names George W. Jones as chair and records the instructions to districts, the offices at stake and the limits of the agreement.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_PRESS",
+      "title": "The first general meeting in Philadelphia, August 1828 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=103",
+      "description": "Pages 91–92 reproduce the account in the August 16 Mechanics’ Free Press. The second page contains the voting instructions.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_QUESTIONS",
+      "title": "Questions for candidates for the Pennsylvania legislature, 1829 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=105",
+      "description": "Pages 93–94 reproduce the circular from the October 7 New York Free Enquirer, including the committee’s request for a prompt reply.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_RESULTS",
+      "title": "Philadelphia’s city and county contests in 1829 (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=236",
+      "description": "Sumner separates the outcomes for Assembly, Senate, sheriff, commissioner, auditor, coroner and the Northern Liberties.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_END",
+      "title": "The ward meetings and the Philadelphia vote in 1831 (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=246",
+      "description": "Pages 214–15 trace the July convention, an August notice and the city vote for candidates who appeared only on the workingmen’s ticket.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_STRIKE",
+      "title": "General Trades’ Union strike of 1835",
+      "publisher": "Encyclopedia of Greater Philadelphia · Rutgers University–Camden",
+      "kind": "Local labor history",
+      "url": "https://philadelphiaencyclopedia.org/essays/general-trades-union-strike-1835/",
+      "description": "Reconstructs the June strike, the participation of municipal workers and the Common Council’s decision on hours.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_WORK_SQUARE",
+      "title": "Back of the State House, Philadelphia",
+      "publisher": "William Birch & Son · Library of Congress · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABack_of_the_State_House%2C_Philadelphia_LCCN2002718885.jpg",
+      "description": "Plate 22 from the 1800 Philadelphia views. The Library of Congress catalogs the print as 2002718885. It predates the labor ticket.",
+      "profiles": [
+        "Working Men’s Party of Philadelphia"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_APRIL",
+      "title": "The New York mechanics’ April resolutions, 1829 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=158",
+      "description": "Pages 146–48 reproduce two Morning Courier reports on the ten-hour rule, support for workers and appointment of the Committee of Fifty.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_REPORT",
+      "title": "Report of the Committee of Fifty, October 19, 1829 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=161",
+      "description": "The Working Man’s Advocate printed the report on October 31. The editors identify its author and record Robert Dale Owen’s doubts about its adoption.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_TITLE",
+      "title": "The Rights of Man to Property! Title page, 1829",
+      "publisher": "Thomas Skidmore · Scan edited by Tim Davenport, English Wikipedia",
+      "kind": "Book title page",
+      "url": "https://en.wikipedia.org/wiki/File:29-skidmore-rightsofman-tp.jpg",
+      "description": "The New York imprint and extended title describe Skidmore’s proposal to equalize property in successive generations.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_BOOK",
+      "title": "The Rights of Man to Property! New York, 1829",
+      "publisher": "Thomas Skidmore · Digital Text International",
+      "kind": "Political treatise",
+      "url": "https://ditext.com/skidmore/property.html",
+      "description": "A transcription with links to the chapters sets out Skidmore’s case for distributing property at maturity.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_DRAW",
+      "title": "Twenty-two names for eleven Assembly places (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=270",
+      "description": "Pages 238–40 describe the selection by lot, the first issue of the Working Man’s Advocate, the campaign and Ebenezer Ford’s election.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_WARDS",
+      "title": "Address of the ward conference at Military Hall, December 1829 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=169",
+      "description": "Pages 157–64 reproduce the address and resolutions, including the argument for a lien on buildings and objections to the way Assembly candidates were chosen.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_SCHOOLS",
+      "title": "The minority proposal for state guardianship, June 1830 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=177",
+      "description": "Mr. Grout’s minority report describes the significance of food, clothing and residence in a system of equal education.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_ANSWER",
+      "title": "The education committee’s case against guardianship (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=187",
+      "description": "Pages 175–77 include the committee’s reservations about specific reform plans and the resolutions rejecting the minority proposal.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_DIVISION",
+      "title": "Parents, political organizers and the school controversy (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=284",
+      "description": "Sumner reconstructs the argument over separating children from parents and the fight over the education reports.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_OWEN",
+      "title": "Robert Dale Owen, daguerreotype",
+      "publisher": "Photographer unidentified · Digital editing by Tim Davenport · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Owen-Robert-Dale-1840s.jpg",
+      "description": "This portrait dates from the 1840s, after Owen’s involvement with the New York ticket.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_WRIGHT",
+      "title": "Frances Wright in profile, 1835",
+      "publisher": "Unidentified portraitist · University of Evansville image · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Frances_Wright_1835.jpg",
+      "description": "A likeness made six years after the city campaign, useful for comparison with the contemporary caricature.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_ESSAY",
+      "title": "Frances Wright, The People at War, November 27, 1830 (PDF)",
+      "publisher": "John R. Commons and fellow editors · A Documentary History of American Industrial Society, vol. V, 1910",
+      "kind": "Primary text in a documentary edition",
+      "url": "https://archive.org/download/documentaryhisto05comm/documentaryhisto05comm.pdf#page=190",
+      "description": "The editors reproduce Wright’s discussion of class conflict in the Free Enquirer.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_PRINT",
+      "title": "A Downright Gabbler, or a Goose That Deserves to Be Hissed, 1829",
+      "publisher": "James Akin · Library of Congress · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:A_downright_gabbler,_or_a_goose_that_deserves_to_be_hissed_-_Published_by_J(ames)_Akin_Philada._LCCN2002708975.jpg",
+      "description": "Watercolored lithograph issued in Philadelphia, cataloged as 2002708975. The caricature targets Frances Wright as a public speaker.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_CONTEXT",
+      "title": "Creativity and Persistence, figure 6 (PDF)",
+      "publisher": "National Endowment for the Arts",
+      "kind": "Curatorial interpretation",
+      "url": "https://www.arts.gov/sites/default/files/Creativity-and-Persistence-08.13.20.pdf#page=13",
+      "description": "Identifies the speaker and explains how the cartoonist used a goose’s head to ridicule a woman on the lecture circuit.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_TICKETS",
+      "title": "New York’s competing tickets and the elections of 1830–32 (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=299",
+      "description": "Pages 267–70 distinguish the city from the state field and follow the Journal, Sentinel and agrarian groups through the next two elections.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NYC_WORK_BEGIN",
+      "title": "How a relief committee acquired a political program (PDF)",
+      "publisher": "Helen L. Sumner · History of Labour in the United States, vol. I, 1918",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/historyoflabouri01commiala/historyoflabouri01commiala.pdf#page=268",
+      "description": "Sumner describes the defense of the ten-hour day and the influence Skidmore brought to the Committee of Fifty.",
+      "profiles": [
+        "Working Men’s Party of New York City"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_MORGAN",
+      "title": "William Morgan, 1829",
+      "publisher": "A. Cooley · Grand Lodge of British Columbia and Yukon · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Morgan_(anti-Mason).jpg",
+      "description": "A drawing dated three years after Morgan’s disappearance. The file record credits Cooley and identifies the lodge’s historical notes.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_TOWNS",
+      "title": "Anti-Masonic meetings and elections in western New York, 1827 (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=12",
+      "description": "Pages 372–74 distinguish early restrictions on support for particular lodge members from the broader resolutions that followed.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_PRESS",
+      "title": "Rival newspapers and political action in Rochester (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=27",
+      "description": "McCarthy follows the struggle over local elections and explains the differences among the region’s Freemasons.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_WEED",
+      "title": "Thurlow Weed, seated portrait",
+      "publisher": "Mathew Brady · Library of Congress · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Thurlow_Weed_-_Brady-Handy.jpg",
+      "description": "Brady-Handy Photograph Collection, cwpbh.01230. This photograph postdates the Rochester newspaper campaigns.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_ADAMS",
+      "title": "Two nominations for Francis Granger in 1828 (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=19",
+      "description": "Pages 379–82 follow the competing conventions and give separate totals for the three candidates for governor.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_LEROY",
+      "title": "Granger’s refusal and the gathering at Le Roy (PDF)",
+      "publisher": "Jabez D. Hammond · The History of Political Parties in the State of New-York, vol. II",
+      "kind": "Nineteenth-century political history",
+      "url": "https://archive.org/download/historyofpolitic02hamm/historyofpolitic02hamm.pdf#page=402",
+      "description": "In this 1842 account Hammond retraces the nomination of Solomon Southwick and the response of local committees. He was openly critical of Southwick.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_SOUTH",
+      "title": "Solomon Southwick of Albany, 1804",
+      "publisher": "Artist unidentified · Scan supplied by Kevin Southwick · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Solomon_Southwick_1804_-_Portrait_First_President_of_Farmers_and_Machanics_Bank_(cropped).jpg",
+      "description": "The file history traces this detail to a painting in Albany. It shows the newspaper editor well before his 1828 campaign.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_UTICA",
+      "title": "Proceedings of the New York State Anti-Masonic Convention, August 11, 1830 (PDF)",
+      "publisher": "William Williams, Utica · Columbia University Libraries",
+      "kind": "Printed convention minutes",
+      "url": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6625568_000/ldpd_6625568_000.pdf#page=3",
+      "description": "The roll begins on the preceding page. The tellers’ report records separate ballots for governor and lieutenant governor, followed by formal resolutions.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_VOTE",
+      "title": "Throop and Granger by district, 1830 (PDF)",
+      "publisher": "Jabez D. Hammond · The History of Political Parties in the State of New-York, vol. II",
+      "kind": "Historical election table",
+      "url": "https://archive.org/download/historyofpolitic02hamm/historyofpolitic02hamm.pdf#page=348",
+      "description": "Hammond’s table lists the totals in eight districts, the statewide margin and the smaller vote for Ezekiel Williams.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_BALT",
+      "title": "The national convention assesses New York and Vermont, 1831 (PDF)",
+      "publisher": "Second United States Anti-Masonic Convention · Boston Public Library via Internet Archive",
+      "kind": "Convention report",
+      "url": "https://archive.org/download/proceedingsofsec00unit_0/proceedingsofsec00unit_0.pdf#page=14",
+      "description": "On printed page 10 the party’s own report concedes that the vote for the New York ticket included allies from outside the organization.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_MARCY",
+      "title": "The New York result in the election of 1832 (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=58",
+      "description": "McCarthy describes the victory of William L. Marcy over Granger and the geography of the opposition vote.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_WHIG",
+      "title": "Thurlow Weed looks back on the election of 1833 (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=65",
+      "description": "Pages 425–26 place Weed’s retrospective alongside Hammond’s account of the regrouping under the Whig name.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_HOUSE",
+      "title": "Francis Granger of New York",
+      "publisher": "History, Art & Archives · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/14037/",
+      "description": "Lists Granger’s candidacies, the Philadelphia Anti-Masonic convention and his later service as an Anti-Jacksonian and a Whig.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_GRANGER",
+      "title": "Francis Granger, glass negative",
+      "publisher": "Brady-Handy Photograph Collection · Library of Congress · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Francis_Granger.jpg",
+      "description": "The catalog number is cwpbh.02174. The portrait was made between 1855 and 1865, after Granger’s congressional service.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_ANTI_CITY",
+      "title": "Anti-Masons and the New York workingmen (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=35",
+      "description": "McCarthy looks at competition for the same voters and the demand for better protection against unpaid bills on building sites.",
+      "profiles": [
+        "Anti-Masonic Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_WHY",
+      "title": "Building Communities, Choose a Cause",
+      "publisher": "Vermont Historical Society",
+      "kind": "Museum exhibition",
+      "url": "https://vermonthistory.org/building-communities-choose-cause/",
+      "description": "The section on Antimasonry connects opposition to the lodges with economic change and the influence of merchants and professionals.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_EARLY",
+      "title": "Vermont general election results for governor, 1829–33 (PDF)",
+      "publisher": "Vermont Secretary of State · Elections Archive",
+      "kind": "Historical election returns",
+      "url": "https://vt2.elstats2.civera.com/eng/files/serve/1301#page=7",
+      "description": "Page 7 includes party labels, shares and the note about Allen of Burlington declining to identify with the party.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_MEETING",
+      "title": "The 1830 Anti-Masonic gathering at Montpelier (PDF)",
+      "publisher": "Walter Hill Crockett · Vermont, the Green Mountain State, vol. III, 1921",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/vermontgreenmoun03croc/vermontgreenmoun03croc.pdf#page=277",
+      "description": "Crockett records the June 23 convention, its presiding minister and the substitution of Palmer after Allen declined.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_HALL",
+      "title": "Vermont’s three State Houses (PDF)",
+      "publisher": "Vermont Department of Buildings and General Services",
+      "kind": "Architectural history",
+      "url": "https://bgs.vermont.gov/sites/bgs/files/files/BGS-Curator-VT-State-House.pdf",
+      "description": "The opening page describes the wooden building, its galleries, central stove and single legislative chamber.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_WOOD",
+      "title": "The first Vermont State House in Montpelier",
+      "publisher": "Unidentified engraver · Conant’s Vermont History · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_first_Vermont_State_House_%281808_wood_engraving%29.jpg",
+      "description": "A later wood engraving of the first capitol. The image record identifies the 1895 publication and the building erected in 1808.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_NINTH",
+      "title": "The election of 1831 in the legislature (PDF)",
+      "publisher": "Walter Hill Crockett · Vermont, the Green Mountain State, vol. III, 1921",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/vermontgreenmoun03croc/vermontgreenmoun03croc.pdf#page=284",
+      "description": "Pages 248–49 describe the division among National Republicans and the ninth ballot that elected Palmer.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_FEDERAL",
+      "title": "William Slade of Vermont",
+      "publisher": "History, Art & Archives · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/21731",
+      "description": "Identifies the special election, three Anti-Masonic Congresses and three subsequent Whig Congresses.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_SLADE",
+      "title": "William Slade, official portrait",
+      "publisher": "Unknown artist · Vermont Historical Society · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Slade.jpg",
+      "description": "The image record identifies this as a portrait from the 1840s, after Slade first won his congressional seat.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_RENEW",
+      "title": "The forty-third ballot and the governor’s message of 1832 (PDF)",
+      "publisher": "Walter Hill Crockett · Vermont, the Green Mountain State, vol. III, 1921",
+      "kind": "Historical study",
+      "url": "https://archive.org/download/vermontgreenmoun03croc/vermontgreenmoun03croc.pdf#page=290",
+      "description": "Crockett gives the dates of the voting and Palmer’s comments on the limits of executive authority.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_THIRD",
+      "title": "Vermont governor’s election of September 3, 1833",
+      "publisher": "Vermont Elections Archive · Secretary of State",
+      "kind": "Official contest record",
+      "url": "https://electionarchive.vermont.gov/contest/82858",
+      "description": "Identifies Ezra Meech’s joint Democratic and National Republican candidacy and the other contenders.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_LATE",
+      "title": "Vermont general election results for governor, 1834–36 (PDF)",
+      "publisher": "Vermont Secretary of State · Elections Archive",
+      "kind": "Historical election returns",
+      "url": "https://vt2.elstats2.civera.com/eng/files/serve/1301#page=8",
+      "description": "Page 8 distinguishes the failed choice in 1835 from the combined Whig and Anti-Masonic ticket a year later.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_ADDRESS",
+      "title": "William A. Palmer’s executive speech, October 13, 1834 (PDF)",
+      "publisher": "Vermont State Archives and Records Administration",
+      "kind": "Governor’s address",
+      "url": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Governor_InauguralAddresses_pub.pdf#page=672",
+      "description": "PDF pages 672–74 reproduce the 1834 address from volume VIII of the Governor and Council records. Palmer discusses financial oversight, banking and flooding around Lake Champlain.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_JOINT",
+      "title": "Majority election and the joint assembly",
+      "publisher": "Vermont State Archives and Records Administration",
+      "kind": "Constitutional history",
+      "url": "https://sos.vermont.gov/vsara/learn/elections/majority-election/joint-assembly",
+      "description": "Explains the pre-1836 procedure, the 63 ballots in 1835, the acting governor and subsequent constitutional changes.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_BRAD",
+      "title": "William Czar Bradley",
+      "publisher": "Artist unidentified · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Czar_Bradley.jpg",
+      "description": "An undated portrait with a printed identification of the Democratic challenger in 1834, 1835 and 1836.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_UNION",
+      "title": "The 1836 election for governor of Vermont",
+      "publisher": "Vermont Elections Archive · Secretary of State",
+      "kind": "Official contest record",
+      "url": "https://electionarchive.vermont.gov/contest/82861",
+      "description": "The record lists Silas H. Jenison under the combined Whig and Anti-Masonic designation and Bradley as a Democrat.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_VT_ANTI_JEN",
+      "title": "Silas H. Jenison as governor of Vermont",
+      "publisher": "E. P. Walton, editor · Records of the Governor and Council · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Silas_Hemenway_Jenison.jpg",
+      "description": "Portrait facing page 215 of volume VIII, issued in 1880. The image record also gives the spelling Jennison.",
+      "profiles": [
+        "Anti-Masonic Party of Vermont"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_LIFE",
+      "title": "Governor Joseph Ritner",
+      "publisher": "Pennsylvania Historical and Museum Commission",
+      "kind": "State historical biography",
+      "url": "https://www.phmc.state.pa.us/portal/communities/governors/1790-1876/joseph-ritner.html",
+      "description": "Connects Ritner’s farming and legislative career with the campaign image of the plow, school policy, the bank charter and the militia call.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_START",
+      "title": "The Harrisburg nomination and the western counties (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=71",
+      "description": "McCarthy names the counties represented at the 1829 gathering and discusses the importance of transportation policy.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_RITNER",
+      "title": "Joseph Ritner, governor of Pennsylvania",
+      "publisher": "Painter unidentified · ExplorePAhistory · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Joseph_Ritner,_Governor_of_Pennsylvania,_1835-1839.jpg",
+      "description": "A portrait dated approximately to Ritner’s single term as governor. The record credits the Pennsylvania history collection.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_VOTE29",
+      "title": "Pennsylvania gubernatorial election returns, 1829",
+      "publisher": "Harold E. Cox · Wilkes University",
+      "kind": "State and county returns",
+      "url": "https://staffweb.wilkes.edu/harold.cox/gov/PaGov1829.html",
+      "description": "The 1829 table draws on the legislative returns, notes scattering votes separately and identifies the candidates in each county.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_VOTE32",
+      "title": "Pennsylvania gubernatorial election returns, 1832",
+      "publisher": "Harold E. Cox · Wilkes University",
+      "kind": "State and county returns",
+      "url": "https://staffweb.wilkes.edu/harold.cox/gov/PaGov1832.html",
+      "description": "The 1832 table gives the narrow statewide margin and explains how the Philadelphia returns were separated.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_SEATS",
+      "title": "Pennsylvania House of Representatives, 1831–32 (PDF)",
+      "publisher": "Harold E. Cox · Wilkes University",
+      "kind": "Legislative roster",
+      "url": "https://staffweb.wilkes.edu/harold.cox/legis/56H.pdf",
+      "description": "Lists representatives by county and party, with separate counts for Democrats, Anti-Masons and National Republicans.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_GOV",
+      "title": "Governor George Wolf of Pennsylvania",
+      "publisher": "National Governors Association",
+      "kind": "Executive biography",
+      "url": "https://www.nga.org/governor/george-wolf/",
+      "description": "Describes Wolf’s advocacy of public education, borrowing for transportation and a split in his party.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_WOLF",
+      "title": "George Wolf, engraved portrait",
+      "publisher": "Engraver unidentified · Library of Congress · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Wolf.jpg",
+      "description": "The Prints and Photographs Division catalogs the engraving under reproduction number LC-USZ62-40628.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_STUDY",
+      "title": "Remarkable Radical, Thaddeus Stevens",
+      "publisher": "Steve Moyer · National Endowment for the Humanities",
+      "kind": "Biographical essay",
+      "url": "https://www.neh.gov/humanities/2012/novemberdecember/feature/remarkable-radical-thaddeus-stevens",
+      "description": "Moyer places Stevens’s April 1835 defense of the school law alongside his role in the later struggle over election returns.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_SPLIT",
+      "title": "School legislation and the divided Democratic campaign (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=106",
+      "description": "Pages 466–69 cover objections within the parties to the free school system, canal finance and efforts to unite the Democrats.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_VOTE35",
+      "title": "Pennsylvania gubernatorial election returns, 1835",
+      "publisher": "Harold E. Cox · Wilkes University",
+      "kind": "State and county returns",
+      "url": "https://staffweb.wilkes.edu/harold.cox/gov/PaGov1835.html",
+      "description": "Cox gives distinct columns for Wolf, Muhlenberg and Ritner. The notes explain the separate figures for the city and county of Philadelphia.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_STEVENS",
+      "title": "Portrait of Thaddeus Stevens, 1838",
+      "publisher": "Jacob Eichholtz · Gettysburg College, Musselman Library · Wikimedia Commons",
+      "kind": "Archival illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thaddeus_Stevens_by_Jacob_Eichholtz,_1838.jpg",
+      "description": "Special Collections and College Archives holds this likeness of the Pennsylvania legislator with a book.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_QUEST",
+      "title": "Testimony before the Pennsylvania House committee on Freemasonry, 1836 (PDF)",
+      "publisher": "Pennsylvania House of Representatives · Theo. Fenn, Harrisburg",
+      "kind": "Printed legislative investigation",
+      "url": "https://www.classicapologetics.com/s/SteveFre.pdf#page=2",
+      "description": "The standing questions start on the second PDF page. The next page contains further questions and the opening of a witness deposition.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_INQUIRY",
+      "title": "The House inquiry and the witnesses’ protests (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=113",
+      "description": "McCarthy follows the summonses, the challenge to the House’s authority and the reading of protests in January 1836.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_VOTE38",
+      "title": "Pennsylvania gubernatorial election returns, 1838",
+      "publisher": "Harold E. Cox · Wilkes University",
+      "kind": "State and county returns",
+      "url": "https://staffweb.wilkes.edu/harold.cox/gov/PaGov1838.html",
+      "description": "The 1838 table distinguishes counted returns from an alternative total including the rejected votes in Dauphin, Lycoming and Philadelphia counties.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_WAR",
+      "title": "The Buckshot War and control of the House (PDF)",
+      "publisher": "Charles McCarthy · American Historical Association",
+      "kind": "Historical study",
+      "url": "https://newsyllabus.org/wp-content/uploads/2024/03/theantimasonicparty_mccarthycharles.pdf#page=135",
+      "description": "Chapter XVIII follows Philadelphia County’s conflicting returns, the rival speakers, the militia and the Senate’s decision to recognize one House.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
+    },
+    {
+      "id": "LOCAL_PA_ANTI_REPORT",
+      "title": "An assessment of Pennsylvania by the Baltimore convention, 1831 (PDF)",
+      "publisher": "Second United States Anti-Masonic Convention · Boston Public Library via Internet Archive",
+      "kind": "Contemporary convention report",
+      "url": "https://archive.org/download/proceedingsofsec00unit_0/proceedingsofsec00unit_0.pdf#page=15",
+      "description": "On printed page 11 the report distinguishes partial local evidence from an election testing the party’s full strength.",
+      "profiles": [
+        "Anti-Masonic Party of Pennsylvania"
+      ]
     }
   ];
   const additions = [
@@ -17546,6 +18360,703 @@
       "indexedPeriod": {
         "from": 1912,
         "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-working-mens-party-of-philadelphia",
+      "title": "Working Men’s Party of Philadelphia",
+      "aliases": [
+        "Philadelphia Workingmen’s Party",
+        "Philadelphia Working Men’s Party",
+        "Mechanics’ Union of Trade Associations",
+        "William Heighton",
+        "Mechanics’ Free Press",
+        "Southwark Working Men’s Republican Political Association",
+        "George W. Jones"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1828–1831 · City and county tickets",
+      "scopeLabel": "Pennsylvania · Philadelphia city and county",
+      "summary": "A fight over the length of a carpenter’s day led Philadelphia tradesmen to organize district meetings, question candidates about schools and put their own choices on tickets for city and state office.",
+      "sections": [
+        {
+          "id": "aph-working-mens-party-of-philadelphia-what-two-dollars-bought",
+          "heading": "What two dollars bought",
+          "paragraphs": [
+            "For two dollars a year a Philadelphia reader could get a weekly paper printed at 6 George Street. A notice in The Reformer praised both the mechanics’ library and their new paper, the Mechanics’ Free Press. Readers of that paper in August 1828 could learn how to put a workingman’s name before voters. [LOCAL_PA_WORK_NOTICE; APH_EAR27; LOCAL_PA_WORK_PRESS]",
+            "The argument for a paper and a party began with a question of time. In June 1827 journeymen house carpenters asked to work ten hours. A day from six in the morning to six in the evening allowed two hours for meals. The carpenters wanted time to educate themselves as citizens, as well as relief from the physical strain of long hours. [LOCAL_PA_WORK_HOURS; REF_037; APH_EAR27]"
+          ],
+          "image": {
+            "src": "/assets/party-history/philadelphia-mechanics-free-press-notice-1828.png",
+            "width": 291,
+            "height": 266,
+            "sourceId": "LOCAL_PA_WORK_NOTICE",
+            "alt": "Clipping headed “Worthy of Imitation and Encouragement” advertises the Mechanics’ Free Press for two dollars a year.",
+            "caption": "The notice gives the weekly’s printers as Garden & Thompson and directs readers to their shop on George Street.",
+            "credit": "Unidentified writer · The Reformer · Google Books via Encyclopedia of Greater Philadelphia",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-philadelphia-four-meetings-to-make-a-ticket",
+          "heading": "Four meetings to make a ticket",
+          "paragraphs": [
+            "The strike failed. William Heighton helped organize the Mechanics’ Union of Trade Associations, bringing journeymen from different trades together. In January 1828 he proposed political action through the union. By August, supporters had a plan for choosing candidates. [LOCAL_PA_WORK_ORIGIN; APH_EAR27; REF_037]",
+            "At the August 11 meeting chaired by George W. Jones, the men called for four district meetings. Each would choose workingmen as delegates. The delegates could look across party lines for candidates who would pledge to defend workers’ interests in the city councils and Pennsylvania Assembly. Members kept their own arrangements for president and Congress. [LOCAL_PA_WORK_MEETING; LOCAL_PA_WORK_PRESS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/philadelphia-working-men-general-meeting-1828.jpg",
+            "width": 1172,
+            "height": 2010,
+            "sourceId": "LOCAL_PA_WORK_PRESS",
+            "alt": "Opening of the meeting’s preamble, defending the right of workers to organize for elections.",
+            "caption": "The Mechanics’ Free Press published the resolutions five days after the meeting. The delegates’ instructions follow on the next page.",
+            "credit": "John R. Commons and fellow editors · Arthur H. Clark Company, 1910 · Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-philadelphia-an-interview-by-mail",
+          "heading": "An interview by mail",
+          "paragraphs": [
+            "In 1828 all eight candidates who depended entirely on the workingmen’s ticket lost. The winners also had another party’s backing. One response was to organize closer to home. In January 1829 a club formed in Southwark, and the city and county conventions tried to make their choices before the established parties met. [APH_EAR27; LOCAL_PA_WORK_ORIGIN]",
+            "Delegates sent prospective legislators a written test. What did banks and exclusive privileges cost people who made things for a living? Should lotteries end? On schooling the committee wanted a specific pledge, from the youngest child’s classroom through instruction in practical science, with the public choosing the supervisors. A satisfactory answer could put a name on the ticket. [LOCAL_PA_WORK_QUESTIONS; REF_038]",
+            "Twenty of the 54 candidates won in 1829. Every winner had support on a second ticket. The workingmen helped elect a sheriff and county commissioner while losing the contests for auditor and coroner. Counting those twenty as a bloc of independent officeholders would exaggerate the party’s strength. [LOCAL_PA_WORK_RESULTS; APH_EAR27]"
+          ],
+          "image": {
+            "src": "/assets/party-history/philadelphia-legislative-questions-1829.jpg",
+            "width": 1172,
+            "height": 2010,
+            "sourceId": "LOCAL_PA_WORK_QUESTIONS",
+            "alt": "A circular to prospective legislators asks about education, banking privileges and lotteries.",
+            "caption": "The committee pressed candidates to say who should supervise the schools. Its request for an immediate answer appears over the page.",
+            "credit": "John R. Commons and fellow editors · Arthur H. Clark Company, 1910 · Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-philadelphia-who-counted-as-a-workingman",
+          "heading": "Who counted as a workingman",
+          "paragraphs": [
+            "By 1830 the test had turned inward. Could a former banker like newspaper editor Stephen Simpson represent working people? Some wanted candidates who worked at a trade. Others were willing to back allies with a record of support. Rival parties were also taking up reforms that had helped the ticket stand out. [APH_EAR27; LOCAL_PA_WORK_END]",
+            "The surviving accounts disagree about the last election. Patrick Grubbs reports no candidates in 1831. Helen Sumner traces ward activity that summer and reports 348 to 390 votes apiece for city candidates running solely on the workingmen’s ticket that fall. Her account puts a small independent vote on the record even as the coalition lost its influence. [LOCAL_PA_WORK_END; APH_EAR27]",
+            "The ten-hour demand soon returned to city government by another route. During the general strike of June 1835, municipal workers joined the walkout. The Common Council granted the shorter day to workers employed under city authority. The decision applied to a particular employer, the city itself. [LOCAL_PA_WORK_STRIKE; APH_EAR27]",
+            "The public grounds in the accompanying print were familiar to an earlier generation of Philadelphians. William Birch and his son included this view behind the State House in their collection of city scenes in 1800, long before the first workingmen’s ticket. [LOCAL_PA_WORK_SQUARE; LOCAL_PA_WORK_MEETING]"
+          ],
+          "image": {
+            "src": "/assets/party-history/birch-philadelphia-state-house-yard-1800.jpg",
+            "width": 960,
+            "height": 738,
+            "sourceId": "LOCAL_PA_WORK_SQUARE",
+            "alt": "Engraving of people walking beneath trees behind Philadelphia’s State House, its tower rising on the left.",
+            "caption": "A view of the city’s public grounds nearly three decades before the workingmen organized. The print shows the State House yard.",
+            "credit": "William Birch & Son · Library of Congress, 2002718885 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_PA_WORK_NOTICE",
+        "APH_EAR27",
+        "LOCAL_PA_WORK_PRESS",
+        "LOCAL_PA_WORK_HOURS",
+        "REF_037",
+        "LOCAL_PA_WORK_ORIGIN",
+        "LOCAL_PA_WORK_MEETING",
+        "LOCAL_PA_WORK_QUESTIONS",
+        "REF_038",
+        "LOCAL_PA_WORK_RESULTS",
+        "LOCAL_PA_WORK_END",
+        "LOCAL_PA_WORK_STRIKE",
+        "LOCAL_PA_WORK_SQUARE"
+      ],
+      "relatedIds": [
+        "aph-workingmen-s-parties-of-the-1820s-and-1830s",
+        "aph-working-mens-party-of-new-york-city",
+        "aph-anti-masonic-party-of-pennsylvania"
+      ],
+      "timelineYear": 1828,
+      "indexedPeriod": {
+        "from": 1828,
+        "to": 1831
+      },
+      "coverage": {
+        "stateCodes": [
+          "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-working-mens-party-of-new-york-city",
+      "title": "Working Men’s Party of New York City",
+      "aliases": [
+        "New York City Workingmen’s Party",
+        "New York Workies",
+        "Committee of Fifty",
+        "Ebenezer Ford",
+        "Thomas Skidmore",
+        "Robert Dale Owen",
+        "Frances Wright",
+        "George Henry Evans"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1829–1832 · Assembly ticket and rival factions",
+      "scopeLabel": "New York · New York City",
+      "summary": "New York mechanics rallied to defend a ten-hour day, drew Assembly candidates by lot and elected a carpenter. Arguments over property, public boarding schools and who could speak for a ward soon divided the ticket.",
+      "sections": [
+        {
+          "id": "aph-working-mens-party-of-new-york-city-keeping-the-ten-hour-day",
+          "heading": "Keeping the ten-hour day",
+          "paragraphs": [
+            "On April 23, 1829, New York mechanics assembled to defend a practice they said employers were trying to undo. Ten hours already counted as a full day’s work. If an employer insisted on more, they pledged to refuse the job. Five days later another meeting named fifty people to help workers who might lose their livelihood by keeping that promise. [LOCAL_NYC_WORK_APRIL]",
+            "The immediate threat receded. The Committee of Fifty stayed together. By October it had a report on the unequal distribution of property and a plan for using the ballot to change it. A committee formed to help men hold out against a longer day had become a political organization. [LOCAL_NYC_WORK_REPORT; LOCAL_NYC_WORK_BEGIN; LOCAL_NYC_WORK_BOOK]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-mechanics-hours-april-1829.jpg",
+            "width": 1172,
+            "height": 2010,
+            "sourceId": "LOCAL_NYC_WORK_APRIL",
+            "alt": "Morning Courier resolutions declaring ten hours a full day’s work for mechanics and laborers.",
+            "caption": "The first resolution set the length of the day. The next raised a much broader question about the rights of people without property.",
+            "credit": "John R. Commons and fellow editors · Arthur H. Clark Company, 1910 · Internet Archive",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-new-york-city-eleven-slips-of-paper",
+          "heading": "Eleven slips of paper",
+          "paragraphs": [
+            "Thomas Skidmore wrote the committee report presented on October 19. He wanted every adult to start with an equal share of property and each succeeding generation to receive its share at maturity. Robert Dale Owen, a secretary at the meeting, later objected that those present had adopted the report too hastily. [LOCAL_NYC_WORK_REPORT; LOCAL_NYC_WORK_BOOK; LOCAL_NYC_WORK_TITLE]",
+            "To fill eleven Assembly places, the committee found 22 willing candidates. Organizers put the names on slips, shook the box and drew eleven. The first issue of the Working Man’s Advocate carried the slate on October 31. The election was only days away. [LOCAL_NYC_WORK_DRAW; LOCAL_NYC_WORK_REPORT]",
+            "Carpenter Ebenezer Ford won. Skidmore and Alexander Ming Sr. finished about 25 votes behind him. Ford stood on the workingmen’s ticket alone, a distinction worth making because one of the group’s successful state Senate choices also appeared on the Masonic Hall ticket. [LOCAL_NYC_WORK_DRAW]"
+          ],
+          "image": {
+            "src": "/assets/party-history/skidmore-rights-of-man-to-property-1829.jpg",
+            "width": 449,
+            "height": 721,
+            "sourceId": "LOCAL_NYC_WORK_TITLE",
+            "alt": "Title page proposing equal property for adults and a share for each new generation at maturity.",
+            "caption": "Skidmore addressed New Yorkers directly on the title page. His plan for property became one of the sharpest disputes inside the party.",
+            "credit": "Thomas Skidmore · Digital editing by Tim Davenport · English Wikipedia",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-new-york-city-would-children-sleep-at-school",
+          "heading": "Would children sleep at school?",
+          "paragraphs": [
+            "Delegates from the wards met at Military Hall on Wooster Street on December 29. Their address described a builder who could disappear without paying the people who had supplied work or materials. A mechanics’ lien would give the unpaid workers a claim against the building itself. [LOCAL_NYC_WORK_WARDS]",
+            "Schooling produced a deeper split. Owen backed public boarding schools. Advocates asked how a child in threadbare homespun and a child in velvet could meet as equals if family income still shaped what each wore and ate. The minority report proposed extending public provision beyond classroom lessons. [LOCAL_NYC_WORK_SCHOOLS; LOCAL_NYC_WORK_DIVISION; LOCAL_NYC_WORK_OWEN]",
+            "Opponents feared that parents would have to surrender their children. Supporters replied that enrollment would be voluntary. The majority agreed the existing schools were inadequate but refused to endorse the residential plan. Even the question of who could call a meeting about the reports became a fight. [LOCAL_NYC_WORK_ANSWER; LOCAL_NYC_WORK_DIVISION]"
+          ],
+          "image": {
+            "src": "/assets/party-history/robert-dale-owen-school-debate.jpg",
+            "width": 427,
+            "height": 558,
+            "sourceId": "LOCAL_NYC_WORK_OWEN",
+            "alt": "Later daguerreotype of Robert Dale Owen with his cheek resting on one hand.",
+            "caption": "Owen opposed Skidmore’s property plan but favored a thorough change in the way children were housed and taught.",
+            "credit": "Photographer unidentified · Digital editing by Tim Davenport · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-new-york-city-frances-wright-in-her-own-words",
+          "heading": "Frances Wright in her own words",
+          "paragraphs": [
+            "Opponents called the slate a Fanny Wright ticket. The nickname made the lecturer’s religious and social views a test for candidates with sharply different opinions of their own. The label also reduced a writer and editor to a campaign taunt. [LOCAL_NYC_WORK_DRAW; LOCAL_NYC_WORK_WRIGHT; LOCAL_NYC_WORK_DIVISION]",
+            "In the Free Enquirer on November 27, 1830, Wright put the city contests in a much wider setting. She argued that conflict between social classes now crossed national boundaries. Her essay lets a reader compare what she chose to emphasize with the public image her critics circulated. [LOCAL_NYC_WORK_ESSAY; LOCAL_NYC_WORK_CONTEXT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/frances-wright-profile-1835.jpg",
+            "width": 390,
+            "height": 398,
+            "sourceId": "LOCAL_NYC_WORK_WRIGHT",
+            "alt": "Frances Wright in left profile, her curls gathered at the back of her head.",
+            "caption": "An 1835 likeness of the writer whose name opponents had attached to the workingmen’s ticket in 1829.",
+            "credit": "Portraitist unidentified · University of Evansville image via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-working-mens-party-of-new-york-city-three-tickets-claimed-the-name",
+          "heading": "Three tickets claimed the name",
+          "paragraphs": [
+            "James Akin’s Philadelphia lithograph gives Wright a goose’s head. The National Endowment for the Arts connects the attack to her 1829 lecture tour. The image shows how a critic portrayed a woman speaking in public. It offers no evidence that Wright chose the New York candidates. [LOCAL_NYC_WORK_PRINT; LOCAL_NYC_WORK_CONTEXT; LOCAL_NYC_WORK_DRAW]",
+            "In November 1830 three groups claimed the workingmen’s name in the city. Two were identified with newspapers, the Journal and the Sentinel. A third followed Skidmore. Tammany won. In 1831 the Journal group joined forces with Anti-Masons in the spring and moved into the National Republican camp by fall. [LOCAL_NYC_WORK_TICKETS]",
+            "Some Sentinel candidates still shared places on other tickets in 1831. Those standing alone averaged 836 votes. By fall 1832 the faction still backed candidates for statewide office but fielded none for Congress or the Assembly. The city organization had lost the capacity that put Ford in Albany. [LOCAL_NYC_WORK_TICKETS; LOCAL_NYC_WORK_DRAW]"
+          ],
+          "image": {
+            "src": "/assets/party-history/akin-frances-wright-lecture-caricature-1829.jpg",
+            "width": 3333,
+            "height": 3306,
+            "sourceId": "LOCAL_NYC_WORK_PRINT",
+            "alt": "Hostile cartoon of Wright with a goose’s head reading beside candles while a man holds her bonnet.",
+            "caption": "Akin published this caricature in Philadelphia. Its ridicule of Wright’s speaking voice helps explain the sting of her name as a political insult.",
+            "credit": "James Akin · Library of Congress, Popular Graphic Arts, 2002708975 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NYC_WORK_APRIL",
+        "LOCAL_NYC_WORK_REPORT",
+        "LOCAL_NYC_WORK_BEGIN",
+        "LOCAL_NYC_WORK_BOOK",
+        "LOCAL_NYC_WORK_TITLE",
+        "LOCAL_NYC_WORK_DRAW",
+        "LOCAL_NYC_WORK_WARDS",
+        "LOCAL_NYC_WORK_SCHOOLS",
+        "LOCAL_NYC_WORK_DIVISION",
+        "LOCAL_NYC_WORK_OWEN",
+        "LOCAL_NYC_WORK_ANSWER",
+        "LOCAL_NYC_WORK_WRIGHT",
+        "LOCAL_NYC_WORK_ESSAY",
+        "LOCAL_NYC_WORK_CONTEXT",
+        "LOCAL_NYC_WORK_PRINT",
+        "LOCAL_NYC_WORK_TICKETS"
+      ],
+      "relatedIds": [
+        "aph-workingmen-s-parties-of-the-1820s-and-1830s",
+        "aph-working-mens-party-of-philadelphia",
+        "aph-anti-masonic-party-of-new-york"
+      ],
+      "timelineYear": 1829,
+      "indexedPeriod": {
+        "from": 1829,
+        "to": 1832
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-anti-masonic-party-of-new-york",
+      "title": "Anti-Masonic Party of New York",
+      "aliases": [
+        "New York Antimasons",
+        "New York Anti-Masonic Party",
+        "William Morgan",
+        "Solomon Southwick",
+        "Francis Granger",
+        "Thurlow Weed",
+        "John Crary",
+        "Samuel Stevens"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1827–1834 · From town meetings to statewide tickets",
+      "scopeLabel": "New York · Western counties and statewide",
+      "summary": "Western New Yorkers who distrusted the response to William Morgan’s abduction took their protest to town elections. The movement split over alliances, then came within 8,481 votes of the governorship.",
+      "sections": [
+        {
+          "id": "aph-anti-masonic-party-of-new-york-a-test-for-candidates-in-the-towns",
+          "heading": "A test for candidates in the towns",
+          "paragraphs": [
+            "William Morgan of Batavia planned to publish a description of Masonic rituals. In 1826 he was abducted and disappeared. Suspicions about how officials, witnesses and jurors handled the affair gave opponents of the lodges a question to put to neighbors at election time. Could they trust a public officer whose private obligations might compete with his public duties? [APH_EAR12; LOCAL_NY_ANTI_TOWNS; LOCAL_NY_ANTI_MORGAN]",
+            "The court record helps separate the accusation from the outcome. Elihu Mather went to trial in November 1829 on a conspiracy charge and was acquitted. A dispute over which jurors could sit in his case reached New York’s Supreme Court. Neither the verdict nor the later ruling establishes what ultimately happened to Morgan. [APH_EAR12]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-morgan-cooley-1829.jpg",
+            "width": 502,
+            "height": 646,
+            "sourceId": "LOCAL_NY_ANTI_MORGAN",
+            "alt": "Drawing of William Morgan in a dark coat with round spectacles pushed up onto his forehead.",
+            "caption": "Cooley’s drawing circulated an image of the missing man three years after his abduction.",
+            "credit": "A. Cooley · Grand Lodge of British Columbia and Yukon via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-new-york-how-a-boycott-became-a-ticket",
+          "heading": "How a boycott became a ticket",
+          "paragraphs": [
+            "In February 1827 meetings in Batavia, Bethany, Stafford and Wheatland urged voters to withhold support from Masons who condoned the treatment of Morgan. Later meetings extended that refusal to all Freemasons. The distinction mattered. Many Masons in the Rochester area had condemned the abduction. [LOCAL_NY_ANTI_TOWNS; LOCAL_NY_ANTI_PRESS]",
+            "By autumn, western counties were holding nominating conventions. Charles McCarthy found that even newspapers supporting Andrew Jackson credited Anti-Masons with electing fifteen assemblymen. The movement failed to win a state Senate seat that year. In Rochester, Thurlow Weed’s Anti-Masonic Enquirer helped sustain the contest between elections. [LOCAL_NY_ANTI_TOWNS; LOCAL_NY_ANTI_PRESS; LOCAL_NY_ANTI_WEED]"
+          ],
+          "image": {
+            "src": "/assets/party-history/thurlow-weed-brady-new-york.jpg",
+            "width": 2800,
+            "height": 3848,
+            "sourceId": "LOCAL_NY_ANTI_WEED",
+            "alt": "Thurlow Weed seated beside a table, wearing a dark waistcoat with a long watch chain.",
+            "caption": "Weed, photographed decades later, published the Rochester newspaper and became a leading advocate of cooperation with other opponents of Jackson.",
+            "credit": "Mathew Brady · Library of Congress, Brady-Handy Collection, cwpbh.01230 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-new-york-two-offers-for-francis-granger",
+          "heading": "Two offers for Francis Granger",
+          "paragraphs": [
+            "In 1828 supporters of President John Quincy Adams offered Francis Granger second place on a state ticket headed by Judge Smith Thompson. Anti-Masons offered him first place, with John Crary for lieutenant governor. Granger accepted the Adams nomination. That left a party determined to run its own candidate without a nominee for governor. [LOCAL_NY_ANTI_ADAMS; LOCAL_NY_ANTI_LEROY]",
+            "A small group at Le Roy put forward Albany editor Solomon Southwick. Local supporters gradually adopted the choice. Southwick received 33,335 votes and finished third behind Martin Van Buren and Thompson. The result exposed a lasting disagreement over how much independence the new party should surrender to build a winning ticket. [LOCAL_NY_ANTI_LEROY; LOCAL_NY_ANTI_ADAMS; LOCAL_NY_ANTI_SOUTH]"
+          ],
+          "image": {
+            "src": "/assets/party-history/solomon-southwick-albany-1804.jpg",
+            "width": 1915,
+            "height": 2415,
+            "sourceId": "LOCAL_NY_ANTI_SOUTH",
+            "alt": "Painted portrait of Solomon Southwick in a black coat and high white neckcloth against a brown ground.",
+            "caption": "The Albany editor in an earlier portrait. His supporters at Le Roy filled the vacancy Granger left in 1828.",
+            "credit": "Unknown painter · Albany Institute image supplied by Kevin Southwick · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-new-york-the-tellers-report-at-utica",
+          "heading": "The tellers report at Utica",
+          "paragraphs": [
+            "On August 11, 1830, county delegates assembled in the Supreme Court room at Utica. Monroe County’s Peter Price presided. This time all 102 votes cast for governor went to Granger. For lieutenant governor the tally was 87 for Samuel Stevens, 17 for Crary and one for William H. Maynard. [LOCAL_NY_ANTI_UTICA]",
+            "The convention then made Stevens’s nomination unanimous by resolution. The printed minutes preserve both steps. A reader looking only at the final resolution would never know that Crary, the previous nominee, still had seventeen votes. [LOCAL_NY_ANTI_UTICA; LOCAL_NY_ANTI_LEROY]",
+            "In the city, the rise of the workingmen complicated any simple division into two camps. Labor organizers wanted a stronger claim on buildings for unpaid work. An opponent of Jackson who belonged to a lodge could take up that cause while refusing to vote for Anti-Masons. [LOCAL_NY_ANTI_CITY; LOCAL_NYC_WORK_WARDS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/utica-antimasonic-ballot-1830.jpg",
+            "width": 855,
+            "height": 1501,
+            "sourceId": "LOCAL_NY_ANTI_UTICA",
+            "alt": "Convention minutes record 102 votes for Granger and the divided ballot for lieutenant governor.",
+            "caption": "The printed roll and the tellers’ figures preserve a contest that disappears in the unanimous resolution below it.",
+            "credit": "New York State Anti-Masonic Convention · William Williams, printer · Columbia University Libraries",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-new-york-what-the-western-vote-could-do",
+          "heading": "What the western vote could do",
+          "paragraphs": [
+            "In the Eighth District Granger won 26,385 votes to Governor Enos Throop’s 13,433. Across New York, Throop prevailed by 128,842 to 120,361. Even the party’s report at Baltimore the next year acknowledged that some Granger voters had other loyalties. Treating the entire vote as lodge opponents would overstate their numbers. [LOCAL_NY_ANTI_VOTE; LOCAL_NY_ANTI_BALT]",
+            "William L. Marcy defeated Granger in 1832. Looking back, Weed identified the 1833 election as the point when opposition to Masonry had lost its power to hold a statewide party together. Many of its organizers joined the emerging Whigs. Granger’s own House record moves from Anti-Jacksonian to Whig. [LOCAL_NY_ANTI_MARCY; LOCAL_NY_ANTI_WHIG; LOCAL_NY_ANTI_HOUSE; LOCAL_NY_ANTI_GRANGER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/francis-granger-brady-handy.jpg",
+            "width": 1630,
+            "height": 2000,
+            "sourceId": "LOCAL_NY_ANTI_GRANGER",
+            "alt": "White-haired Francis Granger seated in an upholstered chair with one arm extended toward a table.",
+            "caption": "Granger sat for this photograph long after his two runs for governor. In 1836 he also ran for vice president.",
+            "credit": "Photographer unidentified · Library of Congress, Brady-Handy Collection, cwpbh.02174 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "APH_EAR12",
+        "LOCAL_NY_ANTI_TOWNS",
+        "LOCAL_NY_ANTI_MORGAN",
+        "LOCAL_NY_ANTI_PRESS",
+        "LOCAL_NY_ANTI_WEED",
+        "LOCAL_NY_ANTI_ADAMS",
+        "LOCAL_NY_ANTI_LEROY",
+        "LOCAL_NY_ANTI_SOUTH",
+        "LOCAL_NY_ANTI_UTICA",
+        "LOCAL_NY_ANTI_CITY",
+        "LOCAL_NYC_WORK_WARDS",
+        "LOCAL_NY_ANTI_VOTE",
+        "LOCAL_NY_ANTI_BALT",
+        "LOCAL_NY_ANTI_MARCY",
+        "LOCAL_NY_ANTI_WHIG",
+        "LOCAL_NY_ANTI_HOUSE",
+        "LOCAL_NY_ANTI_GRANGER"
+      ],
+      "relatedIds": [
+        "aph-anti-masonic-party",
+        "aph-working-mens-party-of-new-york-city",
+        "aph-anti-masonic-party-of-vermont",
+        "aph-whig-party"
+      ],
+      "timelineYear": 1830,
+      "indexedPeriod": {
+        "from": 1827,
+        "to": 1834
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-anti-masonic-party-of-vermont",
+      "title": "Anti-Masonic Party of Vermont",
+      "aliases": [
+        "Vermont Antimasons",
+        "Vermont Anti-Masonic Party",
+        "William A. Palmer",
+        "Silas Jennison",
+        "Silas H. Jenison",
+        "William C. Bradley",
+        "William Slade",
+        "Aaron Leland"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1829–1836 · Annual elections for governor",
+      "scopeLabel": "Vermont · Statewide and congressional elections",
+      "summary": "Vermont Anti-Masons put William A. Palmer in the governor’s chair for four terms. Voters gave him an outright majority just once. In 1835 even 63 ballots in the joint assembly failed to settle the election.",
+      "sections": [
+        {
+          "id": "aph-anti-masonic-party-of-vermont-a-nomination-the-candidate-declined",
+          "heading": "A nomination the candidate declined",
+          "paragraphs": [
+            "In Vermont towns, merchants and professionals who belonged to Masonic lodges often held positions of considerable influence. The Vermont Historical Society connects the appeal of Anti-Masonry to the frustrations of neighbors who saw opportunities growing for a small circle of people. [LOCAL_VT_ANTI_WHY]",
+            "The 1829 governor’s returns give Allen of Burlington 7,346 votes under the Anti-Masonic label. A footnote says he declined to identify with the party. In June 1830, with the Reverend Aaron Leland presiding in the State House at Montpelier, delegates again chose Allen. When he declined, former U.S. senator William A. Palmer took his place. Palmer polled 10,923 votes, trailing Governor Samuel Crafts. [LOCAL_VT_ANTI_EARLY; LOCAL_VT_ANTI_MEETING; LOCAL_VT_ANTI_HALL; LOCAL_VT_ANTI_WOOD; DIR_007A]"
+          ],
+          "image": {
+            "src": "/assets/party-history/montpelier-vermont-first-state-house-engraving.jpg",
+            "width": 960,
+            "height": 890,
+            "sourceId": "LOCAL_VT_ANTI_WOOD",
+            "alt": "Wood engraving of a three-story State House with open galleries and a bell tower above the roof.",
+            "caption": "The party met in Montpelier’s first State House. Inside the building, erected in 1808, pine desks surrounded a central stove.",
+            "credit": "Unidentified engraver · Conant’s Vermont History via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-vermont-nine-ballots-for-a-governor",
+          "heading": "Nine ballots for a governor",
+          "paragraphs": [
+            "In 1831 Palmer led the popular vote with 15,258 votes, or 44 percent. Under Vermont’s majority rule, the legislature and executive council had to meet in joint assembly. National Republicans divided between two men. On the ninth ballot Palmer won, giving Anti-Masons control of the governor’s office. [LOCAL_VT_ANTI_EARLY; LOCAL_VT_ANTI_JOINT; LOCAL_VT_ANTI_NINTH]",
+            "The same year, a vacancy took the party to Washington. William Slade won the seat left open by the death of Representative Rollin C. Mallary. The House lists Slade as an Anti-Mason for three successive Congresses and a Whig for the next three. His service crossed the change in party names without interruption. [LOCAL_VT_ANTI_FEDERAL; LOCAL_VT_ANTI_SLADE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-slade-vermont-official-portrait.jpg",
+            "width": 500,
+            "height": 654,
+            "sourceId": "LOCAL_VT_ANTI_SLADE",
+            "alt": "William Slade in a dark coat with a high white collar and bow, his head turned slightly to one side.",
+            "caption": "Slade’s later official likeness. He first entered Congress as a Vermont Anti-Mason in November 1831.",
+            "credit": "Artist unidentified · Vermont Historical Society via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-vermont-the-one-outright-majority",
+          "heading": "The one outright majority",
+          "paragraphs": [
+            "Palmer led again in 1832. This time the joint assembly voted from October 12 to October 18 before choosing him on ballot 43. The following year Democrats and National Republicans combined behind Ezra Meech. Palmer beat the coalition with 20,565 votes, 52.9 percent of the total. For once, the voters settled the question themselves. [LOCAL_VT_ANTI_EARLY; LOCAL_VT_ANTI_RENEW; LOCAL_VT_ANTI_THIRD]",
+            "In 1834 Palmer again needed the assembly. His October address shows what occupied him once the vote was over. He objected to renewing the Bank of the United States under its existing charter but thought a national bank with safeguards necessary. He also reported efforts to arrange a joint inquiry with British officials into flooding along Lake Champlain. [LOCAL_VT_ANTI_LATE; LOCAL_VT_ANTI_ADDRESS; LOCAL_VT_ANTI_JOINT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/palmer-vermont-executive-speech-1834.jpg",
+            "width": 1450,
+            "height": 1877,
+            "sourceId": "LOCAL_VT_ANTI_ADDRESS",
+            "alt": "The opening page of Palmer’s address thanks the General Assembly for electing him and discusses oversight of state finances.",
+            "caption": "The opening sentence identifies the electors who returned Palmer to office in 1834. Members of the General Assembly had made the choice.",
+            "credit": "William A. Palmer · Records of the Governor and Council, volume VIII · Vermont State Archives",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-vermont-sixty-three-ballots-and-no-governor",
+          "heading": "Sixty-three ballots and no governor",
+          "paragraphs": [
+            "In 1835 Palmer drew 16,210 votes, Democrat William C. Bradley 13,254 and Whig Charles Paine 5,435. With 46.4 percent, Palmer again needed help from the joint assembly. The votes cast for Bradley and Paine had kept a majority beyond his reach. [LOCAL_VT_ANTI_LATE; LOCAL_VT_ANTI_BRAD; DIR_007B]",
+            "This time the joint assembly gave up after 63 ballots. Lieutenant Governor Silas Jennison served as acting governor. A list of popular vote leaders would put Palmer first, while a list of people exercising the governor’s powers must include Jennison. [LOCAL_VT_ANTI_JOINT; DIR_007B]"
+          ],
+          "image": {
+            "src": "/assets/party-history/william-czar-bradley-vermont-opposition.jpg",
+            "width": 470,
+            "height": 700,
+            "sourceId": "LOCAL_VT_ANTI_BRAD",
+            "alt": "Oval portrait of William C. Bradley with his printed name underneath.",
+            "caption": "Bradley finished second in the 1835 popular vote. He also faced the combined opposition in the next election.",
+            "credit": "Artist unidentified · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-vermont-a-new-chamber-and-a-joint-ticket",
+          "heading": "A new chamber and a joint ticket",
+          "paragraphs": [
+            "The deadlock helped bring about constitutional amendments in 1836. Vermont abolished the executive council and created a Senate. The new arrangement changed who would sit in a joint assembly the next time voters failed to produce a majority. [LOCAL_VT_ANTI_JOINT; LOCAL_VT_ANTI_HALL]",
+            "In 1836 Jennison won outright with 20,471 votes, or 55.9 percent. The election archive spells his name Jenison and labels the ticket Whig and Anti-Masonic. The next year the same table lists him simply as a Whig. Both the spelling and the party label matter when following him through the records. [LOCAL_VT_ANTI_UNION; LOCAL_VT_ANTI_LATE; LOCAL_VT_ANTI_JEN; LOCAL_VT_ANTI_JOINT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/silas-jenison-vermont-governor.jpg",
+            "width": 500,
+            "height": 648,
+            "sourceId": "LOCAL_VT_ANTI_JEN",
+            "alt": "Engraved portrait of Silas Jennison in a dark bow tie and jacket, facing slightly left.",
+            "caption": "The lieutenant governor who served through the impasse won his own majority the following September.",
+            "credit": "Engraver unidentified · E. P. Walton, editor, Records of the Governor and Council · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_VT_ANTI_WHY",
+        "LOCAL_VT_ANTI_EARLY",
+        "LOCAL_VT_ANTI_MEETING",
+        "LOCAL_VT_ANTI_HALL",
+        "LOCAL_VT_ANTI_WOOD",
+        "DIR_007A",
+        "LOCAL_VT_ANTI_JOINT",
+        "LOCAL_VT_ANTI_NINTH",
+        "LOCAL_VT_ANTI_FEDERAL",
+        "LOCAL_VT_ANTI_SLADE",
+        "LOCAL_VT_ANTI_RENEW",
+        "LOCAL_VT_ANTI_THIRD",
+        "LOCAL_VT_ANTI_LATE",
+        "LOCAL_VT_ANTI_ADDRESS",
+        "LOCAL_VT_ANTI_BRAD",
+        "DIR_007B",
+        "LOCAL_VT_ANTI_UNION",
+        "LOCAL_VT_ANTI_JEN"
+      ],
+      "relatedIds": [
+        "aph-anti-masonic-party",
+        "aph-anti-masonic-party-of-new-york",
+        "aph-anti-masonic-party-of-pennsylvania",
+        "aph-whig-party"
+      ],
+      "timelineYear": 1831,
+      "indexedPeriod": {
+        "from": 1829,
+        "to": 1836
+      },
+      "coverage": {
+        "stateCodes": [
+          "VT"
+        ]
+      }
+    },
+    {
+      "id": "aph-anti-masonic-party-of-pennsylvania",
+      "title": "Anti-Masonic Party of Pennsylvania",
+      "aliases": [
+        "Pennsylvania Antimasons",
+        "Pennsylvania Anti-Masonic Party",
+        "Joseph Ritner",
+        "George Wolf",
+        "Henry A. Muhlenberg",
+        "Thaddeus Stevens",
+        "Buckshot War"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1829–1839 · Joseph Ritner’s four campaigns",
+      "scopeLabel": "Pennsylvania · Statewide and legislative contests",
+      "summary": "Pennsylvania’s Anti-Masons nominated farmer Joseph Ritner four times. A divided opposition put him in office in 1835. His allies defended free schools, questioned former officials about lodge oaths and fought over control of the state House.",
+      "sections": [
+        {
+          "id": "aph-anti-masonic-party-of-pennsylvania-the-farmer-with-a-plow",
+          "heading": "The farmer with a plow",
+          "paragraphs": [
+            "Pennsylvania campaigners pictured Joseph Ritner behind a plow. He had earned his living farming in the western part of the state and had already served as speaker of the Pennsylvania House. When Anti-Masons met in Harrisburg in June 1829, they chose a candidate who knew both the work in the picture and the business of the legislature. [LOCAL_PA_ANTI_LIFE; LOCAL_PA_ANTI_START; LOCAL_PA_ANTI_RITNER]",
+            "Some delegates came from Lancaster and Chester in the east, others from Erie and Westmoreland in the west. Alongside objections to secret oaths, western Pennsylvanians brought a practical complaint about where the state spent money on roads and canals. A community could help pay for improvements while waiting years for a useful route to market. [LOCAL_PA_ANTI_START; LOCAL_PA_ANTI_SPLIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/joseph-ritner-pennsylvania-governor.jpg",
+            "width": 545,
+            "height": 698,
+            "sourceId": "LOCAL_PA_ANTI_RITNER",
+            "alt": "Painted portrait of Joseph Ritner in a dark coat, white shirt and black neckcloth against a dark background.",
+            "caption": "A formal likeness from Ritner’s time in office. His campaign literature also depicted him at work on a farm.",
+            "credit": "Painter unidentified · ExplorePAhistory via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-pennsylvania-closing-the-gap-with-george-wolf",
+          "heading": "Closing the gap with George Wolf",
+          "paragraphs": [
+            "George Wolf beat Ritner by 26,443 votes in 1829. The Anti-Masons built a base in the legislature between campaigns. The 1831–32 House roster lists 22 Anti-Masons, 74 Democrats and four National Republicans. One of the two Adams County seats and one of Allegheny County’s four went to Anti-Masons. [LOCAL_PA_ANTI_VOTE29; LOCAL_PA_ANTI_SEATS; LOCAL_PA_ANTI_WOLF]",
+            "The national Anti-Masonic convention of 1831 cautioned that local results gave only a partial picture. By 1832 Wolf’s margin had fallen to 3,170 votes. Allegheny County had given Wolf a 205-vote edge in the first race. Three years later Ritner carried it by 412. Across the state Ritner came within a percentage point of half the two candidates’ vote. [LOCAL_PA_ANTI_VOTE29; LOCAL_PA_ANTI_VOTE32; LOCAL_PA_ANTI_REPORT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/george-wolf-library-of-congress.jpg",
+            "width": 932,
+            "height": 1101,
+            "sourceId": "LOCAL_PA_ANTI_WOLF",
+            "alt": "Engraved bust of George Wolf, wearing a dark coat and neckcloth with his head turned to one side.",
+            "caption": "Wolf won the first two contests against Ritner. In their third, another Democrat also sought the governorship.",
+            "credit": "Engraver unidentified · Library of Congress, LC-USZ62-40628 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-pennsylvania-allies-on-schools-and-rivals-at-the-polls",
+          "heading": "Allies on schools and rivals at the polls",
+          "paragraphs": [
+            "In April 1835 Anti-Masonic legislator Thaddeus Stevens helped his political opponent Governor Wolf defend free public schools. Some of Stevens’s own constituents opposed the system. In the House he argued that even a child in the poorest mountain household should have the education to take part in public life. [LOCAL_PA_ANTI_STUDY; LOCAL_PA_ANTI_GOV; LOCAL_PA_ANTI_SPLIT; LOCAL_PA_ANTI_STEVENS]",
+            "That fall Democrats divided between Wolf and Henry A. Muhlenberg. Ritner won with 94,023 votes, or 46.91 percent. Wolf received 65,804 and Muhlenberg 40,586. Together those two totals exceed Ritner’s, though the returns cannot tell us how their voters would have behaved in a two-way race. [LOCAL_PA_ANTI_VOTE35; LOCAL_PA_ANTI_SPLIT]",
+            "In office Ritner supported the expansion of common schools. He also signed a Pennsylvania charter for the Bank of the United States after its federal renewal failed. State transportation projects depended on bank loans, giving the old debate about canals a new place in the governor’s business. [LOCAL_PA_ANTI_LIFE; LOCAL_PA_ANTI_GOV]"
+          ],
+          "image": {
+            "src": "/assets/party-history/eichholtz-thaddeus-stevens-1838.jpg",
+            "width": 1395,
+            "height": 1732,
+            "sourceId": "LOCAL_PA_ANTI_STEVENS",
+            "alt": "Thaddeus Stevens holds an open book beside a window overlooking a white building and grounds.",
+            "caption": "Eichholtz painted Stevens while he was prominent in Pennsylvania politics, years before his best-known work in Congress.",
+            "credit": "Jacob Eichholtz · Special Collections and College Archives, Musselman Library, Gettysburg College · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-pennsylvania-what-the-committee-asked",
+          "heading": "What the committee asked",
+          "paragraphs": [
+            "Stevens chaired a House committee with power to summon witnesses and demand papers. Its printed questions began with membership. Had the witness been a Mason, in which lodge, and what promises had he made? The committee even asked witnesses to compare their recollections with published accounts of the rituals. [LOCAL_PA_ANTI_QUEST; LOCAL_PA_ANTI_INQUIRY]",
+            "Former governor Wolf was among those who disputed the committee’s authority to compel attendance. Witnesses read protests. The printed volume also preserves testimony from people who did answer. Its opening questions show what the majority wanted to investigate, while the protests show why even the asking was controversial. [LOCAL_PA_ANTI_INQUIRY; LOCAL_PA_ANTI_QUEST]"
+          ],
+          "image": {
+            "src": "/assets/party-history/pennsylvania-house-masonic-interrogatories-1836.jpg",
+            "width": 1192,
+            "height": 2010,
+            "sourceId": "LOCAL_PA_ANTI_QUEST",
+            "alt": "First seven standing questions for witnesses about lodge membership, degrees, oaths and initiation.",
+            "caption": "The committee adopted these questions in advance. The next page adds inquiries about the Odd Fellows and opens the testimony.",
+            "credit": "Pennsylvania House investigating committee · Theo. Fenn, printer, Harrisburg",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-anti-masonic-party-of-pennsylvania-two-speakers-for-one-house",
+          "heading": "Two speakers for one House",
+          "paragraphs": [
+            "In 1838 Democrat David R. Porter defeated Ritner by 127,821 votes to 122,325 in the counted returns. The election table also lists what happens if the rejected votes are restored. Porter still leads, 133,555 to 126,029. The fight over Philadelphia County mattered especially because its representatives could decide control of the state House. [LOCAL_PA_ANTI_VOTE38; LOCAL_PA_ANTI_WAR]",
+            "At Harrisburg two groups claimed the right to organize the House and each chose a speaker. Crowds pressed into the Capitol. Ritner called out the militia, and the ammunition issued to troops gave the confrontation its name, the Buckshot War. When three legislators crossed over, the Senate recognized the Democratic House. [LOCAL_PA_ANTI_WAR; LOCAL_PA_ANTI_STUDY; LOCAL_PA_ANTI_LIFE]",
+            "Ritner left office in January 1839. The dispute broke the Anti-Masons’ strength as a separate state party. People who appeared together on its tickets continued in politics for years, including Stevens, whose later career took him to Congress. [LOCAL_PA_ANTI_WAR; LOCAL_PA_ANTI_LIFE; LOCAL_PA_ANTI_STUDY]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_PA_ANTI_LIFE",
+        "LOCAL_PA_ANTI_START",
+        "LOCAL_PA_ANTI_RITNER",
+        "LOCAL_PA_ANTI_SPLIT",
+        "LOCAL_PA_ANTI_VOTE29",
+        "LOCAL_PA_ANTI_SEATS",
+        "LOCAL_PA_ANTI_WOLF",
+        "LOCAL_PA_ANTI_VOTE32",
+        "LOCAL_PA_ANTI_REPORT",
+        "LOCAL_PA_ANTI_STUDY",
+        "LOCAL_PA_ANTI_GOV",
+        "LOCAL_PA_ANTI_STEVENS",
+        "LOCAL_PA_ANTI_VOTE35",
+        "LOCAL_PA_ANTI_QUEST",
+        "LOCAL_PA_ANTI_INQUIRY",
+        "LOCAL_PA_ANTI_VOTE38",
+        "LOCAL_PA_ANTI_WAR"
+      ],
+      "relatedIds": [
+        "aph-anti-masonic-party",
+        "aph-working-mens-party-of-philadelphia",
+        "aph-anti-masonic-party-of-vermont"
+      ],
+      "timelineYear": 1835,
+      "indexedPeriod": {
+        "from": 1829,
+        "to": 1839
       },
       "coverage": {
         "stateCodes": [

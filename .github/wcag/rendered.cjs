@@ -109,6 +109,11 @@ const archiveViews = new Map([
   ['Yoncalla officials on the porch', ['aph-womens-ticket-of-yoncalla', 'LOCAL_OR_YON_PORCH']],
   ['Frank Funk trade journal', ['aph-progressive-party-of-illinois', 'LOCAL_IL_BM_TRADE']],
   ['Roosevelt and Pinchot together', ['aph-washington-party-of-pennsylvania', 'LOCAL_PA_WASH_PAIR']],
+  ['Philadelphia newspaper notice', ['aph-working-mens-party-of-philadelphia', 'LOCAL_PA_WORK_NOTICE']],
+  ['New York ten-hour resolutions', ['aph-working-mens-party-of-new-york-city', 'LOCAL_NYC_WORK_APRIL']],
+  ['William Morgan drawing', ['aph-anti-masonic-party-of-new-york', 'LOCAL_NY_ANTI_MORGAN']],
+  ['First Vermont State House', ['aph-anti-masonic-party-of-vermont', 'LOCAL_VT_ANTI_WOOD']],
+  ['Governor Ritner portrait', ['aph-anti-masonic-party-of-pennsylvania', 'LOCAL_PA_ANTI_RITNER']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -220,7 +225,12 @@ const historySections = [
   ['aph-womens-ticket-of-kanab', 'an-empty-field-on-election-morning'],
   ['aph-womens-ticket-of-yoncalla', 'five-women-on-the-city-hall-porch'],
   ['aph-progressive-party-of-illinois', 'a-state-ticket-takes-shape-in-chicago'],
-  ['aph-washington-party-of-pennsylvania', 'why-pennsylvania-used-washington']
+  ['aph-washington-party-of-pennsylvania', 'why-pennsylvania-used-washington'],
+  ['aph-working-mens-party-of-philadelphia', 'what-two-dollars-bought'],
+  ['aph-working-mens-party-of-new-york-city', 'keeping-the-ten-hour-day'],
+  ['aph-anti-masonic-party-of-new-york', 'a-test-for-candidates-in-the-towns'],
+  ['aph-anti-masonic-party-of-vermont', 'a-nomination-the-candidate-declined'],
+  ['aph-anti-masonic-party-of-pennsylvania', 'the-farmer-with-a-plow']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -773,6 +783,11 @@ async function exercise(page, name, label) {
       ['Mary Goodell Burt', 'aph-womens-ticket-of-yoncalla'],
       ['Margaret Dreier Robins', 'aph-progressive-party-of-illinois'],
       ['Willis J. Hulings', 'aph-washington-party-of-pennsylvania'],
+      ['George W. Jones', 'aph-working-mens-party-of-philadelphia'],
+      ['Ebenezer Ford', 'aph-working-mens-party-of-new-york-city'],
+      ['Solomon Southwick', 'aph-anti-masonic-party-of-new-york'],
+      ['Aaron Leland', 'aph-anti-masonic-party-of-vermont'],
+      ['Henry A. Muhlenberg', 'aph-anti-masonic-party-of-pennsylvania'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';
