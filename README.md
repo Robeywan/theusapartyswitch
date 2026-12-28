@@ -24,8 +24,8 @@ To enable automatic local regeneration on a new checkout with no other hooks con
 - National, state, regional and territorial organizations, including factions and electoral projects
 - 60 presidential election allocation maps, 1789–2024
 - All 50 states and Washington, DC; Alaska and Hawaii statehood in 1959
-- 32 narrative checkpoints and 60 illustrated midterm comparisons for both chambers
-- 2,905 manuscript, companion, institutional, and election-reporting source records
+- 32 narrative checkpoints and illustrated House and Senate records in 60 presidential years and 60 midterms
+- 3,085 manuscript, companion, institutional, and election-reporting source records
 - Party comparisons, demographic readings and tables, and nine regional case studies
 - Per-state electoral histories, split-elector details, and CSV export
 
@@ -41,13 +41,15 @@ The timeline covers 1789–2026 and opens on the 2026 Senate results. The Decemb
 
 ## Map methodology
 
-Choose **Midterms** for the House and Senate comparisons. The map follows a single midterm series from 1790 to 2026. The chamber selector, election arrows and playback stay within that series. Selecting an off-cycle year restores the presidential view. Permanent examples include the [1994 House map](https://americanpoliticalhistory.com/#y=1994&mode=congress), [Senate map](https://americanpoliticalhistory.com/#y=1994&mode=congress&chamber=senate) and [text tables](https://americanpoliticalhistory.com/atlas/years/1994.html#midterm-map).
+Choose **House & Senate** to explore Congress in [presidential years](https://americanpoliticalhistory.com/#y=2024&mode=general). Each cycle compares the incoming Congress with the preceding midterm. The first Congress starts the series in 1789. Switch chambers to see [senators by class](https://americanpoliticalhistory.com/#y=2020&mode=general&chamber=senate). The national Senate count follows the Senate Historical Office and can differ from the state rosters on March 4. The [reading pages](https://americanpoliticalhistory.com/atlas/years/1916.html#congress-map) and [public data](https://americanpoliticalhistory.com/atlas/data/congress.json) include both chambers, methods and sources.
+
+Choose **Midterms** for the intervening elections. The map follows a single midterm series from 1790 to 2026. The chamber selector, election arrows and playback stay within that series. Selecting an off-cycle year restores the presidential view. Permanent examples include the [1994 House map](https://americanpoliticalhistory.com/#y=1994&mode=congress), [Senate map](https://americanpoliticalhistory.com/#y=1994&mode=congress&chamber=senate) and [text tables](https://americanpoliticalhistory.com/atlas/years/1994.html#midterm-map).
 
 The national House series follows the House Historian’s initial counts. The state delegations follow the cited state and district tables, including at-large winners. Marked later delegations were checked against UCLA Voteview and historical legislator records. Territorial delegates are excluded. Keep the national and state counts independent. Compare the labels and missing observations before interpreting differences as gains.
 
 The Senate series follows the Senate Historical Office’s opening figures and exceptions. State rows compare service records by seat class on March 4 after each cycle, using March 4, 1789 for the first baseline. The early map compares names. The direct-election era adds affiliation and accounts for documented party switches. The 2026 comparison uses reported winners in contested seats with the published certification status. It does not assume a future roster.
 
-Maintain the reviewed counts, roster observations, notes, source IDs and credited plates in `assets/elections/midterm-data.js` with the comparison logic in `assets/elections/congress.js`. Add credits to `assets/sources.json` and keep the matched year, state and source links in the reading edition. The [midterm data index](https://americanpoliticalhistory.com/atlas/data/midterms.json) links to six chronological datasets. The research service exposes the Senate comparison, image credits and the state-table URL on each corresponding `house:YYYY` record.
+Maintain the reviewed counts, roster observations, notes, source IDs and credited plates in `assets/elections/midterm-data.js` and `assets/elections/general-data.js` with the comparison logic in `assets/elections/congress.js`. Add credits to `assets/sources.json` and keep the matched year, state and source links in the reading edition. The [midterm data index](https://americanpoliticalhistory.com/atlas/data/midterms.json) links to six chronological datasets. The research service exposes the Senate comparison, image credits and the state-table URL on each corresponding `house:YYYY` record.
 
 
 In the presidential layer, map colors identify leading party/faction allocations of counted electoral votes, rather than popular-vote winners. Before 1804 the color follows the leading candidate affiliation, with nonpartisan Washington used in 1789 and 1792; all original undifferentiated elector choices are retained in state details. Split votes are hatched. Current state boundaries provide a geographic reference throughout; they do not reconstruct historical territories.

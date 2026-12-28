@@ -444,3 +444,13 @@ The structural pass checked 4,194 pages, 38 datasets, 2,905 sources, 903 tables 
 Visual review covered the national counts, 1994 map, controls, narrow legend, image credits and archival contact sheets. A contrast sampler flagged the upper right of the opening counts during an early trial. A solid backing now separates the totals from the decorative background. The final sample covered 747 text measurements and separately checked SVG labels against their outlines. No sample fell below the applicable contrast requirement. The full rendered suite is required at commit and before Pages deployment. Its logs and the private release record track results, including inconclusive axe rules.
 
 Human verification remains incomplete for physical devices, screen readers, magnification and manual review of every document and contrast pair. Narrator remained off. Scripted checks cannot establish full WCAG conformance. External facsimiles, PDFs and other sites are outside the test scope.
+
+## Congressional elections in presidential years
+
+The map, reading edition, state histories, CSV exports, public datasets and research records now cover the first Congress and 59 subsequent presidential cycles. The scripts verify national seat totals, missing baselines, March rosters, state history links, archive records, image dimensions, credits, accessible names and keyboard operation. The permanent Chromium suite includes the 2024 House and the 2020 Senate with the state table expanded, plus a change to 1789, at both widths.
+
+The preflight checked 4,392 HTML pages, 46 datasets, 3,085 source records, 1,193 tables and 209,620 internal links. At 1,366 and 320 CSS pixels, 240 Playwright map cases compared each state's visible cells and accessible name with the data, decoded illustrations and checked reflow. The additional 28 axe scans found no violations. The 47 incomplete rule results include contrast and controls marked with arrows. Keyboard, emulated touch, reduced motion, playback and pause, state and source navigation, downloads, return links and 24 offline cases passed. The research package passed its tool tests and 21 browser cases.
+
+Visual review covered the 2024 map, the archival plates and the mobile controls. At 320 pixels the first layout split button labels within words. The revised grid keeps the controls legible. Sampled contrast, forced colors and doubled text checks supplement the rendered suite. The full release check runs on the staged site, including the script-disabled reading paths.
+
+Manual verification remains incomplete for physical touch devices, screen readers, magnification, every alternative and unresolved automated review items. Narrator stayed off. Automated checks alone cannot establish WCAG conformance.

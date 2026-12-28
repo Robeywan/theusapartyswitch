@@ -241,19 +241,25 @@ assert.deepEqual(midtermMaps.map(r=>r.year),yearData.midterms.map(r=>r.year));
 const chamberTotals = (rows,key) => rows.reduce((n,g)=>n+(g[key]??0),0);
 const houseSize = y=>yearData.houseElections.find(t=>t.year===y).seats;
 const senateSize = y=>window.ATLAS_MIDTERM_RECORDS.national[y].seats;
-const midtermImages=new Set();
-for(const map of midtermMaps) {
-  const m=yearData.midterms.find(t=>t.year===map.year);
-  const html=files.get(m.path.split('#')[0]);
+const generalMaps=JSON.parse(files.get(yearData.congressData)).flatMap(chunk=>JSON.parse(files.get(chunk.path)).records);
+assert.deepEqual(generalMaps.map(r=>r.year),Array.from({length:60},(_,i)=>i?1788+4*i:1789));
+assert.deepEqual(generalMaps.map(r=>r.year),yearData.presidentialCongresses.map(r=>r.year));
+const generalImages=new Set(),midtermImages=new Set();
+for(const map of [...midtermMaps,...generalMaps]) {
+  const presidential=window.ATLAS_CONGRESS.presidentialStops.includes(map.year);
+  const series=presidential?yearData.presidentialCongresses:yearData.midterms;
+  const m=series.find(t=>t.year===map.year);
+  if(!presidential)assert.equal(m.path.split('#')[0],m.mapPath.split('#')[0]);
+  const html=files.get(m.mapPath.split('#')[0]);
   const ld=JSON.parse(repeated(html, /<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
-  assert.equal(map.previous,map.year===1790?1789:map.year-2);
+  assert.equal(map.previous,map.year===1789?null:map.year===1790?1789:map.year-2);
   assert.equal(map.states.length,51);
   assert.equal(new Set(map.states.map(s=>s.code)).size,51);
   assert(map.sourceIds.includes('H15') && map.sourceIds.includes('MID_SENATE'));
   assert(map.sourceIds.every(id=>sources.has(id)));
-  assert(html.includes('id="midterm-map"') && html.includes('href="'+m.mapData+'"'));
+  assert(html.includes(presidential?'id="congress-map"':'id="midterm-map"') && html.includes('href="'+m.mapData+'"'));
   for(const [chamber,size] of [[map.house,houseSize],[map.senate,senateSize]]){
-    assert.equal(chamberTotals(chamber.national,'from'),size(map.previous));
+    assert.equal(chamberTotals(chamber.national,'from'),map.previous?size(map.previous):0);
     assert.equal(chamberTotals(chamber.national,'to'),size(map.year));
     for(const {from,to,change} of chamber.national)
       assert.equal(change,from===null||to===null?null:to-from);
@@ -262,15 +268,21 @@ for(const map of midtermMaps) {
     if(s.code!=='DC')assert(sources.has(s.senate.rosterSourceId));
     for(const [type,record] of [['delegations',s.house],['senators',s.senate]]){
       assert(html.includes('id="'+type+'-'+s.code+'"'));
-      for(const value of [record.before,record.after,record.change])assert(value&&html.includes('<td>'+h(value)+'</td>'));
+      if(!map.previous)assert.equal(record.before,null);
+      else assert(record.before);
+      for(const value of [record.before??'No earlier Congress',record.after,record.change])assert(value&&html.includes('<td>'+h(value)+'</td>'));
     }
     for(const seats of [s.house.seats,s.house.priorSeats])
       if(seats)assert(Object.values(seats).every(n=>Number.isInteger(n)&&n>0));
     for(const group of [s.senate.classes,s.senate.priorClasses])
       if(group)assert(Object.keys(group).length<=2 && Object.entries(group).every(([key,[name]])=>/^[123]$/.test(key)&&name));
   }
-  if(map.year>=1922)assert.equal(map.states.reduce((n,s)=>n+Object.values(s.house.seats||{}).reduce((p,v)=>p+v,0),0),map.year===1958?436:map.year===2018?434:435);
+  if(map.year>=1920)assert.equal(map.states.reduce((n,s)=>n+Object.values(s.house.seats||{}).reduce((p,v)=>p+v,0),0),map.year===1960?437:map.year===1958?436:map.year===2018?434:435);
   assert(m.images.length>=2);
+  if(presidential)assert(m.account.length>115 && html.includes(h(m.account)));
+  if(presidential)assert(html.includes('mode=general') && html.includes('mode=general&amp;chamber=senate'));
+  assert.deepEqual(m.senate,map.senate.national);
+  assert(map.house.returnIds.length===(map.previous?2:1));
   for(const pic of m.images){
     const credit=credits.get(pic.src);
     assert(pic.alt && pic.credit===credit.creator && pic.rights===credit.license);
@@ -278,9 +290,17 @@ for(const map of midtermMaps) {
     assert(m.sourceIds.includes(pic.sourceId) && html.includes('alt="'+h(pic.alt)+'"'));
     assert(fs.statSync(path.join(root,pic.src)).size>1000);
     assert(ld.image.some(i=>i.contentUrl===origin+pic.src&&i.creditText===pic.credit));
-    if(pic.src.startsWith('/assets/elections/'))midtermImages.add(pic.src);
+    if(pic.src.startsWith('/assets/elections/'))(presidential?generalImages:midtermImages).add(pic.src);
   }
 }
+const generalState=(year,code)=>generalMaps.find(t=>t.year===year).states.find(t=>t.code===code);
+assert.equal(generalState(1789,'NY').house.category,'split');
+assert.equal(generalState(1789,'NY').senate.classes,null);
+assert.equal(generalState(1800,'VA').house.seats['Democratic-Republican'],18);
+assert.equal(generalState(1980,'WA').senate.category,'red');
+assert.match(generalState(2020,'GA').senate.after,/Ossoff.*Warnock/);
+assert(generalImages.size>=110);
+console.log('Verified 60 presidential cycles in both chambers, 6,120 state records, sources and '+generalImages.size+' congressional images.');
 const midState=(year,code)=>midtermMaps.find(t=>t.year===year).states.find(s=>s.code===code);
 assert.equal(midState(1866,'AL').house.seats.Republican,6);
 assert.match(midState(1866,'AL').house.after,/1868/);

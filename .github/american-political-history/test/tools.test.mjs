@@ -256,7 +256,14 @@ test('public plugin tools and transport', async t => {
       assert.equal(congress.metadata.senate.find(s=>s.group==='Republicans').to,53);
       assert(congress.metadata.midtermMap.endsWith('/atlas/years/1994.html#midterm-map'));
       assert(congress.metadata.images.every(p=>p.credit&&p.alt&&p.originalUrl.startsWith('https://')));
-      assert.equal((await call('fetch',{id:'house:1992'})).metadata.senate,undefined);
+      const general = await call('fetch',{id:'house:1992'});
+      assert.match(general.text,/Feinstein/);
+      assert.equal(general.metadata.senate.find(s=>s.group==='Democrats').to,57);
+      assert(general.metadata.congressMap.endsWith('/atlas/years/1992.html#congress-map'));
+      assert(general.metadata.images.length>=2 && general.metadata.images.every(p=>p.credit&&p.alt&&p.originalUrl.startsWith('https://')));
+      assert((await call('fetch',{id:'house:1789'})).metadata.senate.every(g=>g.from===null && g.change===null));
+      const recent=await call('fetch',{id:'house:2024'});
+      assert.equal(recent.metadata.senate.find(s=>s.group==='Republicans').change,4);
       const {states:[nebraska]} = await call('compare_presidential_elections',{earlierYear:2004,laterYear:2008,stateCode:'NE'});
       assert.equal(nebraska.status,'unchanged');
       assert.equal(nebraska.electorChange,0);

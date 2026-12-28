@@ -193,25 +193,24 @@ export async function buildCatalog(atlasData) {
 
   for (const cycle of years.houseElections) {
     const midterm = years.midterms.find(m=>m.year===cycle.year);
+    const record = midterm || years.presidentialCongresses.find(m=>m.year===cycle.year);
     const year = years.years.find(y=>y.year===cycle.year);
     add('house',cycle.year,cycle.year+' U.S. House '+(midterm ? 'midterm ' : '')+'election · Congress '+cycle.congress,
-      year.path+'#house',[
-        midterm?.title,...(midterm?.body || []),
-        midterm && 'Senate party division · '+midterm.senate.filter(g=>g.to!==null).map(g=>g.group+' '+g.to).join(', ')+
+      midterm ? year.path+'#house' : record.mapPath,[
+        record.title,...(record.body || [record.account]),
+        'Senate party division · '+record.senate.filter(g=>g.to!==null).map(g=>g.group+' '+g.to).join(', ')+
           '. '+(cycle.year===2026?'Reported incoming balance.':'Opening counts and exceptions can differ from March state rosters.'),
-        midterm && 'State tables and historical evidence · '+atlasUrl(midterm.mapPath),
+        'State tables and historical evidence · '+atlasUrl(record.mapPath),
         'The House lists '+cycle.seats+' seats. Initial results by affiliation follow.',
         ...cycle.groups.map(([party,n])=>party+' · '+n),...cycle.notes,
         'Voting in a cycle could extend across calendar years. Later vacancies, special elections and party switches are excluded.'
       ],{year:cycle.year,congress:cycle.congress,groups:cycle.groups,previous:cycle.previous,seatChanges:cycle.changes,
-        ...(midterm && {
-          senate:midterm.senate,midtermMap:atlasUrl(midterm.mapPath),
-          images:midterm.images.map(p=>({
+        senate:record.senate,[midterm?'midtermMap':'congressMap']:atlasUrl(record.mapPath),
+        images:record.images.map(p=>({
             caption:p.caption,alt:p.alt,credit:p.credit,rights:p.rights,originalUrl:originalUrl(p.sourceUrl),
             sourceId:p.sourceId,imageUrl:new URL(p.src,atlasOrigin).href
-          }))
-        }),
-        sourceIds:idSet([...cycle.sourceIds,...(midterm?.sourceIds || [])])},[midterm?.title,midterm && 'Senate midterm changes',...cycle.groups.map(g=>g[0])]);
+        })),
+        sourceIds:idSet([...cycle.sourceIds,...record.sourceIds])},[record.title,midterm?'Senate midterm changes':'House and Senate in presidential years',...cycle.groups.map(g=>g[0])]);
   }
 
   const monthLabel = new Intl.DateTimeFormat('en-US', {month:'long',year:'numeric',timeZone:'UTC'});

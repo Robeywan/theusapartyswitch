@@ -20,7 +20,7 @@ const published = new Set(['/app.webmanifest','/offline.html','/offline.js','/se
 for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
   published.add('/' + file);
 }
-for (const file of ['history.js','compare.js','midterm-data.js','congress.js','returns.css']) published.add('/assets/elections/'+file);
+for (const file of ['history.js','compare.js','midterm-data.js','general-data.js','congress.js','returns.css']) published.add('/assets/elections/'+file);
 published.add('/assets/officeholders/terms.js');
 published.add('/assets/officeholders/history.js');
 published.add('/assets/officeholders/roster.css');
@@ -580,7 +580,26 @@ async function exercise(page, name, label) {
     await checkOffices(page, '#timeline-officeholders');
     if (name === 'midterms') {
       assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
+      await press(page, '.map-top [data-mapmode="general"]');
+      assert.equal(await page.inputValue('#midterm-year'),'2024');
+      assert.match(await page.locator('#map-context').innerText(),/Republicans 220/);
+      await checkArchiveImages(page,'.election-plates img');
+      await layout(page,label+' presidential year House',true);
+      await audit(page,label+' presidential year House');
+      await page.selectOption('#midterm-year','1789');
+      assert.match(await page.locator('#map-context').innerText(),/First Congress/);
+      await page.selectOption('#midterm-chamber','senate');
+      await page.selectOption('#midterm-year','2020');
+      assert.match(await page.locator('#us-map [data-state="GA"]').getAttribute('aria-label'),/Ossoff.*Warnock/);
+      await press(page,'#map-results > summary');
+      assert.equal(await page.locator(table).count(),51);
+      await layout(page,label+' presidential year Senate',true);
+      await audit(page,label+' presidential year Senate');
+      await press(page,'#map-results > summary');
+      await page.selectOption('#midterm-chamber','house');
+      await page.selectOption('#midterm-year','2024');
       await press(page, '.map-top [data-mapmode="congress"]');
+      await page.selectOption('#midterm-year','2026');
       assert.equal(await page.inputValue('#midterm-year'),'2026');
       await page.selectOption('#midterm-year','1994');
       assert.match(await page.locator('#map-context').innerText(),/Republicans 230/);
@@ -1189,8 +1208,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Install help, offline fallback, saved pages, offline directory and profile, two biographies, two congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 19);
+    // Install help, offline fallback, saved pages, offline directory and profile, two biographies, four congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 21);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));
