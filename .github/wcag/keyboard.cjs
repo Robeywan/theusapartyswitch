@@ -143,7 +143,7 @@ const context = vm.createContext({
 });
 for (const file of [
   'data.js', 'updates-data.js', 'election-review.js', 'companion-data.js', 'profile-research.js',
-  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'assets/elections/history.js', 'assets/elections/compare.js','assets/elections/midterm-data.js','assets/elections/general-data.js','assets/elections/congress.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'assets/officeholders/terms.js', 'assets/officeholders/history.js', 'officeholders.js', 'updates.js', 'app.js'
+  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'assets/elections/history.js', 'assets/elections/compare.js','assets/elections/midterm-data.js','assets/elections/general-data.js','assets/elections/congress.js','assets/elections/special-data.js','assets/elections/special.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'assets/officeholders/terms.js', 'assets/officeholders/history.js', 'officeholders.js', 'updates.js', 'app.js'
 ]) vm.runInContext(read(file), context, {filename: file});
 
 function states() {
@@ -506,6 +506,7 @@ click(modes.find(item=>item.dataset.mapmode==='election'));
 // Compare every presidential year with its table and accessible state names.
 const presidentialCongress = modes.find(item=>item.dataset.mapmode==='general');
 click(presidentialCongress);
+assert.equal(get('#midterm-year').value,'2026');
 for(const chamber of ['house','senate']){
   get('#midterm-chamber').onchange({target:{value:chamber}});
   for(const y of window.ATLAS_CONGRESS.presidentialStops){
@@ -519,10 +520,28 @@ for(const chamber of ['house','senate']){
   }
 }
 get('#previous-election').onclick();
-assert.equal(get('#midterm-year').value,'2020');
+assert.equal(get('#midterm-year').value,'2022');
 get('#next-election').onclick();
 assert.equal(get('#midterm-year').value,'2024');
+assert.equal(get('#next-election').disabled,false);
+get('#next-election').onclick();
+assert.equal(get('#midterm-year').value,'2026');
 assert.equal(get('#next-election').disabled,true);
+const specialMode=modes.find(item=>item.dataset.mapmode==='special');
+click(specialMode);
+for(const chamber of ['house','senate']){
+  get('#midterm-chamber').onchange({target:{value:chamber}});
+  for(const year of window.ATLAS_SPECIAL.stops){
+    get('#midterm-year').onchange({target:{value:String(year)}});
+    assert.equal(specialMode.getAttribute('aria-pressed'),'true');
+    assert.equal(tableRows().length,51);
+    assert(get('#map-tables').innerHTML.includes(year+'.html#special'));
+    for(const e of window.ATLAS_SPECIAL.list(year,chamber)){
+      assert(state(e.state).getAttribute('aria-label').includes(e.name));
+      assert(get('#map-results-table').innerHTML.includes(e.date));
+    }
+  }
+}
 click(modes.find(item=>item.dataset.mapmode==='election'));
 // Intercept the public download in memory. No user files are written.
 async function checkExport() {

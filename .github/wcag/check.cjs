@@ -193,6 +193,37 @@ console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles
 const linkedAppointments = new Set();
 // Reconcile every candidate with the state returns and every election with its illustrations.
 const yearData = JSON.parse(files.get('/atlas/data/years.json'));
+const specialYears=JSON.parse(files.get(yearData.specialData)).flatMap(r=>JSON.parse(files.get(r.path)).records);
+const eventIds=new Set(),portraitsSpecial=new Set();
+assert.deepEqual(specialYears.map(r=>r.year),yearData.years.map(a=>a.year));
+for(const row of specialYears){
+  const html=files.get(row.path.split('#')[0]);
+  assert(html.includes('id="special"')&&html.includes('mode=special&amp;chamber=senate'));
+  assert.equal(yearData.years.find(a=>a.year===row.year).special.events,row.events.length);
+  for(const e of row.events){
+    assert(!eventIds.has(e.id)&&e.year===row.year&&e.date.endsWith(String(e.year))&&e.name&&e.seat&&e.to);
+    eventIds.add(e.id);
+    assert(html.includes('id="'+e.id+'"')&&html.includes(h(e.name))&&files.get(e.statePath.split('#')[0]).includes(e.path));
+    assert(e.sourceIds.length&&e.sourceIds.every(id=>sources.has(id)&&html.includes('/sources/'+id+'.html')));
+    if((e.state==='AK'||e.state==='HI')&&e.year<1959)assert.equal(e.seat,'territorial delegate');
+    if(e.kind==='switch')assert(e.before===e.name&&e.from&&e.from!==e.to&&!e.interim);
+    if(e.interim)assert.equal(e.chamber,'senate');
+  }
+  for(const pic of row.images){
+    const file=new URL(pic.src).pathname;
+    assert(pic.alt&&pic.credit&&pic.rights&&sources.has(pic.sourceId)&&html.includes(h(pic.alt)));
+    assert.equal(credits.get(file).sourceUrl,pic.sourceUrl);
+    assert(fs.statSync(path.join(root,file)).size>1000);
+    portraitsSpecial.add(file);
+  }
+}
+const eventsOf=y=>specialYears.find(r=>r.year===y).events;
+assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
+assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
+assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
+assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
+assert(eventIds.size>=1700&&portraitsSpecial.size>=35);
+console.log('Verified '+eventIds.size+' congressional events and '+portraitsSpecial.size+' credited images across '+specialYears.length+' years.');
 const ranges = JSON.parse(files.get('/atlas/data/elections.json'));
 const contests = ranges.flatMap(r=>JSON.parse(files.get(r.path)).elections);
 assert.deepEqual(contests.map(e=>e.year),[1789,...Array.from({length:59},(_,i)=>1792+4*i)]);
@@ -406,7 +437,9 @@ for(const id of sources.keys()) assert(pages.has('/atlas/sources/'+id+'.html'),i
 for (const q of Q) assert(pages.has('/atlas/questions/'+q.id+'.html'),q.id);
 for (const code of Object.keys(A.states.states)) assert(pages.has('/atlas/states/'+code+'.html'),code);
 for (let y=1789;y<=2026;y++) assert(pages.has('/atlas/years/'+y+'.html'),String(y));
-assert(home.includes('>'+C.profiles.length+'</b> party') && home.includes('>'+sources.size+'</b> linked'),'Refresh homepage counts');
+assert(/<nav [^>]*>[^\n]*id="install-link"[^\n]*<\/nav>/.test(home));
+assert(!/patriotic-hero|profile-count|hero-flag-ribbon|hero-facts/.test(home));
+assert(home.includes('class="timeline-panel"')&&home.includes('data-mapmode="special"'));
 assert(home.includes('<section class="reading-start"') && home.includes('href="/atlas/index.html"') && home.includes('href="/atlas/years/index.html"'));
 const labels = require('../../source-labels.js');
 for (const [id, s] of sources) {

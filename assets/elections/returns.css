@@ -106,9 +106,9 @@
   color:#fff; line-height:1.55; font-size:.92rem; font-variant-numeric:tabular-nums;
 }
 .balance-lines b { color:#ffe7b3; margin-right:.3rem; }
-.map-panel #us-map:is([data-layer="congress"],[data-layer="general"]) .state-label { font-size:11px; stroke-width:3px; }
+.map-panel #us-map:is([data-layer="congress"],[data-layer="general"],[data-layer="special"]) .state-label { font-size:11px; stroke-width:3px; }
 @media(forced-colors:active) {
-  #us-map:is([data-layer="congress"],[data-layer="general"]) .state-path:not(:focus):not(.selected):not(:hover) { stroke:CanvasText; }
+  #us-map:is([data-layer="congress"],[data-layer="general"],[data-layer="special"]) .state-path:not(:focus):not(.selected):not(:hover) { stroke:CanvasText; }
   .map-panel .balance-lines, .map-panel .balance-lines b, .map-panel .congress-controls label { color:CanvasText; }
   .map-panel .congress-controls a { color:LinkText; }
 }

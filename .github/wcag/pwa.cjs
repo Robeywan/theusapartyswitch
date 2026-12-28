@@ -43,7 +43,10 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     await summary.focus();
     await summary.press('Enter');
     assert.equal(await page.locator('#install-app').evaluate(el=>el.open),false);
-    const launcher = page.locator('#install-link');
+    const launcher = page.locator('.site-header nav #install-link');
+    assert.equal(await launcher.count(),1);
+    assert(await launcher.isVisible());
+    assert.equal(await page.locator('.patriotic-hero, .hero-facts, .hero-flag-ribbon').count(),0);
     if (width===320) await launcher.tap(); else await launcher.press('Enter');
     await page.waitForFunction(()=>document.querySelector('#install-app').open);
     assert(await summary.evaluate(el=>document.activeElement===el));
@@ -67,7 +70,8 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     assert(await summary.evaluate(el=>document.activeElement===el));
     await page.evaluate(()=>window.dispatchEvent(new Event('appinstalled')));
     assert.equal(await launcher.getAttribute('href'),'/offline.html');
-    assert.equal(await launcher.innerText(),'Offline reading');
+    assert.equal(await launcher.textContent(),'Offline reading');
+    assert.equal(await launcher.innerText(),'OFFLINE READING');
     await page.goto(origin + profile + '?exclude=1');
     await page.goto(origin + profile);
     // Await the cache writes themselves. A pending promise is not a cache hit.

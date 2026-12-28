@@ -308,6 +308,44 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
             link(yearPath(y)+'#senators-'+k,y+' Senate')+' · '+h(sr.after)];
         })));
   }
+  // Between-cycle events have their own dates. Never roll them into the regular totals.
+  const sp = window.ATLAS_SPECIAL;
+  const rangesSpecial = [], allSpecial = sp.stops.flatMap(y=>sp.years[y].events);
+  const labelSpecial = 'Special elections and party changes';
+  for(let start=1789;start<=2026;start+=25){
+    const end=Math.min(2026,start+24), key='special-'+start+'-'+end;
+    const records=sp.stops.filter(y=>y>=start&&y<=end).map(year=>{
+      const {events,images,sourceIds}=sp.years[year];
+      return {year,path:yearPath(year)+'#special',sourceIds,
+        events:events.map(e=>({...e,path:sp.path(e),statePath:statePath(e.state)+'#special'})),
+        images:images.map(p=>({...p,src:origin+p.src}))};
+    });
+    const path=data(key,{scope:sp.scope,method:sp.method,senate:sp.senate,records},
+      labelSpecial+' · '+start+'–'+end,'Dated House and Senate entries, documented interim appointments, images and sources.');
+    rangesSpecial.push({start,end,path});
+    for(const r of records)sp.years[r.year].data=path;
+  }
+  const specialData=data('special',rangesSpecial,labelSpecial+' · 1789–2026',sp.scope);
+  function annualSpecial(y){
+    const {events,images,data:path}=sp.years[y];
+    const links=nav(link('/#y='+y+'&mode=special','Interactive House events'),
+      link('/#y='+y+'&mode=special&chamber=senate','Interactive Senate events'),link(path,'Download the event records (JSON)'));
+    const start=heading('special',labelSpecial+' · '+y)+links+paras([sp.scope,sp.method,...(y<=1913?[sp.senate]:[])]);
+    if(!events.length)return start+paras('No events listed for this year.');
+    return start+compare.figures(images,h)+citations(images.map(p=>p.sourceId),'the illustrations')
+      +table('Selected events in '+y+' · '+sp.count(events),
+      ['When and where','Seat and event','What happened','Sources'],events.map(e=>[
+        tag(e.id,link(sp.path(e),e.date,sp.title(e)))+'<br>'+link(statePath(e.state)+'#special',A.geometry.states.find(s=>s.id===e.state).name),
+        h(sp.seat(e))+'<br>'+h(sp.labels[e.kind]),h(sp.account(e)),refs(e.sourceIds)
+      ]));
+  }
+  function stateSpecial(s){
+    const events=allSpecial.filter(e=>e.state===s.abbr);
+    return heading('special',labelSpecial)+paras(sp.scope)+(events.length?
+      table(s.name+' · dated congressional records',['Date and sources','Seat and event','What happened'],events.map(e=>[
+        link(sp.path(e),e.date,sp.title(e)),h(sp.seat(e))+'<br>'+h(sp.labels[e.kind]),h(sp.account(e))
+      ])):paras('No voting House or Senate events listed here.'));
+  }
   const houseElections = Object.values(C.house).map(entry=>pick(entry,'year congress groups changes seats notes previous sourceIds'));
   const annual = Array.from({length:2026-1789+1}, (_,i) => {
     const year = 1789+i;
@@ -318,10 +356,11 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     return {
       year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year, houseYear:compare.houseAt(year).year,
       midterm:midterm.has(year), flag:{...pick(flag,'label stars stripes fromYear effectiveFrom'),path:flagsPath},
-      officeholders, sourceIds:ids(chapter,midterm.get(year)||general.get(year),election,officeholders)
+      special:{path:yearPath(year)+"#special",events:sp.years[year].events.length,data:sp.years[year].data},
+      officeholders, sourceIds:ids(sp.years[year],chapter,midterm.get(year)||general.get(year),election,officeholders)
     };
   });
-  const yearJSON = data('years',{ years:annual, chapters, midterms, midtermData, presidentialCongresses, congressData, houseElections, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president, vice president, cabinet members, portraits, party affiliations and most recent presidential election. House returns and Senate records cover presidential years and midterms. Changes align with the listed groups and compare the same affiliation labels across consecutive cycles.');
+  const yearJSON = data('years',{ years:annual, chapters, midterms, midtermData, specialData, presidentialCongresses, congressData, houseElections, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president, vice president, cabinet members, portraits, party affiliations and most recent presidential election. House returns and Senate records cover presidential years and midterms. Changes align with the listed groups and compare the same affiliation labels across consecutive cycles.');
   const chapterByYear = byYear(chapters);
   const electionByYear = byYear(elections);
   const partyResult = (s, previous = false) => !s ? missing(previous ? 'No previous allocation' : 'No party allocation')
@@ -469,7 +508,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       + nav(link(evolutionPath,'Party evolution'),link(bioIndex,'Officeholder biographies'),link(statesPath,'State histories'),link(peoplePath,'Candidates'),link(flagsPath,'U.S. flags'),link(yearJSON,'Year guide (JSON)'),link(midtermData,'Midterms (JSON)'),link(congressData,'Congress in presidential years (JSON)'))
       + yearNav + decades.map(d => heading('decade-' + d,d + 's')
         + table('Years in the ' + d + 's',['Year','Chapter','Election covered'],annual.filter(a => a.year>=d && a.year<d+10).map(a => [
-          tag('year-' + a.year,link(a.path,String(a.year))),h(chapterByYear.get(a.chapterYear).title),annualLink(a)
+          tag('year-' + a.year,link(a.path,String(a.year))),h(chapterByYear.get(a.chapterYear).title),join([annualLink(a),link(a.special.path,'Special elections and switches ('+a.special.events+')')])
         ]))).join('') });
 
   for (const a of annual) {
@@ -479,13 +518,14 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
     const body = '<p class="jump-links" id="year-' + y + '">' + join([
         link('#officeholders','President, vice president and cabinet'),link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), g && link('#congress-map','House and Senate'), m && link('#midterm','Midterms'),m && link('#midterm-map','House and Senate changes'), y===2026 && link('#senate','U.S. Senate'),
-        link('#house',a.houseYear+' House returns'),link('#president',e.year + ' presidential election'),link('#changes','Election changes'),link('#map','State allocations'),link('#allocation-table','State results table'),
+        link('#special',labelSpecial),link('#house',a.houseYear+' House returns'),link('#president',e.year + ' presidential election'),link('#changes','Election changes'),link('#map','State allocations'),link('#allocation-table','State results table'),
         link(flagsPath + '#flag-' + a.flag.stars,'U.S. flag · ' + a.flag.label)
       ]) + '</p>' + navigation
       + officeSection(y, a.officeholders)
       + (y === 2026 ? paras(warning) : '')
       + (m ? midtermSection(m) : g ? generalSection(g) : '')
       + (y === 2026 ? senateTable() : '')
+      + annualSpecial(y)
       + heading('house', 'U.S. House · ' + a.houseYear + ' election cycle')
       + compare.houseText(C.house[a.houseYear],h)
       + chapterText(c,m) + presidentialText(e,y) + navigation;
@@ -493,7 +533,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       '@type': 'ImageObject', contentUrl: portrait.src, caption: portrait.alt,
       creditText: portrait.credit, url: portrait.sourceUrl, license: portrait.rightsUrl
     }));
-    for (const p of [...e.images,...(m?.images||g?.images||[])]) images.push({
+    for (const p of [...e.images,...(m?.images||g?.images||[]),...sp.years[y].images]) images.push({
       '@type':'ImageObject',contentUrl:origin+p.src,caption:p.caption,creditText:p.credit,url:p.sourceUrl,
       description:p.alt, width:p.width,height:p.height
     });
@@ -513,9 +553,9 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const race = contests.find(r => r.stateCode === code);
     const studiesHTML = s.regionalStudies.length ? heading('regional','Regional history') + s.regionalStudies.map(r => '<h3>' + h(r.title) + '</h3>' + paras(r.body) + citations(r.sourceIds,'regional history')).join('') : '';
     const intro = code === 'DC' ? paras(s.note) : '<p>' + link(statehood,'Statehood') + ' · ' + admission(s) + '</p>';
-    const body = intro + nav(link(statesPath,'All jurisdictions'),link(yearsPath,'Year index'),s.regionalStudies.length && link('#regional','Regional history'),link('#president','Presidential history'),link('#congress','Congress in presidential years'),link('#midterms','Congressional midterms'),link('#senate','2026 Senate snapshot'))
+    const body = intro + nav(link(statesPath,'All jurisdictions'),link(yearsPath,'Year index'),s.regionalStudies.length && link('#regional','Regional history'),link('#special',labelSpecial),link('#president','Presidential history'),link('#congress','Congress in presidential years'),link('#midterms','Congressional midterms'),link('#senate','2026 Senate snapshot'))
       + (s.parties.length ? heading('parties','State and local parties') + nav(...s.parties.map(p => link(p.path,p.title))) : '')
-      + studiesHTML + stateChambers(s,true) + stateChambers(s,false) + heading('president','Presidential election history')
+      + studiesHTML + stateSpecial(s) + stateChambers(s,true) + stateChambers(s,false) + heading('president','Presidential election history')
       + '<p>Open a year to see its national totals and election notes. Through 1800, the totals include two undifferentiated choices per elector.</p>'
       + table(s.name + ' · Electoral allocations',['Year','Electoral votes','Party or faction','Candidate totals','Since previous election','Source'],s.results.map(result => {
         const e = electionByYear.get(result.year);

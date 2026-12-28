@@ -1,5 +1,25 @@
-.hero-actions { flex-wrap: wrap; }
+#atlas-view .atlas-grid { margin-top:0; }
+.site-header nav { flex-wrap:wrap; align-items:center; }
+@media screen and (max-width: 36rem) {
+  .site-header nav {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:.3rem .45rem;
+    width:100%;
+  }
+  .site-header nav .nav-btn {
+    margin:0;
+    padding:.45rem .125rem;
+    white-space:normal;
+    text-align:center;
+    justify-content:center;
+    overflow-wrap:anywhere;
+    line-height:1.4;
+  }
+  .site-header nav #install-link { padding-inline:.25rem; }
+}
 #install-link {
+  text-transform:uppercase;
   display: inline-flex;
   align-items: center;
   min-height: 44px;

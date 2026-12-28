@@ -42,6 +42,7 @@ export async function buildCatalog(atlasData) {
     group(/^elections-\d+-\d+\.json$/),
     load('senate-2026.json')
   ]);
+  const changes = new Map((await group(/^special-\d+-\d+\.json$/)).flatMap(file=>file.records).map(r=>[r.year,r.events]));
   const records = Object.create(null);
   const search = [];
   const sourceIds = new Set(sources.map(source => source.id));
@@ -228,16 +229,23 @@ export async function buildCatalog(atlasData) {
       return member.name + ' (' + details.join(', ') + ')';
     };
     const labels = cabinet.map(group => group.label);
+    const congressionalEvents = changes.get(year).map(e=>({
+      date:e.date, state:stateNames[e.state], chamber:e.chamber, seat:e.seat, kind:e.kind,
+      before:e.before, from:e.from, interim:e.interim || [], name:e.name, to:e.to, note:e.note,
+      url:atlasUrl(e.path), citations:idSet(e.sourceIds).map(id=>atlasUrl('/atlas/sources/'+id+'.html'))
+    }));
     add('year', year, 'President and vice president in ' + year + ' · Cabinet and parties', path + '#officeholders', [
       'President: ' + describe(president) + '.',
       'Vice president: ' + describe(vicePresident) + '.',
       'Affiliations: ' + [...new Set(affiliations)].join(', ') + '.',
       ...cabinet.map(group => group.label + ': ' + group.members.map(describeMember).join(', ') + '.'),
-      ...notes, coverage
-    ], {year, officeholders, sourceIds:idSet(officeholders.sourceIds),
+      ...notes, coverage,
+      congressionalEvents.length && 'Selected special elections and party changes in Congress. See congressionalEvents for dates, appointments, party labels and individual citations.'
+    ], {year, officeholders, congressionalEvents, sourceIds:idSet(officeholders.sourceIds),
       related:[...president,...vicePresident,...cabinet.flatMap(group=>group.members)]
         .filter(m=>m.name).map(m=>linkFor(m.name+' · Biography',m.profilePath))},
-      ['officeholders', 'served', 'United States', 'succession', ...labels]);
+      ['officeholders', 'served', 'United States', 'succession', ...labels,
+        ...(congressionalEvents.length?['special elections','party switches',...congressionalEvents.map(e=>e.name+' '+e.state)]:[])]);
   }
 
   for (const ch of years.chapters) {

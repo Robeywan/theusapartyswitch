@@ -209,6 +209,15 @@ test('public plugin tools and transport', async t => {
       const current = await call('fetch',{id:'year:2026'});
       assert.match(current.text,/Pam Bondi.*Todd Blanche/);
       assert.match(current.text,/JD Vance \(Republican\)/);
+      const kiley = current.metadata.congressionalEvents.find(e=>e.name==='Kevin Kiley');
+      assert(kiley.kind==='switch' && kiley.from==='Republican' && kiley.to==='Independent');
+      assert(kiley.url.startsWith(atlas+'atlas/years/2026.html#event-'));
+      assert(kiley.citations.every(link=>link.startsWith(atlas+'atlas/sources/')) && kiley.citations.length>=2);
+      const georgia = (await call('fetch',{id:'year:2021'})).metadata.congressionalEvents
+        .filter(e=>e.state==='Georgia'&&e.chamber==='senate');
+      assert.equal(georgia.length,1);
+      assert.match(georgia[0].interim[0],/Loeffler/);
+      assert.equal(georgia[0].name,'Raphael Warnock');
       for (const group of current.metadata.officeholders.cabinet) {
         for (const {portrait, party} of group.members) {
           assert(party && portrait.credit && portrait.rights && portrait.src.startsWith(atlas+'assets/officeholders/'));

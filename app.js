@@ -9,7 +9,7 @@ const guideFragment = hash => /^#guide-(?:[0-6]|companion|manuscript)$/.test(has
 const firstGuideSection = guideFragment(location.hash) ? location.hash : '';
 const params = new URLSearchParams(firstGuideSection ? 'view=guide' : location.hash.slice(1));
 let lastRoute = location.hash;
-const HOME_YEAR = 2026, comparisons = window.ATLAS_COMPARISON, congress = window.ATLAS_CONGRESS;
+const HOME_YEAR = 2026, comparisons = window.ATLAS_COMPARISON, congress = window.ATLAS_CONGRESS, special = window.ATLAS_SPECIAL;
 function comparisonBase() {
   return model.baseline ? E.find(item => item.year === model.baseline) : comparisons.previous(election());
 }
@@ -23,11 +23,11 @@ function houseResult() {
 function timelineRoute(route) {
   const year = clamp(Number(route.get('y')) || HOME_YEAR);
   const mode = route.get('mode');
-  const historical = mode==='general' ? 'general' :
+  const historical = (mode==='special'||mode==='general') ? mode :
     mode==='congress' || (!mode && year!==HOME_YEAR && congress.stops.includes(year)) ? 'congress' : null;
   const midterms = mode === 'midterms' || (year === HOME_YEAR && !route.has('mode'));
   return {
-    year: historical ? congress.at(year,historical) : midterms ? HOME_YEAR : year,
+    year: mode==='special' ? year : historical ? congress.at(year,historical) : midterms ? HOME_YEAR : year,
     chamber: route.get('chamber')==='senate'?'senate':'house',
     mode: historical ? historical : midterms ? 'midterms' : mode === 'changes' ? 'changes' : 'election',
     baseline: E.find(e => e.year === Number(route.get('b')))?.year || null,
@@ -109,7 +109,7 @@ function setYear(y,sync=true){
 }
 function chooseCheckpoint(value){
   const y=Number(value);
-  if (congress.stops.includes(y) && y!==HOME_YEAR && model.mode!=='changes') model.mode='congress';
+  if (congress.stops.includes(y) && y!==HOME_YEAR && model.mode!=='changes' && !isGeneral() && !isSpecial()) model.mode='congress';
   setYear(y);
 }
 function currentHeading() {
@@ -198,15 +198,18 @@ function allocationText(s) {
   ).join('. ');
 }
 const isGeneral = () => model.mode==='general';
-const isCongress = () => isGeneral() || model.mode==='congress';
-const chamberStops = () => congress.cycles(model.mode);
-const cycleLabel = () => isGeneral()?'presidential year':'midterms';
+const isSpecial = () => model.mode==='special';
+const isCongress = () => isSpecial() || isGeneral() || model.mode==='congress';
+const presidentialCycle = () => congress.presidentialStops.includes(model.year);
+const chamberStops = () => isSpecial()?special.stops:congress.cycles(model.mode);
+const cycleLabel = () => isSpecial()?'special elections and switches':presidentialCycle()?'presidential year':'midterms';
 const chamberName = () => model.chamber==='house'?'House':'Senate';
-const midtermPath = (y,k) => '/atlas/years/'+y+'.html#'+(k?(model.chamber==='house'?'delegations-':'senators-')+k:isGeneral()?'congress-map':'midterm-map');
-const midterm = () => isGeneral()?congress.years[model.year]:A.content.midterms.find(m=>m.year===model.year);
-const midtermTable = () => congress.table(model.year,model.chamber);
+const midtermPath = (y,k) => '/atlas/years/'+y+'.html#'+(isSpecial()?'special':k?(model.chamber==='house'?'delegations-':'senators-')+k:presidentialCycle()?'congress-map':'midterm-map');
+const midterm = () => isSpecial()?special.years[model.year]:presidentialCycle()?congress.years[model.year]:A.content.midterms.find(m=>m.year===model.year);
+const midtermTable = () => isSpecial()?special.table(model.year,model.chamber):congress.table(model.year,model.chamber);
 function midtermLegend(k){
   const {year,chamber}=model;
+  if(isSpecial())return special.mark(year,chamber,k);
   return congress.mark(congress.row(year,chamber,k).category,year,chamber);
 }
 function midtermSummary(y){
@@ -214,23 +217,25 @@ function midtermSummary(y){
     esc(congress.summary(y,ch))+'</div>').join('');
 }
 function drawCongressKey(){
-  const {year:y,chamber}=model, b=congress.prior(y);
+  const {year:y,chamber}=model;
+  const select=$('#midterm-year');
+  if(select.dataset.mode!==model.mode){
+    $('#cycle-name').textContent=isSpecial()?'Event year':isGeneral()?'Election year':'Midterm';
+    select.innerHTML=chamberStops().map(t=>'<option value="'+t+'">'+t+'</option>').join('');
+    select.dataset.mode=model.mode;
+  }
+  $('#midterm-year').value=String(y);
+  $('#midterm-chamber').value=chamber;
+  $('#congress-read').setAttribute('href',midtermPath(y));
+  if(isSpecial()){specialKey();return}
+  const b=congress.prior(y);
   const groups=new Map();
   for(const {id} of G){
     const key=congress.row(y,chamber,id).category;
     groups.set(key,(groups.get(key)||0)+1);
   }
-  $('#map-kicker').textContent=(isGeneral()?'PRESIDENTIAL YEAR':'CONGRESSIONAL MIDTERMS')+' · '+(b?b+' → ':'')+y;
-  const select=$('#midterm-year');
-  if(select.dataset.mode!==model.mode){
-    $('#cycle-name').textContent=isGeneral()?'Presidential year':'Midterm';
-    select.innerHTML=chamberStops().map(t=>'<option value="'+t+'">'+t+'</option>').join('');
-    select.dataset.mode=model.mode;
-  }
+  $('#map-kicker').textContent=(presidentialCycle()?'PRESIDENTIAL YEAR':'CONGRESSIONAL MIDTERMS')+' · '+(b?b+' → ':'')+y;
   $('#map-heading').textContent=chamberName()+(chamber==='house'?' delegations':y===2026?' contests':' rosters');
-  $('#midterm-year').value=String(y);
-  $('#midterm-chamber').value=chamber;
-  $('#congress-read').setAttribute('href',midtermPath(y));
   $('#map-context').innerHTML='<div class="balance-lines">'+midtermSummary(y)+'</div><p class="balance-caption">'+
     (y===2026?'Reported incoming seats':'House returns and Senate opening counts')+(b?' · Change since the '+b+' cycle in parentheses':' · First Congress')+'</p>';
   $('#map-legend').innerHTML=[...groups].map(([key,n])=>{
@@ -239,17 +244,62 @@ function drawCongressKey(){
   }).join('');
   $('#map-note').innerHTML='<p>'+esc(congress.method(y,chamber))+'</p><p>'+(b?'National changes compare matching labels across Congresses. ':'')+'<a href="'+midtermPath(y)+'">See both national counts and the state tables</a></p>';
 }
+function specialKey(){
+  const {year:y,chamber}=model;
+  $('#map-kicker').textContent='BETWEEN REGULAR ELECTIONS · '+y;
+  $('#map-heading').textContent=chamberName()+' events';
+  $('#map-context').innerHTML='<div class="balance-lines">'+['house','senate'].map(ch=>
+    '<div><b>'+(ch==='house'?'House':'Senate')+'</b> '+esc(special.count(special.list(y,ch)))+'</div>').join('')+'</div>';
+  const groups=new Map();
+  for(const {id} of G){
+    const key=special.category(special.list(y,chamber,id));
+    groups.set(key,(groups.get(key)||0)+1);
+  }
+  $('#map-legend').innerHTML=[...groups].map(([key,n])=>{
+    const [label,color,symbol]=special.marks[key];
+    return '<span class="legend-item"><i class="legend-swatch" style="background:'+color+'"></i><b aria-hidden="true">'+symbol+'</b> '+esc(label)+' · '+n+'</span>';
+  }).join('');
+  $('#map-note').innerHTML='<p>'+esc(special.scope)+' <a href="'+midtermPath(y)+'">Read the events and sources for both chambers</a></p>';
+}
+function specialStory(out,k){
+  const y=model.year, events=special.list(y,null,k);
+  const first=model.chamber, second=first==='house'?'senate':'house';
+  const place=k?stateMap.get(k).name:'Congress';
+  if(k)$('#state-context').textContent=y+' · SPECIAL ELECTIONS AND PARTY CHANGES';
+  out.innerHTML='<p class="eyebrow">'+y+' · '+esc(place)+'</p><h2>Special elections and party changes</h2>'+
+    '<p>'+esc(special.method)+'</p>'+(!k?comparisons.figures(special.years[y].images,esc):'')+
+    [first,second].map(ch=>{
+      const items=events.filter(e=>e.chamber===ch);
+      return '<h3 class="section-label">'+(ch==='house'?'House':'Senate')+' · '+esc(special.count(items))+'</h3>'+
+        (ch==='senate'&&items.length&&y<=1913?'<p>'+esc(special.senate)+'</p>':'')+
+        items.map(e=>'<p><b><a href="'+special.path(e)+'">'+esc(special.title(e))+'</a></b><br>'+esc(special.account(e))+'</p>').join('');
+    }).join('')+
+    '<p>'+esc(special.scope)+' <a href="'+midtermPath(y)+'">'+y+' records and sources</a></p>'+
+    (k?'<p><a href="/atlas/states/'+k+'.html#special">More events in '+esc(place)+'</a></p>':'')+
+    (events.length?'<button class="text-button" data-show-evidence>See event sources →</button>':'');
+}
+function downloadSpecial(){
+  const {year:y,chamber}=model;
+  const rows=[['Date','State','Seat','Event','Earlier member','Earlier affiliation','Appointments','Member','Affiliation','Notes','Record','Sources']];
+  for(const e of special.list(y,chamber)){
+    rows.push([e.date,stateMap.get(e.state).name,special.seat(e),special.labels[e.kind],e.before||'',e.from||'',
+      (e.interim||[]).join(' | '),e.name,e.to,e.note||'','https://americanpoliticalhistory.com'+special.path(e),e.sourceIds.map(id=>sourceMap.get(id).url).join(' | ')]);
+  }
+  download('special-'+chamber+'-'+y+'.csv','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
+}
 function midtermStory(out){
+  if(isSpecial()){specialStory(out);return}
   const y=model.year, m=midterm(), r=congress.years[y];
   out.innerHTML='<p class="eyebrow">'+y+' '+cycleLabel().toUpperCase()+' · CONGRESS '+A.content.house[y].congress+'</p>'+
     '<h2>'+esc(m.title)+'</h2><div class="lead">'+paragraphs(r.account)+'</div>'+
-    comparisons.figures(r.images,esc)+(isGeneral()?'':'<h3 class="section-label">The election in context</h3>'+paragraphs(m.body.slice(0,-1)))+
+    comparisons.figures(r.images,esc)+(presidentialCycle()?'':'<h3 class="section-label">The election in context</h3>'+paragraphs(m.body.slice(0,-1)))+
     '<h3 class="section-label">Reading the two chambers</h3>'+paragraphs(congress.notes(y))+
     '<p><a href="'+midtermPath(y)+'">Compare the '+y+' returns and read the sources</a></p>'+
     (y===2026?'<p><a href="/atlas/years/2026.html#senate">Senate calls and certification records</a></p>':'')+
     '<button class="text-button" data-show-evidence>See election documents →</button>';
 }
 function midtermState(out,id){
+  if(isSpecial()){specialStory(out,id);return}
   const y=model.year;
   $('#state-context').textContent=y+' '+cycleLabel().toUpperCase()+' · '+chamberName().toUpperCase();
   if(!id){out.innerHTML='<h2>Compare a delegation</h2><p>Choose a state to read its House returns and Senate records for this period.</p>';return}
@@ -264,13 +314,14 @@ function midtermState(out,id){
     [...congress.years[y].tables,...congress.years[y].sourceIds.filter(key=>['MID_MEMBERS','MID_TERMS','MID_ALFORD','MID_CT'].includes(key)),congress.roster[id]].filter(Boolean).map(key=>sourceCard(sourceMap.get(key),true)).join('');
 }
 function downloadMidterm(){
+  if(isSpecial()){downloadSpecial();return}
   const {year:y,chamber}=model,{cells,columns,caption}=midtermTable();
   const rows=[['State','Name',...columns,'Measure','Earlier House table','Later House table','Senate roster','Cycle and sources']];
   const urls=congress.years[y].tables.map(id=>sourceMap.get(id).url);
   if(!congress.prior(y))urls.unshift('');
   for(const {id,name} of statesByName)rows.push([id,name,...cells(id),caption,...urls,
     sourceMap.get(congress.roster[id])?.url||'', 'https://americanpoliticalhistory.com'+midtermPath(y,id)]);
-  download((isGeneral()?'congress-':'midterm-')+chamber+'-'+y+'.csv','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
+  download((presidentialCycle()?'congress-':'midterm-')+chamber+'-'+y+'.csv','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
 }
 
 $('#midterm-year').onchange=ev=>{stop();setYear(ev.target.value)};
@@ -484,7 +535,7 @@ function renderMap(announce = true) {
   ).join('') + (selected ? `<a href="/atlas/states/${selected.id}.html">${esc(selected.name)} election history</a>` : '');
 
   if (isCongress()) $('#map-tables').innerHTML+='<a href="'+midtermPath(year)+'">House and Senate tables</a>';
-  $('#download-csv').setAttribute('aria-label', isCongress()?'Download map data for the '+year+(isGeneral()?' presidential year ':' midterm ')+chamberName()+' as CSV':senate
+  $('#download-csv').setAttribute('aria-label', isCongress()?'Download map data for the '+year+(isSpecial()?' special elections and switches ':presidentialCycle()?' presidential year ':' midterm ')+chamberName()+' as CSV':senate
     ? 'Download Senate snapshot for 2026 as CSV'
     : compare ? 'Download map data for ' + (base ? base + ' and ' : '') + year + ' as CSV'
     : 'Download map data for the ' + year + ' presidential election as CSV');
@@ -596,7 +647,7 @@ function render() {
   $('#previous-election').disabled = model.year === (isCongress()?chamberStops()[0]:1789);
   for (const dir of ['previous','next']) {
     const button=$('#'+dir+'-election');
-    button.title=(dir==='previous'?'Previous':'Next')+(isGeneral()?' presidential year':isCongress()?' midterm':' election');
+    button.title=(dir==='previous'?'Previous':'Next')+(isSpecial()?' event year':isGeneral()?' congressional election':isCongress()?' midterm':' election');
     button.setAttribute('aria-label',button.title);
   }
   $('#next-year').disabled = model.year === 2026;
@@ -633,7 +684,11 @@ function renderPanel() {
     row?.focus();
   }
 }
-function renderPanelContent(){const out=$('#story-content'),c=chapter(),e=election();if(isCongress() && model.panel==='story'){midtermStory(out);return}if(model.panel==='evidence'&&isGeneral()){
+function renderPanelContent(){const out=$('#story-content'),c=chapter(),e=election();if(isCongress() && model.panel==='story'){midtermStory(out);return}if(model.panel==='evidence'&&isSpecial()){
+   const docs=chapterSources(c);
+   out.innerHTML='<h2>'+model.year+' · Sources for special elections and switches</h2><p><a href=\"'+midtermPath(model.year)+'\">Events in both chambers</a></p>'+(docs.length?docs.map(s=>sourceCard(s,true)).join(''):'<p>'+esc(special.scope)+'</p>');
+   return;
+ }if(model.panel==='evidence'&&isGeneral()){
    out.innerHTML='<p class="eyebrow">'+model.year+' · CONGRESS '+A.content.house[model.year].congress+'</p><h2>House and Senate sources</h2>'+
      '<p><a href="'+midtermPath(model.year)+'">State tables and Senate rosters</a></p>'+chapterSources(c).map(s=>sourceCard(s,true)).join('');
    return;
@@ -943,8 +998,7 @@ $('#play').onclick = () => {
   model.timer = setInterval(advanceElection, 3500);
 };
 $('#previous-year').onclick=()=>{stop();setYear(model.year-1)};$('#next-year').onclick=()=>{stop();setYear(model.year+1)};$('#year-range').oninput=ev=>{stop();setYear(ev.target.value)};$('#checkpoint-select').onchange=ev=>{stop();chooseCheckpoint(ev.target.value)};$('#compare-year').onchange=ev=>{stop();model.baseline=Number(ev.target.value)||null;render();updateHash()};
-$('#explore-atlas').onclick=scrollToMap;
-$('#start-tour').onclick=()=>{stop();model.state=null;model.panel='story';model.mode='election';setPanel('story');setYear(1789);scrollToMap()};
+
 $('#reset-state').onclick = () => {
   stop();
   model.state = null;
@@ -1025,8 +1079,8 @@ document.addEventListener('click', ev => {
   if (b.dataset.mapmode) {
     stop();
     model.mode = b.dataset.mapmode;
-    if(isCongress())model.year=congress.at(model.year,model.mode);
-    if(isGeneral()&&!model.state)model.panel='story';
+    if(isCongress()&&!isSpecial())model.year=congress.at(model.year,model.mode);
+    if((isGeneral()||isSpecial())&&!model.state)model.panel='story';
     if (model.mode === 'midterms') model.year = HOME_YEAR;
     render();
 
@@ -1103,7 +1157,7 @@ window.ATLAS_NAV=Object.freeze({
  jumpToYear(year,options={}){if(!Number.isFinite(Number(year)))return;stop();model.state=stateMap.has(options.state)?options.state:null;model.panel=model.state?'state':'story';if(Number(year)===2026)model.mode='midterms';setYear(year, false);showView('atlas', true, false);scrollToMap()},
  searchSources(query){$('#source-search').value=String(query||'').slice(0,600);$('#source-kind').value='all';showView('library', true, false);$('#source-search').focus()}
 });
-const sourceCounter=document.querySelector('.hero-facts span:last-child b');if(sourceCounter)sourceCounter.textContent=A.content.sources.length;render();showView(model.view,false);
+render();showView(model.view,false);
 document.body.dataset.ready = 'true';
 if (firstGuideSection) {
   history.replaceState(null, '', firstGuideSection);

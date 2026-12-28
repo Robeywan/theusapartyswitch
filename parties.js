@@ -63,7 +63,6 @@ const textOf=p=>[p.title,p.dateLabel,p.scopeLabel,p.summary,...(p.aliases||[]),.
 const index=profiles.map(p=>({p,title:normal(p.title+' '+(p.aliases||[]).join(' ')),text:normal(textOf(p))}));
 const initialFilters = {profile:null,q:'',section:'all',scope:'all',period:'all',added:false,limit:18};
 const state = {...initialFilters};
-$('#profile-count').textContent = profiles.length;
 $('#added-count').textContent = '(' + profiles.filter(p => p.isLocalAddition).length + ')';
 const periods={early:[0,1865],reform:[1866,1919],midcentury:[1920,1964],modern:[1965,2026]};
 function safeUrl(s){try{const u=new URL(s);return /^https?:$/.test(u.protocol)?u.href:'#'}catch{return '#'}}

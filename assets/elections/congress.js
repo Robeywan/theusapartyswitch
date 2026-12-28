@@ -8,7 +8,8 @@
   const years = {...midterms,...general.years};
   const stops = Object.keys(midterms).map(Number);
   const presidentialStops = Object.keys(general.years).map(Number);
-  const cycles = mode => mode==='general' ? presidentialStops : stops;
+  const allStops = Object.keys(years).map(Number);
+  const cycles = mode => mode==='general' ? allStops : stops;
   const at = (y,mode) => cycles(mode).filter(t => t <= y).at(-1) || cycles(mode)[0];
   content.sources.push(...sources,...general.sources);
   for (const m of content.midterms) {

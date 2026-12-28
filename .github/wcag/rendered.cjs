@@ -20,7 +20,7 @@ const published = new Set(['/app.webmanifest','/offline.html','/offline.js','/se
 for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
   published.add('/' + file);
 }
-for (const file of ['history.js','compare.js','midterm-data.js','general-data.js','congress.js','returns.css']) published.add('/assets/elections/'+file);
+for (const file of ['history.js','compare.js','midterm-data.js','general-data.js','congress.js','special-data.js','special.js','returns.css']) published.add('/assets/elections/'+file);
 published.add('/assets/officeholders/terms.js');
 published.add('/assets/officeholders/history.js');
 published.add('/assets/officeholders/roster.css');
@@ -240,6 +240,8 @@ const reading = [
   ['years/1892', '#changes'], ['years/2000', '#changes'], ['years/2024', '.elector-docs'],
   ['states/MD', 'main table caption'], ['sources/MAP_HOUSE_2','main h1'],
   ['years/1964', '#allocation-table'],
+  ['years/1974', '#special'], ['years/2001', '#special'], ['states/VT', '#special'],
+  ['sources/SP_FEC', 'main h1'],
   ['years/2026', '#allocation-table'],
   ['states/CA', 'main table caption'],
   ['years/evolution', 'main table caption'],
@@ -581,6 +583,31 @@ async function exercise(page, name, label) {
     if (name === 'midterms') {
       assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
       await press(page, '.map-top [data-mapmode="general"]');
+      assert.equal(await page.inputValue('#year-range'),'2026');
+      assert.equal(await page.inputValue('#midterm-year'),'2026');
+      assert.match(await page.innerText('#map-context'),/Reported incoming seats/);
+      assert.match(page.url(),/y=2026/);
+      await layout(page,label+' 2026 House and Senate',true);
+      await audit(page,label+' 2026 House and Senate');
+      await press(page,'.map-top [data-mapmode="special"]');
+      assert.equal(await page.inputValue('#midterm-year'),'2026');
+      assert.match(await page.innerText('#story-content'),/Kevin Kiley/);
+      assert.match(await page.getAttribute('#us-map [data-state="CA"]','aria-label'),/Party switch/);
+      await layout(page,label+' events House',true);
+      await audit(page,label+' events House');
+      await page.selectOption('#midterm-chamber','senate');
+      assert.match(await page.getAttribute('#us-map [data-state="OH"]','aria-label'),/Husted.*Brown/);
+      await page.selectOption('#midterm-year','2001');
+      await press(page,'#map-results > summary');
+      assert.match(await page.innerText('#map-results-table'),/Jeffords/);
+      assert.equal(await page.locator(table).count(),51);
+      await checkArchiveImages(page,'.election-plates img');
+      await layout(page,label+' events Senate',true);
+      await audit(page,label+' events Senate');
+      await press(page,'#map-results > summary');
+      await page.selectOption('#midterm-chamber','house');
+      await page.selectOption('#midterm-year','2024');
+      await press(page,'.map-top [data-mapmode="general"]');
       assert.equal(await page.inputValue('#midterm-year'),'2024');
       assert.match(await page.locator('#map-context').innerText(),/Republicans 220/);
       await checkArchiveImages(page,'.election-plates img');
@@ -1208,8 +1235,8 @@ async function run() {
       await disabled.close();
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
-    // Install help, offline fallback, saved pages, offline directory and profile, two biographies, four congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 21);
+    // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
+    const expected = 2 * (interactive.length + reading.length + 24);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));
