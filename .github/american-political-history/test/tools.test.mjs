@@ -249,6 +249,14 @@ test('public plugin tools and transport', async t => {
       const cycle = await call('fetch',{id:'house:1790'});
       assert.equal(cycle.metadata.congress,2);
       assert.match(cycle.text,/Treasury/);
+      assert(cycle.metadata.images.length>=2);
+      assert(cycle.metadata.sources.some(s=>s.id==='MID_SENATE'));
+      const congress = await call('fetch',{id:'house:1994'});
+      assert.match(congress.text,/Campbell/);
+      assert.equal(congress.metadata.senate.find(s=>s.group==='Republicans').to,53);
+      assert(congress.metadata.midtermMap.endsWith('/atlas/years/1994.html#midterm-map'));
+      assert(congress.metadata.images.every(p=>p.credit&&p.alt&&p.originalUrl.startsWith('https://')));
+      assert.equal((await call('fetch',{id:'house:1992'})).metadata.senate,undefined);
       const {states:[nebraska]} = await call('compare_presidential_elections',{earlierYear:2004,laterYear:2008,stateCode:'NE'});
       assert.equal(nebraska.status,'unchanged');
       assert.equal(nebraska.electorChange,0);

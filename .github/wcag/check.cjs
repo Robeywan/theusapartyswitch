@@ -235,6 +235,63 @@ for (const [index,e] of contests.entries()) {
 }
 assert.equal(rowsChecked,2340);
 assert.equal(archivePDFs.size,408);
+// Every midterm is a public reading record as well as an interactive comparison.
+const midtermMaps=JSON.parse(files.get(yearData.midtermData)).flatMap(chunk=>JSON.parse(files.get(chunk.path)).records);
+assert.deepEqual(midtermMaps.map(r=>r.year),yearData.midterms.map(r=>r.year));
+const chamberTotals = (rows,key) => rows.reduce((n,g)=>n+(g[key]??0),0);
+const houseSize = y=>yearData.houseElections.find(t=>t.year===y).seats;
+const senateSize = y=>window.ATLAS_MIDTERM_RECORDS.national[y].seats;
+const midtermImages=new Set();
+for(const map of midtermMaps) {
+  const m=yearData.midterms.find(t=>t.year===map.year);
+  const html=files.get(m.path.split('#')[0]);
+  const ld=JSON.parse(repeated(html, /<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+  assert.equal(map.previous,map.year===1790?1789:map.year-2);
+  assert.equal(map.states.length,51);
+  assert.equal(new Set(map.states.map(s=>s.code)).size,51);
+  assert(map.sourceIds.includes('H15') && map.sourceIds.includes('MID_SENATE'));
+  assert(map.sourceIds.every(id=>sources.has(id)));
+  assert(html.includes('id="midterm-map"') && html.includes('href="'+m.mapData+'"'));
+  for(const [chamber,size] of [[map.house,houseSize],[map.senate,senateSize]]){
+    assert.equal(chamberTotals(chamber.national,'from'),size(map.previous));
+    assert.equal(chamberTotals(chamber.national,'to'),size(map.year));
+    for(const {from,to,change} of chamber.national)
+      assert.equal(change,from===null||to===null?null:to-from);
+  }
+  for(const s of map.states) {
+    if(s.code!=='DC')assert(sources.has(s.senate.rosterSourceId));
+    for(const [type,record] of [['delegations',s.house],['senators',s.senate]]){
+      assert(html.includes('id="'+type+'-'+s.code+'"'));
+      for(const value of [record.before,record.after,record.change])assert(value&&html.includes('<td>'+h(value)+'</td>'));
+    }
+    for(const seats of [s.house.seats,s.house.priorSeats])
+      if(seats)assert(Object.values(seats).every(n=>Number.isInteger(n)&&n>0));
+    for(const group of [s.senate.classes,s.senate.priorClasses])
+      if(group)assert(Object.keys(group).length<=2 && Object.entries(group).every(([key,[name]])=>/^[123]$/.test(key)&&name));
+  }
+  if(map.year>=1922)assert.equal(map.states.reduce((n,s)=>n+Object.values(s.house.seats||{}).reduce((p,v)=>p+v,0),0),map.year===1958?436:map.year===2018?434:435);
+  assert(m.images.length>=2);
+  for(const pic of m.images){
+    const credit=credits.get(pic.src);
+    assert(pic.alt && pic.credit===credit.creator && pic.rights===credit.license);
+    assert.equal(credit.sourceUrl,sources.get(pic.sourceId).url);
+    assert(m.sourceIds.includes(pic.sourceId) && html.includes('alt="'+h(pic.alt)+'"'));
+    assert(fs.statSync(path.join(root,pic.src)).size>1000);
+    assert(ld.image.some(i=>i.contentUrl===origin+pic.src&&i.creditText===pic.credit));
+    if(pic.src.startsWith('/assets/elections/'))midtermImages.add(pic.src);
+  }
+}
+const midState=(year,code)=>midtermMaps.find(t=>t.year===year).states.find(s=>s.code===code);
+assert.equal(midState(1866,'AL').house.seats.Republican,6);
+assert.match(midState(1866,'AL').house.after,/1868/);
+assert.match(midState(1974,'NH').senate.after,/unrecorded/);
+assert.equal(midState(1994,'CO').senate.category,'red');
+assert.equal(midState(2018,'NC').house.category,'size');
+assert.equal(midtermMaps.at(-1).states.filter(s=>s.senate.candidate).length,35);
+assert.equal(midtermMaps.at(-1).states.filter(s=>s.senate.status==='certified').length,22);
+assert(midtermImages.size>=62);
+console.log('Verified both chambers for 60 midterms, 6,120 jurisdiction comparisons and '+midtermImages.size+' historical plates.');
+
 for (const [year,code] of [[1796,'SC'],[1800,'MD'],[1892,'ND']])
   assert.equal(contests.find(e=>e.year===year).states[code].party,'TIE');
 assert.deepEqual(contests.at(-1).changes.groups.changed,['AZ','GA','MI','NV','PA','WI']);

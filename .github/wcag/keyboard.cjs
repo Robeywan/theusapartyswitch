@@ -143,7 +143,7 @@ const context = vm.createContext({
 });
 for (const file of [
   'data.js', 'updates-data.js', 'election-review.js', 'companion-data.js', 'profile-research.js',
-  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'assets/elections/history.js', 'assets/elections/compare.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'assets/officeholders/terms.js', 'assets/officeholders/history.js', 'officeholders.js', 'updates.js', 'app.js'
+  'directory-additions.js', 'local-parties.js', 'profile-evidence.js', 'assets/elections/history.js', 'assets/elections/compare.js','assets/elections/midterm-data.js','assets/elections/congress.js', 'party-connections.js', 'evolution-images.js', 'source-labels.js', 'flags.js', 'assets/officeholders/terms.js', 'assets/officeholders/history.js', 'officeholders.js', 'updates.js', 'app.js'
 ]) vm.runInContext(read(file), context, {filename: file});
 
 function states() {
@@ -483,6 +483,26 @@ for (const contest of window.ATLAS_DATA.elections.elections) {
     51 - Object.keys(contest.states).length);
 }
 
+// Compare every midterm with its table and accessible state names.
+const congressional = modes.find(item=>item.dataset.mapmode==='congress');
+click(congressional);
+for(const chamber of ['house','senate']){
+  get('#midterm-chamber').onchange({target:{value:chamber}});
+  for(let y=1790;y<=2026;y+=4){
+    get('#midterm-year').onchange({target:{value:String(y)}});
+    assert.equal(congressional.getAttribute('aria-pressed'),'true');
+    assert.equal(tableRows().length,51);
+    const [before,after]=window.ATLAS_CONGRESS.table(y,chamber).cells('PA');
+    const label=state('PA').getAttribute('aria-label');
+    assert(label.includes(before)&&label.includes(after),chamber+' '+y);
+    assert(get('#map-tables').innerHTML.includes(y+'.html#midterm-map'));
+  }
+}
+get('#previous-election').onclick();
+assert.equal(get('#midterm-year').value,'2022');
+get('#next-election').onclick();
+assert.equal(get('#midterm-year').value,'2026');
+click(modes.find(item=>item.dataset.mapmode==='election'));
 // Intercept the public download in memory. No user files are written.
 async function checkExport() {
   get('#download-sources').onclick();
@@ -493,7 +513,7 @@ async function checkExport() {
     assert(record.id && record.title && /^https?:$/.test(new URL(record.url).protocol));
     for (const key of Object.keys(record)) assert(approved.has(key), 'Unexpected source export field ' + key);
   }
-  console.log('Atlas keyboard checks passed for both maps, state tables, tabs, announcements, history, guide tables, navigation, ' +
+  console.log('Atlas keyboard checks passed for all maps, state tables, tabs, announcements, history, guide tables, navigation, ' +
     (last - first + 1) + ' years and ' + data.length + ' exported source records.');
 }
 checkExport().catch(error => { console.error(error); process.exitCode = 1; });

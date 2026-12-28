@@ -197,11 +197,21 @@ export async function buildCatalog(atlasData) {
     add('house',cycle.year,cycle.year+' U.S. House '+(midterm ? 'midterm ' : '')+'election · Congress '+cycle.congress,
       year.path+'#house',[
         midterm?.title,...(midterm?.body || []),
+        midterm && 'Senate party division · '+midterm.senate.filter(g=>g.to!==null).map(g=>g.group+' '+g.to).join(', ')+
+          '. '+(cycle.year===2026?'Reported incoming balance.':'Opening counts and exceptions can differ from March state rosters.'),
+        midterm && 'State tables and historical evidence · '+atlasUrl(midterm.mapPath),
         'The House lists '+cycle.seats+' seats. Initial results by affiliation follow.',
         ...cycle.groups.map(([party,n])=>party+' · '+n),...cycle.notes,
         'Voting in a cycle could extend across calendar years. Later vacancies, special elections and party switches are excluded.'
       ],{year:cycle.year,congress:cycle.congress,groups:cycle.groups,previous:cycle.previous,seatChanges:cycle.changes,
-        sourceIds:idSet([...cycle.sourceIds,...(midterm?.sourceIds || [])])},[midterm?.title,...cycle.groups.map(g=>g[0])]);
+        ...(midterm && {
+          senate:midterm.senate,midtermMap:atlasUrl(midterm.mapPath),
+          images:midterm.images.map(p=>({
+            caption:p.caption,alt:p.alt,credit:p.credit,rights:p.rights,originalUrl:originalUrl(p.sourceUrl),
+            sourceId:p.sourceId,imageUrl:new URL(p.src,atlasOrigin).href
+          }))
+        }),
+        sourceIds:idSet([...cycle.sourceIds,...(midterm?.sourceIds || [])])},[midterm?.title,midterm && 'Senate midterm changes',...cycle.groups.map(g=>g[0])]);
   }
 
   const monthLabel = new Intl.DateTimeFormat('en-US', {month:'long',year:'numeric',timeZone:'UTC'});
