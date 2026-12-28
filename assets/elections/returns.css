@@ -1,0 +1,79 @@
+.election-plates {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));
+  gap:clamp(.85rem,2vw,1.5rem);
+  margin-block:1.25rem 1.75rem;
+}
+.election-plates figure {
+  margin:0;
+  padding:.6rem;
+  background:#f7f1e3;
+  color:#233347;
+  border:1px solid #b7a88d;
+  border-radius:.35rem;
+  min-width:0;
+}
+.election-plates figure>a {
+  display:block;
+  background:#e7decb;
+  padding:.5rem;
+}
+.election-plates img {
+  display:block;
+  width:100%;
+  height:clamp(14rem,29vw,23rem);
+  object-fit:contain;
+}
+.election-plates figcaption {
+  display:block;
+  margin:.7rem .3rem .2rem;
+  padding:0;
+  font: .92rem/1.55 Georgia,serif;
+  color:#233347;
+  overflow-wrap:anywhere;
+  text-align:left;
+}
+.election-plates strong {font-size:1.05rem;}
+.election-plates figcaption a, .story-panel :is(.elector-docs,.house-return,p) a {
+  text-decoration:underline;
+  text-underline-offset:.18em;
+  color:#782734;
+  font-weight:600;
+}
+.elector-docs {display:block; margin:.45rem 0; overflow-wrap:anywhere}
+.elector-docs a, .election-plates figcaption a {display:inline-block; min-height:1.65rem;}
+.change-list, .house-return ul {padding-inline-start:1.35rem;line-height:1.65;}
+.change-list li {margin:.55rem 0;}
+.house-return ul {display:flex;flex-wrap:wrap;gap:.3rem 2rem;}
+.house-return li {min-width:0;overflow-wrap:anywhere;}
+.map-panel .map-top .segmented {max-width:100%;flex-wrap:wrap;}
+.map-panel .map-top .segmented [hidden] {display:none!important;}
+.map-panel .compare-controls select {width:auto;max-width:100%;}
+.map-panel .map-note .change-groups {margin:.6rem 0;text-align:left;}
+.map-panel .map-note .change-groups summary {cursor:pointer;min-height:1.75rem;}
+.map-panel .map-legend .legend-swatch {border:1px solid currentColor;}
+@media (forced-colors:active) {
+  .election-plates figure {border-color:CanvasText;}
+  .election-plates figcaption a, .story-panel :is(.elector-docs,.house-return,p) a {color:LinkText;}
+}
+
+#us-map[data-layer="changes"] .state-path:not(:focus):not(.selected):not(:hover) {
+  stroke:#162b45;
+  stroke-width:1.1;
+}
+#us-map[data-layer="changes"] .state-label {
+  font-size:11px;
+  stroke-width:3px;
+}
+@media (forced-colors:active) {
+  #us-map[data-layer="changes"] .state-path:not(:focus):not(.selected):not(:hover) {stroke:CanvasText;}
+}
+
+/* Keep the small inset labels legible on the light map background. */
+.map-panel #us-map text:not(.state-label) {fill:#173556;}
+.map-panel .range-labels span {background:#1b3859; border-radius:.2rem;}
+.hero-art .historic-frame > span {color:#442b11;}
+@media (forced-colors:active) {
+  .map-panel #us-map text:not(.state-label) {fill:CanvasText;}
+  .map-panel .range-labels span {color:CanvasText;background:Canvas;}
+}

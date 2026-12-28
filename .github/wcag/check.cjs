@@ -191,6 +191,65 @@ assert.deepEqual(evidenceFiles,new Set([...credits.keys()].filter(k=>k.startsWit
   assert(evidenceFiles.size>=1083 && documentUrls.size>=1370,'Missing archival evidence');
 console.log('Verified '+serviceDetails.size+' service histories, '+evidenceFiles.size+' archival illustrations and '+documentUrls.size+' distinct primary source links.');
 const linkedAppointments = new Set();
+// Reconcile every candidate with the state returns and every election with its illustrations.
+const yearData = JSON.parse(files.get('/atlas/data/years.json'));
+const ranges = JSON.parse(files.get('/atlas/data/elections.json'));
+const contests = ranges.flatMap(r=>JSON.parse(files.get(r.path)).elections);
+assert.deepEqual(contests.map(e=>e.year),[1789,...Array.from({length:59},(_,i)=>1792+4*i)]);
+assert.deepEqual(yearData.midterms.map(m=>m.year),Array.from({length:60},(_,i)=>1790+4*i));
+assert.equal(yearData.houseElections.length,120);
+const archivePDFs = new Set();
+let rowsChecked=0;
+for (const [index,e] of contests.entries()) {
+  const html = files.get(e.path);
+  const previous = contests[index-1];
+  assert.equal(e.changes.baseline,previous?.year??null);
+  const groups = Object.values(e.changes.groups).flat();
+  assert.deepEqual(groups.sort(),Object.keys(A.states.states).sort());
+  assert.deepEqual(e.changes.directions.flatMap(group=>group.states).sort(),e.changes.groups.changed.slice().sort());
+  assert(e.sourceIds.includes('E'+e.year) && (!previous || e.sourceIds.includes('E'+previous.year)));
+  const totals = new Map();
+  for(const [code,row] of Object.entries(e.states)) {
+    ++rowsChecked;
+    assert(row.allocations.length && row.electoralVotes>0);
+    assert.equal(row.split,row.allocations.length>1);
+    for(const {candidate,votes} of row.allocations) totals.set(candidate,(totals.get(candidate)||0)+votes);
+    if(e.year>=2012) for(const key of ['ascertainment','vote']) {
+      const pdf = row.certificates[key];
+      assert.equal(new URL(pdf).origin,'https://www.archives.gov');
+      assert(pdf.endsWith('.pdf') && html.includes(h(pdf)) && files.get('/atlas/states/'+code+'.html').includes(h(pdf)));
+      archivePDFs.add(pdf);
+    }
+  }
+  assert.deepEqual(Object.fromEntries(totals),Object.fromEntries(e.totals.map(t=>[t.candidate,t.votes])),String(e.year));
+  assert.equal(e.images.length,2);
+  const ld = JSON.parse(repeated(html, /<script type="application\/ld\+json">(.+?)<\/script>/gs)[0]);
+  for (const pic of e.images) {
+    const credit = credits.get(pic.src);
+    assert(credit && pic.credit.includes(credit.creator) && credit.license===pic.rights);
+    assert(pic.alt && fs.statSync(path.join(root,pic.src)).size>1000);
+    assert.equal(sources.get(pic.sourceId).url,credit.sourceUrl);
+    assert(e.sourceIds.includes(pic.sourceId));
+    assert(ld.image.some(node=>node.contentUrl===origin+pic.src && node.creditText===pic.credit));
+  }
+}
+assert.equal(rowsChecked,2340);
+assert.equal(archivePDFs.size,408);
+for (const [year,code] of [[1796,'SC'],[1800,'MD'],[1892,'ND']])
+  assert.equal(contests.find(e=>e.year===year).states[code].party,'TIE');
+assert.deepEqual(contests.at(-1).changes.groups.changed,['AZ','GA','MI','NV','PA','WI']);
+assert(contests.find(e=>e.year===1964).changes.groups.gained.includes('DC'));
+assert(contests.find(e=>e.year===2008).changes.groups.divided.includes('NE'));
+for (const row of yearData.years) {
+  const html = files.get(row.path);
+  const cycle = yearData.houseElections.findLast(c=>c.year<=row.year);
+  assert.equal(row.houseYear,cycle.year);
+  assert(cycle.groups.length && cycle.changes.length===cycle.groups.length);
+  assert(html.includes('id="house"') && html.includes('id="changes"') && html.includes('href="/atlas/sources/H15.html"'));
+  for (const image of contests.find(e=>e.year===row.presidentialYear).images)
+    assert(html.includes('src="'+h(image.src)+'"') && html.includes('alt="'+h(image.alt)+'"') && html.includes('href="'+h(image.sourceUrl)+'"'));
+}
+console.log('Verified 2,340 allocations, 408 certificate links, 120 House cycles and 60 illustrated elections.');
 const rosterPortraits = new Set();
 for (const {year, officeholders: record} of JSON.parse(files.get('/atlas/data/years.json')).years) {
   const html = files.get('/atlas/years/' + year + '.html');

@@ -164,6 +164,9 @@ export async function buildCatalog(atlasData) {
   const elections = Object.fromEntries(electionFiles.flatMap(file => file.elections).map(e => {
     const states = Object.fromEntries(Object.entries(e.states).map(([code, row]) => [code, {
       total:row.electoralVotes ?? null,
+      leadingParty:row.party === 'TIE' ? null : nameForParty(row.party),
+      note:row.note || null,
+      certificates:row.certificates ? {ascertainment:originalUrl(row.certificates.ascertainment),vote:originalUrl(row.certificates.vote)} : null,
       split:row.split === true,
       allocations:row.allocations.map(a => ({
         candidate:a.candidate, party:nameForParty(a.party), partyCode:a.party || null, votes:a.votes
@@ -172,15 +175,34 @@ export async function buildCatalog(atlasData) {
     }]));
     const result = {
       year:e.year, winner:e.winner, winnerParty:nameForParty(e.winnerParty), metric:e.metric,
+      reading:e.body.at(-1),
+      images:e.images.map(p => ({
+        caption:p.caption,alt:p.alt,credit:p.credit,rights:p.rights,originalUrl:originalUrl(p.sourceUrl),
+        sourceId:p.sourceId, imageUrl:new URL(p.src,atlasOrigin).href
+      })),
+      excluded:e.excludedStates,
       details:present(e.notes || []), url:atlasUrl(e.path), sourceIds:idSet(e.sourceIds),
       totals:e.totals.map(row => ({candidate:row.candidate, votes:row.votes, url:atlasUrl(row.path)})), states
     };
     add('election', e.year, e.year + ' presidential election', e.path, [
       e.title, ...e.body, ...result.details, e.metric + '.',
       ...result.totals.map(row => row.candidate + ' · ' + row.votes)
-    ], {year:e.year, winner:e.winner, metric:e.metric, sourceIds:result.sourceIds}, [e.winner, e.title]);
+    ], {year:e.year, winner:e.winner, metric:e.metric, images:result.images, changes:e.changes, sourceIds:result.sourceIds}, [e.winner, e.title]);
     return [e.year, result];
   }));
+
+  for (const cycle of years.houseElections) {
+    const midterm = years.midterms.find(m=>m.year===cycle.year);
+    const year = years.years.find(y=>y.year===cycle.year);
+    add('house',cycle.year,cycle.year+' U.S. House '+(midterm ? 'midterm ' : '')+'election · Congress '+cycle.congress,
+      year.path+'#house',[
+        midterm?.title,...(midterm?.body || []),
+        'The House lists '+cycle.seats+' seats. Initial results by affiliation follow.',
+        ...cycle.groups.map(([party,n])=>party+' · '+n),...cycle.notes,
+        'Voting in a cycle could extend across calendar years. Later vacancies, special elections and party switches are excluded.'
+      ],{year:cycle.year,congress:cycle.congress,groups:cycle.groups,previous:cycle.previous,seatChanges:cycle.changes,
+        sourceIds:idSet([...cycle.sourceIds,...(midterm?.sourceIds || [])])},[midterm?.title,...cycle.groups.map(g=>g[0])]);
+  }
 
   const monthLabel = new Intl.DateTimeFormat('en-US', {month:'long',year:'numeric',timeZone:'UTC'});
   for (const {year,path,officeholders} of years.years) {

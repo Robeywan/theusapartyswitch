@@ -4,7 +4,8 @@
   "officialCandidateTotalsChecked": 153,
   "sourceCorrections": [
     "1800 Virginia Burr21 restored using Library of Congress",
-    "1824 winner corrected to John Quincy Adams; Jackson electoral plurality retained"
+    "1824 winner corrected to John Quincy Adams; Jackson electoral plurality retained",
+    "Cross-affiliation ties shown for South Carolina in 1796 and Maryland in 1800. North Dakota in 1892 lists all three leaders."
   ],
   "conditionalResults": [
     "1820 Missouri conditional",
@@ -12,5 +13,8 @@
     "1868 includes contested Georgia9",
     "1872 excludes rejected Greeley3 and Arkansas/Louisiana"
   ],
-  "checkedAt": "2026-10-29"
+  "checkedAt": "2026-12-28",
+  "jurisdictionRows": 2340,
+  "certificatesLinked": 408,
+  "houseCycles": 120
 }

@@ -20,6 +20,7 @@ const published = new Set(['/app.webmanifest','/offline.html','/offline.js','/se
 for (const [, file] of home.matchAll(/<(?:script|link)\b[^>]*\b(?:href|src)="\/?([\w-]+\.(?:js|css))(?:\?[^"]*)?"/gi)) {
   published.add('/' + file);
 }
+for (const file of ['history.js','compare.js','returns.css']) published.add('/assets/elections/'+file);
 published.add('/assets/officeholders/terms.js');
 published.add('/assets/officeholders/history.js');
 published.add('/assets/officeholders/roster.css');
@@ -234,6 +235,10 @@ const historySections = [
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
+  ['years/1796', '#changes'], ['years/1790', '#house'], ['years/1800', '#changes'],
+  ['years/1824', '#map'], ['years/1844', '.election-plates'], ['years/1872', '#changes'],
+  ['years/1892', '#changes'], ['years/2000', '#changes'], ['years/2024', '.elector-docs'],
+  ['states/MD', 'main table caption'], ['sources/MAP_HOUSE_2','main h1'],
   ['years/1964', '#allocation-table'],
   ['years/2026', '#allocation-table'],
   ['states/CA', 'main table caption'],
@@ -570,6 +575,14 @@ async function exercise(page, name, label) {
     await checkOffices(page, '#timeline-officeholders');
     if (name === 'midterms') {
       assert.equal(await page.locator('#map-heading').textContent(), 'U.S. Senate results');
+      await press(page, '.map-top [data-mapmode="changes"]');
+      assert.equal(await page.locator('#map-heading').innerText(),'2020 → 2024');
+      assert.match(await page.locator('#map-note').innerText(),/Arizona.*Georgia.*Michigan.*Nevada.*Pennsylvania.*Wisconsin/);
+      await checkArchiveImages(page, '.election-plates img');
+      await layout(page,label+' latest changes',true);
+      await audit(page,label+' latest changes');
+      await press(page, '.map-top [data-mapmode="midterms"]');
+      assert.equal(await page.locator('#map-heading').innerText(), 'U.S. Senate results');
       assert.match(await page.locator('.office-justice').innerText(), /Pam Bondi.*Todd Blanche.*August/s);
       assert.match(await page.locator('#timeline-officeholders').innerText(), /President.*Donald J\. Trump.*Vice president.*JD Vance/s);
     }
@@ -647,7 +660,13 @@ async function exercise(page, name, label) {
     if (name === 'timeline') {
       await press(page, '.map-top [data-mapmode="changes"]');
       await visible(page, '#compare-year');
+      assert.equal(await page.inputValue('#compare-year'),'auto');
+      assert.equal(await page.locator('#map-heading').innerText(),'1960 → 1964');
+      await page.selectOption('#compare-year', '1952');
+      assert.match(await page.locator('#map-heading').innerText(),/1952/);
       await page.selectOption('#compare-year', '1960');
+      await press(page,'.change-groups summary');
+      assert.match(await page.locator('.change-groups').innerText(),/District of Columbia/);
       const values = await page.locator('#map-results-table tbody').innerText();
       for (const text of ['Changed', 'Unchanged', 'No comparable allocation']) {
         assert(values.includes(text), '#map-results-table missing ' + text);
@@ -1089,6 +1108,7 @@ async function visit(context, origin, width, route, selector, name) {
     await visible(page, 'main h1:visible', 1);
     await layout(page, label, name === 'timeline' || name === 'midterms');
     await checkArchiveImages(page);
+    await checkArchiveImages(page, '.election-plates img:visible');
     if (await page.locator('.service-entry').count()) {
       const entries = page.locator('.service-entry');
       assert.equal(await entries.locator('.bio-detail').count(),await entries.count());
@@ -1149,7 +1169,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 16);
+    const expected = 2 * (interactive.length + reading.length + 17);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

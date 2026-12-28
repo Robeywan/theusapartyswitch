@@ -9,7 +9,7 @@ const origin = 'https://americanpoliticalhistory.com';
 const files = new Map(), catalog = [], pages = new Map(), backlinks = new Map();
 global.window = {};
 for (const name of ['data','updates-data','election-review','companion-data','profile-research','directory-additions',
-                    'local-parties','profile-evidence','party-connections','evolution-images','flags','assets/officeholders/terms','assets/officeholders/history','officeholders','questions-data','updates-questions']) require('../'+name+'.js');
+                    'local-parties','profile-evidence','assets/elections/history','assets/elections/compare','party-connections','evolution-images','flags','assets/officeholders/terms','assets/officeholders/history','officeholders','questions-data','updates-questions']) require('../'+name+'.js');
 const { ATLAS_DATA:A, ATLAS_COMPANION:C, ATLAS_UPDATES:U, ATLAS_FLAGS:F, ATLAS_QUESTIONS:Q, ATLAS_EVOLUTION:G } = window;
 const passages = new Map();
 const sources = new Map(A.content.sources.map(s => {
@@ -120,7 +120,7 @@ ${description?'<meta name="description" content="'+h(description)+'">':''}
 <link rel="manifest" href="/app.webmanifest">
 <link rel="apple-touch-icon" href="/assets/app/atlas-180.png">
 <link rel="stylesheet" href="/reading.css?v=4">
-${stylesheet ? '<link rel="stylesheet" href="'+h(stylesheet)+'">\n' : ''}<link rel="icon" href="/flags/us-50.svg">
+${stylesheet ? [stylesheet].flat().map(url=>'<link rel="stylesheet" href="'+h(url)+'">\n').join('') : ''}<link rel="icon" href="/flags/us-50.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script type="application/ld+json">${json(ld)}</script>
 </head>

@@ -5,6 +5,7 @@
 module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras, refs, table, source, slug, origin }) {
   const C = A.content;
   const E = A.elections;
+  const compare = window.ATLAS_COMPARISON;
   const offices = window.ATLAS_OFFICEHOLDERS;
   const pick = (o, fields) => Object.fromEntries(fields.split(' ').filter(k => o[k] !== undefined).map(k => [k, o[k]]));
   const distinct = list => [...new Set(list.filter(Boolean))];
@@ -51,7 +52,9 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       return { candidate, votes, path:peoplePath + '#' + personId(candidate) };
     });
     const states = Object.fromEntries(Object.entries(e.states).map(([code,s]) => [code, {
-      ...pick(s,'party electoralVotes split note'),
+      ...pick(s,'party electoralVotes note'),
+      split:s.allocations.length > 1,
+      ...(s.certificates ? {certificates:pick(s.certificates,'ascertainment vote')} : {}),
       allocations:s.allocations.map(a => pick(a,'candidate party votes')),
       path:statePath(code) + '#year-' + e.year
     }]));
@@ -59,6 +62,8 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     return {
       ...pick(e,'year winner winnerParty metric fillRule notes sourceUrl additionalSourceUrls'),
       ...pick(article,'title body sourceIds'),
+      images:article.images.map(p=>pick(p,'src width height caption alt credit rights sourceUrl sourceId')),
+      changes:compare.compare(compare.previous(e),e),
       mapSources: (article.mapSources || []).map(m => pick(m,'attribution url')),
       path, totals, states, excludedStates
     };
@@ -66,9 +71,10 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
   const parties = Object.fromEntries(Object.entries(E.parties).map(([code,p]) => [code, p.name]));
   // Bound download sizes without duplicating an allocation in the year or state exports.
   function electoralData(list, key) {
-    const payload = { parties, elections:list };
-    if (Buffer.byteLength(JSON.stringify(payload,null,2)) > 830000 && list.length > 1) {
-      const middle = Math.floor(list.length / 2);
+    const payload = { parties, changeCategories:Object.fromEntries(Object.entries(compare.categories).map(([key,[name]])=>[key,name])), elections:list };
+    // Preserve the two published election ranges as records grow.
+    if (key === 'elections' || (Buffer.byteLength(JSON.stringify(payload)) > 830000 && list.length > 1)) {
+      const middle = key === 'elections' ? list.findIndex(e=>e.year===1908) : Math.floor(list.length / 2);
       const chunks = [list.slice(0,middle), list.slice(middle)];
       return data(key, chunks.map(chunk => {
         const from = chunk[0].year, to = chunk.at(-1).year;
@@ -206,6 +212,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       + '<ul class="office-credits">' + credits + '</ul>'
       + '<h3>Officeholder sources</h3>' + refs(record.sourceIds) + '</section>';
   }
+  const houseElections = Object.values(C.house).map(entry=>pick(entry,'year congress groups changes seats notes previous sourceIds'));
   const annual = Array.from({length:2026-1789+1}, (_,i) => {
     const year = 1789+i;
     const chapter = at(chapters.filter(c => c.year !== 1959 || year === 1959),year);
@@ -213,16 +220,16 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const flag = F.versions.filter(f => f.fromYear <= year).at(-1);
     const officeholders = annualOffices(year);
     return {
-      year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year,
+      year, path:yearPath(year), chapterYear:chapter.year, presidentialYear:election.year, houseYear:compare.houseAt(year).year,
       midterm:midterm.has(year), flag:{...pick(flag,'label stars stripes fromYear effectiveFrom'),path:flagsPath},
       officeholders, sourceIds:ids(chapter,midterm.get(year),election,officeholders)
     };
   });
-  const yearJSON = data('years',{ years:annual, chapters, midterms, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president, vice president, cabinet members, portraits, party affiliations and most recent presidential election. Midterm entries cover congressional elections.');
+  const yearJSON = data('years',{ years:annual, chapters, midterms, houseElections, evolution:evolutionPath, elections:electionJSON, senate2026:senateJSON },'Year guide, 1789–2026','Each year connects to its chapter, flag, president, vice president, cabinet members, portraits, party affiliations and most recent presidential election. National House returns cover every cycle. Changes align with the listed groups and compare the same affiliation labels across consecutive cycles.');
   const chapterByYear = byYear(chapters);
   const electionByYear = byYear(elections);
   const partyResult = (s, previous = false) => !s ? missing(previous ? 'No previous allocation' : 'No party allocation')
-    : h(party(s.party)) + (s.split && s.party !== 'TIE' ? ' (split)' : '');
+    : h(party(s.party)) + (s.split && s.party !== 'TIE' ? ' (multiple recipients)' : '');
   const allocation = s => s.allocations.map(a => person(a.candidate) + ' (' + h(party(a.party)) + ') ' + h(pretty(a.votes))).join('<br>') + (s.note ? '<br>' + h(s.note) : '');
   const noContest = row => row.stateCode === 'DC' ? 'No U.S. Senate seats' : 'No Senate election in 2026';
   const call = row => {
@@ -283,14 +290,14 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       const s = e.states[code];
       if (s) codes.add(s.party);
       const marker = code + ':' + (s?.party || '–') + (s?.split ? '*' : '');
-      const result = !s ? 'no recorded allocation' : party(s.party) + (s.split && s.party !== 'TIE' ? ', split allocation' : '');
+      const result = !s ? 'no recorded allocation' : party(s.party) + (s.split && s.party !== 'TIE' ? ', multiple recipients' : '');
       const label = marker + ' · ' + A.states.states[code].name + ', ' + result;
       return link('#state-' + code, marker, label);
     }).join(' ')).join('\n');
     const key = [...codes].map(c => h(c + ' = ' + party(c))).join(' · ');
     return nav(link('#allocation-table','Skip the map and go to the full state table'))
       + '<figure><figcaption>' + h(e.year) + ' electoral map by party or faction. Each map abbreviation links to its row in the results table.</figcaption>'
-      + '<div class="scroll" role="group" aria-label="Scrollable electoral map" tabindex="0"><div class="electoral-grid">' + layout + '</div></div><p>' + key + ' · * split allocation · – no recorded allocation</p></figure>';
+      + '<div class="scroll" role="group" aria-label="Scrollable electoral map" tabindex="0"><div class="electoral-grid">' + layout + '</div></div><p>' + key + ' · * multiple recipients · – no recorded allocation</p></figure>';
   }
 
   function presidentialText(e,year) {
@@ -299,14 +306,19 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const caption = e.year === year ? 'Presidential election of ' + e.year : 'Most recent presidential election, ' + e.year;
     const context = e.year === year ? '' : '<p>The ' + link(e.path,e.year + ' election') + ' supplies the presidential map for ' + year + '.</p>';
     let html = heading('president',caption) + context
-      + '<h3>' + h(e.title) + '</h3>' + paras(e.body)
+      + '<h3>' + h(e.title) + '</h3>' + paras(e.body.slice(0,-1))
+      + '<h3>Reading the '+e.year+' map</h3>' + paras(e.body.at(-1)) + compare.figures(e.images,h)
       + '<p>President elected · ' + person(e.winner) + ' (' + h(party(e.winnerParty)) + ')</p>'
       + table(e.metric,['Candidate','Total'],e.totals.map(t => [tag(personId(t.candidate),person(t.candidate)),pretty(t.votes)]))
       + (e.notes?.length ? '<h3>How to read this result</h3>' + paras(e.notes) : '')
       + heading('map', e.year + ' electoral allocations') + paras(e.fillRule) + tileMap(e)
       + nav(prev && link(prev.path + '#map','Compare ' + prev.year), next && link(next.path + '#map','Compare ' + next.year),link(statesPath,'All state histories'));
+    html += heading('changes', prev ? 'What changed from '+prev.year+' to '+e.year : 'The first election')
+      + (prev ? paras('Among '+e.changes.comparable+' jurisdictions with a single leading group in each election, '+e.changes.groups.changed.length+' changed their leading party or faction. A different nominee alone does not count as a change. The comparison uses electoral votes. It cannot tell us how individual voters moved.') : paras('This is the first presidential election in the series. There is no earlier result to compare.'))
+      + compare.directions(e.changes,h) + compare.changesText(e.changes,h)
+      + nav(link('/#y='+e.year+'&mode=changes','Explore changes on the interactive map'),link('#allocation-table','Compare the state returns'));
     const columns = ['Jurisdiction','Electoral votes','Party or faction','Allocation by candidate'];
-    if (prev) columns.push(prev.year + ' party or faction');
+    if (prev) columns.push(prev.year + ' party, electors and votes','What changed');
     html += '<h3 id="allocation-table" tabindex="-1">State results for ' + h(e.year) + '</h3>'
       + table(e.year + ' · ' + e.metric, columns,states.map(s => {
       const code = s.abbr;
@@ -314,8 +326,12 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       const hasRow = r || e.excludedStates[code];
       const stateLabel = s.name + (hasRow ? ', ' + e.year + ' presidential allocation' : ', electoral history');
       const cells = [tag('state-' + code,link(s.path + (hasRow ? '#year-' + e.year : ''),s.name,stateLabel)),
-        r ? pretty(r.electoralVotes) : missing('No recorded votes'),partyResult(r),r ? allocation(r) : h(e.excludedStates[code]?.note || 'No recorded allocation')];
-      if (prev) cells.push(partyResult(prev.states[code],true));
+        r ? pretty(r.electoralVotes) : missing('No recorded votes'),partyResult(r),r ? allocation(r) + compare.documents(e,code,h) : h(e.excludedStates[code]?.note || 'No recorded allocation')];
+      if (prev) {
+        const prior = prev.states[code];
+        cells.push(partyResult(prior,true) + (prior ? '<br>'+prior.electoralVotes+' electors<br>'+h(compare.votes(prior)) : ''),
+          h(compare.describe(prev,e,code)));
+      }
       return cells;
     }));
     html += nav(...e.mapSources.map(m => link(m.url,m.attribution)),...(e.additionalSourceUrls || []).map(url => link(url,'Further reading on ' + e.year)))
@@ -346,7 +362,7 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
 
   function annualLink(a) {
     if (a.midterm) return link(a.path + '#midterm','Midterm','Midterm elections of ' + a.year);
-    if (a.presidentialYear === a.year) return link(a.path + '#president','Presidential','Presidential election of ' + a.year);
+    if (a.presidentialYear === a.year) return join([link(a.path + '#president','Presidential','Presidential election of ' + a.year),link(a.path + '#changes',a.year === 1789 ? 'First count' : 'Changes',(a.year === 1789 ? 'First count' : 'Changes') + ' in ' + a.year)]);
     const label = a.presidentialYear + ' map';
     return link(a.path + '#map',label,label + ' in the ' + a.year + ' chapter');
   }
@@ -367,19 +383,25 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const navigation = nav(y > 1789 && link(yearPath(y-1),'Previous year · ' + (y-1)),link(yearsPath + '#year-' + y,'Year index'),y < 2026 && link(yearPath(y+1),'Next year · ' + (y+1)));
     const body = '<p class="jump-links" id="year-' + y + '">' + join([
         link('#officeholders','President, vice president and cabinet'),link('#chapter','Party history'),link(evolutionPath + '#year-' + c.year,'Party evolution'), m && link('#midterm','Midterms'), y===2026 && link('#senate','U.S. Senate'),
-        link('#president',e.year + ' presidential election'),link('#map','State allocations'),link('#allocation-table','State results table'),
+        link('#house',a.houseYear+' House returns'),link('#president',e.year + ' presidential election'),link('#changes','Election changes'),link('#map','State allocations'),link('#allocation-table','State results table'),
         link(flagsPath + '#flag-' + a.flag.stars,'U.S. flag · ' + a.flag.label)
       ]) + '</p>' + navigation
       + officeSection(y, a.officeholders)
       + (y === 2026 ? paras(warning) : '')
       + (m ? heading('midterm','Midterm elections of ' + y) + paras(m.body) + citations(m.sourceIds,'the ' + y + ' midterms') : '')
       + (y === 2026 ? senateTable() : '')
+      + heading('house', 'U.S. House · ' + a.houseYear + ' election cycle')
+      + compare.houseText(C.house[a.houseYear],h)
       + chapterText(c,m) + presidentialText(e,y) + navigation;
     const images = portraitList(a.officeholders).map(({portrait}) => ({
       '@type': 'ImageObject', contentUrl: portrait.src, caption: portrait.alt,
       creditText: portrait.credit, url: portrait.sourceUrl, license: portrait.rightsUrl
     }));
-    page({path:a.path,title,section:'Elections',stylesheet:'/assets/officeholders/roster.css?v=2',image:images,
+    for (const p of e.images) images.push({
+      '@type':'ImageObject',contentUrl:origin+p.src,caption:p.caption,creditText:p.credit,url:p.sourceUrl,
+      description:p.alt, width:p.width,height:p.height
+    });
+    page({path:a.path,title,section:'Elections',stylesheet:['/assets/officeholders/roster.css?v=2','/assets/elections/returns.css?v=1'],image:images,
       description:'Political history in ' + y + ' with ' + (m ? 'midterm coverage, ' : '') + 'party coalitions and the ' + e.year + ' presidential electoral map.',body});
   }
 
@@ -399,12 +421,13 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       + (s.parties.length ? heading('parties','State and local parties') + nav(...s.parties.map(p => link(p.path,p.title))) : '')
       + studiesHTML + heading('president','Presidential election history')
       + '<p>Open a year to see its national totals and election notes. Through 1800, the totals include two undifferentiated choices per elector.</p>'
-      + table(s.name + ' · Electoral allocations',['Year','Electoral votes','Party or faction','Candidate totals','Source'],s.results.map(result => {
+      + table(s.name + ' · Electoral allocations',['Year','Electoral votes','Party or faction','Candidate totals','Since previous election','Source'],s.results.map(result => {
         const e = electionByYear.get(result.year);
         const r = e.states[code];
         return [tag('year-' + e.year,link(result.path,String(e.year),e.year + ' presidential results for ' + s.name)),
           r ? pretty(r.electoralVotes) : missing('No recorded votes'),partyResult(r),
-          r ? allocation(r) : h(e.excludedStates[code].note),source(result.sourceIds[0])];
+          r ? allocation(r) + compare.documents(e,code,h) : h(e.excludedStates[code].note),
+          h(compare.describe(electionByYear.get(e.changes.baseline),e,code)),source(result.sourceIds[0])];
       }))
       + heading('senate','U.S. Senate · ' + date) + '<p>' + call(race) + '</p>'
       + (race.electionHeld ? paras(warning) + (race.note ? paras(race.note) : '') : '')

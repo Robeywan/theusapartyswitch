@@ -15,7 +15,8 @@ const allocation = z.object({
 });
 const stateAllocation = z.object({
   stateCode:name, state:name, status:z.enum(['recorded','no-recorded-allocation','tied-leading-groups']),
-  total:z.number().nullable(), split:z.boolean(), leadingParty:nullableName, allocations:z.array(allocation), url
+  total:z.number().nullable(), split:z.boolean(), leadingParty:nullableName, allocations:z.array(allocation), url,
+  note:nullableName, certificates:z.object({ascertainment:url,vote:url}).nullable()
 });
 const voteTotals = z.object({
   status:name, round:name, certified:z.boolean(), totalVotes:z.number(),
@@ -62,6 +63,9 @@ const definitions = [
     input:z.object({year:year.describe('Actual presidential election year, for example 1964 or 2020.'), stateCode}).strict(),
     output:z.object({
       year, metric:name, winner:name, winnerParty:nullableName, caveat:name, url, details:z.array(name),
+      reading:name, images:z.array(z.object({
+        caption:name, alt:name, credit:name, rights:name, originalUrl:url, sourceId:name, imageUrl:url
+      })),
       nationalTotals:z.array(z.object({candidate:name,votes:z.number(),url})),
       states:z.array(stateAllocation), sources:citations
     }),
@@ -79,6 +83,7 @@ const definitions = [
       earlierYear:year, laterYear:year, earlierMetric:name, laterMetric:name, caveat:name, earlierUrl:url, laterUrl:url,
       states:z.array(z.object({
         stateCode:name, state:name, status:z.enum(['changed','unchanged','not-comparable']),
+        electorChange:z.number().nullable(), distributionChanged:z.boolean().nullable(),
         earlier:stateAllocation, later:stateAllocation
       })), sources:citations
     }),

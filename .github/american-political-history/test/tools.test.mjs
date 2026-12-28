@@ -237,6 +237,22 @@ test('public plugin tools and transport', async t => {
       assert.equal(early.states[0].total,null);
       const mostRecent = await call('get_presidential_election',{year:2024});
       assert.equal(mostRecent.states.length,51);
+      assert.match(mostRecent.reading,/Nevada/);
+      assert.equal(mostRecent.images.length,2);
+      assert(mostRecent.images.every(pic=>pic.credit && pic.alt && pic.rights && pic.originalUrl.startsWith('https:')));
+      assert(mostRecent.states.every(row=>row.certificates.vote.endsWith('.pdf') && row.certificates.ascertainment.endsWith('.pdf')));
+      for (const [year,stateCode] of [[1796,'SC'],[1800,'MD'],[1892,'ND']]) {
+        const {states:[row]} = await call('get_presidential_election',{year,stateCode});
+        assert.equal(row.status,'tied-leading-groups');
+        assert.equal(row.leadingParty,null);
+      }
+      const cycle = await call('fetch',{id:'house:1790'});
+      assert.equal(cycle.metadata.congress,2);
+      assert.match(cycle.text,/Treasury/);
+      const {states:[nebraska]} = await call('compare_presidential_elections',{earlierYear:2004,laterYear:2008,stateCode:'NE'});
+      assert.equal(nebraska.status,'unchanged');
+      assert.equal(nebraska.electorChange,0);
+      assert.equal(nebraska.distributionChanged,true);
       assert(mostRecent.states.every(row => row.url.startsWith(atlas)));
     });
     await t.test('officeholder histories and sources distinguish service in multiple offices', async () => {

@@ -91,16 +91,13 @@ function describeAllocation(election, stateCode, stateName) {
   const row = election.states[stateCode];
   if (!row) {
     return {stateCode, state:stateName, status:'no-recorded-allocation', total:null, split:false, leadingParty:null,
-      allocations:[], url:election.url + '#state-' + stateCode};
+      note:election.excluded[stateCode]?.note || null, certificates:null, allocations:[], url:election.url + '#state-' + stateCode};
   }
-  const byParty = new Map();
-  for (const {party, votes} of row.allocations) {
-    if (party) byParty.set(party, (byParty.get(party) || 0) + votes);
-  }
-  const sorted = [...byParty].sort((a, b) => b[1] - a[1]);
-  const tied = sorted.length > 1 && sorted[0][1] === sorted[1][1];
+  // Follow the Atlas rule for each era, including Washington and paired choices.
+  const tied = row.leadingParty === null;
   return {stateCode, state:stateName, status:tied ? 'tied-leading-groups' : 'recorded',
-    total:row.total, split:row.split, leadingParty:tied ? null : sorted[0]?.[0] || null,
+    total:row.total, split:row.split, leadingParty:row.leadingParty,
+    note:row.note, certificates:row.certificates,
     allocations:row.allocations, url:row.url};
 }
 
@@ -109,13 +106,13 @@ function selectedStates(catalog, code) {
   return selected ? [selected] : Object.keys(catalog.stateNames);
 }
 
-const electoralCaveat = 'Counts are recorded presidential electoral allocations. They do not measure the popular vote, margins, voter identities or lower-office results. Before 1804, electors could cast two choices.';
+const electoralCaveat = 'Counts are recorded presidential electoral allocations. They do not measure the popular vote, margins, voter identities or lower-office results. Before 1804, electors made two choices. The first two maps follow Washington, then the leading candidate affiliation through 1800, then the largest party allocation.';
 
 export function presidentialElection(catalog, {year, stateCode}) {
   const election = electionFor(catalog, year);
   return {
     year, metric:election.metric, winner:election.winner, winnerParty:election.winnerParty,
-    caveat:electoralCaveat, url:election.url, details:election.details, nationalTotals:election.totals,
+    caveat:electoralCaveat, url:election.url, details:election.details, reading:election.reading, images:election.images, nationalTotals:election.totals,
     states:selectedStates(catalog, stateCode).map(code => describeAllocation(election, code, catalog.stateNames[code])),
     sources:citations(catalog, election.sourceIds)
   };
@@ -131,7 +128,11 @@ export function compareElections(catalog, {earlierYear, laterYear, stateCode}) {
     const metricChanged = earlier.metric !== later.metric;
     const status = metricChanged || !a.leadingParty || !b.leadingParty ? 'not-comparable' :
       a.leadingParty === b.leadingParty ? 'unchanged' : 'changed';
-    return {stateCode:code, state:a.state, status, earlier:a, later:b};
+    const pattern = row => row.allocations.map(x=>x.partyCode+':'+x.votes/row.total).sort().join(',');
+    const comparable = a.total !== null && b.total !== null;
+    return {stateCode:code, state:a.state, status, earlier:a, later:b,
+      electorChange:comparable ? b.total-a.total : null,
+      distributionChanged:comparable && !metricChanged ? pattern(a)!==pattern(b) : null};
   });
   return {
     earlierYear, laterYear, earlierMetric:earlier.metric, laterMetric:later.metric,

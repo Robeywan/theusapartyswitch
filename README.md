@@ -20,12 +20,12 @@ To enable automatic local regeneration on a new checkout with no other hooks con
 
 ## Contents
 
-- 169 research profiles across seven themes, with cited histories and related profiles
+- 243 research profiles across seven themes, with cited histories and related profiles
 - National, state, regional and territorial organizations, including factions and electoral projects
 - 60 presidential election allocation maps, 1789–2024
 - All 50 states and Washington, DC; Alaska and Hawaii statehood in 1959
-- 32 narrative checkpoints and 51 midterm entries
-- 1,577 manuscript, companion, institutional, and election-reporting source records
+- 32 narrative checkpoints and 60 midterm entries
+- 2,597 manuscript, companion, institutional, and election-reporting source records
 - Party comparisons, demographic readings and tables, and nine regional case studies
 - Per-state electoral histories, split-elector details, and CSV export
 
@@ -43,9 +43,11 @@ The timeline covers 1789–2026 and opens on the 2026 Senate results. The Decemb
 
 In the presidential layer, map colors identify leading party/faction allocations of counted electoral votes, rather than popular-vote winners. Before 1804 the color follows the leading candidate affiliation, with nonpartisan Washington used in 1789 and 1792; all original undifferentiated elector choices are retained in state details. Split votes are hatched. Current state boundaries provide a geographic reference throughout; they do not reconstruct historical territories.
 
+Changes follows the previous presidential election unless the reader selects a fixed year. The map and annual reading pages use the same comparisons. A change in nominee alone does not move the leading group. The map reports ties, missing records, differences in the division of votes, and changes in the number of electors listed. Early returns can omit electors who did not vote. See `assets/elections/compare.js` for the rules and `assets/elections/history.js` for 60 illustrated readings, elector records and 120 House cycles. National House figures reflect initial results across the cycle.
+
 Official electoral tables: https://www.archives.gov/electoral-college
 
-Documented corrections: the Archives 1800 table omits Burr’s Virginia21 votes (restored using the Library of Congress and national totals); the 1824 summary mislabels Jackson as President (the House elected John Quincy Adams). See election notes and the included validation report for details.
+Documented corrections: the Archives 1800 table omits Burr’s Virginia 21 votes (restored using the Library of Congress and national totals); the 1824 summary mislabels Jackson as President (the House elected John Quincy Adams). See election notes and the included validation report for details.
 
 ## Source and reuse notes
 
