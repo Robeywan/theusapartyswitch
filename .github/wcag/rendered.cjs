@@ -84,6 +84,11 @@ const archiveViews = new Map([
   ['Johnson state portrait', ['aph-progressive-party-of-california', 'LOCAL_CA_BM_BLUE']],
   ['Umatilla officers', ['aph-womens-ticket-of-umatilla', 'LOCAL_OR_UM_PORTRAITS']],
   ['Jackson council photograph', ['aph-womens-ticket-of-jackson', 'LOCAL_WY_JH_GROUP']],
+  ['Garcelon portrait', ['aph-greenback-party-of-maine', 'LOCAL_ME_GB_PORTRAIT']],
+  ['Iowa legislature table', ['aph-greenback-party-of-iowa', 'LOCAL_IA_GB_SEATS']],
+  ['Waco convention roll', ['aph-greenback-party-of-texas', 'LOCAL_TX_GB_WACO']],
+  ['Bay View rolling mills', ['aph-peoples-party-of-milwaukee', 'LOCAL_WI_MKE_PP_MILLS']],
+  ['Haymarket handbill', ['aph-united-labor-party-of-chicago', 'LOCAL_IL_CHI_UL_NOTICE']],
   ['Harrison and Tyler emblem', ['aph-whig-party', 'ARCH_HARRISON_TYLER_EMBLEM']],
   ['Radical Democracy banner', ['aph-radical-democracy-party-of-1864', 'ARCH_RADICAL_DEMOCRACY_LOC_BANNER']],
   ['Wallace Dust Bowl photograph', ['aph-progressive-party-of-henry-a-wallace', 'ARCH_HENRY_WALLACE_DUST_BOWL']]
@@ -170,7 +175,12 @@ const historySections = [
   ['aph-municipal-ownership-league-of-new-york-city', 'off-course-in-williamsburg'],
   ['aph-progressive-party-of-california', 'before-there-was-a-separate-ticket'],
   ['aph-womens-ticket-of-umatilla', 'seven-names-to-write-in'],
-  ['aph-womens-ticket-of-jackson', 'the-price-of-a-passable-street']
+  ['aph-womens-ticket-of-jackson', 'the-price-of-a-passable-street'],
+  ['aph-greenback-party-of-maine', 'how-third-place-won-the-governorship'],
+  ['aph-greenback-party-of-iowa', 'a-bargain-made-after-the-conventions'],
+  ['aph-greenback-party-of-texas', 'what-a-dollar-should-buy'],
+  ['aph-peoples-party-of-milwaukee', 'from-the-rolling-mills-to-a-milwaukee-march'],
+  ['aph-united-labor-party-of-chicago', 'two-languages-on-one-handbill']
 ];
 const reading = [
   ['index', 'main a[href="/atlas/years/index.html"]'],
@@ -698,6 +708,11 @@ async function exercise(page, name, label) {
       ['Hiram Johnson', 'aph-progressive-party-of-california'],
       ['Laura Starcher', 'aph-womens-ticket-of-umatilla'],
       ['Grace Miller', 'aph-womens-ticket-of-jackson'],
+      ['Solon Chase', 'aph-greenback-party-of-maine'],
+      ['Edward Hooker Gillette', 'aph-greenback-party-of-iowa'],
+      ['William Harrison Hamman', 'aph-greenback-party-of-texas'],
+      ['Henry Smith', 'aph-peoples-party-of-milwaukee'],
+      ['Robert Nelson', 'aph-united-labor-party-of-chicago'],
     ]) {
       await page.fill('#party-search', person);
       const result = '#party-results h2 [data-party-open="' + id + '"]';

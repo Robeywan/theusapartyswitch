@@ -5013,6 +5013,622 @@
       "profiles": [
         "Women’s Ticket of Jackson"
       ]
+    },
+    {
+      "id": "LOCAL_ME_GB_VOTE",
+      "title": "Maine State Year-Book, 1885–86, gubernatorial vote, p. 101",
+      "publisher": "Maine Legislature · Law and Legislative Reference Library",
+      "kind": "Election returns",
+      "url": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1885v1/PD1885v1_01.pdf#page=87",
+      "description": "The register traces Solon Chase’s organizing, gives the 1876–79 figures and describes the contested returns and the two Bangor conventions.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_GOV",
+      "title": "Alonzo Garcelon, governor of Maine",
+      "publisher": "National Governors Association",
+      "kind": "Biographical reference",
+      "url": "https://www.nga.org/governor/alonzo-garcelon/",
+      "description": "Identifies the legislature’s choice and Garcelon’s inauguration on January 8, 1879. The Maine returns and constitutional records clarify the majority requirement.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_PORTRAIT",
+      "title": "Governor Alonzo Garcelon, about the 1890s",
+      "publisher": "Unidentified maker · Wikimedia Commons",
+      "kind": "Portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAlonzoGarcelon.jpg",
+      "description": "A later likeness of the Democrat the legislature chose after the three-way contest in 1878.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_SEATS",
+      "title": "Maine State Year-Book, 1879–80, representatives classified by counties, p. 144",
+      "publisher": "Maine Legislature · Law and Legislative Reference Library",
+      "kind": "Legislative register",
+      "url": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1879v1/PD1879v1_01.pdf#page=130",
+      "description": "The county table separates independents from Greenbacks and gives the party breakdown for both chambers.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_HOUSE",
+      "title": "Official Congressional Directory, 46th Congress, Maine, Fourth and Fifth districts",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1880-01-01/pdf/CDIR-1880-01-01.pdf#page=33",
+      "description": "The adjoining entries record the trades, vote totals and different party designations of George Ladd and Thompson Murch.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_LADD",
+      "title": "George Washington Ladd of Maine",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/16590",
+      "description": "Follows Ladd’s business career in Bangor and his election to two terms as a Greenback candidate.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_MURCH",
+      "title": "Thompson Henry Murch of Maine",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/18678",
+      "description": "Documents Murch’s work as a stonecutter and labor organizer and his two terms in Congress.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_GUARD",
+      "title": "The history of Maine’s Capitol Police",
+      "publisher": "Maine Department of Public Safety",
+      "kind": "Institutional history",
+      "url": "https://www1.maine.gov/dps/capitol-police/about/history",
+      "description": "Describes Garcelon’s decision to summon Joshua Chamberlain to Augusta in January 1880.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_LETTER",
+      "title": "Joshua L. Chamberlain to Fanny Chamberlain, January 15, 1880",
+      "publisher": "Bowdoin College · Joshua L. Chamberlain Collection, M27",
+      "kind": "Private correspondence",
+      "url": "https://learn.bowdoin.edu/joshua-lawrence-chamberlain/documents/1880-01-15.html",
+      "description": "Chamberlain recounts threats and demands that he call out the militia. The transcript links to images of the manuscript.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_DOME",
+      "title": "State House, Augusta, Maine, about 1869–80",
+      "publisher": "Henry Bailey · New York Public Library via Wikimedia Commons",
+      "kind": "Albumen stereograph",
+      "url": "https://commons.wikimedia.org/wiki/File%3AState_House%2C_Augusta%2C_Maine%2C_by_Henry_Bailey.jpg",
+      "description": "A paired photographic view of the building where competing claims to legislative seats came to a head.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_RULE",
+      "title": "Maine Resolves of 1880, chapter 159, pp. 151–152",
+      "publisher": "Maine Legislature · Law and Legislative Reference Library",
+      "kind": "Constitutional resolution",
+      "url": "https://lldc.mainelegislature.org/Open/Laws/1880/1880_RES_c159.pdf#page=3",
+      "description": "The proposed change from majority to plurality expressly covered the September 1880 election for the next gubernatorial term.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_REFERENDUM",
+      "title": "Proposed constitutional legislation, 59th Legislature, chapter 159",
+      "publisher": "Maine Legislature",
+      "kind": "Referendum record",
+      "url": "https://legislature.maine.gov/doc/502#page=7",
+      "description": "Records the September 13, 1880 vote on the rule for election of the governor.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_FUSION",
+      "title": "Maine State Year-Book, 1885–86, gubernatorial vote, p. 102",
+      "publisher": "Maine Legislature · Law and Legislative Reference Library",
+      "kind": "Election returns",
+      "url": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1885v1/PD1885v1_01.pdf#page=88",
+      "description": "Lists the 1880 and 1882 returns, including a variant name in 1880 and separate Fusion and Greenback entries in 1882.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_ME_GB_PLAISTED",
+      "title": "Gen. H. M. Plaisted, U.S.A., glass negative cwpbh.03246",
+      "publisher": "Library of Congress · Civil War Glass Negatives via Wikimedia Commons",
+      "kind": "Photographic negative",
+      "url": "https://commons.wikimedia.org/wiki/File:Gen._H.M._Plaisted,_U.S.A._LOC_cwpbh.03246.jpg",
+      "description": "Wartime likeness of Harris Merrill Plaisted, years before his Greenback candidacy. The catalog dates the plate to 1860–65.",
+      "profiles": [
+        "Greenback Party of Maine"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_STUBBS",
+      "title": "History of Iowa, volume III, chapter VI, the 1877 campaign",
+      "publisher": "Benjamin F. Gue · Wikisource",
+      "kind": "State history",
+      "url": "https://en.wikisource.org/wiki/History_of_Iowa_From_the_Earliest_Times_to_the_Beginning_of_the_Twentieth_Century/3/6",
+      "description": "Gue recounts the separate state conventions, the nomination of D. P. Stubbs and the parties’ positions on money and prohibition.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_PACT",
+      "title": "History of Iowa, volume III, the 1878 combination ticket",
+      "publisher": "Benjamin F. Gue · Wikisource, scan 128",
+      "kind": "Digitized history",
+      "url": "https://en.wikisource.org/wiki/Page%3AHistory_of_Iowa_From_the_Earliest_Times_to_the_Beginning_of_the_Twentieth_Century_Volume_3.djvu/128",
+      "description": "Names the joint slate from secretary of state through the supreme court and describes the earlier conventions.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_RESULT",
+      "title": "History of Iowa, volume III, congressional gains and the 1879 resolutions",
+      "publisher": "Benjamin F. Gue · Wikisource, scan 129",
+      "kind": "Digitized history",
+      "url": "https://en.wikisource.org/wiki/Page%3AHistory_of_Iowa_From_the_Earliest_Times_to_the_Beginning_of_the_Twentieth_Century_Volume_3.djvu/129",
+      "description": "Follows the state and congressional votes with the text of Greenback proposals on silver, mortgages, taxes and railroad charges.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_SEATS",
+      "title": "Party affiliations of legislators, 1846–1980, p. 5",
+      "publisher": "Iowa Legislature · legislative publications",
+      "kind": "Legislative table",
+      "url": "https://www.legis.iowa.gov/docs/publications/BB/696310.pdf#page=12",
+      "description": "The right-hand column identifies two Greenback state representatives in 1878 and uses the label National for two senators and four representatives in 1880.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_HOUSE",
+      "title": "Official Congressional Directory, 46th Congress, Iowa, Sixth and Seventh districts",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1880-01-01/pdf/CDIR-1880-01-01.pdf#page=26",
+      "description": "The entries for Weaver and Gillette record their vote totals. Gillette’s entry explicitly mentions the Democratic nomination.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_GILLETTE",
+      "title": "Edward Hooker Gillette of Iowa",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/G/GILLETTE%2C-Edward-Hooker-%28G000203%29/",
+      "description": "Records Gillette’s newspaper work, convention service, term in Congress and unsuccessful 1880 reelection bid.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_WEAVER",
+      "title": "James Baird Weaver of Iowa",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/people/detail/23488",
+      "description": "Distinguishes Weaver’s two periods in the House and the parties behind his two presidential nominations.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_LIKENESS",
+      "title": "General James B. Weaver, History of Iowa, volume II",
+      "publisher": "Benjamin F. Gue, author · 1903 edition via Wikimedia Commons",
+      "kind": "Book illustration",
+      "url": "https://commons.wikimedia.org/wiki/File%3AGeneral_James_B._Weaver_-_History_of_Iowa.jpg",
+      "description": "Portrait published in the second volume of Gue’s state history. The date belongs to the book, not the original sitting.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_NAST",
+      "title": "Whoa!—Greenback the Weaver, April 24, 1880",
+      "publisher": "Thomas Nast · Harper’s Weekly via Wikimedia Commons",
+      "kind": "Political cartoon",
+      "url": "https://commons.wikimedia.org/wiki/File:Greenback_the_Weaver.jpg",
+      "description": "Nast caricatures Weaver and ridicules the effect of his financial proposals on the nation’s credit.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_GB_RETURN",
+      "title": "Official Congressional Directory, 50th Congress, Iowa, Sixth District",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1888-01-01/pdf/CDIR-1888-01-01.pdf#page=39",
+      "description": "The entry for J. B. Weaver of Bloomfield describes the two nominations and gives the count against Donnell in 1886.",
+      "profiles": [
+        "Greenback Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_AUSTIN",
+      "title": "Independent Greenback convention, Austin, March 12, 1878, pp. 180–181",
+      "publisher": "Ernest William Winkler, ed. · University of Texas Bulletin 53, 1916",
+      "kind": "Convention proceedings",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Platforms_of_political_parties_in_Texas_%28IA_platformsofpolit00winkrich%29.pdf#page=186",
+      "description": "The Austin report and opening financial planks identify the new state organization and explain what it meant by legal tender.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_WACO",
+      "title": "Greenback Labor state convention, Waco, August 7–8, 1878, p. 187",
+      "publisher": "Ernest William Winkler, ed. · University of Texas Bulletin 53, 1916",
+      "kind": "Convention proceedings",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Platforms_of_political_parties_in_Texas_%28IA_platformsofpolit00winkrich%29.pdf#page=193",
+      "description": "Includes the party’s own count of clubs, the list of officers and its first state ticket.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_LAND",
+      "title": "Waco platform, resolutions 2–8, p. 188",
+      "publisher": "Ernest William Winkler, ed. · University of Texas Bulletin 53, 1916",
+      "kind": "Party platform",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Platforms_of_political_parties_in_Texas_%28IA_platformsofpolit00winkrich%29.pdf#page=194",
+      "description": "Resolutions on banking and taxes sit alongside provisions for labor, public lands and the school fund.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_HAMMAN",
+      "title": "William Harrison Hamman",
+      "publisher": "Texas State Historical Association · Handbook of Texas",
+      "kind": "Biographical reference",
+      "url": "https://www.tshaonline.org/handbook/entries/hamman-william-harrison",
+      "description": "Describes the Calvert lawyer’s move from the Democrats into monetary reform and his two gubernatorial campaigns.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_EVANS",
+      "title": "R. J. Evans of Grimes County",
+      "publisher": "Douglas Hales · Handbook of Texas",
+      "kind": "Legislative biography",
+      "url": "https://www.tshaonline.org/handbook/entries/evans-r-j",
+      "description": "Tracks Evans’s elections under two party labels and his advocacy of higher education for Black Texans.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_JONES",
+      "title": "George Washington Jones of Bastrop",
+      "publisher": "Texas State Historical Association · Handbook of Texas",
+      "kind": "Biographical reference",
+      "url": "https://www.tshaonline.org/handbook/entries/jones-george-washington",
+      "description": "Identifies the support behind Jones’s 1878 win, his independent campaigns for governor and Populist support in 1898.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_RECORD",
+      "title": "George Washington Jones, representative from Texas",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/15975",
+      "description": "The House classifies the Texan as Greenback in the 46th and 47th Congresses.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_DISTRICT",
+      "title": "Official Congressional Directory, 46th Congress, Texas, Fifth District, pp. 69–70",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1880-01-01/pdf/CDIR-1880-01-01.pdf#page=73",
+      "description": "Jones’s entry begins at the foot of page 69. The vote and the directory’s designation of both candidates as Democrats follow on page 70.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_CHAMBERS",
+      "title": "Barzillai J. Chambers of Cleburne",
+      "publisher": "Texas State Historical Association · Handbook of Texas",
+      "kind": "Biographical reference",
+      "url": "https://www.tshaonline.org/handbook/entries/chambers-barzillai-j",
+      "description": "Covers Chambers’s newspaper, his race in Johnson County and his role in bringing two Greenback factions together in 1880.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_PORTRAIT",
+      "title": "B. J. Chambers, A Memorial and Biographical History of Johnson and Hill Counties, Texas",
+      "publisher": "Unidentified illustrator · 1892 county history via Wikimedia Commons",
+      "kind": "Book portrait",
+      "url": "https://commons.wikimedia.org/wiki/File:BJChambers.jpg",
+      "description": "The signed likeness appears on a plate between pages 86 and 87 of the county history.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_RIBBON",
+      "title": "Greenback Labor nominees, Weaver and Chambers, 1880",
+      "publisher": "Unidentified maker · Heritage Auctions image via Wikimedia Commons",
+      "kind": "Campaign ribbon",
+      "url": "https://commons.wikimedia.org/wiki/File:Weaver-Chambers_1880.jpg",
+      "description": "A fabric campaign souvenir pairs the Iowa and Texas candidates by name and military rank beneath an eagle.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_TX_GB_CORSICANA",
+      "title": "Greenback convention, Corsicana, August 31, 1882, pp. 214–215",
+      "publisher": "Ernest William Winkler, ed. · University of Texas Bulletin 53, 1916",
+      "kind": "Convention resolutions",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Platforms_of_political_parties_in_Texas_%28IA_platformsofpolit00winkrich%29.pdf#page=220",
+      "description": "The three resolutions explain how delegates would support independent candidates and organize the campaign by congressional district.",
+      "profiles": [
+        "Greenback Party of Texas"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_BAY",
+      "title": "Bay View tragedy, May 5, 1886",
+      "publisher": "Wisconsin Labor History Society",
+      "kind": "Labor history",
+      "url": "https://www.wisconsinlaborhistory.org/our-events/bayview-tragedy-1886/",
+      "description": "Reconstructs the march for an eight-hour day and the state militia’s action at the rolling mills. The page links to contemporary press coverage.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_PARADE",
+      "title": "The Making of Milwaukee, the May 23 march and the People’s Party",
+      "publisher": "Milwaukee PBS",
+      "kind": "Documentary transcript",
+      "url": "https://dc79r36mj3c9w.cloudfront.net/prod/filer_public/test-milwaukeepbs/Making%20of%20Milwaukee/31489f28c5_MoM-transcript.pdf#page=88",
+      "description": "The account of the march continues onto the next page with Robert Schilling’s organizing and Henry Smith’s election.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_MILLS",
+      "title": "The rolling mills at Bay View, Milwaukee, 1882",
+      "publisher": "Beck & Pauli · Library of Congress via Wikimedia Commons",
+      "kind": "Panoramic view",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_rolling_mills_at_bay_view_milwaukee_1882.jpg",
+      "description": "One view from the Milwaukee sheet of 1882, four years before the march. The original sheet is cataloged as g4124m.pm010470.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_SHEET",
+      "title": "Milwaukee, 1882, eleven views on a single sheet",
+      "publisher": "Beck & Pauli · Library of Congress, Geography and Map Division via Wikimedia Commons",
+      "kind": "Illustrated map sheet",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMilwaukee_1882.jpg",
+      "description": "Identifies the maker and the original sheet from which the Bay View panorama is taken.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_MEMOIR",
+      "title": "Socialist Reminiscences of Milwaukee, May 18 and 25, 1907",
+      "publisher": "H. Bottema · Weekly People, reprinted by Revolution’s Newsstand",
+      "kind": "Recollection",
+      "url": "https://revolutionsnewsstand.com/2024/04/12/socialist-reminiscences-of-milwaukee-by-h-bottema-from-the-weekly-people-vol-17-nos-8-9-may-18-25-1907/",
+      "description": "A Milwaukee socialist remembers the strike, a Union Labor city ticket and local organizing. This is a retrospective partisan account.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_HOUSE",
+      "title": "Official Congressional Directory, 50th Congress, Wisconsin, Fourth District",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1888-01-01/pdf/CDIR-1888-01-01.pdf#page=112",
+      "description": "Records Smith’s occupation, municipal service, People’s Party designation and four-candidate result in 1886.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_BIO",
+      "title": "Henry Smith of Wisconsin, 1838–1916",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/21812",
+      "description": "The House identifies the same Milwaukee member as Labor, records his term and notes his later return to the city’s board of aldermen.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_SMITH",
+      "title": "Hon. Henry Smith, The Voice of Labor, 1891",
+      "publisher": "Graphic Ill. Co., Chicago · via Wikimedia Commons",
+      "kind": "Engraved portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHon._Henry_Smith_Engraving_1891.jpg",
+      "description": "The captioned engraving appears in a labor history published after Smith’s term in Congress.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_WI_MKE_PP_REMATCH",
+      "title": "Official Congressional Directory, 51st Congress, Wisconsin, Fourth District",
+      "publisher": "U.S. Congress · GovInfo",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1890-01-25/pdf/CDIR-1890-01-25.pdf#page=128",
+      "description": "The 1888 vote appears in Isaac Van Schaick’s entry. It lists Smith as the Democrat and Labor candidate and gives separate Socialist and Prohibition totals.",
+      "profiles": [
+        "People’s Party of Milwaukee"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_EXHIBIT",
+      "title": "Prepare for the Stormy Times Before Us, Chicago’s Haymarket Affair",
+      "publisher": "University of Illinois · Illinois History and Lincoln Collections",
+      "kind": "Archival exhibit",
+      "url": "https://publish.illinois.edu/ihlc-blog/exhibits/prepare-for-the-stormy-times-before-us-chicagos-haymarket-affair/",
+      "description": "Places the May 4 rally in the aftermath of police violence at McCormick and describes the wider struggle over hours and wages.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_NOTICE",
+      "title": "Attention Workingmen! / Achtung Arbeiter! Haymarket meeting notice",
+      "publisher": "Library of Congress · Rare Book and Special Collections Division via Wikimedia Commons",
+      "kind": "Bilingual broadside",
+      "url": "https://commons.wikimedia.org/wiki/File%3APamphlet_Haymarket_affair_001da_original.jpg",
+      "description": "The sheet, digital ID rbpe.33700300, gives the time and location of the protest in English and German.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_HAY",
+      "title": "Haymarket, May 1886",
+      "publisher": "Chicago History Museum",
+      "kind": "Museum history",
+      "url": "https://www.chicagohistory.org/haymarket/",
+      "description": "Follows the strikes, the meeting, the police order to disperse, the explosion and the ensuing gunfire.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_PRINT",
+      "title": "The Anarchist Riot in Chicago, Harper’s Weekly, May 15, 1886, pp. 312–313",
+      "publisher": "Thure de Thulstrup · Harper’s Weekly via Wikimedia Commons",
+      "kind": "Wood engraving",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHaymarketRiot-Harpers.jpg",
+      "description": "The illustrated weekly’s interpretation of the bombing. Its headline and composition reflect the magazine’s framing of events.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_NOMINATION",
+      "title": "Haymarket Martyrs’ Monument registration form, p. 9",
+      "publisher": "National Park Service · National Register of Historic Places",
+      "kind": "Historical documentation",
+      "url": "https://npgallery.nps.gov/GetAsset/00d4867b-3034-4cf7-b1d4-d4454b5b1c8b#page=9",
+      "description": "Discusses the eight-hour movement and identifies labor and political groups that came together in the United Labor Party by the fall.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_HILLQUIT",
+      "title": "History of Socialism in the United States, pp. 271–272",
+      "publisher": "Morris Hillquit · 1903 edition, Cooperative Individualism archive",
+      "kind": "Movement history",
+      "url": "https://cooperative-individualism.org/hillquit-morris_history-of-socialism-in-the-u-s-1903-part-2-03.pdf#page=60",
+      "description": "Describes the separate Chicago, Wisconsin and New York campaigns. Hillquit’s retrospective estimate for the Chicago mayoral vote differs from contemporary reporting.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_MORGAN",
+      "title": "Thomas J. and Elizabeth C. Morgan Papers, MS 139, volume 8 and related folder",
+      "publisher": "University of Illinois · Illinois History and Lincoln Collections",
+      "kind": "Archival finding aid",
+      "url": "https://www.library.illinois.edu/ihx/inventories/thomasmorgan.pdf#page=63",
+      "description": "The inventory on printed page 57 identifies city and county tickets, committee minutes, an 1886 platform and an 1887 Cook County plan. It describes the holdings.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_BEFORE",
+      "title": "Political and Personal, Griggs Courier supplement, April 1, 1887",
+      "publisher": "Griggs Courier · Griggs County Historical Society",
+      "kind": "Newspaper item",
+      "url": "https://www.griggscountyhistoricalsociety.com/online/newspapers/gc/1887/1887-04-01_pg05.pdf#page=1",
+      "description": "A Dakota Territory paper identifies Nelson as United Labor’s mayoral nominee and predicts a benefit to the Republican candidate.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_AFTER",
+      "title": "Chicago municipal election report, Ingham County Democrat, April 14, 1887, p. 2",
+      "publisher": "Ingham County Democrat · Capital Area District Libraries",
+      "kind": "Newspaper item",
+      "url": "https://archive.cadl.org/ICD1887-04-14.pdf#page=2",
+      "description": "This Michigan report gives the winner and calls Nelson’s ticket United Labor. Its treatment of the field differs from the city library record.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_RESULT",
+      "title": "John A. Roche, election of April 5, 1887",
+      "publisher": "Chicago Public Library · Chicago’s Mayors",
+      "kind": "Mayoral biography",
+      "url": "https://www.chipublib.org/mayor-john-a-roche-biography/",
+      "description": "Lists the winner and both challengers, identifying Nelson with Union Labor and Joseph L. Whitlock with Prohibition.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CHI_UL_ADDRESS",
+      "title": "John A. Roche, inaugural address, April 18, 1887",
+      "publisher": "Chicago Public Library · Chicago’s Mayors",
+      "kind": "Inaugural address",
+      "url": "https://www.chipublib.org/mayor-john-a-roche-inaugural-address-1887/",
+      "description": "Roche addressed fair wages, arbitration, strikes and the power of the police in his first address as mayor.",
+      "profiles": [
+        "United Labor Party of Chicago"
+      ]
     }
   ];
   const additions = [
@@ -10560,6 +11176,617 @@
       "coverage": {
         "stateCodes": [
           "WY"
+        ]
+      }
+    },
+    {
+      "id": "aph-greenback-party-of-maine",
+      "title": "Greenback Party of Maine",
+      "aliases": [
+        "Maine Greenbackers",
+        "Maine National Greenback Party",
+        "Greenback Labor Reformer",
+        "Solon Chase",
+        "Almon Gage",
+        "Joseph L. Smith",
+        "George W. Ladd",
+        "Thompson H. Murch",
+        "Harris M. Plaisted",
+        "Maine Fusionists"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1875–1882 · currency campaigns and fusion",
+      "scopeLabel": "Maine · Turner, Bangor, Rockland and Augusta",
+      "summary": "Maine Greenbackers overtook the Democrats in the 1878 race for governor. Two years later the parties chose one candidate, and Maine voters changed the rule for winning the office.",
+      "sections": [
+        {
+          "id": "aph-greenback-party-of-maine-how-third-place-won-the-governorship",
+          "heading": "How third place won the governorship",
+          "paragraphs": [
+            "In 1878 Joseph L. Smith, Maine’s Greenback candidate for governor, drew 41,371 votes. Republican Selden Connor led with 56,554. Democrat Alonzo Garcelon trailed both with 28,208, yet it was Garcelon who took the oath in January. Maine required a majority. With no candidate above half, the legislature got to choose. [LOCAL_ME_GB_VOTE; LOCAL_ME_GB_GOV; LOCAL_ME_GB_RULE; LOCAL_ME_GB_PORTRAIT]",
+            "Three years earlier, Solon Chase of Turner had asked Maine Democrats to back a policy of keeping paper money in circulation. When the convention refused, Chase started a newspaper. In 1876 the new party’s Almon Gage polled just 520 votes for governor. By the time Garcelon took office the state register counted 57 Greenbacks among 151 representatives and ten among 31 senators. Fourteen of the House members came from Penobscot County alone. [LOCAL_ME_GB_VOTE; APH_AGR04; LOCAL_ME_GB_SEATS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/maine-greenback-garcelon.jpg",
+            "width": 970,
+            "height": 1478,
+            "sourceId": "LOCAL_ME_GB_PORTRAIT",
+            "alt": "Sepia portrait of Alonzo Garcelon in a high white collar and dark bow tie.",
+            "caption": "Alonzo Garcelon, pictured later in life. The legislature selected him after he finished third in the 1878 popular vote.",
+            "credit": "Maker unidentified · Wikimedia Commons, AlonzoGarcelon.jpg",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-maine-a-grocer-and-a-stonecutter-in-congress",
+          "heading": "A grocer and a stonecutter in Congress",
+          "paragraphs": [
+            "Look at the two Maine districts next to each other in the congressional directory. George W. Ladd of Bangor dealt in lumber and wholesale groceries. Thompson H. Murch of Rockland had spent eighteen years cutting stone and had taken up editing the Granite Cutters’ International Journal. Both entered the U.S. House in 1879 and served two terms. [LOCAL_ME_GB_HOUSE; LOCAL_ME_GB_LADD; LOCAL_ME_GB_MURCH]",
+            "The directory calls Ladd a “Greenback Democrat” and lists a single Republican opponent. It calls Murch a “Greenback Labor Reformer” and lists both a Republican and a Democrat against him. The same movement could share a candidate with Democrats in one district and face them at the polls in the next. [LOCAL_ME_GB_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/maine-greenback-ladd-murch-directory.jpg",
+            "width": 1319,
+            "height": 2010,
+            "sourceId": "LOCAL_ME_GB_HOUSE",
+            "alt": "Printed directory page with George Ladd’s Fourth District entry directly above Thompson Murch’s Fifth District entry.",
+            "caption": "The Maine list ends with two Greenback victories. Ladd received 12,921 votes in the Fourth District and Murch 11,353 in the Fifth.",
+            "credit": "U.S. Congress · Official Congressional Directory, 46th Congress, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-maine-who-would-sit-in-augusta",
+          "heading": "Who would sit in Augusta?",
+          "paragraphs": [
+            "In 1879 Smith and Garcelon again ran separately for governor. For many other offices their parties agreed on a single nominee, a practice called fusion. Once again no one won a majority for governor. A dispute over which legislators had been elected now threatened to decide who would choose the governor. [LOCAL_ME_GB_VOTE]",
+            "Garcelon called former governor Joshua Chamberlain to the State House. Writing to his wife Fanny on January 15, Chamberlain described people threatening to throw him out a window while others begged him to summon the militia. The legislature ultimately chose Republican Daniel F. Davis. [LOCAL_ME_GB_GUARD; LOCAL_ME_GB_LETTER; LOCAL_ME_GB_VOTE; LOCAL_ME_GB_DOME]"
+          ],
+          "image": {
+            "src": "/assets/party-history/maine-greenback-bailey-state-house.jpg",
+            "width": 960,
+            "height": 492,
+            "sourceId": "LOCAL_ME_GB_DOME",
+            "alt": "Two side-by-side views of Maine’s columned State House in Augusta behind bare trees.",
+            "caption": "Henry Bailey’s stereograph shows the State House where Chamberlain kept watch. The photograph does not record the confrontation.",
+            "credit": "Henry Bailey · New York Public Library, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-maine-two-conventions-and-a-new-way-to-win",
+          "heading": "Two conventions and a new way to win",
+          "paragraphs": [
+            "On June 1, 1880, Democrats and Greenbackers held separate conventions in Bangor. Both chose Harris M. Plaisted. On September 13 voters also approved a constitutional change by 57,015 to 35,402. It took effect for that very election. A candidate could now win with a plurality, meaning more votes than any rival. [LOCAL_ME_GB_VOTE; LOCAL_ME_GB_RULE; LOCAL_ME_GB_REFERENDUM; LOCAL_ME_GB_PLAISTED]",
+            "The register prints 73,713 votes for Harris M. Plaisted and 73,544 for Davis, with 57 more on a separate line under “Harrison M. Plaisted.” Plaisted took office in January 1881. In 1882 the page tells a different story. Plaisted ran on the Fusion line, Chase drew 1,324 votes as a Greenback and Republican Frederick Robie beat both. [LOCAL_ME_GB_FUSION; DIR_019A]"
+          ],
+          "image": {
+            "src": "/assets/party-history/maine-greenback-plaisted-glass-plate.jpg",
+            "width": 960,
+            "height": 1194,
+            "sourceId": "LOCAL_ME_GB_PLAISTED",
+            "alt": "Bearded Harris Plaisted seated in a double-breasted military uniform, with the edges of the glass plate visible.",
+            "caption": "Harris Plaisted during the Civil War. In 1880 two separate party conventions nominated him for the same office.",
+            "credit": "Photographer unidentified · Library of Congress, Civil War Glass Negatives, cwpbh.03246, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_ME_GB_VOTE",
+        "LOCAL_ME_GB_GOV",
+        "LOCAL_ME_GB_RULE",
+        "LOCAL_ME_GB_PORTRAIT",
+        "APH_AGR04",
+        "LOCAL_ME_GB_SEATS",
+        "LOCAL_ME_GB_HOUSE",
+        "LOCAL_ME_GB_LADD",
+        "LOCAL_ME_GB_MURCH",
+        "LOCAL_ME_GB_GUARD",
+        "LOCAL_ME_GB_LETTER",
+        "LOCAL_ME_GB_DOME",
+        "LOCAL_ME_GB_REFERENDUM",
+        "LOCAL_ME_GB_PLAISTED",
+        "LOCAL_ME_GB_FUSION",
+        "DIR_019A"
+      ],
+      "relatedIds": [
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-greenback-party-of-iowa"
+      ],
+      "timelineYear": 1878,
+      "indexedPeriod": {
+        "from": 1875,
+        "to": 1882
+      },
+      "coverage": {
+        "stateCodes": [
+          "ME"
+        ]
+      }
+    },
+    {
+      "id": "aph-greenback-party-of-iowa",
+      "title": "Greenback Party of Iowa",
+      "aliases": [
+        "Iowa Greenbackers",
+        "National Greenback Party of Iowa",
+        "Iowa Greenback Labor Party",
+        "James B. Weaver",
+        "Edward Hooker Gillette",
+        "D. P. Stubbs"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1876–1887 · organizing and joint nominations",
+      "scopeLabel": "Iowa · Des Moines, Bloomfield and the Sixth and Seventh districts",
+      "summary": "Iowa Greenbackers and Democrats lost every statewide race in 1878 but sent an editor and a Civil War veteran to Congress. Iowa’s farm and labor organizers kept trying different ways to put candidates on the same ticket.",
+      "sections": [
+        {
+          "id": "aph-greenback-party-of-iowa-a-bargain-made-after-the-conventions",
+          "heading": "A bargain made after the conventions",
+          "paragraphs": [
+            "Iowa had a Greenback organization by 1876. The following summer its delegates met in Des Moines and put D. P. Stubbs up for governor. Democrats chose their own candidate, even though they too wanted federal paper money in place of notes issued by national banks. The two parties had room to bargain. [APH_AGR07; LOCAL_IA_GB_STUBBS; APH_AGR04]",
+            "In 1878 the bargaining came after both parties had chosen candidates. Greenbackers met on April 10 in Des Moines and Democrats on June 7 in Cedar Rapids. Their leaders then worked out a single slate, including E. M. Farnsworth for secretary of state and Joseph Eiboeck for auditor. Republicans won every state office on the ticket. Two Greenback members in the state House that year give a sense of how small the party was at the capitol. [LOCAL_IA_GB_PACT; LOCAL_IA_GB_RESULT; LOCAL_IA_GB_SEATS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-greenback-general-assembly.jpg",
+            "width": 1450,
+            "height": 1875,
+            "sourceId": "LOCAL_IA_GB_SEATS",
+            "alt": "Legislative table with two Greenback representatives under 1878 and two National senators and four National representatives under 1880.",
+            "caption": "The Iowa table changes the label from Greenback to National. The figures here count state legislators, a separate election from the contest for Congress.",
+            "credit": "Iowa Legislature · Party affiliations of legislators, p. 5",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-iowa-the-two-districts-that-broke-ranks",
+          "heading": "The two districts that broke ranks",
+          "paragraphs": [
+            "Voters gave Republicans seven of Iowa’s nine U.S. House seats. In the Sixth District, James B. Weaver of Bloomfield, a lawyer and Union veteran, defeated E. S. Sampson by 16,366 votes to 14,308. The congressional directory calls Weaver a National Greenback. Iowa historian Benjamin Gue also records the Democratic backing that helped elect him. [LOCAL_IA_GB_RESULT; LOCAL_IA_GB_HOUSE; LOCAL_IA_GB_WEAVER; LOCAL_IA_GB_LIKENESS]",
+            "In the Seventh, Edward Hooker Gillette beat H. J. B. Cummings by 921 votes. Gillette had farmed, worked in manufacturing and edited the Iowa Tribune. In 1876 he had gone to Indianapolis to help nominate Peter Cooper for president. Two years later he could claim the nominations of two parties in his own district. [LOCAL_IA_GB_HOUSE; LOCAL_IA_GB_GILLETTE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-greenback-gue-weaver.jpg",
+            "width": 519,
+            "height": 647,
+            "sourceId": "LOCAL_IA_GB_LIKENESS",
+            "alt": "Portrait of James B. Weaver with a long mustache and bow tie, looking toward the left.",
+            "caption": "Gue included this portrait of Weaver in his state history. In volume III he identified both of Iowa’s 1878 congressional victories as fusion campaigns.",
+            "credit": "Artist unidentified · Benjamin F. Gue, History of Iowa, vol. II, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-iowa-who-paid-the-freight",
+          "heading": "Who paid the freight?",
+          "paragraphs": [
+            "The May 1879 Greenback convention offers a farmer’s view of the currency question. Delegates wanted unlimited silver coinage. They also wanted mortgage holders to share the land tax, smaller penalties for overdue taxes and lower, more uniform freight charges. Each proposal touched a different bill a farm household might have to pay. [LOCAL_IA_GB_RESULT]",
+            "To see how an opponent drew the issue, look at Thomas Nast’s cartoon in Harper’s Weekly. In April 1880 he turned Weaver into a long-eared acrobat tangled in a resolution that, in Nast’s telling, would ruin American credit. That summer the national Greenback convention in Chicago chose Weaver for president. He lost, and Gillette lost his own bid to stay in Congress. [LOCAL_IA_GB_NAST; LOCAL_IA_GB_WEAVER; LOCAL_IA_GB_GILLETTE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-greenback-nast-weaver.jpg",
+            "width": 500,
+            "height": 517,
+            "sourceId": "LOCAL_IA_GB_NAST",
+            "alt": "A donkey-headed figure kicks up one leg in a chamber, a long resolution about ruining the nation’s credit looped around its neck.",
+            "caption": "Thomas Nast mocks Weaver’s financial politics in Harper’s Weekly. The charge about national credit is the cartoonist’s judgment.",
+            "credit": "Thomas Nast · Harper’s Weekly, April 24, 1880, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-iowa-two-nominations-for-one-seat",
+          "heading": "Two nominations for one seat",
+          "paragraphs": [
+            "Weaver lost a House race in 1882, won in 1884 and held the seat in 1886. That last contest was close. The congressional directory lists 16,593 votes for Weaver and 16,027 for Republican Donnell. It credits both the Democratic and Greenback Labor parties with nominating Weaver. [LOCAL_IA_GB_WEAVER; LOCAL_IA_GB_RETURN]",
+            "Other Greenbackers took leadership roles in the Knights of Labor. In 1887 members of both groups rallied to Iowa’s new Union Labor party. Weaver eventually campaigned for president again, this time as the 1892 Populist nominee. Those paths help explain why an organizer can disappear from a Greenback list and turn up at the next election under another name. [APH_AGR07; LOCAL_IA_GB_WEAVER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-greenback-weaver-double-nomination.jpg",
+            "width": 1275,
+            "height": 2010,
+            "sourceId": "LOCAL_IA_GB_RETURN",
+            "alt": "Iowa directory page with J. B. Weaver’s Sixth District biography between the Fifth and Seventh district entries.",
+            "caption": "The closing lines of Weaver’s entry credit two parties for his narrow 1886 victory.",
+            "credit": "U.S. Congress · Official Congressional Directory, 50th Congress, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "APH_AGR07",
+        "LOCAL_IA_GB_STUBBS",
+        "APH_AGR04",
+        "LOCAL_IA_GB_PACT",
+        "LOCAL_IA_GB_RESULT",
+        "LOCAL_IA_GB_SEATS",
+        "LOCAL_IA_GB_HOUSE",
+        "LOCAL_IA_GB_WEAVER",
+        "LOCAL_IA_GB_LIKENESS",
+        "LOCAL_IA_GB_GILLETTE",
+        "LOCAL_IA_GB_NAST",
+        "LOCAL_IA_GB_RETURN"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-greenback-party-of-maine",
+        "aph-greenback-party-of-texas",
+        "aph-union-labor-party"
+      ],
+      "timelineYear": 1878,
+      "indexedPeriod": {
+        "from": 1876,
+        "to": 1887
+      },
+      "coverage": {
+        "stateCodes": [
+          "IA"
+        ]
+      }
+    },
+    {
+      "id": "aph-greenback-party-of-texas",
+      "title": "Greenback Party of Texas",
+      "aliases": [
+        "Independent Greenback Party of Texas",
+        "Texas Greenback Labor Party",
+        "Texas Greenbackers",
+        "William Harrison Hamman",
+        "Barzillai J. Chambers",
+        "George Washington Jones",
+        "R. J. Evans"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "1876–1884 · clubs and state conventions",
+      "scopeLabel": "Texas · Austin, Waco, Cleburne and Corsicana",
+      "summary": "Texas Greenback clubs wanted Washington to issue the nation’s money and Texas to save public land for settlers and schools. They elected legislators, put a Cleburne organizer on a presidential ticket and eventually backed independents.",
+      "sections": [
+        {
+          "id": "aph-greenback-party-of-texas-what-a-dollar-should-buy",
+          "heading": "What a dollar should buy",
+          "paragraphs": [
+            "At Austin on March 12, 1878, delegates from Texas Greenback clubs declared their independence from the established parties. They wanted the federal government to issue money directly and every creditor to accept a paper dollar at the same value as a gold dollar. For a borrower that would make the same money usable for any debt. [LOCAL_TX_GB_AUSTIN; APH_AGR05]",
+            "At Waco that August the party claimed 482 clubs across Texas, including 70 organized for Black voters. Its platform asked who should get the state’s remaining public land. Instead of granting more to railroads and other corporations, delegates wanted to reserve it for settlers and to build up the public school fund. [LOCAL_TX_GB_WACO; LOCAL_TX_GB_LAND]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-greenback-waco-convention.jpg",
+            "width": 1207,
+            "height": 2010,
+            "sourceId": "LOCAL_TX_GB_WACO",
+            "alt": "Printed Waco convention report with the number of clubs above lists of officers and nominees.",
+            "caption": "The Waco report records a claim of 482 clubs. That figure counts organizations, not delegates in attendance.",
+            "credit": "Ernest William Winkler, editor · University of Texas Bulletin 53, p. 187, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-texas-a-governors-race-and-a-grimes-county-seat",
+          "heading": "A governor’s race and a Grimes County seat",
+          "paragraphs": [
+            "William Harrison Hamman, a Calvert lawyer who had been a Democrat, led the ticket. He finished second to Oran Roberts with about 58,000 votes in 1878. The Greenbackers won twelve legislative seats. Two years later Hamman placed third and the party returned only four representatives. [LOCAL_TX_GB_WACO; LOCAL_TX_GB_HAMMAN; APH_AGR05]",
+            "R. J. Evans of Grimes County was one of those four. Elected as a Republican in 1878, he won again as a Greenbacker in 1880. In 1882 he returned to the Republican ticket and lost. At that year’s Republican state convention he pressed the state to establish a university for Black Texans. [LOCAL_TX_GB_EVANS; APH_AGR05]"
+          ]
+        },
+        {
+          "id": "aph-greenback-party-of-texas-three-accounts-of-george-jones",
+          "heading": "Three accounts of George Jones",
+          "paragraphs": [
+            "A reader looking for Greenback victories in the congressional directory could easily miss the Fifth District. George Washington Jones of Bastrop beat John Hancock by 21,101 votes to 19,621 in 1878. The directory calls both men Democrats. [LOCAL_TX_GB_DISTRICT]",
+            "The House historian files Jones under Greenback for his two terms. The Handbook of Texas adds a third piece of evidence. Both Greenbackers and Republicans supported him in 1878. Those accounts answer different questions about the same man, his place in Congress and the voters who helped send him there. [LOCAL_TX_GB_RECORD; LOCAL_TX_GB_JONES; LOCAL_TX_GB_DISTRICT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-greenback-jones-vote.jpg",
+            "width": 1315,
+            "height": 2010,
+            "sourceId": "LOCAL_TX_GB_DISTRICT",
+            "alt": "Top of page 70 concludes George Jones’s entry and gives the vote against John Hancock above the Sixth District heading.",
+            "caption": "Read from the foot of the preceding page to identify Jones. The vote line on this page assigns the same party label to both candidates.",
+            "credit": "U.S. Congress · Official Congressional Directory, 46th Congress, p. 70, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-texas-a-cleburne-editor-on-the-national-ticket",
+          "heading": "A Cleburne editor on the national ticket",
+          "paragraphs": [
+            "Barzillai J. Chambers had left the Democrats dissatisfied with their position on paper money. He published a Greenback paper in Cleburne, lost a race for the legislature in Johnson County in 1878 and joined the national executive committee the next year. [LOCAL_TX_GB_CHAMBERS; LOCAL_TX_GB_PORTRAIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-greenback-chambers-county-history.jpg",
+            "width": 250,
+            "height": 383,
+            "sourceId": "LOCAL_TX_GB_PORTRAIT",
+            "alt": "Printed bust of Barzillai J. Chambers with a pointed beard and his signature below.",
+            "caption": "A Johnson and Hill counties history preserved this likeness of Chambers twelve years after his national campaign.",
+            "credit": "Artist unidentified · A Memorial and Biographical History of Johnson and Hill Counties, Texas, plate after p. 86, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-greenback-party-of-texas-from-a-shared-ribbon-to-independent-candidates",
+          "heading": "From a shared ribbon to independent candidates",
+          "paragraphs": [
+            "In 1880 two Greenback factions settled on Chambers for vice president. A campaign ribbon put him opposite Iowa’s James B. Weaver. Their military titles, general and colonel, flank a striped shield. The two names on this small piece of fabric brought an Iowa congressman and a Texas newspaper organizer before the same voters. [LOCAL_TX_GB_CHAMBERS; LOCAL_TX_GB_RIBBON; LOCAL_IA_GB_WEAVER]",
+            "By August 1882 the state convention in Corsicana had a different job. Delegates voted to support independent candidates who agreed with the platform and to name a campaign committee with one member from each congressional district. Jones ran for governor as an independent in 1882 and 1884, losing both times. Only twenty delegates came to Waco in 1884. They made no nominations. [LOCAL_TX_GB_CORSICANA; LOCAL_TX_GB_JONES; APH_AGR05]"
+          ],
+          "image": {
+            "src": "/assets/party-history/texas-greenback-weaver-chambers-ribbon.jpg",
+            "width": 450,
+            "height": 1103,
+            "sourceId": "LOCAL_TX_GB_RIBBON",
+            "alt": "Pointed fabric ribbon labeled Greenback Labor Nominees, with portraits of General J. B. Weaver and Colonel B. J. Chambers above the year 1880.",
+            "caption": "The 1880 ribbon puts Weaver on the left and Chambers on the right. Below the portraits it identifies the offices of president and vice president.",
+            "credit": "Maker unidentified · Heritage Auctions image, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_TX_GB_AUSTIN",
+        "APH_AGR05",
+        "LOCAL_TX_GB_WACO",
+        "LOCAL_TX_GB_LAND",
+        "LOCAL_TX_GB_HAMMAN",
+        "LOCAL_TX_GB_EVANS",
+        "LOCAL_TX_GB_DISTRICT",
+        "LOCAL_TX_GB_RECORD",
+        "LOCAL_TX_GB_JONES",
+        "LOCAL_TX_GB_CHAMBERS",
+        "LOCAL_TX_GB_PORTRAIT",
+        "LOCAL_TX_GB_RIBBON",
+        "LOCAL_IA_GB_WEAVER",
+        "LOCAL_TX_GB_CORSICANA"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-of-texas",
+        "aph-greenback-independent-and-greenback-labor-party",
+        "aph-greenback-party-of-iowa"
+      ],
+      "timelineYear": 1878,
+      "indexedPeriod": {
+        "from": 1876,
+        "to": 1884
+      },
+      "coverage": {
+        "stateCodes": [
+          "TX"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-milwaukee",
+      "title": "People’s Party of Milwaukee",
+      "aliases": [
+        "People’s Party of Wisconsin",
+        "Milwaukee Labor Party",
+        "Milwaukee People’s Party",
+        "Wisconsin Union Labor movement",
+        "Henry Smith",
+        "Robert Schilling",
+        "Bay View"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1886–1888 · the Milwaukee labor vote",
+      "scopeLabel": "Wisconsin · Milwaukee County and the Fourth District",
+      "summary": "After the Bay View shootings, Milwaukee workers organized a party that carried county offices and sent millwright Henry Smith to Congress. Two elections show how quickly the alliances behind his vote shifted.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-milwaukee-from-the-rolling-mills-to-a-milwaukee-march",
+          "heading": "From the rolling mills to a Milwaukee march",
+          "paragraphs": [
+            "On May 5, 1886, people marching for an eight-hour day approached the Bay View rolling mills. They wanted the mill workers to join them. Wisconsin militia troops fired into the crowd, killing marchers and bystanders. The Wisconsin Labor History Society counts seven deaths. The Milwaukee PBS history gives a minimum of five confirmed dead, including a schoolboy and a retired worker. [LOCAL_WI_MKE_PP_BAY; LOCAL_WI_MKE_PP_PARADE; LOCAL_WI_MKE_PP_MILLS; LOCAL_WI_MKE_PP_SHEET]",
+            "On May 23 nearly 5,000 people marched through Milwaukee. Robert Schilling, a leader in the Knights of Labor, urged the crowd to take the fight to the polls. He organized the People’s Party of Wisconsin. Milwaukee County gave the new party a chance to contest offices all the way from the courthouse to Congress. [LOCAL_WI_MKE_PP_PARADE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/milwaukee-peoples-rolling-mills.jpg",
+            "width": 960,
+            "height": 287,
+            "sourceId": "LOCAL_WI_MKE_PP_MILLS",
+            "alt": "Panoramic drawing of the Bay View mill buildings and smoking stacks beyond a stretch of open ground.",
+            "caption": "The Bay View rolling mills four years before the march. Beck & Pauli included this panorama on a sheet of eleven Milwaukee views.",
+            "credit": "Beck & Pauli · Library of Congress, Geography and Map Division, g4124m.pm010470, detail via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-milwaukee-a-millwright-with-city-hall-experience",
+          "heading": "A millwright with city hall experience",
+          "paragraphs": [
+            "Milwaukee’s congressional candidate already knew his way around a city budget. Henry Smith worked as a millwright and had sat on the Common Council in the 1860s, 1870s and 1880s. Between council terms he served as city comptroller from 1882 to 1884. [LOCAL_WI_MKE_PP_HOUSE; LOCAL_WI_MKE_PP_BIO; LOCAL_WI_MKE_PP_SMITH]",
+            "In the fall of 1886 the party carried most Milwaukee County offices and half the city’s state Assembly seats. Smith won the Fourth Congressional District, which covered Milwaukee County. His 13,355 votes beat Republican Thomas H. Brown’s 9,645 and Democrat John Black’s 8,233. Prohibition candidate L. C. Trask drew 187. [LOCAL_WI_MKE_PP_PARADE; LOCAL_WI_MKE_PP_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/milwaukee-peoples-smith-engraving.jpg",
+            "width": 960,
+            "height": 1414,
+            "sourceId": "LOCAL_WI_MKE_PP_SMITH",
+            "alt": "Engraving of Henry Smith in profile with a long beard, printed above his name.",
+            "caption": "The Voice of Labor pictured Smith in 1891, two years after he left Congress.",
+            "credit": "Graphic Ill. Co., Chicago · The Voice of Labor, 1891, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-milwaukee-three-names-in-the-record",
+          "heading": "Three names in the record",
+          "paragraphs": [
+            "The congressional directory prints “People’s Party” beside Smith’s 1886 victory. The House biography calls him a Labor Party candidate. Match the district, dates and years as comptroller and the two entries lead to the same Milwaukee millwright. The national People’s Party that nominated James Weaver in 1892 came later. [LOCAL_WI_MKE_PP_HOUSE; LOCAL_WI_MKE_PP_BIO; APH_AGR13]",
+            "A third name turns up in H. Bottema’s recollections. Writing in 1907, Bottema remembered socialists putting up a Union Labor city ticket and losing. Municipal and congressional candidates could meet different fates. Calling every Milwaukee race by the same name would hide which office was at stake. [LOCAL_WI_MKE_PP_MEMOIR; LOCAL_WI_MKE_PP_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/milwaukee-peoples-smith-election.jpg",
+            "width": 1293,
+            "height": 2010,
+            "sourceId": "LOCAL_WI_MKE_PP_HOUSE",
+            "alt": "Wisconsin directory page headed Fourth District, Milwaukee County, with Henry Smith’s biography and the four vote totals.",
+            "caption": "The Fourth District entry calls Smith the People’s Party candidate. His congressional term ran from March 1887 to March 1889.",
+            "credit": "U.S. Congress · Official Congressional Directory, 50th Congress, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-milwaukee-more-votes-a-lost-seat",
+          "heading": "More votes, a lost seat",
+          "paragraphs": [
+            "In 1888 Smith gained 7,330 votes over his first total and still lost. This time the directory lists him as the Democratic and Labor candidate. His 20,685 votes fell short of Republican Isaac W. Van Schaick’s 22,112. Socialist John Schuler polled 527 and Prohibitionist George M. Heckendorn 302. [LOCAL_WI_MKE_PP_HOUSE; LOCAL_WI_MKE_PP_REMATCH]",
+            "Smith’s congressional career ended after one term. He returned to local office on Milwaukee’s board of aldermen in 1898. To find the result that sent him home from Washington, look under the winner’s name in the next congressional directory. [LOCAL_WI_MKE_PP_BIO; LOCAL_WI_MKE_PP_REMATCH]"
+          ],
+          "image": {
+            "src": "/assets/party-history/milwaukee-peoples-van-schaick-result.jpg",
+            "width": 1273,
+            "height": 2010,
+            "sourceId": "LOCAL_WI_MKE_PP_REMATCH",
+            "alt": "Wisconsin district list with Isaac W. Van Schaick’s entry recording Henry Smith’s defeat in Milwaukee County.",
+            "caption": "The next directory gives Smith two affiliations in a single line. His larger vote in 1888 won him second place.",
+            "credit": "U.S. Congress · Official Congressional Directory, 51st Congress, GovInfo",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WI_MKE_PP_BAY",
+        "LOCAL_WI_MKE_PP_PARADE",
+        "LOCAL_WI_MKE_PP_MILLS",
+        "LOCAL_WI_MKE_PP_SHEET",
+        "LOCAL_WI_MKE_PP_HOUSE",
+        "LOCAL_WI_MKE_PP_BIO",
+        "LOCAL_WI_MKE_PP_SMITH",
+        "APH_AGR13",
+        "LOCAL_WI_MKE_PP_MEMOIR",
+        "LOCAL_WI_MKE_PP_REMATCH"
+      ],
+      "relatedIds": [
+        "aph-social-democratic-party-of-milwaukee",
+        "aph-united-labor-party-of-chicago",
+        "aph-peoples-party-or-populist-party"
+      ],
+      "timelineYear": 1886,
+      "indexedPeriod": {
+        "from": 1886,
+        "to": 1888
+      },
+      "coverage": {
+        "stateCodes": [
+          "WI"
+        ]
+      }
+    },
+    {
+      "id": "aph-united-labor-party-of-chicago",
+      "title": "United Labor Party of Chicago",
+      "aliases": [
+        "Cook County United Labor Party",
+        "Chicago United Labor Party",
+        "Chicago Union Labor ticket",
+        "Robert Nelson",
+        "Robert S. Nelson",
+        "Central Labor Union of Chicago"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1886–1887 · county and city campaigns",
+      "scopeLabel": "Illinois · Chicago and Cook County",
+      "summary": "Chicago labor organizers took the eight-hour campaign into Cook County elections in 1886. The next spring Robert Nelson ran for mayor. A bilingual handbill, two newspaper accounts and the party’s surviving papers help separate those events.",
+      "sections": [
+        {
+          "id": "aph-united-labor-party-of-chicago-two-languages-on-one-handbill",
+          "heading": "Two languages on one handbill",
+          "paragraphs": [
+            "The top half of a Chicago handbill invites workingmen to a 7:30 meeting on Randolph Street between Desplaines and Halsted. The lower half repeats the call in German. The meeting was at Haymarket on May 4, 1886. Police had fired on workers near the McCormick works the day before, during the struggle for an eight-hour day. [LOCAL_IL_CHI_UL_NOTICE; LOCAL_IL_CHI_UL_EXHIBIT; LOCAL_IL_CHI_UL_HAY]",
+            "The handbill asks people to protest the shooting. It names no candidates. The labor ticket came later, and its organizers had to persuade people with different views about elections to work together. [LOCAL_IL_CHI_UL_NOTICE; LOCAL_IL_CHI_UL_NOMINATION; LOCAL_IL_CHI_UL_HILLQUIT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-united-labor-haymarket-notice.jpg",
+            "width": 960,
+            "height": 1381,
+            "sourceId": "LOCAL_IL_CHI_UL_NOTICE",
+            "alt": "Handbill announcing a 7:30 Haymarket meeting, with English type above a German version headed Achtung Arbeiter.",
+            "caption": "A call to a protest meeting in two languages. The surviving sheet gives the location on Randolph Street and the reason for gathering.",
+            "credit": "Printer unidentified · Library of Congress, Rare Book and Special Collections Division, rbpe.33700300, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-united-labor-party-of-chicago-from-a-street-meeting-to-a-county-ticket",
+          "heading": "From a street meeting to a county ticket",
+          "paragraphs": [
+            "Chicago mayor Carter Harrison attended the peaceful part of the meeting. Later, as the crowd thinned, police ordered those remaining to disperse. Someone threw a bomb among the officers. Police opened fire. The illustration Harper’s Weekly published eleven days later puts the explosion at the center of the scene. It cannot establish who threw the bomb. [LOCAL_IL_CHI_UL_HAY; LOCAL_IL_CHI_UL_EXHIBIT; LOCAL_IL_CHI_UL_PRINT]",
+            "By autumn the Central Labor Union, members of the Knights of Labor, socialists and anarchists had helped build the United Labor Party around the eight-hour demand. Historian and socialist Morris Hillquit credited the Chicago county ticket with more than 20,000 votes. This first test at the polls was in Cook County. The city’s race for mayor came the following spring. [LOCAL_IL_CHI_UL_NOMINATION; LOCAL_IL_CHI_UL_HILLQUIT; LOCAL_IL_CHI_UL_MORGAN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-united-labor-thulstrup-haymarket.jpg",
+            "width": 960,
+            "height": 666,
+            "sourceId": "LOCAL_IL_CHI_UL_PRINT",
+            "alt": "Engraving of men on a wagon at left and police and civilians recoiling from a blast at right on a Chicago street.",
+            "caption": "Thure de Thulstrup’s illustration for Harper’s Weekly gives the magazine’s view of the explosion at Haymarket.",
+            "credit": "Thure de Thulstrup · Harper’s Weekly, May 15, 1886, pp. 312–313, via Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-united-labor-party-of-chicago-a-forecast-from-dakota-territory",
+          "heading": "A forecast from Dakota Territory",
+          "paragraphs": [
+            "On April 1, 1887, the Griggs Courier told readers in Dakota Territory that Robert Nelson was running for mayor of Chicago on the United Labor ticket. Its writer thought Nelson’s candidacy would help elect Republican John A. Roche. The prediction traveled hundreds of miles before Chicagoans had even cast their ballots. [LOCAL_IL_CHI_UL_BEFORE; LOCAL_IL_CHI_UL_RESULT]",
+            "The Morgan Papers at the University of Illinois offer a closer look at how the campaign worked. Volume 8 includes sample city and county tickets, candidate lists and minutes that sometimes give a delegate’s labor affiliation. The accompanying folder lists an 1886 declaration of principles and a printed 1887 plan for organizing Cook County. [LOCAL_IL_CHI_UL_MORGAN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-united-labor-griggs-forecast.jpg",
+            "width": 619,
+            "height": 415,
+            "sourceId": "LOCAL_IL_CHI_UL_BEFORE",
+            "alt": "Political and Personal column identifying Nelson as the United Labor candidate and predicting an advantage for Roche.",
+            "caption": "Four days before the election, a short item at the foot of this excerpt predicted that Nelson’s candidacy would help Roche.",
+            "credit": "Griggs Courier, supplement · Griggs County Historical Society, column excerpt",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-united-labor-party-of-chicago-how-many-tickets-were-in-the-field",
+          "heading": "How many tickets were in the field?",
+          "paragraphs": [
+            "Roche won on April 5. A Michigan newspaper described a two-ticket race between Republicans and United Labor. Chicago Public Library’s mayoral record calls Nelson’s party Union Labor and includes a third candidate, Prohibitionist Joseph L. Whitlock. Hillquit’s later estimate of Nelson’s vote also exceeds the newspaper tally. The sources agree on the winner while giving different accounts of the field. [LOCAL_IL_CHI_UL_RESULT; LOCAL_IL_CHI_UL_AFTER; LOCAL_IL_CHI_UL_HILLQUIT]",
+            "Roche spoke directly to the wage question at his April 18 inauguration. He endorsed fair pay and urged workers and employers to use arbitration in place of strikes and boycotts. United Labor’s records extend beyond the election. The Illinois inventory lists minutes from November 18, more than seven months after Nelson’s defeat. [LOCAL_IL_CHI_UL_ADDRESS; LOCAL_IL_CHI_UL_MORGAN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-united-labor-ingham-results.jpg",
+            "width": 506,
+            "height": 308,
+            "sourceId": "LOCAL_IL_CHI_UL_AFTER",
+            "alt": "Newspaper paragraph reporting Roche’s victory over Nelson and treating Republicans and United Labor as the two tickets.",
+            "caption": "The Michigan paper describes only two tickets. The Chicago Public Library also lists a Prohibition candidate.",
+            "credit": "Ingham County Democrat · Capital Area District Libraries, p. 2, column excerpt",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IL_CHI_UL_NOTICE",
+        "LOCAL_IL_CHI_UL_EXHIBIT",
+        "LOCAL_IL_CHI_UL_HAY",
+        "LOCAL_IL_CHI_UL_NOMINATION",
+        "LOCAL_IL_CHI_UL_HILLQUIT",
+        "LOCAL_IL_CHI_UL_PRINT",
+        "LOCAL_IL_CHI_UL_MORGAN",
+        "LOCAL_IL_CHI_UL_BEFORE",
+        "LOCAL_IL_CHI_UL_RESULT",
+        "LOCAL_IL_CHI_UL_AFTER",
+        "LOCAL_IL_CHI_UL_ADDRESS"
+      ],
+      "relatedIds": [
+        "aph-united-labor-party-and-the-henry-george-coalition",
+        "aph-peoples-party-of-milwaukee"
+      ],
+      "timelineYear": 1887,
+      "indexedPeriod": {
+        "from": 1886,
+        "to": 1887
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
         ]
       }
     }

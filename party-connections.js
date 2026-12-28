@@ -975,6 +975,62 @@
       heading: "One cause in two city elections",
       text: "New York’s League took a program of public services into the 1905 race against Tammany Hall. In Seattle, a local league led by George Cotterill helped launch a municipal ticket in 1906 around water and power. The two campaigns shared an issue and a name, each with its own organizers.",
       sourceIds: ["LOCAL_NY_MOL_CAMPAIGN","LOCAL_NY_MOL_OWNERSHIP","LOCAL_058","LOCAL_059","LOCAL_060"]
+    },
+    {
+      profiles: ["aph-greenback-party-of-maine","aph-greenback-independent-and-greenback-labor-party"],
+      kind: "Shared campaign",
+      heading: "What Plaisted brought to the Bangor conventions",
+      text: "National Greenback organizers made the supply of paper money an election issue. In Maine they gained a former Republican congressman when Harris Plaisted joined in 1879. He could stand for the state Greenback organization and accept a separate Democratic nomination for governor in 1880.",
+      sourceIds: ["LOCAL_ME_GB_VOTE","DIR_019A","APH_AGR04"]
+    },
+    {
+      profiles: ["aph-greenback-party-of-iowa","aph-peoples-party-or-populist-party"],
+      kind: "Shared candidate",
+      heading: "Two presidential campaigns twelve years apart",
+      text: "James B. Weaver ran for president as a Greenback in 1880 and as a Populist in 1892. Between campaigns he returned to the House from Iowa with Democratic and Greenback Labor support. The 1892 electoral count records 22 votes for him under the later campaign.",
+      sourceIds: ["LOCAL_IA_GB_WEAVER","LOCAL_IA_GB_RETURN","APH_AGR49"]
+    },
+    {
+      profiles: ["aph-greenback-party-of-texas","aph-peoples-party-of-texas"],
+      kind: "Shared candidate",
+      heading: "George Jones and the independent vote",
+      text: "Greenback and Republican support helped George Jones enter Congress in 1878. In 1898 Texas Populists supported him as an independent in a losing race against Albert Burleson. Jones’s career connects two generations of third-party campaigning in Texas.",
+      sourceIds: ["LOCAL_TX_GB_JONES","LOCAL_TX_GB_RECORD","APH_AGR13"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-milwaukee","aph-social-democratic-party-of-milwaukee"],
+      kind: "Local comparison",
+      heading: "Two routes from Milwaukee to Washington",
+      text: "Milwaukee County elected Henry Smith in 1886 on a labor ticket. In 1910 Milwaukee’s Social Democrats elected Emil Seidel mayor and then sent Victor Berger to Congress. Smith and Berger took the same city’s labor politics to Washington a generation apart, through separate organizations.",
+      sourceIds: ["LOCAL_WI_MKE_PP_HOUSE","LOCAL_WI_MKE_PP_BIO","LOCAL_WI_SDP_ELECTION","LOCAL_WI_SDP_HOUSE"]
+    },
+    {
+      profiles: ["aph-united-labor-party-of-chicago","aph-united-labor-party-and-the-henry-george-coalition"],
+      kind: "Parallel campaigns",
+      heading: "Two cities used the United Labor name",
+      text: "In 1886 New York labor organizations put Henry George forward for mayor. Chicago organizers contested Cook County offices that fall and backed Robert Nelson for mayor the following April. Each city had its own candidates and local organizing bodies.",
+      sourceIds: ["LOCAL_IL_CHI_UL_HILLQUIT","LOCAL_IL_CHI_UL_BEFORE","LOCAL_IL_CHI_UL_MORGAN","APH_AGR09"]
+    },
+    {
+      profiles: ["aph-greenback-party-of-maine","aph-greenback-party-of-iowa"],
+      kind: "Parallel campaigns",
+      heading: "Reading the Greenback returns district by district",
+      text: "Maine’s George Ladd and Iowa’s Edward Gillette both won in 1878. The same congressional directory calls Ladd a Greenback Democrat and explains that Gillette received two nominations. In Maine’s neighboring Fifth District, Thompson Murch faced a Democratic opponent. The local contests show where fusion stopped.",
+      sourceIds: ["LOCAL_ME_GB_HOUSE","LOCAL_IA_GB_HOUSE","LOCAL_IA_GB_RESULT"]
+    },
+    {
+      profiles: ["aph-greenback-party-of-iowa","aph-greenback-party-of-texas"],
+      kind: "Shared ticket",
+      heading: "Iowa and Texas on one campaign ribbon",
+      text: "In 1880 the Greenback presidential ticket joined Iowa congressman James B. Weaver with Texas organizer Barzillai J. Chambers. The surviving ribbon pairs their portraits. Chambers’s biography explains how rival Greenback groups came to accept the same vice presidential nominee.",
+      sourceIds: ["LOCAL_IA_GB_WEAVER","LOCAL_TX_GB_CHAMBERS","LOCAL_TX_GB_RIBBON"]
+    },
+    {
+      profiles: ["aph-peoples-party-of-milwaukee","aph-united-labor-party-of-chicago"],
+      kind: "Parallel campaigns",
+      heading: "Two Great Lakes campaigns for shorter hours",
+      text: "The eight-hour movement brought Chicago workers into the streets in May 1886 and Milwaukee workers to the Bay View mills. That autumn Milwaukee’s Henry Smith won a seat in Congress while Chicago organizers ran a Cook County ticket. The campaigns shared an issue and drew on the Knights of Labor in each city.",
+      sourceIds: ["LOCAL_WI_MKE_PP_BAY","LOCAL_WI_MKE_PP_PARADE","LOCAL_WI_MKE_PP_HOUSE","LOCAL_IL_CHI_UL_NOMINATION","LOCAL_IL_CHI_UL_HILLQUIT"]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));
