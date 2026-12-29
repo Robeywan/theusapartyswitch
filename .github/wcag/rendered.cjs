@@ -245,6 +245,9 @@ const reading = [
   ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
   ['years/1817','#event-1817-mo-house-territorial-delegate-john-scott-special'],
   ['years/1827','#special'], ['years/1826','#event-1826-mi-house-territorial-delegate-austin-eli-wing-ruling-march-20-1826'],
+  ['years/1848','#event-1848-ia-senate-class-3-augustus-c-dodge-delayed'],
+  ['years/1849','#event-1849-wi-house-territorial-delegate-henry-hastings-sibley-ruling-january-15-1849'],
+  ['years/1856','#event-1856-ks-house-territorial-delegate-john-wilkins-whitfield-special'],
   ['years/1791','#event-1791-ma-house-8-george-thacher-delayed'],
   ['years/1793','#event-1793-pa-senate-class-1-albert-gallatin-delayed'],
   ['years/1798','#special'], ['years/1809','#event-1809-ma-house-7-william-baylies-revote'],
@@ -640,8 +643,10 @@ async function exercise(page, name, label) {
       await layout(page,label+' Maine event and portrait',true);
       await audit(page,label+' Maine event and portrait');
       await press(page,'#reset-state');
-      assert.equal(await page.locator(localArt).count(),4);
-      assert.match(await page.locator(localArt).last().getAttribute('alt'),/Charles Sumner/);
+      assert.equal(await page.locator(localArt).count(),9);
+      assert.match(await page.locator(localArt).nth(3).getAttribute('alt'),/Charles Sumner/);
+      assert.match(await page.locator(localArt).last().getAttribute('alt'),/Allen and to Archer/);
+      await checkArchiveImages(page,localArt);
       await page.selectOption('#midterm-year','1873');
       assert.match(await page.innerText('#map-results-table'),/Fenton.*Liberal Republican/);
       assert.match(await page.innerText('#map-legend'),/Party alignment/);
@@ -659,7 +664,7 @@ async function exercise(page, name, label) {
       await audit(page,label+' House contest and record');
       await press(page,'#reset-state');
       await page.selectOption('#midterm-year','1868');
-      assert.match(await page.innerText('#map-results-table'),/Claimant: John Willis Menard.*Seat left open/);
+      assert.match(await page.innerText('#map-results-table'),/Claimant: John Willis Menard.*left the seat empty/);
       assert.match(await page.getAttribute('#us-map [data-state="LA"]','aria-label'),/Disputed election.*Menard/);
       await page.selectOption('#map-state-select','LA');
       assert.match(await page.innerText('#story-content'),/Caleb Hunt/);
@@ -702,6 +707,11 @@ async function exercise(page, name, label) {
       await layout(page,label+' return after censure',true);
       await audit(page,label+' return after censure');
       for (const [year,chamber,state,event,people] of [
+        ['1835','senate','TN','Party alignment',['Hugh Lawson White','Anti-Jacksonian']],
+        ['1840','house','NJ','Seat decision',['July 16, 1840','111 to 82','102 to 22']],
+        ['1848','house','WI','Special election',['Henry Hastings Sibley','John Hubbard Tweedy','St. Croix']],
+        ['1848','senate','IA','Delayed election',['George W. Jones','Augustus C. Dodge','38 to 19']],
+        ['1856','house','KS','Special election',['John Wilkins Whitfield','Reeder','110 to 92']],
         ['1798','house','MD','Special election',['Joshua Seney','William Hindman','Joseph Hopper Nicholson']],
         ['1817','house','MO','Special election',['John Scott','Rufus Easton','2,406','2,014']],
         ['1826','house','MI','Seat decision',['Austin Eli Wing','Sault Ste. Marie']],
@@ -1364,7 +1374,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 45);
+    const expected = 2 * (interactive.length + reading.length + 50);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

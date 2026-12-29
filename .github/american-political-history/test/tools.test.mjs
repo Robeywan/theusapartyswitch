@@ -229,7 +229,7 @@ test('public plugin tools and transport', async t => {
       assert.equal(cook.length,2);
       assert(cook.every(e=>e.kind==='ballot'&&e.citations.length>=3));
       const carolina = (await call('fetch',{id:'year:1850'})).metadata.congressionalEvents.filter(e=>e.state==='South Carolina'&&e.chamber==='senate');
-      assert.deepEqual(carolina.map(e=>e.kind),['appointment','appointment','special']);
+      assert.deepEqual(carolina.map(e=>e.kind),['vacancy','appointment','vacancy','appointment','special']);
       assert(carolina.every(e=>e.citations.length>=3));
       const giddings = (await call('fetch',{id:'year:1842'})).metadata.congressionalEvents.filter(e=>e.name==='Joshua Reed Giddings');
       assert.deepEqual(giddings.map(e=>e.kind),['vacancy','special']);
@@ -253,6 +253,12 @@ test('public plugin tools and transport', async t => {
       assert(scott[1].citations.length>=5);
       assert((await early(1829)).some(e=>e.kind==='alignment'&&e.name==='David Crockett'&&e.to==='Anti-Jacksonian'));
       assert((await early(1832)).some(e=>e.kind==='special'&&e.name==='John C. Calhoun'&&e.date==='December 12, 1832'));
+      const iowa=(await early(1848)).filter(e=>e.chamber==='senate'&&e.state==='Iowa'&&e.kind==='delayed');
+      assert.deepEqual(iowa.map(e=>e.name).sort(),['Augustus C. Dodge','George W. Jones']);
+      assert(iowa.every(e=>e.date==='December 7, 1848'&&e.citations.length>=5));
+      assert((await early(1835)).some(e=>e.name==='Hugh Lawson White'&&e.kind==='alignment'&&e.to==='Anti-Jacksonian'));
+      assert((await early(1849)).some(e=>e.name==='Henry Hastings Sibley'&&e.kind==='ruling'));
+      assert.deepEqual((await early(1856)).filter(e=>e.state==='Kansas'&&e.chamber==='house').map(e=>e.kind),['vacancy','special']);
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));

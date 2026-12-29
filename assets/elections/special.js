@@ -8,7 +8,7 @@
   const stops = Array.from({length:2026-1789+1},(_,i)=>1789+i);
   const empty = 'No entry in this selection';
   const scope = 'Selected events by calendar year. A blank state means no entry here. Coverage varies, especially in the nineteenth century.';
-  const method = 'Follow one seat through vacancies, appointments and elections. An expulsion removed a member. A seat decision explains how the House or Senate ruled on a claim or a proposed expulsion. An inconclusive ballot required another vote. A rerun records a second poll that could face a challenge. A special election fills a vacancy, including one left by a member-elect. For nonvoting territorial delegates, the modern state locates the event. The notes identify the territory and flag dates based on seating or service. A delayed election fills a term that began without a choice. A challenger took office in a contested seat. A disputed election left the claim unresolved or the seat open. Party switches follow members. Alignments compare labels across Congresses, including the emergence of parties from Washington-era coalitions. Historical rosters sometimes disagree. Count each seat once.';
+  const method = 'Follow one seat through vacancies, appointments and elections. An expulsion removed a member. A seat decision records what happened to a claim or proposed expulsion, including petitions the chamber set aside. An inconclusive ballot required another vote. A rerun records a second poll that could face a challenge. A special election fills a vacancy, including one left by a member-elect. For nonvoting territorial delegates, the modern state locates the event. The notes identify the territory and flag dates based on seating or service. A delayed election fills a term that began without a choice. A challenger took office in a contested seat. A disputed election left the claim unresolved or the seat open. Party switches follow members. Alignments compare labels across Congresses, including the emergence of parties from Washington-era coalitions. Historical rosters sometimes disagree. An alignment year marks the new Congress. A single statewide dispute can cover several seats. Count each seat once.';
   const senate = 'Before direct elections, state legislatures usually chose senators. A Senate class identifies the term, even when the people holding that seat change.';
   const labels = {special:'Special election',appointment:'Interim appointment',ballot:'Inconclusive ballot',revote:'Election rerun',vacancy:'Vacancy',expulsion:'Expulsion',ruling:'Seat decision',delayed:'Delayed election',dispute:'Disputed election',switch:'Party switch',contest:'Contested seat',alignment:'Party alignment',succession:'Statutory succession'};
   const marks = {
@@ -37,7 +37,7 @@
       e.kind==='ruling'?e.name+' ('+e.to+').':
       e.kind==='vacancy'?before(e)+'. Seat vacated.':
       e.kind==='appointment'?before(e)+' → Appointed: '+e.name+' ('+e.to+').':
-      e.kind==='dispute'?before(e)+'. Claimant: '+e.name+' ('+e.to+'). Seat left open.':
+      e.kind==='dispute'?before(e)+'. Claimant: '+e.name+' ('+e.to+').':
       e.kind==='alignment'?e.name+' · '+e.from+' → '+e.to+'.':
       e.kind==='switch'?e.name+' changed from '+e.from+' to '+e.to+'.':
       [before(e),...(e.interim||[]).map(n=>'Appointed: '+n),

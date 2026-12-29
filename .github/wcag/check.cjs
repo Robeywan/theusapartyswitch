@@ -277,7 +277,7 @@ for(const [seat,first,second] of [['Class 1','William B. Giles','Andrew Moore'],
   assert.deepEqual(sameSeat(1804,'VA',seat).map(e=>[e.kind,e.name]),[
     ['vacancy',seat==='Class 1'?'Abraham B. Venable':'Wilson C. Nicholas'],['appointment',first],['special',second]]);
 }
-assert.deepEqual(sameSeat(1850,'SC','Class 2').map(e=>e.kind),['appointment','appointment','special']);
+assert.deepEqual(sameSeat(1850,'SC','Class 2').map(e=>e.kind),['vacancy','appointment','vacancy','appointment','special']);
 assert.deepEqual(sameSeat(1842,'OH','16').map(e=>e.kind),['vacancy','special']);
 assert.equal(sameSeat(1823,'MD','5').filter(e=>e.name==='Isaac McKim').length,2);
 assert.equal(sameSeat(1824,'DE','Class 1')[0].date,'January 8, 1824');
@@ -349,7 +349,23 @@ assert.equal(sameSeat(1833,'LA','Class 3').find(e=>e.kind==='special').date,'Dec
 assert(eventsOf(1833).some(e=>e.name==='John Quincy Adams'&&e.kind==='alignment'&&e.to==='Anti-Masonic'));
 assert(sameSeat(1835,'IL','Class 3').some(e=>e.note.includes('twelfth ballot')));
 assert(allEvents.filter(e=>e.year>=1816&&e.year<=1835&&e.kind==='vacancy'&&e.chamber==='senate').length>=78);
-assert(eventIds.size>=2882&&portraitsSpecial.size>=308);
+assert(eventIds.size>=3065&&portraitsSpecial.size>=357);
+assert(allEvents.filter(e=>e.kind==='vacancy'&&e.chamber==='senate'&&e.year>=1836&&e.year<=1850).length>=70);
+assert(sameSeat(1835,'TN','Class 2').some(e=>e.name==='Hugh Lawson White'&&e.kind==='alignment'&&e.to==='Anti-Jacksonian'));
+assert.equal(sameSeat(1836,'MS','at-large').find(e=>e.kind==='special').from,'Anti-Jacksonian');
+assert.deepEqual(sameSeat(1836,'NY','30').map(e=>e.to),['Vacant','Whig']);
+assert.equal(sameSeat(1838,'MS','at-large').filter(e=>e.kind==='vacancy'&&e.date==='February 5, 1838').length,2);
+assert.deepEqual(sameSeat(1840,'NJ','at-large').filter(e=>e.kind==='ruling').map(e=>e.date),['March 10, 1840','July 16, 1840']);
+assert(sameSeat(1842,'TN','Class 1').some(e=>e.kind==='vacancy'&&e.name==='Alfred O. P. Nicholson'));
+assert.deepEqual(sameSeat(1848,'WI','territorial delegate').map(e=>e.kind),['vacancy','special']);
+assert(sameSeat(1849,'WI','territorial delegate').some(e=>e.kind==='ruling'&&e.note.includes('124 to 62')));
+const iowaFirst=eventsOf(1848).filter(e=>e.state==='IA'&&e.chamber==='senate'&&e.kind==='delayed');
+assert.deepEqual(iowaFirst.map(e=>e.seat+' '+e.name).sort(),['Class 2 George W. Jones','Class 3 Augustus C. Dodge']);
+assert(iowaFirst.every(e=>e.date==='December 7, 1848'&&e.note.includes('38 to 19')&&e.sourceIds.includes('JOURNAL_IOWA_ROLL')&&e.sourceIds.includes('JOURNAL_IALEG')));
+assert.deepEqual(sameSeat(1849,'IL','Class 3').map(e=>e.kind),['vacancy','special']);
+assert.deepEqual(sameSeat(1856,'KS','territorial delegate').map(e=>e.kind),['vacancy','special']);
+assert(sameSeat(1856,'NM','territorial delegate').some(e=>e.kind==='contest'&&e.name==='Miguel Antonio Otero'));
+assert(sameSeat(1857,'KS','territorial delegate').some(e=>e.kind==='ruling'&&e.note.includes('96 to 87')));
 assert.deepEqual(sameSeat(1799,'NJ','Class 1').map(e=>e.kind),['ballot','ballot','special']);
 assert.deepEqual(sameSeat(1814,'OH','Class 1').map(e=>e.kind),['vacancy','ballot','ballot','special']);
 for(const [y,k,cl] of [[1816,'NC','Class 2'],[1818,'GA','Class 2']]){
