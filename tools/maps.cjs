@@ -333,7 +333,9 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
     const start=heading('special',labelSpecial+' · '+y)+links+paras([sp.scope,sp.method,...(y<=1913?[sp.senate]:[])]);
     if(!events.length)return start+paras('No events listed for this year.');
     // Keep the original annual links usable after correcting a date or a winner.
-    const earlier = y===1822 ? '<p>'+tag('event-1822-ky-house-8-james-d-breckinridge-special',
+    const earlier = y===1854 ? '<p>'+tag('event-1854-ny-house-29-davis-carpenter-special',
+      'Davis Carpenter had already taken his seat by December 5, 1853. See the '+
+      link(yearPath(1853)+'#event-1853-ny-house-29-davis-carpenter-special','1853 New York special election')+'.')+'</p>' : y===1822 ? '<p>'+tag('event-1822-ky-house-8-james-d-breckinridge-special',
       'James D. Breckinridge took his seat on January 2, 1822. See the '+
       link(yearPath(1821)+'#event-1821-ky-house-8-james-d-breckinridge-special','1821 Kentucky special election')+'.')+'</p>' : '';
     const datedLink = e=>{

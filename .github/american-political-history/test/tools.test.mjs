@@ -259,6 +259,12 @@ test('public plugin tools and transport', async t => {
       assert((await early(1835)).some(e=>e.name==='Hugh Lawson White'&&e.kind==='alignment'&&e.to==='Anti-Jacksonian'));
       assert((await early(1849)).some(e=>e.name==='Henry Hastings Sibley'&&e.kind==='ruling'));
       assert.deepEqual((await early(1856)).filter(e=>e.state==='Kansas'&&e.chamber==='house').map(e=>e.kind),['vacancy','special']);
+      const winter=await early(1850);
+      assert(winter.some(e=>e.name==='John Brisbin'&&e.to==='Democratic'&&e.note.includes('Danville')&&e.citations.some(c=>c.endsWith('/UNION_DANVILLE.html'))));
+      assert(winter.some(e=>e.name==='John Bell'&&e.to==='Whig'&&e.state==='Ohio'));
+      assert((await early(1853)).some(e=>e.name==='Davis Carpenter'&&e.date==='November 8, 1853'));
+      assert.deepEqual((await early(1857)).filter(e=>e.name==='James Harlan').map(e=>e.kind),['vacancy','special']);
+      assert((await early(1860)).some(e=>e.kind==='contest'&&e.name==='Samuel Gordon Daily'&&e.note.includes('Calhoun County')));
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));

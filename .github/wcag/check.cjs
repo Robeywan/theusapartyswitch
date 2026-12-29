@@ -258,7 +258,7 @@ assert.deepEqual(eventsOf(1839).filter(e=>e.name==='Felix Grundy').map(e=>e.date
 assert.equal(eventsOf(1874).find(e=>e.name==='Samuel M. Fite').date,'December 31, 1874');
 assert.equal(eventsOf(1883).find(e=>e.name==='Joseph Wheeler').date,'January 3, 1883');
 assert.equal(eventsOf(1896).find(e=>e.name==='J. William Stokes').date,'November 3, 1896');
-assert.deepEqual(eventsOf(1860).filter(e=>e.state==='MO'&&e.seat==='1').map(e=>e.kind),['contest','special']);
+assert.deepEqual(eventsOf(1860).filter(e=>e.state==='MO'&&e.seat==='1').map(e=>e.kind),['contest','vacancy','special']);
 assert.equal(eventsOf(1873).filter(e=>e.kind==='alignment'&&e.to==='Liberal Republican').length,5);
 assert.equal(eventsOf(1898).filter(e=>e.chamber==='senate'&&['MS','SC','TN'].includes(e.state)&&e.interim?.length===1).length,3);
 const allEvents=specialYears.flatMap(r=>r.events);
@@ -310,7 +310,7 @@ assert(files.get('/atlas/years/1822.html').includes('id="event-1822-ky-house-8-j
 assert.equal(eventsOf(1850).find(e=>e.name==='Robert B. Rhett').interim.length,2);
 assert.equal(eventsOf(1855).filter(e=>e.name==='Henry Wilson').length,2);
 assert.equal(eventsOf(1856).find(e=>e.name==='Hannibal Hamlin'&&e.kind==='switch').date,'June 12, 1856');
-assert.equal(eventsOf(1857).find(e=>e.name==='James Harlan').kind,'special');
+assert.deepEqual(eventsOf(1857).filter(e=>e.name==='James Harlan').map(e=>e.kind),['vacancy','special']);
 assert.deepEqual(eventsOf(1861).filter(e=>e.chamber==='senate'&&e.state==='VA').map(e=>[e.seat,e.kind,e.name]),[
   ['Class 1','special','Waitman T. Willey'],['Class 2','special','John S. Carlile'],
   ['Class 1','expulsion','James M. Mason'],['Class 2','expulsion','Robert M. T. Hunter']
@@ -349,7 +349,24 @@ assert.equal(sameSeat(1833,'LA','Class 3').find(e=>e.kind==='special').date,'Dec
 assert(eventsOf(1833).some(e=>e.name==='John Quincy Adams'&&e.kind==='alignment'&&e.to==='Anti-Masonic'));
 assert(sameSeat(1835,'IL','Class 3').some(e=>e.note.includes('twelfth ballot')));
 assert(allEvents.filter(e=>e.year>=1816&&e.year<=1835&&e.kind==='vacancy'&&e.chamber==='senate').length>=78);
-assert(eventIds.size>=3065&&portraitsSpecial.size>=357);
+assert(eventIds.size>=3274&&portraitsSpecial.size>=400);
+assert.deepEqual(sameSeat(1841,'VA','13').map(e=>e.kind),['dispute','special']);
+assert.equal(sameSeat(1844,'OH','21').find(e=>e.kind==='special').to,'Whig');
+assert.deepEqual(sameSeat(1850,'NH','3').map(e=>e.kind),['vacancy','special','ruling']);
+assert(sameSeat(1850,'PA','11').some(e=>e.kind==='special'&&e.to==='Democratic'&&e.sourceIds.includes('UNION_DANVILLE')&&e.note.includes('363')));
+assert(sameSeat(1850,'OH','6').some(e=>e.kind==='special'&&e.to==='Whig'&&e.date==='December 23, 1850'));
+assert(sameSeat(1852,'KY','Class 3').some(e=>e.kind==='ruling'&&e.date==='December 20, 1852'));
+assert(sameSeat(1853,'NY','29').some(e=>e.date==='November 8, 1853'&&e.name==='Davis Carpenter'));
+assert(files.get('/atlas/years/1854.html').includes('id="event-1854-ny-house-29-davis-carpenter-special"'));
+assert(files.get('/atlas/years/1854.html').includes('/atlas/years/1853.html#event-1853-ny-house-29-davis-carpenter-special'));
+assert(!eventsOf(1854).some(e=>e.name==='Davis Carpenter'));
+assert(sameSeat(1855,'OH','20').some(e=>e.to==='Opposition'&&e.from==='Free Soil'&&e.kind==='alignment'));
+assert(sameSeat(1856,'IL','8').some(e=>e.kind==='vacancy'&&e.note.includes('135 to 5')));
+assert(sameSeat(1857,'IA','Class 3').some(e=>e.kind==='vacancy'&&e.note.includes('28 to 18')));
+for(const y of [1858,1859])assert.equal(eventsOf(y).filter(e=>e.kind==='ruling'&&e.state==='IN'&&e.chamber==='senate').length,2);
+assert(sameSeat(1859,'SD','territorial delegate').some(e=>e.kind==='dispute'&&e.name==='Jefferson P. Kidder'));
+assert(sameSeat(1860,'NE','territorial delegate').some(e=>e.kind==='contest'&&e.sourceIds.includes('UNION_ABSTRACT')&&e.name==='Samuel Gordon Daily'));
+assert(allEvents.filter(e=>e.kind==='vacancy'&&e.chamber==='senate'&&e.year>=1851&&e.year<=1859).length>=27);
 assert(allEvents.filter(e=>e.kind==='vacancy'&&e.chamber==='senate'&&e.year>=1836&&e.year<=1850).length>=70);
 assert(sameSeat(1835,'TN','Class 2').some(e=>e.name==='Hugh Lawson White'&&e.kind==='alignment'&&e.to==='Anti-Jacksonian'));
 assert.equal(sameSeat(1836,'MS','at-large').find(e=>e.kind==='special').from,'Anti-Jacksonian');

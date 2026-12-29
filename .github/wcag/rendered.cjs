@@ -248,6 +248,10 @@ const reading = [
   ['years/1848','#event-1848-ia-senate-class-3-augustus-c-dodge-delayed'],
   ['years/1849','#event-1849-wi-house-territorial-delegate-henry-hastings-sibley-ruling-january-15-1849'],
   ['years/1856','#event-1856-ks-house-territorial-delegate-john-wilkins-whitfield-special'],
+  ['years/1850','#event-1850-pa-house-11-john-brisbin-special'],
+  ['years/1854','#event-1854-ny-house-29-davis-carpenter-special'],
+  ['years/1857','#event-1857-ia-senate-class-3-james-harlan-vacancy'],
+  ['years/1860','#event-1860-ne-house-territorial-delegate-samuel-gordon-daily-contest'],
   ['years/1791','#event-1791-ma-house-8-george-thacher-delayed'],
   ['years/1793','#event-1793-pa-senate-class-1-albert-gallatin-delayed'],
   ['years/1798','#special'], ['years/1809','#event-1809-ma-house-7-william-baylies-revote'],
@@ -643,9 +647,10 @@ async function exercise(page, name, label) {
       await layout(page,label+' Maine event and portrait',true);
       await audit(page,label+' Maine event and portrait');
       await press(page,'#reset-state');
-      assert.equal(await page.locator(localArt).count(),9);
+      assert.equal(await page.locator(localArt).count(),11);
       assert.match(await page.locator(localArt).nth(3).getAttribute('alt'),/Charles Sumner/);
-      assert.match(await page.locator(localArt).last().getAttribute('alt'),/Allen and to Archer/);
+      assert.match(await page.locator(localArt).nth(8).getAttribute('alt'),/Allen and to Archer/);
+      assert.match(await page.locator(localArt).last().getAttribute('alt'),/Trumbull/);
       await checkArchiveImages(page,localArt);
       await page.selectOption('#midterm-year','1873');
       assert.match(await page.innerText('#map-results-table'),/Fenton.*Liberal Republican/);
@@ -712,6 +717,12 @@ async function exercise(page, name, label) {
         ['1848','house','WI','Special election',['Henry Hastings Sibley','John Hubbard Tweedy','St. Croix']],
         ['1848','senate','IA','Delayed election',['George W. Jones','Augustus C. Dodge','38 to 19']],
         ['1856','house','KS','Special election',['John Wilkins Whitfield','Reeder','110 to 92']],
+        ['1850','house','NH','Special election',['Morrison','Perkins','247']],
+        ['1850','house','PA','Special election',['Brisbin','Danville','363']],
+        ['1852','senate','KY','Seat decision',['Dixon','Meriwether','December 20, 1852']],
+        ['1857','senate','IA','Special election',['Harlan','28 to 18','January 29']],
+        ['1859','house','NE','Seat decision',['Ferguson','Chapman','99 to 93']],
+        ['1860','house','NE','Contested seat',['Daily','Estabrook','Calhoun County']],
         ['1798','house','MD','Special election',['Joshua Seney','William Hindman','Joseph Hopper Nicholson']],
         ['1817','house','MO','Special election',['John Scott','Rufus Easton','2,406','2,014']],
         ['1826','house','MI','Seat decision',['Austin Eli Wing','Sault Ste. Marie']],
@@ -1374,7 +1385,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 50);
+    const expected = 2 * (interactive.length + reading.length + 56);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));
