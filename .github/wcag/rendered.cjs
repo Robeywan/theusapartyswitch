@@ -252,6 +252,12 @@ const reading = [
   ['years/1854','#event-1854-ny-house-29-davis-carpenter-special'],
   ['years/1857','#event-1857-ia-senate-class-3-james-harlan-vacancy'],
   ['years/1860','#event-1860-ne-house-territorial-delegate-samuel-gordon-daily-contest'],
+  ['years/1864','#event-1864-sd-house-territorial-delegate-john-blair-smith-todd-contest'],
+  ['years/1867','#event-1867-ks-senate-class-2-edmund-g-ross-special'],
+  ['years/1870','#event-1870-ms-senate-class-2-hiram-r-revels-delayed'],
+  ['years/1870','#event-1870-sc-house-1-joseph-rainey-special'],
+  ['years/1873','#event-1873-or-house-at-large-james-w-nesmith-special'],
+  ['years/1877','#event-1877-la-senate-class-3-james-b-eustis-ruling-december-10-1877'],
   ['years/1791','#event-1791-ma-house-8-george-thacher-delayed'],
   ['years/1793','#event-1793-pa-senate-class-1-albert-gallatin-delayed'],
   ['years/1798','#special'], ['years/1809','#event-1809-ma-house-7-william-baylies-revote'],
@@ -723,6 +729,12 @@ async function exercise(page, name, label) {
         ['1857','senate','IA','Special election',['Harlan','28 to 18','January 29']],
         ['1859','house','NE','Seat decision',['Ferguson','Chapman','99 to 93']],
         ['1860','house','NE','Contested seat',['Daily','Estabrook','Calhoun County']],
+        ['1864','house','SD','Contested seat',['William Jayne','Todd','64 to 31']],
+        ['1867','senate','KS','Special election',['Edmund G. Ross','68 votes']],
+        ['1870','house','SC','Special election',['Whittemore','Joseph Rainey','130 votes to 76']],
+        ['1870','senate','MS','Seat decision',['Hiram R. Revels','Adelbert Ames','48 to 8']],
+        ['1873','house','OR','Special election',['James W. Nesmith','October 13']],
+        ['1877','senate','LA','Seat decision',['William P. Kellogg','James B. Eustis']],
         ['1798','house','MD','Special election',['Joshua Seney','William Hindman','Joseph Hopper Nicholson']],
         ['1817','house','MO','Special election',['John Scott','Rufus Easton','2,406','2,014']],
         ['1826','house','MI','Seat decision',['Austin Eli Wing','Sault Ste. Marie']],
@@ -1385,7 +1397,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 56);
+    const expected = 2 * (interactive.length + reading.length + 62);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

@@ -349,7 +349,24 @@ assert.equal(sameSeat(1833,'LA','Class 3').find(e=>e.kind==='special').date,'Dec
 assert(eventsOf(1833).some(e=>e.name==='John Quincy Adams'&&e.kind==='alignment'&&e.to==='Anti-Masonic'));
 assert(sameSeat(1835,'IL','Class 3').some(e=>e.note.includes('twelfth ballot')));
 assert(allEvents.filter(e=>e.year>=1816&&e.year<=1835&&e.kind==='vacancy'&&e.chamber==='senate').length>=78);
-assert(eventIds.size>=3274&&portraitsSpecial.size>=400);
+assert(eventIds.size>=3488&&portraitsSpecial.size>=447);
+assert.deepEqual(sameSeat(1870,'SC','1').map(e=>[e.name,e.kind]),[
+  ['Benjamin F. Whittemore','vacancy'],['Benjamin F. Whittemore','special'],
+  ['Benjamin F. Whittemore','ruling'],['Joseph Rainey','special']
+]);
+assert.deepEqual(sameSeat(1870,'MS','Class 2').map(e=>[e.date,e.kind]),[['January 20, 1870','delayed'],['February 25, 1870','ruling']]);
+assert(sameSeat(1864,'SD','territorial delegate').some(e=>e.kind==='contest'&&e.before==='William Jayne'&&e.note.includes('64 to 31')));
+assert(sameSeat(1869,'NM','territorial delegate').some(e=>e.name==='José Francisco Chaves'&&e.kind==='contest'));
+assert(sameSeat(1867,'KS','Class 2').some(e=>e.sourceIds.includes('REBUILD_ROSS')&&e.note.includes('68 votes')));
+assert.deepEqual(sameSeat(1866,'NJ','Class 2').map(e=>e.kind),['vacancy','special']);
+assert.deepEqual(eventsOf(1873).filter(e=>e.state==='OR'&&e.chamber==='house').map(e=>[e.kind,e.seat,e.date]),[['vacancy','at-large','July 2, 1873'],['special','at-large','October 13, 1873']]);
+assert(files.get('/atlas/years/1873.html').includes('id="event-1873-or-house-at-large-james-w-nesmith-special"'));
+assert(sameSeat(1877,'LA','Class 3').some(e=>e.name==='James B. Eustis'&&e.date==='December 10, 1877'));
+assert(sameSeat(1867,'MD','3').some(e=>e.kind==='alignment'&&e.to==='Conservative'));
+for(const state of ['AL','AR','FL','GA','LA','MS','NC','SC','TN','TX','VA']){
+  const seats=[1866,1868,1870,1871].flatMap(eventsOf).filter(e=>e.state===state&&e.chamber==='senate'&&['delayed','ruling'].includes(e.kind));
+  assert(new Set(seats.map(e=>e.seat)).size>=2,state+' returning delegation');
+}
 assert.deepEqual(sameSeat(1841,'VA','13').map(e=>e.kind),['dispute','special']);
 assert.equal(sameSeat(1844,'OH','21').find(e=>e.kind==='special').to,'Whig');
 assert.deepEqual(sameSeat(1850,'NH','3').map(e=>e.kind),['vacancy','special','ruling']);
