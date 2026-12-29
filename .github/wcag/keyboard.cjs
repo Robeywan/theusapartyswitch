@@ -170,13 +170,24 @@ function setYear(value) { get('#year-range').oninput({target: {value}}); }
 function hasTable(path) {
   assert(get('#map-tables').innerHTML.includes('href="/atlas/' + path + '.html"'), 'Missing table for ' + path);
 }
+// Flag missing values, including whitespace-only cells, without matching
+// ordinary historical vocabulary such as "nullify federal tariffs" in 1831.
+function missingTableValue(html) {
+  return /\b(?:undefined|null)\b|<td\b[^>]*>(?:\s|&nbsp;|&#160;)*<\/td>/i.test(html);
+}
+for (const sample of ['<td></td>', '<td class="value"> &nbsp; </td>', '<td>null</td>', '<td>Party: undefined</td>']) {
+  assert(missingTableValue(sample), 'Undetected missing table value: ' + sample);
+}
+assert(!missingTableValue('<td>Movement to nullify federal tariffs</td>'));
 function tableRows() {
   const table = get('#map-results-table').innerHTML;
   assert.match(table, /<caption>[^<]+<\/caption>/);
   assert.match(table, /<th scope="col">State or district<\/th>/);
   const rows = table.match(/<tr><th scope="row">.*?<\/tr>/g) || [];
   assert.equal(rows.length, 51, 'Each map needs a text result for every state and DC');
-  assert(!/undefined|null|<td><\/td>/.test(table), 'Missing map table value');
+  assert(!missingTableValue(table), 'Missing map table value');
+  const values = (table.match(/<th scope="col">/g) || []).length - 1;
+  for (const row of rows) assert.equal((row.match(/<td\b/g) || []).length, values, 'Missing state result column');
   return rows;
 }
 

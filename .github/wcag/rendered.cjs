@@ -243,6 +243,10 @@ const reading = [
   ['years/1794', '#special'], ['years/1814', '#event-1814-ny-house-15-isaac-williams-jr-contest'],
   ['years/1837', '#special'], ['years/1873', '#special'], ['years/1882', '#special'],
   ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
+  ['years/1791','#special'], ['years/1820','#special'], ['years/1851','#special'],
+  ['years/1868','#event-1868-la-house-2-john-willis-menard-dispute'], ['years/1869','#special'],
+  ['years/1903','#special'], ['years/1926','#special'], ['states/LA','#special'], ['states/DE','#special'],
+  ['sources/GAP_TUFTS_SX61DN07B','main h1'],
   ['years/1974', '#special'], ['years/2001', '#special'], ['states/VT', '#special'],
   ['sources/SP_FEC', 'main h1'],
   ['years/1816', '#event-1816-va-house-23-john-tyler-special'], ['years/1822', '#event-1822-ky-house-8-james-d-breckinridge-special'],
@@ -642,6 +646,29 @@ async function exercise(page, name, label) {
       await checkArchiveImages(page,localArt);
       await layout(page,label+' House contest and record',true);
       await audit(page,label+' House contest and record');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-year','1868');
+      assert.match(await page.innerText('#map-results-table'),/Claimant: John Willis Menard.*Seat left open/);
+      assert.match(await page.getAttribute('#us-map [data-state="LA"]','aria-label'),/Disputed election.*Menard/);
+      await page.selectOption('#map-state-select','LA');
+      assert.match(await page.innerText('#story-content'),/Caleb Hunt/);
+      assert(await page.locator(localArt+'[alt*="Menard"]').count());
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' disputed return',true);
+      await audit(page,label+' disputed return');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-chamber','senate');
+      await page.selectOption('#midterm-year','1851');
+      assert.match(await page.innerText('#map-results-table'),/Delayed election.*Charles Sumner/);
+      await page.selectOption('#map-state-select','MA');
+      assert.match(await page.innerText('#story-content'),/Free Soilers/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' delayed Senate election',true);
+      await audit(page,label+' delayed Senate election');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-chamber','house');
+      await page.selectOption('#midterm-year','1814');
+      await page.selectOption('#map-state-select','NY');
       await press(page,'#reset-state');
       await press(page,'#map-results > summary');
       await page.selectOption('#midterm-chamber','house');
@@ -1275,7 +1302,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 28);
+    const expected = 2 * (interactive.length + reading.length + 30);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

@@ -8,11 +8,12 @@
   const stops = Array.from({length:2026-1789+1},(_,i)=>1789+i);
   const empty = 'No entry in this selection';
   const scope = 'Selected events by calendar year. A blank state means no entry here. Coverage varies, especially in the nineteenth century.';
-  const method = 'A special election fills part of an existing term. It can share a ballot with a regular election. Read from the earlier member through any recorded appointments to the winner. A contested seat marks when the House seated a challenger after reviewing an earlier vote. A party switch follows one member without a new vote. A party alignment marks a change in the Senate’s historical classification. Its year can differ from a public announcement or a caucus decision. These entries can overlap the regular returns and should not be added to the seat totals.';
+  const method = 'A special election fills an unexpired term. A delayed election fills a Senate term that began before a choice was made. A contested seat marks when Congress seated a challenger. A disputed election records a claim that left the seat open. The return and ruling can appear in different years. A party switch follows a member who changed parties. A party alignment tracks how historians group senators by Congress. These events can overlap regular returns. Count each seat only once.';
   const senate = 'Before direct elections, state legislatures usually chose senators. A Senate class identifies the term, even when the people holding that seat change.';
-  const labels = {special:'Special election',switch:'Party switch',contest:'Contested seat',alignment:'Party alignment',succession:'Statutory succession'};
+  const labels = {special:'Special election',delayed:'Delayed election',dispute:'Disputed election',switch:'Party switch',contest:'Contested seat',alignment:'Party alignment',succession:'Statutory succession'};
   const marks = {
     special:['Special election','#256477','E'], switch:['Party switch','#794280','S'],
+    delayed:['Delayed election','#385b79','L'], dispute:['Disputed election','#784415','D'],
     contest:['Contested seat','#833941','C'], alignment:['Party alignment','#285937','A'],
     succession:['Statutory succession','#86501f','R'], multiple:['Multiple events','#253e62','+'],
     empty:[empty,'#deddd5','·']
@@ -27,10 +28,11 @@
   const seat = e => (e.chamber==='senate'?'Senate · ':'House · '+(/^\d+$/.test(e.seat)?'District ':''))+e.seat;
   const before = e => e.before ? e.before+(e.from?' ('+e.from+')':'') : 'Earlier member not listed';
   function account(e){
-    const first = e.kind==='alignment'?e.name+' · '+e.from+' → '+e.to+'.':
+    const first = e.kind==='dispute'?before(e)+'. Claimant: '+e.name+' ('+e.to+'). Seat left open.':
+      e.kind==='alignment'?e.name+' · '+e.from+' → '+e.to+'.':
       e.kind==='switch'?e.name+' changed from '+e.from+' to '+e.to+'.':
       [before(e),...(e.interim||[]).map(n=>'Appointed: '+n),
-        (e.kind==='special'?'Elected: ':e.kind==='contest'?'Seated after challenge: ':'Successor: ')+e.name+' ('+e.to+')'].join(' → ')+'.';
+        (e.kind==='special'||e.kind==='delayed'?'Elected: ':e.kind==='contest'?'Seated after challenge: ':'Successor: ')+e.name+' ('+e.to+')'].join(' → ')+'.';
     return first+(e.note?' '+e.note:'');
   }
   function count(events) {
