@@ -218,11 +218,31 @@ for(const row of specialYears){
   }
 }
 const eventsOf=y=>specialYears.find(r=>r.year===y).events;
+assert.equal(eventsOf(1804).find(e=>e.name==='Gurdon S. Mumford').before,'Daniel D. Tompkins');
+const tyler=eventsOf(1816).find(e=>e.name==='John Tyler');
+assert(tyler.before==='John Clopton'&&tyler.sourceIds.includes('EAR_NNV_65123')&&tyler.sourceIds.includes('EAR_CONG_91'));
+assert.equal(eventsOf(1821).find(e=>e.name==='James D. Breckinridge').date,'November 21, 1821');
+assert(!eventsOf(1822).some(e=>e.name==='James D. Breckinridge'));
+assert(files.get('/atlas/years/1822.html').includes('id="event-1822-ky-house-8-james-d-breckinridge-special"'));
+assert.equal(eventsOf(1850).find(e=>e.name==='Robert B. Rhett').interim.length,2);
+assert.equal(eventsOf(1855).filter(e=>e.name==='Henry Wilson').length,2);
+assert.equal(eventsOf(1856).find(e=>e.name==='Hannibal Hamlin'&&e.kind==='switch').date,'June 12, 1856');
+assert.equal(eventsOf(1857).find(e=>e.name==='James Harlan').kind,'special');
+assert.deepEqual(eventsOf(1861).filter(e=>e.chamber==='senate'&&e.state==='VA').map(e=>e.seat).sort(),['Class 1','Class 2']);
+assert.equal(eventsOf(1870).find(e=>e.name==='Joseph Rainey').date,'November 8, 1870');
+assert.equal(eventsOf(1904).filter(e=>e.state==='SC'&&e.seat==='2').length,1);
+assert.equal(eventsOf(1904).find(e=>e.state==='SC'&&e.seat==='2').name,'Theodore G. Croft');
+assert(files.get('/atlas/years/1904.html').includes('id="event-1904-sc-house-2-james-o-patterson-special"'));
+for (const row of specialYears) for (const pic of row.images) {
+  assert(pic.states.length&&pic.states.every(code=>row.events.some(e=>e.state===code)),pic.src);
+}
+assert(specialYears.filter(t=>t.year<=1913&&t.images.length).length>=50);
+assert([...sources.keys()].filter(s=>s.startsWith('EAR_NNV_')).length>=310);
 assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
 assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
 assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
 assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
-assert(eventIds.size>=1700&&portraitsSpecial.size>=35);
+assert(eventIds.size>=1965&&portraitsSpecial.size>=100);
 console.log('Verified '+eventIds.size+' congressional events and '+portraitsSpecial.size+' credited images across '+specialYears.length+' years.');
 const ranges = JSON.parse(files.get('/atlas/data/elections.json'));
 const contests = ranges.flatMap(r=>JSON.parse(files.get(r.path)).elections);

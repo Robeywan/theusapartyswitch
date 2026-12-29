@@ -242,6 +242,10 @@ const reading = [
   ['years/1964', '#allocation-table'],
   ['years/1974', '#special'], ['years/2001', '#special'], ['states/VT', '#special'],
   ['sources/SP_FEC', 'main h1'],
+  ['years/1816', '#event-1816-va-house-23-john-tyler-special'], ['years/1822', '#event-1822-ky-house-8-james-d-breckinridge-special'],
+  ['years/1856', '#special'], ['years/1861', '#special'], ['years/1870', '#special'],
+  ['years/1904', '#event-1904-sc-house-2-theodore-g-croft-special'], ['states/VA', '#special'],
+  ['sources/EAR_NNV_65123', 'main h1'], ['sources/EAR_CONG_174','main h1'], ['sources/EAR_MAINE_HAMLIN','main h1'],
   ['years/2026', '#allocation-table'],
   ['states/CA', 'main table caption'],
   ['years/evolution', 'main table caption'],
@@ -604,6 +608,22 @@ async function exercise(page, name, label) {
       await checkArchiveImages(page,'.election-plates img');
       await layout(page,label+' events Senate',true);
       await audit(page,label+' events Senate');
+      await page.selectOption('#midterm-year','1856');
+      assert.match(await page.innerText('#map-results-table'),/Hannibal Hamlin changed from Democratic to Republican/);
+      assert.match(await page.getAttribute('#us-map [data-state="ME"]','aria-label'),/Hamlin/);
+      await checkArchiveImages(page,'.election-plates img');
+      await layout(page,label+' early party changes',true);
+      await audit(page,label+' early party changes');
+      await page.selectOption('#map-state-select','ME');
+      const localArt = '#story-content .election-plates img';
+      assert.equal(await page.locator(localArt).count(),1);
+      assert.match(await page.getAttribute(localArt,'alt'),/Hannibal Hamlin/);
+      assert.match(await page.innerText('#story-content figcaption'),/Julian Vannerson/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' Maine event and portrait',true);
+      await audit(page,label+' Maine event and portrait');
+      await press(page,'#reset-state');
+      assert.equal(await page.locator(localArt).count(),3);
       await press(page,'#map-results > summary');
       await page.selectOption('#midterm-chamber','house');
       await page.selectOption('#midterm-year','2024');
@@ -1236,7 +1256,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 24);
+    const expected = 2 * (interactive.length + reading.length + 26);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

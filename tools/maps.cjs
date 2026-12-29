@@ -332,10 +332,19 @@ module.exports = function ({ A, C:companion, U, F, G, page, data, h, link, paras
       link('/#y='+y+'&mode=special&chamber=senate','Interactive Senate events'),link(path,'Download the event records (JSON)'));
     const start=heading('special',labelSpecial+' · '+y)+links+paras([sp.scope,sp.method,...(y<=1913?[sp.senate]:[])]);
     if(!events.length)return start+paras('No events listed for this year.');
-    return start+compare.figures(images,h)+citations(images.map(p=>p.sourceId),'the illustrations')
+    // Keep the original annual links usable after correcting a date or a winner.
+    const earlier = y===1822 ? '<p>'+tag('event-1822-ky-house-8-james-d-breckinridge-special',
+      'James D. Breckinridge took his seat on January 2, 1822. See the '+
+      link(yearPath(1821)+'#event-1821-ky-house-8-james-d-breckinridge-special','1821 Kentucky special election')+'.')+'</p>' : '';
+    const datedLink = e=>{
+      const date = tag(e.id,link(sp.path(e),e.date,sp.title(e)));
+      return e.id==='event-1904-sc-house-2-theodore-g-croft-special'
+        ? tag('event-1904-sc-house-2-james-o-patterson-special',date) : date;
+    };
+    return start+earlier+compare.figures(images,h)+citations(images.map(p=>p.sourceId),'the illustrations')
       +table('Selected events in '+y+' · '+sp.count(events),
       ['When and where','Seat and event','What happened','Sources'],events.map(e=>[
-        tag(e.id,link(sp.path(e),e.date,sp.title(e)))+'<br>'+link(statePath(e.state)+'#special',A.geometry.states.find(s=>s.id===e.state).name),
+        datedLink(e)+'<br>'+link(statePath(e.state)+'#special',A.geometry.states.find(s=>s.id===e.state).name),
         h(sp.seat(e))+'<br>'+h(sp.labels[e.kind]),h(sp.account(e)),refs(e.sourceIds)
       ]));
   }

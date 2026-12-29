@@ -263,17 +263,20 @@ function specialKey(){
 }
 function specialStory(out,k){
   const y=model.year, events=special.list(y,null,k);
+  const pictures=special.years[y].images.filter(p=>!k||p.states?.includes(k));
+  const gallery=pictures.length?comparisons.figures(pictures,esc):'';
   const first=model.chamber, second=first==='house'?'senate':'house';
   const place=k?stateMap.get(k).name:'Congress';
   if(k)$('#state-context').textContent=y+' · SPECIAL ELECTIONS AND PARTY CHANGES';
   out.innerHTML='<p class="eyebrow">'+y+' · '+esc(place)+'</p><h2>Special elections and party changes</h2>'+
-    '<p>'+esc(special.method)+'</p>'+(!k?comparisons.figures(special.years[y].images,esc):'')+
+    '<p>'+esc(special.method)+'</p>'+(!k?gallery:'')+
     [first,second].map(ch=>{
       const items=events.filter(e=>e.chamber===ch);
       return '<h3 class="section-label">'+(ch==='house'?'House':'Senate')+' · '+esc(special.count(items))+'</h3>'+
         (ch==='senate'&&items.length&&y<=1913?'<p>'+esc(special.senate)+'</p>':'')+
         items.map(e=>'<p><b><a href="'+special.path(e)+'">'+esc(special.title(e))+'</a></b><br>'+esc(special.account(e))+'</p>').join('');
     }).join('')+
+    (k?gallery:'')+
     '<p>'+esc(special.scope)+' <a href="'+midtermPath(y)+'">'+y+' records and sources</a></p>'+
     (k?'<p><a href="/atlas/states/'+k+'.html#special">More events in '+esc(place)+'</a></p>':'')+
     (events.length?'<button class="text-button" data-show-evidence>See event sources →</button>':'');

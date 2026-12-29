@@ -209,6 +209,14 @@ test('public plugin tools and transport', async t => {
       const current = await call('fetch',{id:'year:2026'});
       assert.match(current.text,/Pam Bondi.*Todd Blanche/);
       assert.match(current.text,/JD Vance \(Republican\)/);
+      const tyler = (await call('fetch',{id:'year:1816'})).metadata.congressionalEvents.find(e=>e.name==='John Tyler');
+      assert.equal(tyler.before,'John Clopton');
+      assert(tyler.citations.includes(atlas+'atlas/sources/EAR_NNV_65123.html'));
+      const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
+      assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
+      assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));
+      const wartime = (await call('fetch',{id:'year:1861'})).metadata.congressionalEvents;
+      assert.equal(wartime.filter(e=>e.state==='Virginia' && e.chamber==='senate').length,2);
       const kiley = current.metadata.congressionalEvents.find(e=>e.name==='Kevin Kiley');
       assert(kiley.kind==='switch' && kiley.from==='Republican' && kiley.to==='Independent');
       assert(kiley.url.startsWith(atlas+'atlas/years/2026.html#event-'));
