@@ -26,6 +26,10 @@ module.exports = async function appTest(browser, origin, width, audit, layout) {
     assert.deepEqual(manifest.errors.filter(e=>e.critical),[]);
     const app = JSON.parse(manifest.data);
     assert.equal(app.name,'American Political History');
+    assert.equal(app.short_name,app.name);
+    for (const key of ['apple-mobile-web-app-title','application-name']) {
+      assert.equal(await page.locator('meta[name="'+key+'"]').getAttribute('content'),app.name);
+    }
     assert.equal(app.display,'standalone');
     for (const key of ['id','start_url','scope']) assert.equal(app[key],'/');
     assert.deepEqual(app.shortcuts.map(item=>item.url),[directory,'/atlas/parties/index.html','/offline.html']);

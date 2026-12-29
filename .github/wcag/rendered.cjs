@@ -243,6 +243,8 @@ const reading = [
   ['years/1794', '#special'], ['years/1814', '#event-1814-ny-house-15-isaac-williams-jr-contest'],
   ['years/1837', '#special'], ['years/1873', '#special'], ['years/1882', '#special'],
   ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
+  ['years/1792','#special'], ['years/1801','#event-1801-ma-house-12-orchard-cook-ballot-september-25-1801'],
+  ['years/1804','#special'], ['years/1823','#special'], ['years/1842','#special'], ['years/1850','#special'],
   ['years/1791','#special'], ['years/1820','#special'], ['years/1851','#special'],
   ['years/1868','#event-1868-la-house-2-john-willis-menard-dispute'], ['years/1869','#special'],
   ['years/1903','#special'], ['years/1926','#special'], ['states/LA','#special'], ['states/DE','#special'],
@@ -665,6 +667,31 @@ async function exercise(page, name, label) {
       await checkArchiveImages(page,localArt);
       await layout(page,label+' delayed Senate election',true);
       await audit(page,label+' delayed Senate election');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-year','1850');
+      await page.selectOption('#map-state-select','SC');
+      assert.match(await page.innerText('#story-content'),/Elmore/);
+      assert.match(await page.innerText('#story-content'),/Robert W. Barnwell/);
+      assert.match(await page.innerText('#map-results-table'),/Interim appointment/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' interim appointments',true);
+      await audit(page,label+' interim appointments');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-chamber','house');
+      await page.selectOption('#midterm-year','1801');
+      await page.selectOption('#map-state-select','MA');
+      assert.match(await page.innerText('#story-content'),/Ballot leader · Orchard Cook/);
+      assert.match(await page.innerText('#map-results-table'),/Inconclusive ballot/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' repeat ballots',true);
+      await audit(page,label+' repeat ballots');
+      await press(page,'#reset-state');
+      await page.selectOption('#midterm-year','1842');
+      await page.selectOption('#map-state-select','OH');
+      assert.match(await page.innerText('#story-content'),/Seat vacated/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' return after censure',true);
+      await audit(page,label+' return after censure');
       await press(page,'#reset-state');
       await page.selectOption('#midterm-chamber','house');
       await page.selectOption('#midterm-year','1814');
@@ -1302,7 +1329,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 30);
+    const expected = 2 * (interactive.length + reading.length + 33);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

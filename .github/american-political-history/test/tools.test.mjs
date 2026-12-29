@@ -225,6 +225,14 @@ test('public plugin tools and transport', async t => {
       const mass = (await call('fetch',{id:'year:1851'})).metadata.congressionalEvents.filter(e=>e.state==='Massachusetts'&&e.chamber==='senate');
       assert(mass.some(e=>e.name==='Charles Sumner'&&e.to==='Free Soil'&&e.kind==='delayed'));
       assert(mass.some(e=>e.name==='Robert Rantoul Jr.'&&e.kind==='special'));
+      const cook = (await call('fetch',{id:'year:1801'})).metadata.congressionalEvents.filter(e=>e.name==='Orchard Cook');
+      assert.equal(cook.length,2);
+      assert(cook.every(e=>e.kind==='ballot'&&e.citations.length>=3));
+      const carolina = (await call('fetch',{id:'year:1850'})).metadata.congressionalEvents.filter(e=>e.state==='South Carolina'&&e.chamber==='senate');
+      assert.deepEqual(carolina.map(e=>e.kind),['appointment','appointment','special']);
+      assert(carolina.every(e=>e.citations.length>=3));
+      const giddings = (await call('fetch',{id:'year:1842'})).metadata.congressionalEvents.filter(e=>e.name==='Joshua Reed Giddings');
+      assert.deepEqual(giddings.map(e=>e.kind),['vacancy','special']);
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));

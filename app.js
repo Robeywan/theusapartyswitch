@@ -283,7 +283,7 @@ function specialStory(out,k){
 }
 function downloadSpecial(){
   const {year:y,chamber}=model;
-  const rows=[['Date','State','Seat','Event','Earlier member','Earlier affiliation','Appointments','Member or claimant','Affiliation','Notes','Record','Sources']];
+  const rows=[['Date','State','Seat','Event','Earlier member','Earlier affiliation','Interim appointees','Member, claimant or ballot leader','Affiliation or seat status','Notes','Record','Sources']];
   for(const e of special.list(y,chamber)){
     rows.push([e.date,stateMap.get(e.state).name,special.seat(e),special.labels[e.kind],e.before||'',e.from||'',
       (e.interim||[]).join(' | '),e.name,e.to,e.note||'','https://americanpoliticalhistory.com'+special.path(e),e.sourceIds.map(id=>sourceMap.get(id).url).join(' | ')]);
