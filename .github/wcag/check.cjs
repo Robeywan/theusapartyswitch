@@ -272,7 +272,7 @@ assert(allEvents.filter(e=>e.kind==='ballot').length>=20);
 assert(eventsOf(1822).some(e=>e.name==='Ethan Allen Brown'&&e.sourceIds.length>=10&&e.note.includes('51 to 50')));
 const sameSeat=(y,state,seat)=>eventsOf(y).filter(e=>e.state===state&&e.seat===seat);
 assert.deepEqual([1801,1802].flatMap(y=>sameSeat(y,'MA','12')).map(e=>[e.kind,e.name]),[
- ['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Martin Kinsley'],['special','Samuel Thatcher']]);
+ ['vacancy','Silas Lee'],['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Martin Kinsley'],['special','Samuel Thatcher']]);
 for(const [seat,first,second] of [['Class 1','William B. Giles','Andrew Moore'],['Class 2','Andrew Moore','William B. Giles']]){
   assert.deepEqual(sameSeat(1804,'VA',seat).map(e=>[e.kind,e.name]),[
     ['vacancy',seat==='Class 1'?'Abraham B. Venable':'Wilson C. Nicholas'],['appointment',first],['special',second]]);
@@ -328,11 +328,32 @@ assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
 assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
 assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
 assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
-assert(eventIds.size>=2721&&portraitsSpecial.size>=264);
+assert.equal(sameSeat(1798,'MD','7').find(e=>e.kind==='special').before,'Joshua Seney');
+assert.deepEqual(sameSeat(1798,'MD','7').map(e=>[e.name,e.kind]),[['Joshua Seney','vacancy'],['Joseph Hopper Nicholson','special']]);
+const territorial=specialYears.filter(r=>r.year<1836).flatMap(r=>r.events.filter(e=>e.seat==='territorial delegate'));
+for(const [year,state,person] of [[1800,'OH','William McMillan'],[1802,'MS','Thomas Marston Greene'],[1808,'IN','Jesse Burgess Thomas'],[1817,'MO','John Scott'],[1820,'MI','Solomon Sibley'],[1827,'AR','Ambrose Hundley Sevier']]){
+  const events=territorial.filter(e=>e.state===state&&e.year===year);
+  assert.deepEqual(events.map(e=>e.kind),['vacancy','special']);
+  assert.equal(events[1].name,person);
+  assert(events.every(e=>e.chamber==='house'&&e.note.includes('nonvoting')&&e.sourceIds.length>=4));
+  assert(specialYears.find(r=>r.year===year).images.some(i=>i.states.includes(state)));
+}
+assert.equal(sameSeat(1817,'MO','territorial delegate')[1].date,'August 4, 1817');
+assert(sameSeat(1826,'MI','territorial delegate').some(e=>e.kind==='ruling'&&e.note.includes('Sault Ste. Marie')));
+assert.equal(sameSeat(1822,'OH','Class 3').find(e=>e.name==='Ethan Allen Brown').date,'January 3, 1822');
+assert.deepEqual(sameSeat(1829,'NJ','Class 1').map(e=>e.kind),['vacancy','special']);
+assert(sameSeat(1829,'NJ','Class 2').some(e=>e.kind==='vacancy'&&e.name==='Mahlon Dickerson'));
+assert(sameSeat(1829,'TN','9').some(e=>e.kind==='alignment'&&e.name==='David Crockett'&&e.to==='Anti-Jacksonian'));
+assert.equal(sameSeat(1832,'SC','Class 2').find(e=>e.kind==='special').date,'December 12, 1832');
+assert.equal(sameSeat(1833,'LA','Class 3').find(e=>e.kind==='special').date,'December 19, 1833');
+assert(eventsOf(1833).some(e=>e.name==='John Quincy Adams'&&e.kind==='alignment'&&e.to==='Anti-Masonic'));
+assert(sameSeat(1835,'IL','Class 3').some(e=>e.note.includes('twelfth ballot')));
+assert(allEvents.filter(e=>e.year>=1816&&e.year<=1835&&e.kind==='vacancy'&&e.chamber==='senate').length>=78);
+assert(eventIds.size>=2882&&portraitsSpecial.size>=308);
 assert.deepEqual(sameSeat(1799,'NJ','Class 1').map(e=>e.kind),['ballot','ballot','special']);
 assert.deepEqual(sameSeat(1814,'OH','Class 1').map(e=>e.kind),['vacancy','ballot','ballot','special']);
 for(const [y,k,cl] of [[1816,'NC','Class 2'],[1818,'GA','Class 2']]){
-  assert.deepEqual(sameSeat(y,k,cl).map(e=>e.kind),['ballot','ballot','special']);
+  assert.deepEqual(sameSeat(y,k,cl).map(e=>e.kind),['vacancy','ballot','ballot','special']);
 }
 assert(sameSeat(1812,'LA','Class 2').some(e=>e.kind==='vacancy'&&e.note.includes('second ballot in 1812')));
 const sixth = [1790,1791,1792].flatMap(y=>sameSeat(y,'MA','6'));

@@ -243,6 +243,8 @@ const reading = [
   ['years/1794', '#special'], ['years/1814', '#event-1814-ny-house-15-isaac-williams-jr-contest'],
   ['years/1837', '#special'], ['years/1873', '#special'], ['years/1882', '#special'],
   ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
+  ['years/1817','#event-1817-mo-house-territorial-delegate-john-scott-special'],
+  ['years/1827','#special'], ['years/1826','#event-1826-mi-house-territorial-delegate-austin-eli-wing-ruling-march-20-1826'],
   ['years/1791','#event-1791-ma-house-8-george-thacher-delayed'],
   ['years/1793','#event-1793-pa-senate-class-1-albert-gallatin-delayed'],
   ['years/1798','#special'], ['years/1809','#event-1809-ma-house-7-william-baylies-revote'],
@@ -700,6 +702,11 @@ async function exercise(page, name, label) {
       await layout(page,label+' return after censure',true);
       await audit(page,label+' return after censure');
       for (const [year,chamber,state,event,people] of [
+        ['1798','house','MD','Special election',['Joshua Seney','William Hindman','Joseph Hopper Nicholson']],
+        ['1817','house','MO','Special election',['John Scott','Rufus Easton','2,406','2,014']],
+        ['1826','house','MI','Seat decision',['Austin Eli Wing','Sault Ste. Marie']],
+        ['1829','house','TN','Party alignment',['David Crockett','Anti-Jacksonian']],
+        ['1832','senate','SC','Special election',['John C. Calhoun','December 12, 1832','Robert Y. Hayne']],
         ['1791','house','MA','Inconclusive ballot',['Phanuel Bishop','George Thacher','1,039','1,038']],
         ['1794','senate','DE','Seat decision',['Kensey Johns','March 28, 1794']],
         ['1795','senate','GA','Party alignment',['James Gunn','James Jackson']],
@@ -1357,7 +1364,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 40);
+    const expected = 2 * (interactive.length + reading.length + 45);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));
