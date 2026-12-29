@@ -206,7 +206,9 @@ for(const row of specialYears){
     assert(html.includes('id="'+e.id+'"')&&html.includes(h(e.name))&&files.get(e.statePath.split('#')[0]).includes(e.path));
     assert(e.sourceIds.length&&e.sourceIds.every(id=>sources.has(id)&&html.includes('/sources/'+id+'.html')));
     if((e.state==='AK'||e.state==='HI')&&e.year<1959)assert.equal(e.seat,'territorial delegate');
-    if(e.kind==='switch')assert(e.before===e.name&&e.from&&e.from!==e.to&&!e.interim);
+    if(e.kind==='contest')assert(e.chamber==='house'&&e.before&&e.before!==e.name&&e.from!==e.to&&e.sourceIds.length>=3&&e.note);
+    if(e.kind==='alignment')assert(e.chamber==='senate'&&e.date===String(e.year)&&e.sourceIds.length>=2&&e.note);
+    if(e.kind==='switch'||e.kind==='alignment')assert(e.before===e.name&&e.from&&e.from!==e.to&&!e.interim);
     if(e.interim)assert.equal(e.chamber,'senate');
   }
   for(const pic of row.images){
@@ -218,6 +220,20 @@ for(const row of specialYears){
   }
 }
 const eventsOf=y=>specialYears.find(r=>r.year===y).events;
+const challenged=eventsOf(1814).find(e=>e.name==='Isaac Williams Jr.');
+assert.equal(challenged.kind,'contest');
+assert.equal(challenged.before,eventsOf(1813).find(e=>e.state==='NY'&&e.seat==='15').name);
+assert(challenged.sourceIds.includes('NEXT_PRECEDENT_1_876'));
+assert.equal(eventsOf(1837).filter(e=>e.kind==='special'&&e.state==='MS'&&e.chamber==='house').length,2);
+assert.equal(eventsOf(1838).filter(e=>e.kind==='special'&&e.state==='MS'&&e.chamber==='house').length,2);
+assert.deepEqual(eventsOf(1839).filter(e=>e.name==='Felix Grundy').map(e=>e.date),['November 19, 1839','December 14, 1839']);
+assert.equal(eventsOf(1874).find(e=>e.name==='Samuel M. Fite').date,'December 31, 1874');
+assert.equal(eventsOf(1883).find(e=>e.name==='Joseph Wheeler').date,'January 3, 1883');
+assert.equal(eventsOf(1896).find(e=>e.name==='J. William Stokes').date,'November 3, 1896');
+assert.deepEqual(eventsOf(1860).filter(e=>e.state==='MO'&&e.seat==='1').map(e=>e.kind),['contest','special']);
+assert.equal(eventsOf(1873).filter(e=>e.kind==='alignment'&&e.to==='Liberal Republican').length,5);
+assert.equal(eventsOf(1898).filter(e=>e.chamber==='senate'&&['MS','SC','TN'].includes(e.state)&&e.interim?.length===1).length,3);
+assert(specialYears.flatMap(r=>r.events).filter(e=>e.kind==='contest').length>=78);
 assert.equal(eventsOf(1804).find(e=>e.name==='Gurdon S. Mumford').before,'Daniel D. Tompkins');
 const tyler=eventsOf(1816).find(e=>e.name==='John Tyler');
 assert(tyler.before==='John Clopton'&&tyler.sourceIds.includes('EAR_NNV_65123')&&tyler.sourceIds.includes('EAR_CONG_91'));
@@ -242,7 +258,7 @@ assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
 assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
 assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
 assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
-assert(eventIds.size>=1965&&portraitsSpecial.size>=100);
+assert(eventIds.size>=2107&&portraitsSpecial.size>=139);
 console.log('Verified '+eventIds.size+' congressional events and '+portraitsSpecial.size+' credited images across '+specialYears.length+' years.');
 const ranges = JSON.parse(files.get('/atlas/data/elections.json'));
 const contests = ranges.flatMap(r=>JSON.parse(files.get(r.path)).elections);

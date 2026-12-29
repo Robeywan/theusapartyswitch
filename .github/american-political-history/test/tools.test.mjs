@@ -212,6 +212,12 @@ test('public plugin tools and transport', async t => {
       const tyler = (await call('fetch',{id:'year:1816'})).metadata.congressionalEvents.find(e=>e.name==='John Tyler');
       assert.equal(tyler.before,'John Clopton');
       assert(tyler.citations.includes(atlas+'atlas/sources/EAR_NNV_65123.html'));
+      const challenge = (await call('fetch',{id:'year:1814'})).metadata.congressionalEvents.find(e=>e.kind==='contest'&&e.state==='New York');
+      assert.equal(challenge.before,'John M. Bowers');
+      assert.equal(challenge.name,'Isaac Williams Jr.');
+      assert(challenge.citations.some(s=>s.includes('NEXT_PRECEDENT_1_876')));
+      const alignments = (await call('fetch',{id:'year:1873'})).metadata.congressionalEvents.filter(e=>e.kind==='alignment');
+      assert(alignments.some(e=>e.name==='Reuben E. Fenton'&&e.from==='Republican'&&e.to==='Liberal Republican'));
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));

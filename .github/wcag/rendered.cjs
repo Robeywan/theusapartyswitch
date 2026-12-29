@@ -240,6 +240,9 @@ const reading = [
   ['years/1892', '#changes'], ['years/2000', '#changes'], ['years/2024', '.elector-docs'],
   ['states/MD', 'main table caption'], ['sources/MAP_HOUSE_2','main h1'],
   ['years/1964', '#allocation-table'],
+  ['years/1794', '#special'], ['years/1814', '#event-1814-ny-house-15-isaac-williams-jr-contest'],
+  ['years/1837', '#special'], ['years/1873', '#special'], ['years/1882', '#special'],
+  ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
   ['years/1974', '#special'], ['years/2001', '#special'], ['states/VT', '#special'],
   ['sources/SP_FEC', 'main h1'],
   ['years/1816', '#event-1816-va-house-23-john-tyler-special'], ['years/1822', '#event-1822-ky-house-8-james-d-breckinridge-special'],
@@ -624,6 +627,22 @@ async function exercise(page, name, label) {
       await audit(page,label+' Maine event and portrait');
       await press(page,'#reset-state');
       assert.equal(await page.locator(localArt).count(),3);
+      await page.selectOption('#midterm-year','1873');
+      assert.match(await page.innerText('#map-results-table'),/Fenton.*Liberal Republican/);
+      assert.match(await page.innerText('#map-legend'),/Party alignment/);
+      await layout(page,label+' Senate party alignments',true);
+      await audit(page,label+' Senate party alignments');
+      await page.selectOption('#midterm-chamber','house');
+      await page.selectOption('#midterm-year','1814');
+      assert.match(await page.innerText('#map-results-table'),/Contested seat.*Bowers.*Isaac Williams Jr/);
+      assert.match(await page.getAttribute('#us-map [data-state="NY"]','aria-label'),/Isaac Williams/);
+      await page.selectOption('#map-state-select','NY');
+      assert.match(await page.innerText('#story-content'),/322 votes/);
+      assert.match(await page.getAttribute(localArt,'alt'),/Williams/);
+      await checkArchiveImages(page,localArt);
+      await layout(page,label+' House contest and record',true);
+      await audit(page,label+' House contest and record');
+      await press(page,'#reset-state');
       await press(page,'#map-results > summary');
       await page.selectOption('#midterm-chamber','house');
       await page.selectOption('#midterm-year','2024');
@@ -1256,7 +1275,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 26);
+    const expected = 2 * (interactive.length + reading.length + 28);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

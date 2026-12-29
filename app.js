@@ -202,7 +202,7 @@ const isSpecial = () => model.mode==='special';
 const isCongress = () => isSpecial() || isGeneral() || model.mode==='congress';
 const presidentialCycle = () => congress.presidentialStops.includes(model.year);
 const chamberStops = () => isSpecial()?special.stops:congress.cycles(model.mode);
-const cycleLabel = () => isSpecial()?'special elections and switches':presidentialCycle()?'presidential year':'midterms';
+const cycleLabel = () => isSpecial()?'special elections and party changes':presidentialCycle()?'presidential year':'midterms';
 const chamberName = () => model.chamber==='house'?'House':'Senate';
 const midtermPath = (y,k) => '/atlas/years/'+y+'.html#'+(isSpecial()?'special':k?(model.chamber==='house'?'delegations-':'senators-')+k:presidentialCycle()?'congress-map':'midterm-map');
 const midterm = () => isSpecial()?special.years[model.year]:presidentialCycle()?congress.years[model.year]:A.content.midterms.find(m=>m.year===model.year);
@@ -538,7 +538,7 @@ function renderMap(announce = true) {
   ).join('') + (selected ? `<a href="/atlas/states/${selected.id}.html">${esc(selected.name)} election history</a>` : '');
 
   if (isCongress()) $('#map-tables').innerHTML+='<a href="'+midtermPath(year)+'">House and Senate tables</a>';
-  $('#download-csv').setAttribute('aria-label', isCongress()?'Download map data for the '+year+(isSpecial()?' special elections and switches ':presidentialCycle()?' presidential year ':' midterm ')+chamberName()+' as CSV':senate
+  $('#download-csv').setAttribute('aria-label', isCongress()?'Download map data for the '+year+(isSpecial()?' special elections and party changes ':presidentialCycle()?' presidential year ':' midterm ')+chamberName()+' as CSV':senate
     ? 'Download Senate snapshot for 2026 as CSV'
     : compare ? 'Download map data for ' + (base ? base + ' and ' : '') + year + ' as CSV'
     : 'Download map data for the ' + year + ' presidential election as CSV');
@@ -689,7 +689,7 @@ function renderPanel() {
 }
 function renderPanelContent(){const out=$('#story-content'),c=chapter(),e=election();if(isCongress() && model.panel==='story'){midtermStory(out);return}if(model.panel==='evidence'&&isSpecial()){
    const docs=chapterSources(c);
-   out.innerHTML='<h2>'+model.year+' · Sources for special elections and switches</h2><p><a href=\"'+midtermPath(model.year)+'\">Events in both chambers</a></p>'+(docs.length?docs.map(s=>sourceCard(s,true)).join(''):'<p>'+esc(special.scope)+'</p>');
+   out.innerHTML='<h2>'+model.year+' · Sources for special elections and party changes</h2><p><a href=\"'+midtermPath(model.year)+'\">Events in both chambers</a></p>'+(docs.length?docs.map(s=>sourceCard(s,true)).join(''):'<p>'+esc(special.scope)+'</p>');
    return;
  }if(model.panel==='evidence'&&isGeneral()){
    out.innerHTML='<p class="eyebrow">'+model.year+' · CONGRESS '+A.content.house[model.year].congress+'</p><h2>House and Senate sources</h2>'+
