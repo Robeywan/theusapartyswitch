@@ -219,7 +219,16 @@ for(const row of specialYears){
     }
     if(e.kind==='ballot')assert(e.note&&e.before&&e.from&&e.sourceIds.length>=3&&html.includes('Ballot leader · '+h(e.name)));
     if(e.kind==='appointment')assert(e.note&&e.chamber==='senate'&&/^Class [123]$/.test(e.seat)&&e.before&&e.from&&e.sourceIds.length>=4&&html.includes('Appointed: '+h(e.name)));
-    if(e.kind==='vacancy')assert(e.chamber==='house'&&e.name===e.before&&e.from&&e.to==='Vacant'&&e.note&&e.sourceIds.length>=3&&html.includes('Seat vacated.'));
+    if(e.kind==='vacancy'||e.kind==='expulsion'){
+      assert(e.name===e.before&&e.from&&e.to==='Vacant'&&e.note&&e.sourceIds.length>=3);
+      if(e.chamber==='senate')assert(/^Class [123]$/.test(e.seat)&&e.sourceIds.length>=4);
+      else assert.equal(e.chamber,'house');
+      assert(html.includes(e.kind==='vacancy'?'Seat vacated.':'Expelled.'));
+    }
+    if(e.kind==='ruling'){
+      assert(e.chamber==='house'&&e.before===e.name&&e.from===e.to&&e.note&&e.sourceIds.length>=4);
+      assert(html.includes('Seat decision')&&html.includes(h(e.name)+' ('+h(e.to)+').'));
+    }
     if(e.kind==='switch'||e.kind==='alignment')assert(e.before===e.name&&e.from&&e.from!==e.to&&!e.interim);
     if(e.interim)assert.equal(e.chamber,'senate');
   }
@@ -294,7 +303,10 @@ assert.equal(eventsOf(1850).find(e=>e.name==='Robert B. Rhett').interim.length,2
 assert.equal(eventsOf(1855).filter(e=>e.name==='Henry Wilson').length,2);
 assert.equal(eventsOf(1856).find(e=>e.name==='Hannibal Hamlin'&&e.kind==='switch').date,'June 12, 1856');
 assert.equal(eventsOf(1857).find(e=>e.name==='James Harlan').kind,'special');
-assert.deepEqual(eventsOf(1861).filter(e=>e.chamber==='senate'&&e.state==='VA').map(e=>e.seat).sort(),['Class 1','Class 2']);
+assert.deepEqual(eventsOf(1861).filter(e=>e.chamber==='senate'&&e.state==='VA').map(e=>[e.seat,e.kind,e.name]),[
+  ['Class 1','special','Waitman T. Willey'],['Class 2','special','John S. Carlile'],
+  ['Class 1','expulsion','James M. Mason'],['Class 2','expulsion','Robert M. T. Hunter']
+]);
 assert.equal(eventsOf(1870).find(e=>e.name==='Joseph Rainey').date,'November 8, 1870');
 assert.equal(eventsOf(1904).filter(e=>e.state==='SC'&&e.seat==='2').length,1);
 assert.equal(eventsOf(1904).find(e=>e.state==='SC'&&e.seat==='2').name,'Theodore G. Croft');
@@ -308,7 +320,23 @@ assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
 assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
 assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
 assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
-assert(eventIds.size>=2375&&portraitsSpecial.size>=179);
+assert(eventIds.size>=2545&&portraitsSpecial.size>=235);
+assert.equal(allEvents.filter(e=>e.kind==='expulsion').length,18);
+assert.deepEqual(sameSeat(1863,'IA','2').map(e=>[e.kind,e.date]),[['ruling','January 20, 1863'],['ruling','January 21, 1863']]);
+assert(eventsOf(1861).some(e=>e.name==='John C. Breckinridge'&&e.sourceIds.includes('TRACE_ROLL_S037')&&e.note.includes('37 votes')));
+assert(allEvents.filter(e=>e.kind==='appointment').length>=178);
+assert(eventsOf(1797).some(e=>e.kind==='expulsion'&&e.name==='William Blount'));
+assert.deepEqual(sameSeat(1834,'KY','5').map(e=>[e.kind,e.date]),[['ruling','June 12, 1834'],['special','December 1, 1834']]);
+assert.equal(eventsOf(1859).filter(e=>e.kind==='alignment'&&e.to==='Anti-Lecompton Democrat').length,5);
+assert.equal(eventsOf(1861).filter(e=>e.date==='July 11, 1861'&&e.kind==='expulsion'&&e.chamber==='senate').length,10);
+assert.equal(eventsOf(1861).filter(e=>e.date==='March 14, 1861'&&e.kind==='vacancy'&&e.chamber==='senate').length,6);
+assert.deepEqual(eventsOf(1862).filter(e=>e.state==='LA'&&e.kind==='special'&&e.chamber==='house').map(e=>e.name),['Benjamin F. Flanders','Michael Hahn']);
+for(const [seat,leaving,appointed] of [['Class 1','Trusten Polk','John B. Henderson'],['Class 3','Waldo P. Johnson','Robert Wilson']]){
+  assert.deepEqual(sameSeat(1862,'MO',seat).map(e=>[e.kind,e.name]),[['expulsion',leaving],['appointment',appointed]]);
+}
+assert(eventsOf(1869).some(e=>e.state==='AR'&&e.name==='James T. Elliott'&&e.before==='James Hinds'&&e.kind==='special'));
+assert.deepEqual(sameSeat(1880,'GA','Class 3').map(e=>[e.kind,e.date]),[['appointment','May 26, 1880'],['special','November 16, 1880']]);
+assert.deepEqual([1897,1898].flatMap(y=>sameSeat(y,'OH','Class 1')).map(e=>e.kind),['appointment','special']);
 console.log('Verified '+eventIds.size+' congressional events and '+portraitsSpecial.size+' credited images across '+specialYears.length+' years.');
 const ranges = JSON.parse(files.get('/atlas/data/elections.json'));
 const contests = ranges.flatMap(r=>JSON.parse(files.get(r.path)).elections);

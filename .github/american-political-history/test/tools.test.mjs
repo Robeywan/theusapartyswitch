@@ -233,11 +233,22 @@ test('public plugin tools and transport', async t => {
       assert(carolina.every(e=>e.citations.length>=3));
       const giddings = (await call('fetch',{id:'year:1842'})).metadata.congressionalEvents.filter(e=>e.name==='Joshua Reed Giddings');
       assert.deepEqual(giddings.map(e=>e.kind),['vacancy','special']);
+      const war = (await call('fetch',{id:'year:1862'})).metadata.congressionalEvents;
+      const missouri = war.filter(e=>e.state==='Missouri'&&e.chamber==='senate');
+      assert.deepEqual(missouri.map(e=>e.kind),['expulsion','expulsion','appointment','appointment']);
+      assert(missouri.every(e=>e.citations.length>=4));
+      assert.deepEqual(war.filter(e=>e.state==='Louisiana'&&e.kind==='special'&&e.chamber==='house').map(e=>e.name),['Benjamin F. Flanders','Michael Hahn']);
+      const kentucky = (await call('fetch',{id:'year:1834'})).metadata.congressionalEvents.filter(e=>e.name==='Robert P. Letcher');
+      assert.deepEqual(kentucky.map(e=>e.kind),['ruling','special']);
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));
       const wartime = (await call('fetch',{id:'year:1861'})).metadata.congressionalEvents;
-      assert.equal(wartime.filter(e=>e.state==='Virginia' && e.chamber==='senate').length,2);
+      const virginiaSenate = wartime.filter(e=>e.state==='Virginia' && e.chamber==='senate');
+      assert.deepEqual(virginiaSenate.map(e=>[e.kind,e.name]),[
+        ['special','Waitman T. Willey'],['special','John S. Carlile'],
+        ['expulsion','James M. Mason'],['expulsion','Robert M. T. Hunter']
+      ]);
       const kiley = current.metadata.congressionalEvents.find(e=>e.name==='Kevin Kiley');
       assert(kiley.kind==='switch' && kiley.from==='Republican' && kiley.to==='Independent');
       assert(kiley.url.startsWith(atlas+'atlas/years/2026.html#event-'));
