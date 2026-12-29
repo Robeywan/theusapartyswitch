@@ -8,12 +8,13 @@
   const stops = Array.from({length:2026-1789+1},(_,i)=>1789+i);
   const empty = 'No entry in this selection';
   const scope = 'Selected events by calendar year. A blank state means no entry here. Coverage varies, especially in the nineteenth century.';
-  const method = 'Follow one seat through vacancies, appointments and elections. An expulsion removed a member. For a seat decision, read the ruling to see whose claim the House accepted or why the seat stayed open. A ballot leader still needed another vote. A special election fills an unexpired term. A delayed election fills a term that began without a choice. A challenger took office in a contested seat. A disputed election left the claim unresolved or the seat open. Party switches follow members. Alignments compare party labels across Congresses. Count each seat once.';
+  const method = 'Follow one seat through vacancies, appointments and elections. An expulsion removed a member. A seat decision explains how the House or Senate ruled on a claim or a proposed expulsion. An inconclusive ballot required another vote. A rerun records a second poll that could face a challenge. A special election fills an unexpired term. A delayed election fills a term that began without a choice. A challenger took office in a contested seat. A disputed election left the claim unresolved or the seat open. Party switches follow members. Alignments compare labels across Congresses, including the emergence of parties from Washington-era coalitions. Historical rosters sometimes disagree. Count each seat once.';
   const senate = 'Before direct elections, state legislatures usually chose senators. A Senate class identifies the term, even when the people holding that seat change.';
-  const labels = {special:'Special election',appointment:'Interim appointment',ballot:'Inconclusive ballot',vacancy:'Vacancy',expulsion:'Expulsion',ruling:'Seat decision',delayed:'Delayed election',dispute:'Disputed election',switch:'Party switch',contest:'Contested seat',alignment:'Party alignment',succession:'Statutory succession'};
+  const labels = {special:'Special election',appointment:'Interim appointment',ballot:'Inconclusive ballot',revote:'Election rerun',vacancy:'Vacancy',expulsion:'Expulsion',ruling:'Seat decision',delayed:'Delayed election',dispute:'Disputed election',switch:'Party switch',contest:'Contested seat',alignment:'Party alignment',succession:'Statutory succession'};
   const marks = {
     special:['Special election','#256477','E'], switch:['Party switch','#794280','S'],
     appointment:['Interim appointment','#29536a','I'], ballot:['Inconclusive ballot','#664568','B'],
+    revote:['Election rerun','#634226','U'],
     expulsion:['Expulsion','#743346','X'], ruling:['Seat decision','#405076','J'],
     vacancy:['Vacancy','#704126','V'], delayed:['Delayed election','#385b79','L'], dispute:['Disputed election','#784415','D'],
     contest:['Contested seat','#833941','C'], alignment:['Party alignment','#285937','A'],
@@ -31,6 +32,7 @@
   const before = e => e.before ? e.before+(e.from?' ('+e.from+')':'') : 'Earlier member not listed';
   function account(e){
     const first = e.kind==='ballot'?before(e)+'. Ballot leader · '+e.name+' ('+e.to+'). No choice on this ballot.':
+      e.kind==='revote'?'Rerun winner · '+e.name+' ('+e.to+').':
       e.kind==='expulsion'?before(e)+'. Expelled.':
       e.kind==='ruling'?e.name+' ('+e.to+').':
       e.kind==='vacancy'?before(e)+'. Seat vacated.':

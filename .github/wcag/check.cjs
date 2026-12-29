@@ -211,7 +211,12 @@ for(const row of specialYears){
       if(e.chamber==='senate'||!e.from||e.from===e.to)assert(e.sourceIds.some(id=>id.startsWith('GAP_')));
     }
     if(e.kind==='dispute')assert(e.chamber==='house'&&e.before&&e.from&&e.sourceIds.length>=3&&e.note&&html.includes('Claimant: '+h(e.name)));
-    if(e.kind==='delayed')assert(e.chamber==='senate'&&/^Class [123]$/.test(e.seat)&&e.before&&e.from&&e.sourceIds.length>=3&&e.note);
+    if(e.kind==='delayed'){
+      assert(e.before&&e.sourceIds.length>=3&&e.note);
+      if(e.chamber==='senate')assert(/^Class [123]$/.test(e.seat)&&(e.from||e.before==='New seat'));
+      else assert(e.chamber==='house'&&e.sourceIds.includes('MID_TERMS')&&e.sourceIds.includes('MID_MEMBERS')&&e.sourceIds.some(id=>/RETURN_|NNV_|XML_/.test(id)));
+    }
+    if(e.kind==='revote')assert(e.chamber==='house'&&e.before&&e.note&&e.sourceIds.length>=4&&html.includes('Rerun winner · '+h(e.name)));
     if(e.kind==='alignment'){
       assert(e.date===String(e.year)&&e.sourceIds.length>=2&&e.note);
       if(e.chamber==='house')assert(e.sourceIds.includes('MID_TERMS')&&e.sourceIds.includes('MID_MEMBERS')&&e.sourceIds.length>=3);
@@ -226,7 +231,9 @@ for(const row of specialYears){
       assert(html.includes(e.kind==='vacancy'?'Seat vacated.':'Expelled.'));
     }
     if(e.kind==='ruling'){
-      assert(e.chamber==='house'&&e.before===e.name&&e.from===e.to&&e.note&&e.sourceIds.length>=4);
+      assert(e.before===e.name&&e.from&&e.from===e.to&&e.note&&e.sourceIds.length>=4);
+      if(e.chamber==='senate')assert(/^Class [123]$/.test(e.seat)&&e.sourceIds.includes('MID_SENATE'));
+      else assert.equal(e.chamber,'house');
       assert(html.includes('Seat decision')&&html.includes(h(e.name)+' ('+h(e.to)+').'));
     }
     if(e.kind==='switch'||e.kind==='alignment')assert(e.before===e.name&&e.from&&e.from!==e.to&&!e.interim);
@@ -257,7 +264,7 @@ assert.equal(eventsOf(1898).filter(e=>e.chamber==='senate'&&['MS','SC','TN'].inc
 const allEvents=specialYears.flatMap(r=>r.events);
 assert(allEvents.filter(e=>e.kind==='contest'&&e.chamber==='house'&&e.from&&e.from!==e.to).length>=78);
 assert(allEvents.filter(e=>e.kind==='contest').length>=108);
-assert(allEvents.filter(e=>e.kind==='delayed').length>=65);
+assert(allEvents.filter(e=>e.kind==='delayed'&&e.chamber==='senate'&&e.from).length>=70);
 assert.equal(eventsOf(1791).filter(e=>e.kind==='alignment'&&e.chamber==='senate').length,3);
 assert(eventsOf(1791).some(e=>e.kind==='alignment'&&e.name==='Samuel Griffin'&&e.chamber==='house'&&e.to==='Anti-Administration'));
 assert(allEvents.filter(e=>e.kind==='appointment').length>=84);
@@ -267,7 +274,8 @@ const sameSeat=(y,state,seat)=>eventsOf(y).filter(e=>e.state===state&&e.seat===s
 assert.deepEqual([1801,1802].flatMap(y=>sameSeat(y,'MA','12')).map(e=>[e.kind,e.name]),[
  ['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Orchard Cook'],['ballot','Martin Kinsley'],['special','Samuel Thatcher']]);
 for(const [seat,first,second] of [['Class 1','William B. Giles','Andrew Moore'],['Class 2','Andrew Moore','William B. Giles']]){
-  assert.deepEqual(sameSeat(1804,'VA',seat).map(e=>[e.kind,e.name]),[['appointment',first],['special',second]]);
+  assert.deepEqual(sameSeat(1804,'VA',seat).map(e=>[e.kind,e.name]),[
+    ['vacancy',seat==='Class 1'?'Abraham B. Venable':'Wilson C. Nicholas'],['appointment',first],['special',second]]);
 }
 assert.deepEqual(sameSeat(1850,'SC','Class 2').map(e=>e.kind),['appointment','appointment','special']);
 assert.deepEqual(sameSeat(1842,'OH','16').map(e=>e.kind),['vacancy','special']);
@@ -320,7 +328,24 @@ assert(eventsOf(2001).some(e=>e.name==='James Jeffords'&&e.kind==='switch'));
 assert(eventsOf(2020).some(e=>e.state==='AZ'&&e.interim?.length===2));
 assert.equal(eventsOf(2021).filter(e=>e.chamber==='senate'&&e.state==='GA').length,1);
 assert(eventsOf(2026).some(e=>e.name==='Kevin Kiley'&&e.kind==='switch'));
-assert(eventIds.size>=2545&&portraitsSpecial.size>=235);
+assert(eventIds.size>=2721&&portraitsSpecial.size>=264);
+assert.deepEqual(sameSeat(1799,'NJ','Class 1').map(e=>e.kind),['ballot','ballot','special']);
+assert.deepEqual(sameSeat(1814,'OH','Class 1').map(e=>e.kind),['vacancy','ballot','ballot','special']);
+for(const [y,k,cl] of [[1816,'NC','Class 2'],[1818,'GA','Class 2']]){
+  assert.deepEqual(sameSeat(y,k,cl).map(e=>e.kind),['ballot','ballot','special']);
+}
+assert(sameSeat(1812,'LA','Class 2').some(e=>e.kind==='vacancy'&&e.note.includes('second ballot in 1812')));
+const sixth = [1790,1791,1792].flatMap(y=>sameSeat(y,'MA','6'));
+assert.deepEqual(sixth.map(e=>e.kind),[...Array(8).fill('ballot'),'delayed']);
+assert.equal(sixth.at(-1).date,'April 2, 1792');
+assert(sixth[3].note.includes('1,039')&&sixth[3].note.includes('1,038'));
+assert.deepEqual(sameSeat(1809,'MA','7').map(e=>e.kind),['revote','ruling','contest']);
+assert.deepEqual(sameSeat(1794,'PA','Class 1').map(e=>e.kind),['vacancy','special']);
+assert.deepEqual(sameSeat(1808,'OH','Class 1').map(e=>e.kind),['ruling','vacancy','special']);
+assert.deepEqual(sameSeat(1814,'NJ','3').map(e=>e.kind),['vacancy','special']);
+assert(eventsOf(1795).some(e=>e.kind==='alignment'&&e.name==='James Gunn'&&e.to==='Federalist'));
+assert(eventsOf(1794).some(e=>e.kind==='ruling'&&e.name==='Kensey Johns'&&e.note.includes('refused')));
+assert.equal(allEvents.filter(e=>e.kind==='vacancy'&&e.year<=1815&&e.chamber==='senate'&&/ (died|resigned)\./.test(e.note)).length,95);
 assert.equal(allEvents.filter(e=>e.kind==='expulsion').length,18);
 assert.deepEqual(sameSeat(1863,'IA','2').map(e=>[e.kind,e.date]),[['ruling','January 20, 1863'],['ruling','January 21, 1863']]);
 assert(eventsOf(1861).some(e=>e.name==='John C. Breckinridge'&&e.sourceIds.includes('TRACE_ROLL_S037')&&e.note.includes('37 votes')));

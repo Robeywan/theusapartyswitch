@@ -243,6 +243,9 @@ const reading = [
   ['years/1794', '#special'], ['years/1814', '#event-1814-ny-house-15-isaac-williams-jr-contest'],
   ['years/1837', '#special'], ['years/1873', '#special'], ['years/1882', '#special'],
   ['years/1898', '#special'], ['states/NY', '#special'], ['sources/NEXT_PRECEDENT_1_876','main h1'],
+  ['years/1791','#event-1791-ma-house-8-george-thacher-delayed'],
+  ['years/1793','#event-1793-pa-senate-class-1-albert-gallatin-delayed'],
+  ['years/1798','#special'], ['years/1809','#event-1809-ma-house-7-william-baylies-revote'],
   ['years/1797','#special'], ['years/1834','#special'], ['years/1848','#special'], ['years/1859','#special'],
   ['years/1862','#event-1862-la-house-2-michael-hahn-special'], ['years/1863','#special'],
   ['years/1869','#special'], ['years/1880','#special'], ['years/1897','#special'],
@@ -697,6 +700,10 @@ async function exercise(page, name, label) {
       await layout(page,label+' return after censure',true);
       await audit(page,label+' return after censure');
       for (const [year,chamber,state,event,people] of [
+        ['1791','house','MA','Inconclusive ballot',['Phanuel Bishop','George Thacher','1,039','1,038']],
+        ['1794','senate','DE','Seat decision',['Kensey Johns','March 28, 1794']],
+        ['1795','senate','GA','Party alignment',['James Gunn','James Jackson']],
+        ['1809','house','MA','Election rerun',['William Baylies','Charles Turner Jr.']],
         ['1834','house','KY','Seat decision',['Letcher','June 12, 1834','December 1, 1834']],
         ['1862','house','LA','Special election',['Benjamin F. Flanders','Michael Hahn']],
         ['1862','senate','MO','Expulsion',['Trusten Polk','Waldo P. Johnson','John B. Henderson','Robert Wilson']]
@@ -1350,7 +1357,7 @@ async function run() {
       console.log(width + 'px complete. ' + scans + ' axe scans so far, ' + failures.length + ' findings.');
     }
     // Install help, offline fallback, saved pages, offline directory and profile, two biographies, seven congressional maps, two expanded maps, flag details, three period galleries, expanded guide, Ask error and Ask answer.
-    const expected = 2 * (interactive.length + reading.length + 36);
+    const expected = 2 * (interactive.length + reading.length + 40);
     if (scans !== expected) failures.push('Expected ' + expected + ' axe runs, got ' + scans);
     console.log('Axe returned ' + reviews + ' incomplete rule results requiring human review.');
     if (failures.length) throw new Error([...new Set(failures)].join('\n'));

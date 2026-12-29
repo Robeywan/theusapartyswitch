@@ -240,6 +240,13 @@ test('public plugin tools and transport', async t => {
       assert.deepEqual(war.filter(e=>e.state==='Louisiana'&&e.kind==='special'&&e.chamber==='house').map(e=>e.name),['Benjamin F. Flanders','Michael Hahn']);
       const kentucky = (await call('fetch',{id:'year:1834'})).metadata.congressionalEvents.filter(e=>e.name==='Robert P. Letcher');
       assert.deepEqual(kentucky.map(e=>e.kind),['ruling','special']);
+      const early = async year => (await call('fetch',{id:'year:'+year})).metadata.congressionalEvents;
+      const ma = (await early(1791)).filter(e=>e.state==='Massachusetts'&&e.chamber==='house');
+      assert.equal(ma.filter(e=>e.name==='Phanuel Bishop'&&e.kind==='ballot').length,5);
+      assert(ma.some(e=>e.name==='George Thacher'&&e.kind==='delayed'&&e.citations.length>=4));
+      assert((await early(1794)).some(e=>e.name==='Kensey Johns'&&e.kind==='ruling'&&e.citations.length>=4));
+      assert((await early(1795)).some(e=>e.kind==='alignment'&&e.name==='James Gunn'));
+      assert.deepEqual((await early(1809)).filter(e=>e.state==='Massachusetts'&&e.chamber==='house').map(e=>e.kind),['revote','ruling','contest']);
       const switches = (await call('fetch',{id:'year:1856'})).metadata.congressionalEvents.filter(e=>e.kind==='switch');
       assert(switches.some(e=>e.name==='Hannibal Hamlin' && e.date==='June 12, 1856' && e.from==='Democratic' && e.to==='Republican'));
       assert(switches.some(e=>e.name==='Galusha A. Grow' && e.chamber==='house'));
