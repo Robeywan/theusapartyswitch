@@ -5,7 +5,7 @@
   "description": "Browser and HTML accessibility checks for generated websites",
   "dependencies": {
     "axe-core": "4.14.1",
-    "parse5": "7.3.0",
+    "parse5": "8.1.1",
     "playwright": "1.66.1"
   }
 }

@@ -5,6 +5,9 @@ if ! git diff --quiet -- '*.js' '*.css' index.html app.webmanifest offline.html 
   echo "Stage your Atlas inputs and review any generated changes before committing." >&2
   exit 1
 fi
+node tools/scan-staged.cjs
 node tools/build.cjs
 node tools/check.cjs
 git add -- atlas sitemap.xml robots.txt service-worker.js assets/app/biographies.json
+# The generator can add content to the index after the first scan.
+node tools/scan-staged.cjs --release

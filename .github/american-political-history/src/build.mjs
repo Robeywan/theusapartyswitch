@@ -16,11 +16,14 @@ const mcpSpec = JSON.parse(await readFile(join(packageDir,'mcp.json'),'utf8'));
 const openai = manifest.extensions['com.openai'];
 const listing = openai.interface;
 const siteOrigin = new URL(listing.websiteURL).origin;
-const endpoint = Object.values(mcpSpec.mcpServers)[0];
-
-assert.equal(endpoint.url,siteOrigin + '/mcp');
-assert.equal(endpoint.type,'streamable-http');
-assert.equal(endpoint.extensions['com.openai'].auth.type,'none');
+// Never package extra servers, local commands, credentials or custom headers.
+assert.equal(siteOrigin,'https://american-political-history.robeys-atlas.workers.dev');
+assert.deepEqual(mcpSpec.mcpServers, {
+  'american-political-history': {
+    type:'streamable-http', url:siteOrigin + '/mcp',
+    extensions:{'com.openai':{auth:{type:'none'}}}
+  }
+});
 assert.equal(manifest.name,'american-political-history');
 assert.match(manifest.version,/^\d+\.\d+\.\d+$/);
 assert.equal(listing.displayName,'American Political History');
@@ -31,6 +34,7 @@ for (const field of ['websiteURL','supportURL','privacyPolicyURL','termsOfServic
   assert(listing[field].startsWith(siteOrigin + '/') && listing[field].length <= 1024);
 }
 
+const permitted = ['assets/atlas-compass.png','mcp.json','plugin.json','skills/american-political-history/SKILL.md'];
 const packageFiles = new Map();
 async function readPackage(directory, prefix = '') {
   const items = await readdir(directory,{withFileTypes:true});
@@ -40,12 +44,13 @@ async function readPackage(directory, prefix = '') {
     if (item.isDirectory()) await readPackage(path,name + '/');
     else {
       assert(item.isFile(),'Unexpected archive entry ' + name);
-      assert(/^(plugin\.json|mcp\.json|skills\/[\w-]+\/SKILL\.md|assets\/[\w-]+\.png)$/.test(name),name);
+      assert(permitted.includes(name),'Unexpected file in the public plugin package.');
       packageFiles.set(name,await readFile(path));
     }
   }
 }
 await readPackage(packageDir);
+assert.deepEqual([...packageFiles.keys()].sort(),permitted);
 for (const field of ['logo','composerIcon']) {
   const png = packageFiles.get(listing[field].replace(/^\.\//,''));
   assert(png?.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])),'PNG signature');

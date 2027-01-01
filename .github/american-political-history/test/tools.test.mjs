@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {createServer} from 'node:http';
 import {Readable} from 'node:stream';
+import {unzipSync} from 'fflate';
 import {Client, StreamableHTTPClientTransport} from '@modelcontextprotocol/client';
 import worker from '../dist/worker.mjs';
 import manifest from '../package/plugin.json' with {type:'json'};
@@ -513,7 +514,17 @@ test('public plugin tools and transport', async t => {
       const zip = await fetch(origin + '/american-political-history-' + manifest.version + '.zip');
       assert.equal(zip.status,200);
       assert.match(zip.headers.get('content-disposition'),/attachment/);
-      assert.equal(new Uint8Array(await zip.arrayBuffer())[0],80);
+      const files = unzipSync(new Uint8Array(await zip.arrayBuffer()));
+      assert.deepEqual(Object.keys(files).sort(),[
+        'assets/atlas-compass.png','mcp.json','plugin.json','skills/american-political-history/SKILL.md'
+      ]);
+      const connection = JSON.parse(new TextDecoder().decode(files['mcp.json']));
+      assert.deepEqual(connection.mcpServers, {
+        'american-political-history':{
+          type:'streamable-http',url:new URL('/mcp',listing.websiteURL).href,
+          extensions:{'com.openai':{auth:{type:'none'}}}
+        }
+      });
       for (const path of ['/AGENTS.md','/test/tools.test.mjs','/src/worker.mjs','/.wcag/config.json','/catalog.gz']) {
         assert.equal((await fetch(origin + path)).status,404,path);
       }

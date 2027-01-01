@@ -3,12 +3,11 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const {execFileSync} = require('node:child_process');
+const {trackedFiles, publicAssets} = require('./release-policy.cjs');
 
 const root = path.resolve(__dirname, '..');
 const destination = process.argv[2] && path.resolve(process.argv[2]);
 assert(destination && !fs.existsSync(destination), 'Supply a new, empty artifact path.');
-const publicRoots = new Set(['assets', 'atlas', 'flags', 'fonts']);
 const publicFiles = new Set([
   'index.html', 'app.webmanifest', 'install.js', 'install.css', 'offline.html', 'offline.js', 'service-worker.js', 'CNAME', 'robots.txt', 'sitemap.xml', 'ACCESSIBILITY.md', 'research-notes.md',
   'map-license.txt', 'election-data-validation.json',
@@ -18,18 +17,18 @@ const publicFiles = new Set([
   'parties.js', 'party-connections.js', 'profile-evidence.js', 'profile-research.js', 'questions-data.js', 'questions-engine.js', 'questions.js',
   'source-labels.js', 'updates-data.js', 'election-review.js', 'updates-questions.js', 'updates.js'
 ]);
-const tracked = execFileSync('git', ['ls-files', '-z'], {cwd: root, encoding: 'utf8'}).split('\0').filter(Boolean);
-const publicAssets = tracked.filter(file => {
-  const segments = file.split('/');
-  return segments.length > 1 && publicRoots.has(segments[0]) && segments.every(part => !part.startsWith('.'));
-});
-assert(publicAssets.some(file => file.startsWith('atlas/')), 'The reading pages are missing.');
+const tracked = trackedFiles();
+const assets = publicAssets(tracked, require('./build.cjs').files);
+assert(assets.some(file => file.startsWith('atlas/')), 'The reading pages are missing.');
 assert([...publicFiles].every(file => tracked.includes(file)), 'A required public file is missing.');
 
-const files = [...publicFiles, ...publicAssets];
+const files = [...publicFiles, ...assets];
 for (const file of files) {
   const input = path.join(root, file);
   assert(fs.lstatSync(input).isFile() && fs.realpathSync(input) === input, 'Expected a regular file ' + file);
+  if (/\.(?:js|css)$/.test(file)) {
+    assert(!/sourceMappingURL\s*=/i.test(fs.readFileSync(input, 'utf8')), 'Remove debug source maps from ' + file);
+  }
   const output = path.join(destination, file);
   fs.mkdirSync(path.dirname(output), {recursive: true});
   fs.copyFileSync(input, output);
