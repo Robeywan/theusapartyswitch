@@ -534,6 +534,10 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-california.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-henry-a-wallace.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-illinois.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-indiana.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-louisiana.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-new-york.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-washington.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-progressive-party-of-wisconsin.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-prohibition-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-puerto-rican-autonomist-party-and-its-divided-successors.html</loc></url>
@@ -563,8 +567,11 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-equality-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-labor-party.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-america.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-berkeley.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-bridgeport.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-butte.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-chicago.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-davenport.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-los-angeles.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-minneapolis.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/parties/aph-socialist-party-of-new-york-city.html</loc></url>
@@ -3317,6 +3324,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_BM_ROSTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_BM_VICTORY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_BM_WOMEN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_BRANCH.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_HISTORY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_MAYOR.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_PLACE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_CIVIC_RECALL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_LA_SP_BOMB.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_LA_SP_EARLY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_CA_LA_SP_FACE.html</loc></url>
@@ -3398,6 +3411,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_PRESS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_SPECIAL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_GA_POP_TESTIMONY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_HOME.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_LOCAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_NEWS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_PARK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_RIVER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_STREET.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_CIVIC_STUDY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_GB_GILLETTE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_GB_HOUSE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IA_GB_LIKENESS.html</loc></url>
@@ -3480,6 +3500,12 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_UL_NOTICE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_UL_PRINT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CHI_UL_RESULT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_CITY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_COUNCIL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_PRINT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_VOTE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_CIVIC_WARD.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_BLOOMINGTON.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_FITZ_BIO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_FITZ_PORTRAIT.html</loc></url>
@@ -3488,6 +3514,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_RURAL.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_WALKER_BIO.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IL_FL_WALKER_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_COUNT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_HALL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_LEADER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_PAINTER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_PHOTO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_PRIMARY.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_RIVAL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_IN_CIVIC_STATE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_ENGLISH_ACT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_BALLOTS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_LECOMPTON_RETURNS.html</loc></url>
@@ -3511,6 +3545,17 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_PUCK.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_SIMPSON.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_KS_POP_TRUCE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_DISTRICT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_FIELD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_GOV.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_HOUSE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_LATER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_PARKER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_POLITICS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_SPEAKER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_STATE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CIVIC_TOUR.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_1946_REPORT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_CHARTER.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_LA_CRESCENT_LETTERHEAD.html</loc></url>
@@ -3716,6 +3761,14 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_MYERS.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_ORGANIZATION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CD_RETURN_1888.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_BOOK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_DAVIS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_IMAGE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_MEETING.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_PICK.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_RESULT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_STRAUS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_CIVIC_TEXT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_FPE_BROCHURE_FRONT.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_FPE_BROCHURE_PLATFORM.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_NY_FPE_FINDING_AID.html</loc></url>
@@ -3992,6 +4045,16 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_VT_ANTI_UNION.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_VT_ANTI_WHY.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_VT_ANTI_WOOD.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_BIO.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_BRYAN.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_CHAMBER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_CLASS.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_CROAKE.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_FALCONER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_POLL.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_PORTRAIT.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_ROSTER.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_CIVIC_SENATE.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_CANVASS_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_ELECT_1920.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/LOCAL_WA_FL_GRANGE.html</loc></url>
@@ -7101,7 +7164,13 @@
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-583.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-584.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-585.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-586.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-587.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-588.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-589.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-59.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-590.html</loc></url>
+  <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-591.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-6.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-60.html</loc></url>
   <url><loc>https://americanpoliticalhistory.com/atlas/sources/page-61.html</loc></url>

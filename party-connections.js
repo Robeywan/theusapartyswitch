@@ -1469,6 +1469,104 @@
         "LOCAL_OK_POP_PARTY",
         "LOCAL_ND_POP_GOV"
       ]
+    },
+    {
+      "profiles": [
+        "aph-socialist-party-of-berkeley",
+        "aph-socialist-party-of-chicago"
+      ],
+      "kind": "City elections",
+      "heading": "Where could two victories take a party?",
+      "text": "Berkeley voters elected a Socialist mayor and one councilman. Chicago Socialists won two council seats while losing the mayoralty. In Berkeley the mayor could not win a majority for a municipal market. In Chicago the two aldermen found their opportunities on standing committees.",
+      "sourceIds": [
+        "LOCAL_CA_CIVIC_MAYOR",
+        "LOCAL_CA_CIVIC_HISTORY",
+        "LOCAL_IL_CIVIC_CITY",
+        "LOCAL_IL_CIVIC_COUNCIL"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-socialist-party-of-chicago",
+        "aph-socialist-party-of-davenport"
+      ],
+      "kind": "City services",
+      "heading": "Who had a say in transportation?",
+      "text": "In Chicago, William Rodriguez held a seat on the council committee for elevating rail tracks. In Davenport, a Socialist mayor and council majority faced a private streetcar operator seeking a fare increase. The offices gave the parties different ways to shape urban travel.",
+      "sourceIds": [
+        "LOCAL_IL_CIVIC_COUNCIL",
+        "LOCAL_IA_CIVIC_STUDY"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-socialist-party-of-davenport",
+        "aph-socialist-party-of-berkeley"
+      ],
+      "kind": "Party discipline",
+      "heading": "How much authority did the local party have?",
+      "text": "Berkeley’s mayor refused to lodge an undated resignation with his branch. Davenport’s mayor left his party while keeping his office and later faced the Socialist nominee at the polls. Both disputes tested a local organization’s ability to direct an elected official.",
+      "sourceIds": [
+        "LOCAL_IA_CIVIC_STUDY",
+        "LOCAL_IA_CIVIC_LOCAL",
+        "LOCAL_CA_CIVIC_BRANCH"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-progressive-party-of-new-york",
+        "aph-progressive-party-of-indiana"
+      ],
+      "kind": "Primary elections",
+      "heading": "A demand in one state and a ballot in another",
+      "text": "New York Progressives wanted a direct primary for every elective office in 1912. Indiana Progressives held a statewide primary in 1916, though state conventions still chose some nominees. The new rules reached the party just as its support ebbed.",
+      "sourceIds": [
+        "LOCAL_NY_CIVIC_TEXT",
+        "LOCAL_IN_CIVIC_PRIMARY"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-progressive-party-of-indiana",
+        "aph-progressive-party-of-louisiana"
+      ],
+      "kind": "State elections",
+      "heading": "Two bids to return to office",
+      "text": "Albert Beveridge ran for the Senate as a Progressive in 1914 and a Republican in 1922. John Parker sought Louisiana’s governorship as a Progressive in 1916 and won it as a Democrat in 1920. Changing labels brought different results.",
+      "sourceIds": [
+        "LOCAL_IN_CIVIC_LEADER",
+        "LOCAL_LA_CIVIC_PARKER",
+        "LOCAL_LA_CIVIC_LATER"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-progressive-party-of-louisiana",
+        "aph-progressive-party-of-washington"
+      ],
+      "kind": "Congressional elections",
+      "heading": "A House delegation changes hands",
+      "text": "Washington’s two at-large Progressives served in the 63rd Congress. Both left the House in 1915, just as Louisiana’s Whitmell Martin arrived for the first of his two Progressive terms. A single national count conceals that change in where the party won seats.",
+      "sourceIds": [
+        "LOCAL_LA_CIVIC_HOUSE",
+        "LOCAL_WA_CIVIC_BRYAN",
+        "LOCAL_WA_CIVIC_FALCONER"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-progressive-party-of-washington",
+        "aph-progressive-party-of-new-york"
+      ],
+      "kind": "Women in politics",
+      "heading": "A platform promise and a seat in the chamber",
+      "text": "New York Progressives pledged support for a woman suffrage amendment in 1912. Washington women had already won the vote in 1910. The same autumn that Alice Carpenter explained the New York platform on Wall Street, Tacoma voters elected Nena Croake to the state House.",
+      "sourceIds": [
+        "LOCAL_WA_CIVIC_POLL",
+        "LOCAL_WA_CIVIC_CROAKE",
+        "LOCAL_NY_CIVIC_TEXT",
+        "LOCAL_NY_CIVIC_MEETING"
+      ]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));

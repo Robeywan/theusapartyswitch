@@ -53,6 +53,13 @@ function serve(request, response) {
 }
 
 const archiveViews = new Map([
+  ['Berkeley mayor-elect', ['aph-socialist-party-of-berkeley', 'LOCAL_CA_CIVIC_PHOTO']],
+  ['Chicago ward victories', ['aph-socialist-party-of-chicago', 'LOCAL_IL_CIVIC_WARD']],
+  ['Davenport ferry', ['aph-socialist-party-of-davenport', 'LOCAL_IA_CIVIC_RIVER']],
+  ['Syracuse state platform', ['aph-progressive-party-of-new-york', 'LOCAL_NY_CIVIC_BOOK']],
+  ['Indiana candidate Beveridge', ['aph-progressive-party-of-indiana', 'LOCAL_IN_CIVIC_PHOTO']],
+  ['Washington congressional roster', ['aph-progressive-party-of-washington', 'LOCAL_WA_CIVIC_ROSTER']],
+  ['Louisiana cane field', ['aph-progressive-party-of-louisiana', 'LOCAL_LA_CIVIC_FIELD']],
   ['Owen campaign front page', ['aph-peoples-party-of-minnesota', 'LOCAL_MN_POP_OWEN']],
   ['North Dakota fusion returns', ['aph-independent-party-of-north-dakota', 'LOCAL_ND_POP_VOTE']],
   ['Westfall ticket', ['aph-peoples-party-of-iowa', 'LOCAL_IA_POP_TICKET']],
@@ -137,6 +144,13 @@ const interactive = [
   ['profile', '/#view=parties&party=aph-federalist-party', '#party-profile-title']
 ];
 const historySections = [
+  ['aph-socialist-party-of-berkeley', 'two-wilsons'],
+  ['aph-socialist-party-of-chicago', 'ward-vote'],
+  ['aph-socialist-party-of-davenport', 'first-seats'],
+  ['aph-progressive-party-of-new-york', 'state-platform'],
+  ['aph-progressive-party-of-indiana', 'indiana-convention'],
+  ['aph-progressive-party-of-washington', 'at-large'],
+  ['aph-progressive-party-of-louisiana', 'cane'],
   ['aph-peoples-party-of-minnesota', 'the-editor-and-the-alliance'],
   ['aph-independent-party-of-north-dakota', 'along-the-railroad'],
   ['aph-peoples-party-of-iowa', 'the-heading-over-westfall'],

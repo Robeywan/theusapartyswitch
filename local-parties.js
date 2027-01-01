@@ -10085,6 +10085,622 @@
       "profiles": [
         "People’s Party of Louisiana"
       ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_HISTORY",
+      "title": "Stephen Barton, J. Stitt Wilson, Berkeley’s Socialist Mayor",
+      "publisher": "Berkeley Historical Society",
+      "kind": "Party history research",
+      "url": "https://berkhistory.org/wp-content/uploads/2022/02/2011_summer_newsletter.pdf#page=1",
+      "description": "Identifies the two Wilsons, their occupations and the campaign for local authority over taxation.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_PHOTO",
+      "title": "Berkeley’s mayor-elect, April 8, 1911",
+      "publisher": "Organized Labor via Wikimedia Commons",
+      "kind": "Archival portrait",
+      "url": "https://commons.wikimedia.org/wiki/File%3AJ._Stitt_Wilson_1911.jpg",
+      "description": "The caption identifies the subject of the published portrait. The file record links to the California Digital Newspaper Collection.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_BRANCH",
+      "title": "Berkeley and Socialism, August 5, 1911, front page",
+      "publisher": "Revolt via Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/revolt/v2n06-aug-05-1911-Revolt.pdf#page=1",
+      "description": "A Berkeley member describes the dispute over whether the local branch could hold signed resignations.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_RECALL",
+      "title": "Berkeley Downs Recall, May 1, 1912",
+      "publisher": "The San Francisco Call via Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_calipatria_ver03/data/sn85066387/00280768339/1912050101/0014.pdf#page=1",
+      "description": "Names all three officeholders facing recall, the school dispute and the votes for each candidate.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_MAYOR",
+      "title": "J. Stitt Wilson, The Story of a Socialist Mayor, September 1913",
+      "publisher": "The Western Comrade via Marxists Internet Archive",
+      "kind": "First-person account",
+      "url": "https://www.marxists.org/history/usa/pubs/westerncomrade/1309-westerncomrade-v1-n06.pdf#page=6",
+      "description": "The mayor recalls his last-minute decision to run, budget work and the council votes that frustrated him. The cover portrait appears on the first page.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_CA_CIVIC_PLACE",
+      "title": "J. Stitt Wilson, Berkeley’s Socialist Mayor",
+      "publisher": "Berkeley Historical Plaque Project",
+      "kind": "Party history research",
+      "url": "https://berkeleyplaques.org/e-plaque/j-stitt-wilson/",
+      "description": "Connects Wilson’s ministry, ideas about land value and public services with his later break from the party.",
+      "profiles": [
+        "Socialist Party of Berkeley"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_WARD",
+      "title": "Socialists Win Big Victory, April 10, 1915, front page",
+      "publisher": "The American Socialist via Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/american-socialist/v1n39-apr-10-1915-TAS.pdf#page=1",
+      "description": "The party paper reports preliminary returns for two wards, separates the women’s vote and introduces the winning candidates.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_PRINT",
+      "title": "Charles W. Ervin, The American Socialist Aid to Victory, April 17, 1915",
+      "publisher": "The American Socialist via Marxists Internet Archive",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.marxists.org/history/usa/pubs/american-socialist/v1n40-apr-17-1915-TAS.pdf#page=1",
+      "description": "A follow-up account describes how the ward organizations distributed the paper and recruited subscribers.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_CITY",
+      "title": "William Hale Thompson and the April 1915 election",
+      "publisher": "Chicago Public Library",
+      "kind": "Party history research",
+      "url": "https://www.chipublib.org/mayor-william-hale-thompson-biography/",
+      "description": "Lists the April 6 mayoral candidates, their parties and the date Thompson took office.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_VOTE",
+      "title": "Chicago City Manual, 1915, mayoral returns",
+      "publisher": "City of Chicago via Internet Archive",
+      "kind": "Municipal election results",
+      "url": "https://archive.org/details/chicagocitymanua1915chic/page/95/mode/2up",
+      "description": "The mayoral table breaks out the two leading candidates by ward and prints Stedman’s vote beneath the table.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_PHOTO",
+      "title": "Seymour Stedman at the White House",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2016827947/",
+      "description": "The National Photo Company caption dates this later view to Stedman’s vice-presidential campaign.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IL_CIVIC_COUNCIL",
+      "title": "Chicago City Manual, 1915, pp. 91–93, council roster and standing committees",
+      "publisher": "City of Chicago via Internet Archive",
+      "kind": "Municipal record",
+      "url": "https://archive.org/details/chicagocitymanua1915chic/page/93/mode/2up",
+      "description": "The roster identifies members by ward. Page 93 lists committee assignments and explains the staggered election of aldermen.",
+      "profiles": [
+        "Socialist Party of Chicago"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_STUDY",
+      "title": "The Davenport Socialists of 1920",
+      "publisher": "The Annals of Iowa via University of Iowa",
+      "kind": "Party history research",
+      "url": "https://pubs.lib.uiowa.edu/annals-of-iowa/article/id/9899/download/pdf/",
+      "description": "The history draws on English and German newspapers to reconstruct wartime politics, the 1920 vote, the fare dispute and the 1922 defeat.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_LOCAL",
+      "title": "Davenport’s Socialist mayor and city council in the 1920s",
+      "publisher": "Iowa Radical History",
+      "kind": "Party history research",
+      "url": "https://iowaradicalhistory.wordpress.com/2011/02/05/davenports-socialist-mayor-city-council-1920s/",
+      "description": "A chronology based on the Davenport Daily Times and Davenport Democrat and Leader, including the council vacancy vote and the January 1921 split.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_RIVER",
+      "title": "Ferry between Davenport, Iowa and Rock Island, Illinois",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2024687805/",
+      "description": "A. R. Bawden’s 1911 view of the route linking Davenport and the Illinois city whose newspaper carried Davenport news.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_NEWS",
+      "title": "The Day in Davenport, New Council Meets April 21",
+      "publisher": "The Rock Island Argus and Daily Union via Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn92053933/1920-04-06/ed-1/?sp=12",
+      "description": "The April 6, 1920, report on page 12 identifies incoming officials and explains the timing of the transfer of office.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_STREET",
+      "title": "Second Street west, Davenport, Iowa",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2024687911/",
+      "description": "A 1911 street view shows the overhead transit lines and tracks downtown before the fare dispute.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_HOME",
+      "title": "National Register inventory for the Davenport home of C. L. Barewald",
+      "publisher": "National Park Service",
+      "kind": "Historical building record",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/84001582_text#page=2",
+      "description": "The inventory links the mayor’s residence to the Kirkwood sewer extension and the municipal swimming facility. It also comments on employment and public spending.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_CIVIC_PARK",
+      "title": "Lake, Vanderveer Park, Davenport, Iowa",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2024687912/",
+      "description": "A 1911 photograph documents one of the city’s existing recreational spaces before the election of two Socialist park commissioners.",
+      "profiles": [
+        "Socialist Party of Davenport"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_BOOK",
+      "title": "State platform adopted at Syracuse, September 5, 1912",
+      "publisher": "National Progressive Party of the State of New York via Library of Congress",
+      "kind": "Party platform",
+      "url": "https://www.loc.gov/item/2020780472/",
+      "description": "The original pamphlet gives the state committee’s name, place of publication and pledges on primaries, campaign expenses and voting.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_TEXT",
+      "title": "New York Progressive platform, searchable text, points 1–7",
+      "publisher": "Library of Congress",
+      "kind": "Primary document transcript",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe132/13200700/13200700.pdf#page=2",
+      "description": "The transcription spells out how often candidates and committees would have to disclose their receipts and expenses.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_PICK",
+      "title": "Straus nominated for governor, September 6, 1912",
+      "publisher": "La Grande Evening Observer via University of Oregon",
+      "kind": "Contemporary newspaper",
+      "url": "https://oregonnews.uoregon.edu/lccn/2006260039/1912-09-06/ed-1/seq-1.pdf#page=1",
+      "description": "A dispatch from Syracuse describes the sudden shift toward Straus on the convention floor.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_MEETING",
+      "title": "Bull Moose and Moosettes Invade Wall Street, September 11, 1912, p. 7",
+      "publisher": "New-York Tribune via Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_naismith_ver01/data/sn83030214/00206531575/1912091101/0247.pdf#page=1",
+      "description": "A photograph and report identify women speaking at an outdoor campaign meeting and record how the press treated them.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_STRAUS",
+      "title": "Oscar Straus at William Bourke Cockran’s home",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2014691258/",
+      "description": "The catalog identifies the Progressive nominee, the September date and the Port Washington setting.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_RESULT",
+      "title": "The Boss, or the Governor, table of the 1912 vote",
+      "publisher": "The Internet Archive via Wikimedia Commons",
+      "kind": "Contemporary election account",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/The_boss%2C_or_the_governor%3B_%28IA_bossorgovernor00tho%29.pdf#page=107",
+      "description": "A contemporary account sympathetic to William Sulzer prints a comparison of the three leading candidates.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_DAVIS",
+      "title": "Katharine Bement Davis and the 1914 New York ticket, chapter 2",
+      "publisher": "New York Correction History Society",
+      "kind": "Party history research",
+      "url": "https://www.correctionhistory.org/html/chronicl/4ticketfirsts/4ticketfirstschaptertwo.html",
+      "description": "Reconstructs Davis’s campaign and compares the Progressive candidates for governor and delegate at large.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_NY_CIVIC_IMAGE",
+      "title": "Commissioner Katharine Davis at Blackwell’s Island",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2014695198/",
+      "description": "A Bain negative identifies Davis in her work as correction commissioner. The catalog gives a range of dates.",
+      "profiles": [
+        "Progressive Party of New York"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_STATE",
+      "title": "Conservation and Indiana Gubernatorial Politics, 1908–1916",
+      "publisher": "Indiana University Indianapolis",
+      "kind": "Party history research",
+      "url": "https://scholarworks.indianapolis.iu.edu/bitstreams/43b99f3c-65a7-4063-afbb-589e53b44575/download#page=82",
+      "description": "Connects the August state convention with the rival campaign speeches on conservation and compares the vote for the three leading candidates.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_LEADER",
+      "title": "Albert Jeremiah Beveridge",
+      "publisher": "Encyclopedia of Indianapolis",
+      "kind": "Party history research",
+      "url": "https://indyencyclopedia.org/albert-jeremiah-beveridge/",
+      "description": "Traces the former senator’s departure from the Republicans, role at Chicago and subsequent campaigns for the Senate.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_PHOTO",
+      "title": "Albert Jeremiah Beveridge in 1912",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2016864052/",
+      "description": "Harris & Ewing’s portrait dates to the year of the Indiana gubernatorial campaign.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_HALL",
+      "title": "Roosevelt speaking in convention hall, Chicago",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2014691372/",
+      "description": "Library staff identify this photograph as probably the first Progressive convention, held in August 1912.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_RIVAL",
+      "title": "Governor Samuel Moffett Ralston",
+      "publisher": "Indiana Historical Bureau",
+      "kind": "Party history research",
+      "url": "https://www.in.gov/history/about-indiana-history-and-trivia/governors-portraits/list-of-governors/indiana-governor-samuel-moffett-ralston-1857-1925/",
+      "description": "Names Ralston’s Progressive and Republican opponents and documents the creation of a state park system under his administration.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_COUNT",
+      "title": "Congressional Record, February 6, 1915, p. 3192, Indiana row",
+      "publisher": "U.S. Government Publishing Office",
+      "kind": "Congressional record",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-14-1.pdf#page=38",
+      "description": "The House debate includes a table with separate columns for the 1914 Senate race and the 1912 presidential vote.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_PRIMARY",
+      "title": "Has a third party ever held a statewide primary in Indiana?",
+      "publisher": "Capitol & Washington",
+      "kind": "Party history research",
+      "url": "https://www.capitolandwashington.com/articles/third-party-statewide-primary",
+      "description": "Explains the county primaries in 1914, the 1915 legislation and the statewide primary of 1916.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_IN_CIVIC_PAINTER",
+      "title": "Carl Painter, The Progressive Party in Indiana, 1920",
+      "publisher": "Indiana Magazine of History via Indiana University",
+      "kind": "Historical study",
+      "url": "https://scholarworks.iu.edu/journals/index.php/imh/article/download/6161/6043/18224",
+      "description": "An early history of party organization, conventions, primary elections and the divided response to Roosevelt in 1916.",
+      "profiles": [
+        "Progressive Party of Indiana"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_POLL",
+      "title": "Washington elections of November 5, 1912",
+      "publisher": "HistoryLink",
+      "kind": "Party history research",
+      "url": "https://www.historylink.org/file/5589",
+      "description": "David Wilma and Kit Oldham distinguish the two at-large seats from the three districts and give the vote for governor.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_ROSTER",
+      "title": "Progressive Congressional Program, list of members, p. 2 of scan",
+      "publisher": "Progressive National Service via Library of Congress",
+      "kind": "Party publication",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/progressivecongr00prog/progressivecongr00prog.pdf#page=2",
+      "description": "The party’s 1914 booklet places J. W. Bryan and J. A. Falconer alongside their Progressive House colleagues.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_BRYAN",
+      "title": "James Wesley Bryan of Washington",
+      "publisher": "Office of the Historian, U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/10051/",
+      "description": "Confirms Bryan’s term in the 63rd Congress and his election as a Progressive.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_FALCONER",
+      "title": "Jacob Alexander Falconer of Washington",
+      "publisher": "Office of the Historian, U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Detail/12975/",
+      "description": "Traces Falconer’s passage from the state legislature to the U.S. House and his bid for a Senate nomination.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_CHAMBER",
+      "title": "Don Brazier, History of the Washington Legislature, chapter V",
+      "publisher": "Washington Secretary of State",
+      "kind": "Party history research",
+      "url": "https://www.sos.wa.gov/sites/default/files/2025-05/SL_brazierhistory.pdf#page=86",
+      "description": "Lists the partisan counts in both houses and explains the failure of the Progressive bid to elect a speaker.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_CLASS",
+      "title": "Washington House of Representatives, class of 1913",
+      "publisher": "Washington State Legislature",
+      "kind": "Archival photograph",
+      "url": "https://leg.wa.gov/legislators/house-and-senate-class-photos/house-class-photos/1913/",
+      "description": "The legislature’s portrait key identifies N. Jolidon Croake and other members around Speaker Howard Taylor.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_CROAKE",
+      "title": "Nena Jolidon Croake and the election of 1912",
+      "publisher": "HistoryLink",
+      "kind": "Party history research",
+      "url": "https://www.historylink.org/File/9638",
+      "description": "Describes her Tacoma campaign, the finish in the two-seat race and competing proposals to set a wage floor.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_BIO",
+      "title": "Nena Jolidon Croake, 37th District",
+      "publisher": "Women in the Legislature, Washington State Legislature",
+      "kind": "Legislative biography",
+      "url": "https://web.leg.wa.gov/womeninthelegislature/Members/MemberBios/CroakeNJ_1913.pdf#page=1",
+      "description": "The legislative biography records party, profession, district and term of office.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_SENATE",
+      "title": "Senators who changed parties, Miles Poindexter of Washington",
+      "publisher": "United States Senate",
+      "kind": "Senate history",
+      "url": "https://www.senate.gov/senators/SenatorsWhoChangedPartiesDuringSenateService.htm",
+      "description": "The Senate distinguishes Poindexter’s election as a Republican from his switch to the Progressive Party and return in 1915.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_WA_CIVIC_PORTRAIT",
+      "title": "Miles Poindexter, 1912",
+      "publisher": "Library of Congress",
+      "kind": "Archival portrait",
+      "url": "https://www.loc.gov/item/2016646925/",
+      "description": "The catalog credits the portrait of the senator to Harris & Ewing.",
+      "profiles": [
+        "Progressive Party of Washington"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_PARKER",
+      "title": "John Milliken Parker, Dictionary of Louisiana Biography",
+      "publisher": "Louisiana Historical Association",
+      "kind": "Party history research",
+      "url": "https://www.lahistory.org/resources/dictionary-louisiana-biography/dictionary-of-louisiana-biography-p/",
+      "description": "The Parker entry connects tariff policy, flood control, racial exclusion, the 1916 campaign and the return to Democratic politics.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_FIELD",
+      "title": "Sugar cane fields, Louisiana",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2016818855/",
+      "description": "The Detroit Publishing Company negative from October 1890 shows tracks running between rows of cane.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_DISTRICT",
+      "title": "Congressional Directory, April 29, 1918, Louisiana, Third District",
+      "publisher": "U.S. Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1918-04-29/pdf/CDIR-1918-04-29.pdf#page=62",
+      "description": "Martin’s entry identifies eight parishes, explains his tariff position and records the margin claimed for his first election.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_HOUSE",
+      "title": "Whitmell Pugh Martin of Louisiana",
+      "publisher": "Office of the Historian, U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/People/Listing/M/MARTIN%2C-Whitmell-Pugh-%28M000201%29/",
+      "description": "Distinguishes Martin’s two Progressive terms from his later service as a Democrat.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_PORTRAIT",
+      "title": "W. P. Martin, Harris & Ewing glass negative",
+      "publisher": "Library of Congress",
+      "kind": "Archival portrait",
+      "url": "https://www.loc.gov/item/2016859148/",
+      "description": "The catalog preserves the abbreviated name on the portrait. The photographer’s collection dates cover a wide range.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_SPEAKER",
+      "title": "A Majority or a Coalition? The Speaker Election of 1917",
+      "publisher": "Office of the Historian, U.S. House of Representatives",
+      "kind": "Party history research",
+      "url": "https://history.house.gov/Blog/2022/December/12-22-Speaker-Election-1917/",
+      "description": "Identifies Martin among the minority-party members and records how they voted for Speaker.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_POLITICS",
+      "title": "John Parker and the reform movement",
+      "publisher": "64 Parishes, Louisiana Endowment for the Humanities",
+      "kind": "Party history research",
+      "url": "https://64parishes.org/entry/john-parker",
+      "description": "Examines the New Orleans Good Government League, Parker’s reform positions and his role in excluding Black members.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_STATE",
+      "title": "Progressive Era in Louisiana",
+      "publisher": "64 Parishes, Louisiana Endowment for the Humanities",
+      "kind": "Party history research",
+      "url": "https://64parishes.org/entry/progressive-era-in-louisiana",
+      "description": "Contrasts Parker and Pleasant on prohibition and explains the strength of the state’s Democratic organization.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_TOUR",
+      "title": "Parker Campaigning Hard, October 29, 1916, front page",
+      "publisher": "Pine Bluff Daily Graphic via Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/arhi/batch_arhi_kraftwerk_ver01/data/sn89051168/0039334345A/1916102901/0951.pdf#page=1",
+      "description": "A dispatch from New Orleans describes Parker’s planned speaking trip through Indiana, Illinois and Michigan.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_LATER",
+      "title": "Governor John Milliken Parker",
+      "publisher": "National Governors Association",
+      "kind": "Party history research",
+      "url": "https://www.nga.org/governor/john-milliken-parker/",
+      "description": "Places the failed 1916 run beside the successful Democratic campaign for governor in 1920.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_CIVIC_GOV",
+      "title": "Governor Parker and Attorney General Coco of Louisiana",
+      "publisher": "Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2016846915/",
+      "description": "The National Photo Company identifies both men in this group portrait from November 1922.",
+      "profiles": [
+        "Progressive Party of Louisiana"
+      ]
     }
   ];
   const additions = [
@@ -20424,6 +21040,726 @@
       "indexedPeriod": {
         "from": 1891,
         "to": 1899
+      },
+      "coverage": {
+        "stateCodes": [
+          "LA"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-berkeley",
+      "title": "Socialist Party of Berkeley",
+      "aliases": [
+        "Berkeley Branch of the Socialist Party of America",
+        "Berkeley Socialists",
+        "Berkeley Socialist Party"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1911–1913",
+      "scopeLabel": "California · Berkeley municipal elections",
+      "summary": "A minister and a motorcycle dealer won office on the same day. A dispute over schools, a campaign to tax land and a fight over who could ask an official to resign tested Berkeley’s Socialist victory.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-berkeley-two-wilsons",
+          "heading": "Two Wilsons on one ballot",
+          "paragraphs": [
+            "J. Stitt Wilson remembered a telegram arriving while he was on tour with fellow Socialist Job Harriman. The Berkeley branch wanted him to run for mayor. Harriman thought it hopeless. With a day left to file, Wilson changed his mind and supporters hurried to collect signatures. On April 1, 1911, Berkeley elected him. [LOCAL_CA_CIVIC_MAYOR; LOCAL_CA_CIVIC_HISTORY]",
+            "Voters also elected John A. Wilson, the local Indian motorcycle dealer, to the city council. The two men were unrelated. The mayor had been a Methodist minister and helped found the Social Crusade, whose speakers took a Christian argument for socialism to audiences on both sides of the Atlantic. [LOCAL_CA_CIVIC_HISTORY; LOCAL_CA_CIVIC_PHOTO; LOCAL_CA_CIVIC_PLACE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/berkeley-wilson-mayor-elect-1911.jpg",
+            "width": 1300,
+            "height": 1585,
+            "sourceId": "LOCAL_CA_CIVIC_PHOTO",
+            "alt": "Oval portrait of J. Stitt Wilson above the printed words “Berkeley’s mayor-elect.”",
+            "caption": "Organized Labor introduced the new mayor a week after the election.",
+            "credit": "Unknown photographer, Organized Labor. California Digital Newspaper Collection via Wikimedia Commons.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-berkeley-resignation",
+          "heading": "Who could ask an officeholder to leave?",
+          "paragraphs": [
+            "A Berkeley Socialist writing in Revolt described a striking difference between the two officials. John A. Wilson gave the branch secretary an undated resignation. The mayor refused, arguing that his responsibility extended to everyone in the city. The writer took sides in that disagreement and gives us a glimpse of what some members expected of a Socialist in office. [LOCAL_CA_CIVIC_BRANCH]",
+            "Voters soon faced a different kind of recall. A decision to replace the superintendent of schools brought John A. Wilson and two school directors before the electorate. On April 30, 1912, the councilman defeated Benjamin J. Bither by 5,753 votes to 3,895. Both school directors also survived. The mayor’s name was absent from that contest. [LOCAL_CA_CIVIC_RECALL; LOCAL_CA_CIVIC_MAYOR]"
+          ],
+          "image": {
+            "src": "/assets/party-history/berkeley-socialism-revolt-1911.jpg",
+            "width": 1276,
+            "height": 1920,
+            "sourceId": "LOCAL_CA_CIVIC_BRANCH",
+            "alt": "The front page of Revolt places “Berkeley and Socialism” between two columns of commentary.",
+            "caption": "The dispute over resignations reached the front page of a San Francisco Socialist newspaper.",
+            "credit": "Revolt, San Francisco. Scan preserved by the Marxists Internet Archive.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-berkeley-city-budget",
+          "heading": "A budget the mayor could shape and a tax he could not",
+          "paragraphs": [
+            "Wilson said his colleagues let him rework the city’s budget for the second half of the year. He had far less success persuading three council opponents to support a municipal market or changes to land taxation. He also wanted Berkeley to supply water, electricity and telephone service. [LOCAL_CA_CIVIC_MAYOR; LOCAL_CA_CIVIC_HISTORY]",
+            "If a community made a neighborhood more valuable, Wilson argued, the increase in land value should help pay for public services. Shifting taxes away from buildings required latitude that California cities lacked. Wilson helped take a home rule measure to the whole state in November 1912. Voters defeated it, and he declined another term in 1913. [LOCAL_CA_CIVIC_HISTORY; LOCAL_CA_CIVIC_PLACE; LOCAL_CA_CIVIC_MAYOR]"
+          ],
+          "image": {
+            "src": "/assets/party-history/berkeley-wilson-western-comrade-1913.jpg",
+            "width": 1391,
+            "height": 1920,
+            "sourceId": "LOCAL_CA_CIVIC_MAYOR",
+            "alt": "J. Stitt Wilson writes beside a candlestick telephone on the cover of The Western Comrade.",
+            "caption": "The former mayor looked back on his term in the issue that carried this portrait.",
+            "credit": "The Western Comrade, September 1913. Scan preserved by the Marxists Internet Archive.",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_CA_CIVIC_HISTORY",
+        "LOCAL_CA_CIVIC_PHOTO",
+        "LOCAL_CA_CIVIC_BRANCH",
+        "LOCAL_CA_CIVIC_RECALL",
+        "LOCAL_CA_CIVIC_MAYOR",
+        "LOCAL_CA_CIVIC_PLACE"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-los-angeles",
+        "aph-socialist-party-of-chicago",
+        "aph-socialist-party-of-davenport"
+      ],
+      "timelineYear": 1911,
+      "indexedPeriod": {
+        "from": 1911,
+        "to": 1913
+      },
+      "coverage": {
+        "stateCodes": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-chicago",
+      "title": "Socialist Party of Chicago",
+      "aliases": [
+        "Chicago Socialists",
+        "Chicago Socialist Party",
+        "Cook County Socialists in Chicago"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1914–1916",
+      "scopeLabel": "Illinois · Chicago wards 15 and 27",
+      "summary": "While the Socialist candidate for mayor finished far behind, two neighborhood campaigns put William E. Rodriguez and John C. Kennedy in Chicago’s council. The city manual shows which decisions they could influence.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-chicago-ward-vote",
+          "heading": "A victory fourteen votes wide on election night",
+          "paragraphs": [
+            "Both William E. Rodriguez and John C. Kennedy had tried to win a Chicago council seat in 1914. They ran again in April 1915. Rodriguez had worked as a union business agent while studying law. Kennedy had investigated living conditions in the stockyards district. They carried two of Chicago’s 35 wards, each on the Northwest Side. [LOCAL_IL_CIVIC_WARD; LOCAL_IL_CIVIC_COUNCIL]",
+            "The American Socialist put Rodriguez just 14 votes ahead in the police returns for the 15th Ward. Its own breakdown showed him running behind both major parties among women. In the 27th, Kennedy led both rivals among women and won comfortably overall. The first figures were preliminary, a distinction the paper’s jubilant headline left to the article below. [LOCAL_IL_CIVIC_WARD; LOCAL_IL_CIVIC_PRINT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-socialist-ward-returns-1915.jpg",
+            "width": 1471,
+            "height": 1920,
+            "sourceId": "LOCAL_IL_CIVIC_WARD",
+            "alt": "The American Socialist announces two Chicago aldermanic victories across the top of its front page.",
+            "caption": "The paper combined the two winners’ early totals in its headline. Each man faced a separate electorate.",
+            "credit": "The American Socialist, Chicago. Scan preserved by the Marxists Internet Archive.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-chicago-mayor",
+          "heading": "Another race on the same ballot",
+          "paragraphs": [
+            "The citywide result tells a different story. On April 6, Republican William Hale Thompson won the mayoralty. The city’s official manual gives him 399,638 votes and Socialist Seymour Stedman 24,452. Readers looking down the ward columns can miss Stedman entirely. The editors put his total in a separate line below them. [LOCAL_IL_CIVIC_VOTE; LOCAL_IL_CIVIC_CITY]",
+            "Stedman went on to run for vice president in 1920. The National Photo Company photographed him at the White House during that campaign, five years after the Chicago election. [LOCAL_IL_CIVIC_PHOTO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-stedman-white-house-1920.jpg",
+            "width": 1024,
+            "height": 827,
+            "sourceId": "LOCAL_IL_CIVIC_PHOTO",
+            "alt": "Seymour Stedman in a dark suit and hat walking along a drive at the White House.",
+            "caption": "The 1915 mayoral candidate during his later national campaign.",
+            "credit": "National Photo Company Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-chicago-committees",
+          "heading": "What two seats meant in a council of seventy",
+          "paragraphs": [
+            "After the election Kennedy credited special newspaper editions delivered around his ward. He wanted party workers to return door to door for subscriptions. Keeping neighbors reading between elections was part of his plan for defending the seat. [LOCAL_IL_CIVIC_PRINT]",
+            "Each ward sent two aldermen to city hall, ordinarily electing one each year. The 1915–16 committee list puts Rodriguez on Health and Track Elevation. Kennedy sat on Buildings and City Hall and on the committee for schools, fire, police and civil service. Two seats gave the party a place in decisions about rail crossings, public buildings and city services. [LOCAL_IL_CIVIC_COUNCIL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/chicago-council-committee-assignments-1915.jpg",
+            "width": 1062,
+            "height": 1740,
+            "sourceId": "LOCAL_IL_CIVIC_COUNCIL",
+            "alt": "Page 93 of the Chicago City Manual lists standing committees, meeting times and aldermen assigned to each.",
+            "caption": "Rodriguez appears under Health and Track Elevation. Kennedy’s name appears in two committees farther up the page.",
+            "credit": "City of Chicago, Chicago City Manual, 1915, p. 93. Internet Archive.",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IL_CIVIC_WARD",
+        "LOCAL_IL_CIVIC_PRINT",
+        "LOCAL_IL_CIVIC_CITY",
+        "LOCAL_IL_CIVIC_VOTE",
+        "LOCAL_IL_CIVIC_PHOTO",
+        "LOCAL_IL_CIVIC_COUNCIL"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-berkeley",
+        "aph-socialist-party-of-davenport",
+        "aph-socialist-party-of-new-york-city"
+      ],
+      "timelineYear": 1915,
+      "indexedPeriod": {
+        "from": 1914,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "IL"
+        ]
+      }
+    },
+    {
+      "id": "aph-socialist-party-of-davenport",
+      "title": "Socialist Party of Davenport",
+      "aliases": [
+        "Davenport Socialists",
+        "Davenport Socialist Party",
+        "Davenport Socialist municipal ticket"
+      ],
+      "sectionId": "aph-section-socialist-labor-and-liberation-parties",
+      "dateLabel": "1918–1922",
+      "scopeLabel": "Iowa · Davenport city elections",
+      "summary": "A doctor and a council majority carried a Mississippi River city for the Socialists in 1920. Within two years the doctor ran against his former party, leaving voters to judge a record of streetcar disputes and public works.",
+      "sections": [
+        {
+          "id": "aph-socialist-party-of-davenport-first-seats",
+          "heading": "A close race in a wartime city",
+          "paragraphs": [
+            "In April 1918 Dr. Charles L. Barewald came within a few dozen votes of becoming mayor of Davenport. Two other Socialists, George J. Peck and Walter Bracher, won places on the eight-member council. When Mayor Charles Littleton resigned in May 1919, those two aldermen voted for Barewald to succeed him. Their five colleagues backed Lee Dougherty. [LOCAL_IA_CIVIC_STUDY; LOCAL_IA_CIVIC_LOCAL]",
+            "Resentment of wartime campaigns against German Americans helped the party reach beyond its regular supporters. The local German-language press recorded that discontent alongside complaints about taxes and streetcar fares. Across the Mississippi, the Rock Island Argus carried a regular column on Davenport affairs. [LOCAL_IA_CIVIC_STUDY; LOCAL_IA_CIVIC_NEWS; LOCAL_IA_CIVIC_RIVER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/davenport-rock-island-ferry-1911.jpg",
+            "width": 1024,
+            "height": 667,
+            "sourceId": "LOCAL_IA_CIVIC_RIVER",
+            "alt": "A double-deck ferry with twin stacks crosses the Mississippi between Davenport and Rock Island.",
+            "caption": "A view of the crossing between Davenport and the Illinois home of the Argus.",
+            "credit": "A. R. Bawden, 1911. Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-davenport-april-transfer",
+          "heading": "Five seats and the mayor’s office",
+          "paragraphs": [
+            "In April 1920 Democrats and Republicans fielded separate candidates. Barewald won with 5,009 votes. Socialists took five council seats, two places on the park commission and the offices of assessor, police magistrate and clerk. Supporters found a band and marched down Main Street with their new mayor. [LOCAL_IA_CIVIC_STUDY; LOCAL_IA_CIVIC_LOCAL]",
+            "The next question was who would run the departments. On April 6 the Argus reported that the new council would take its seats on April 21. It listed jobs awaiting appointments, including police chief, and explained that the newly elected assessor would have to wait longer to take office. [LOCAL_IA_CIVIC_NEWS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/davenport-council-transition-1920.jpg",
+            "width": 1950,
+            "height": 2735,
+            "sourceId": "LOCAL_IA_CIVIC_NEWS",
+            "alt": "The Day in Davenport column in the lower left of a Rock Island Argus page includes a report on the incoming council.",
+            "caption": "Under “The Day in Davenport,” the Argus reported what would happen when the council changed hands.",
+            "credit": "The Rock Island Argus and Daily Union. University of Illinois at Urbana-Champaign Library via Chronicling America, Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-davenport-streetcars",
+          "heading": "A five-cent promise meets a ten-cent request",
+          "paragraphs": [
+            "The Socialists had promised to cut the seven-cent streetcar fare to a nickel. The operator, facing higher wages and costs, wanted a dime. Barewald proposed keeping the company in private hands and tying the fare to the cost of providing the service. For riders, two cents in either direction mattered on every trip to work. [LOCAL_IA_CIVIC_STUDY; LOCAL_IA_CIVIC_STREET]",
+            "Barewald also wanted to lower the temperature of local politics. His inaugural address covered milk deliveries, coal and ice for households and safety on the streets. He warned fellow Socialists against treating city jobs as prizes for winning. [LOCAL_IA_CIVIC_STUDY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/davenport-second-street-bawden-1911.jpg",
+            "width": 1024,
+            "height": 658,
+            "sourceId": "LOCAL_IA_CIVIC_STREET",
+            "alt": "Overhead wires cross Second Street above tracks running past Davenport shops.",
+            "caption": "Downtown Davenport nine years before the Socialist administration faced a fight over fares.",
+            "credit": "A. R. Bawden, 1911. Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-socialist-party-of-davenport-public-works",
+          "heading": "A swimming pool, a sewer and a divided ticket",
+          "paragraphs": [
+            "The new park commissioners inherited a city with established public grounds. A more contentious project was an indoor municipal swimming pool. It belonged to a $475,000 public works program that also included sewer work and paving. More than 1,400 men found work, but opponents attacked the cost. [LOCAL_IA_CIVIC_PARK; LOCAL_IA_CIVIC_STUDY; LOCAL_IA_CIVIC_HOME]",
+            "Barewald’s resignation from the party became public in January 1921. In 1922 he sought another term as a Democrat. Socialists nominated Lucy Claussen, and Republican Alfred C. Mueller won. The Socialists lost their council representation, although police magistrate Harold Metcalf won again. [LOCAL_IA_CIVIC_LOCAL; LOCAL_IA_CIVIC_STUDY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/davenport-vanderveer-park-bawden-1911.jpg",
+            "width": 1024,
+            "height": 658,
+            "sourceId": "LOCAL_IA_CIVIC_PARK",
+            "alt": "Trees on a small island reflected in the lake at Davenport’s Vander Veer Park.",
+            "caption": "The park lake was already a local attraction before the 1920 election. The administration’s swimming project was a separate indoor facility.",
+            "credit": "A. R. Bawden, 1911. Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IA_CIVIC_STUDY",
+        "LOCAL_IA_CIVIC_LOCAL",
+        "LOCAL_IA_CIVIC_RIVER",
+        "LOCAL_IA_CIVIC_NEWS",
+        "LOCAL_IA_CIVIC_STREET",
+        "LOCAL_IA_CIVIC_HOME",
+        "LOCAL_IA_CIVIC_PARK"
+      ],
+      "relatedIds": [
+        "aph-socialist-party-of-america",
+        "aph-socialist-party-of-chicago",
+        "aph-socialist-party-of-berkeley",
+        "aph-socialist-party-of-minneapolis"
+      ],
+      "timelineYear": 1920,
+      "indexedPeriod": {
+        "from": 1918,
+        "to": 1922
+      },
+      "coverage": {
+        "stateCodes": [
+          "IA"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-new-york",
+      "title": "Progressive Party of New York",
+      "aliases": [
+        "National Progressive Party of the State of New York",
+        "New York Bull Moose Party",
+        "New York Progressives of 1912"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1914",
+      "scopeLabel": "New York · State campaigns and constitutional convention delegates",
+      "summary": "New York’s Bull Moose ticket brought Oscar Straus into the governor’s race and Alice Carpenter to a speakers’ stand on Wall Street. Two years later the race for constitutional convention seats revealed how differently voters treated candidates on the same ticket.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-new-york-state-platform",
+          "heading": "Who would know what a campaign cost?",
+          "paragraphs": [
+            "When New York Progressives met in Syracuse on September 5, 1912, they endorsed Theodore Roosevelt and Hiram Johnson and published their own rules for changing politics at home. They wanted voters to choose nominees for every elective office in direct primaries. They also backed a state constitutional amendment for woman suffrage. [LOCAL_NY_CIVIC_BOOK; LOCAL_NY_CIVIC_TEXT]",
+            "One demand had a clock attached. Candidates, committees and campaign workers would have to disclose money received and spent at least weekly while the race was still on. A final accounting would follow within ten days of the election. Voters could see who was paying before they went to the polls. [LOCAL_NY_CIVIC_TEXT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-progressive-platform-syracuse-1912.jpg",
+            "width": 1200,
+            "height": 1797,
+            "sourceId": "LOCAL_NY_CIVIC_BOOK",
+            "alt": "Cover of the New York Progressive state platform naming the Syracuse convention and its date.",
+            "caption": "The state committee printed the platform under the name National Progressive Party of the State of New York.",
+            "credit": "National Progressive Party State Committee, New York. Printed Ephemera Collection, Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-new-york-wall-street",
+          "heading": "Alice Carpenter speaks on Wall Street",
+          "paragraphs": [
+            "On September 6 the Syracuse convention settled on Oscar S. Straus for governor. He had served as secretary of commerce and labor under Roosevelt. Four days later, campaigners set up a speakers’ stand on Wall Street. [LOCAL_NY_CIVIC_PICK; LOCAL_NY_CIVIC_DAVIS; LOCAL_NY_CIVIC_MEETING]",
+            "Alice Carpenter took up a blue flag and explained the platform to the crowd. The Tribune described the colors of the women’s clothing in detail and put a large portrait of Carpenter over its photograph of the meeting. Its account preserves both her role as a speaker and the attention reporters paid to her appearance. [LOCAL_NY_CIVIC_MEETING]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-progressive-wall-street-rally-1912.jpg",
+            "width": 1910,
+            "height": 2819,
+            "sourceId": "LOCAL_NY_CIVIC_MEETING",
+            "alt": "A crowd surrounds the Wall Street speakers’ stand, with an inset portrait of Alice Carpenter below the scene.",
+            "caption": "The Tribune pictured the September 10 rally on page seven of the next morning’s paper.",
+            "credit": "New-York Tribune. Chronicling America, Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-new-york-governor",
+          "heading": "Straus on the campaign trail",
+          "paragraphs": [
+            "A Bain photograph places Straus at William Bourke Cockran’s home in Port Washington late in September. The setting is a reminder that the same campaign that drew a midday crowd in Manhattan also took the candidate to private gatherings on Long Island. [LOCAL_NY_CIVIC_STRAUS; LOCAL_NY_CIVIC_MEETING]",
+            "In November Democrat William Sulzer won the governorship. A contemporary account of Sulzer’s election lists 393,183 votes for Straus, behind Republican Job E. Hedges as well as Sulzer. Straus would draw the largest vote on another part of the Progressive ticket two years later. [LOCAL_NY_CIVIC_RESULT; LOCAL_NY_CIVIC_DAVIS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-oscar-straus-port-washington-1912.jpg",
+            "width": 1024,
+            "height": 751,
+            "sourceId": "LOCAL_NY_CIVIC_STRAUS",
+            "alt": "Oscar Straus shakes hands with a woman in a wide hat among guests on the lawn at Port Washington.",
+            "caption": "Straus meeting guests at the Long Island home of William Bourke Cockran.",
+            "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-new-york-delegates",
+          "heading": "One ticket, two different kinds of vote",
+          "paragraphs": [
+            "In 1914 New Yorkers also chose delegates to a state constitutional convention. Progressive candidate Katharine Bement Davis, New York City’s correction commissioner, drew support at a rally from women affiliated with three parties. Alice Carpenter was one of the speakers. [LOCAL_NY_CIVIC_DAVIS; LOCAL_NY_CIVIC_IMAGE]",
+            "Davis drew 87,273 votes, fifth among the party’s fifteen candidates for delegate at large. Straus led them with 123,956. Their candidate for governor, Frederick Davenport, polled 45,686. The delegate contests let voters select several people, so adding those votes together would count some voters repeatedly. [LOCAL_NY_CIVIC_DAVIS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/new-york-katharine-davis-commissioner.jpg",
+            "width": 1024,
+            "height": 754,
+            "sourceId": "LOCAL_NY_CIVIC_IMAGE",
+            "alt": "Commissioner Katharine Davis stands at left near a uniformed officer and a basket of laundry on Blackwell’s Island.",
+            "caption": "Davis at work as correction commissioner. The photograph documents her public office during the period of her candidacy.",
+            "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_NY_CIVIC_BOOK",
+        "LOCAL_NY_CIVIC_TEXT",
+        "LOCAL_NY_CIVIC_PICK",
+        "LOCAL_NY_CIVIC_MEETING",
+        "LOCAL_NY_CIVIC_STRAUS",
+        "LOCAL_NY_CIVIC_RESULT",
+        "LOCAL_NY_CIVIC_DAVIS",
+        "LOCAL_NY_CIVIC_IMAGE"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-progressive-party-of-washington",
+        "aph-progressive-party-of-indiana",
+        "aph-progressive-party-of-illinois"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1914
+      },
+      "coverage": {
+        "stateCodes": [
+          "NY"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-indiana",
+      "title": "Progressive Party of Indiana",
+      "aliases": [
+        "Indiana Bull Moose Party",
+        "Indiana Progressives of 1912",
+        "Indiana National Progressive Party"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1916",
+      "scopeLabel": "Indiana · Governor, U.S. Senate and party primaries",
+      "summary": "Albert Beveridge finished ahead of the Republican candidate for governor in 1912. Indiana’s new primary rules gave the Progressives a statewide ballot in 1916, just as their electoral support was disappearing.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-indiana-indiana-convention",
+          "heading": "A former senator changes parties",
+          "paragraphs": [
+            "Albert J. Beveridge had lost his Senate seat after Democrats won control of the Indiana legislature. In 1912 he backed Theodore Roosevelt’s challenge to President William Howard Taft. When Republicans nominated Taft, Beveridge joined the new Progressive Party. [LOCAL_IN_CIVIC_LEADER; LOCAL_IN_CIVIC_PHOTO]",
+            "Indiana Progressives met on August 2, endorsed Roosevelt for president and chose Beveridge for governor. Within days the man heading the state ticket was in Chicago delivering the national party’s keynote address and serving as permanent chairman of its convention. [LOCAL_IN_CIVIC_STATE; LOCAL_IN_CIVIC_LEADER; LOCAL_IN_CIVIC_HALL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/indiana-beveridge-progressive-1912.jpg",
+            "width": 1024,
+            "height": 768,
+            "sourceId": "LOCAL_IN_CIVIC_PHOTO",
+            "alt": "Albert Beveridge stands outside in a dark overcoat, tie and brimmed hat.",
+            "caption": "The former Indiana senator in the year he ran for governor as a Progressive.",
+            "credit": "Harris & Ewing Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-indiana-governorship",
+          "heading": "Who could claim conservation?",
+          "paragraphs": [
+            "The party had a distinctive name, but its rivals could campaign on similar ideas. Democrat Samuel Ralston spoke about conserving Indiana’s coal, oil and natural gas. He extended the argument to protecting workers’ health, drawing on measures passed under Democratic governor Thomas Marshall. [LOCAL_IN_CIVIC_STATE]",
+            "Ralston won 275,357 votes. Beveridge placed second with 166,124, ahead of Republican former governor Winfield Durbin’s 142,850. Voters who had wanted conservation could still point to a result under the winning administration. Indiana began its state park system during Ralston’s term. [LOCAL_IN_CIVIC_STATE; LOCAL_IN_CIVIC_RIVAL]"
+          ],
+          "image": {
+            "src": "/assets/party-history/indiana-progressives-chicago-convention-1912.jpg",
+            "width": 1024,
+            "height": 755,
+            "sourceId": "LOCAL_IN_CIVIC_HALL",
+            "alt": "Crowds fill the floor and balconies of a flag-draped Chicago convention hall as Roosevelt speaks.",
+            "caption": "The Library of Congress identifies this gathering as likely the Progressive convention in Chicago, where Beveridge served as chairman.",
+            "credit": "Bain News Service, George Grantham Bain Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-indiana-primary",
+          "heading": "The primary arrived as the party faded",
+          "paragraphs": [
+            "Beveridge ran for the Senate as a Progressive in 1914. A comparison printed in the Congressional Record gives the Progressives 107,027 Indiana votes in that contest. The 162,007 farther along the same row belongs to Roosevelt’s presidential race two years earlier. Neither figure is Beveridge’s 1912 vote for governor. [LOCAL_IN_CIVIC_COUNT; LOCAL_IN_CIVIC_LEADER; LOCAL_IN_CIVIC_STATE]",
+            "In 1914 Progressives held primaries in several large counties, including Marion and Lake. A 1915 change tied statewide primary participation to a party’s showing in the preceding comparable election. The Progressives qualified in 1916, but in November their statewide candidates finished behind even the Socialist and Prohibition tickets. Beveridge’s next Senate campaign, in 1922, was as a Republican. [LOCAL_IN_CIVIC_PRIMARY; LOCAL_IN_CIVIC_PAINTER; LOCAL_IN_CIVIC_LEADER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/indiana-progressive-vote-congressional-record-1915.jpg",
+            "width": 1498,
+            "height": 1920,
+            "sourceId": "LOCAL_IN_CIVIC_COUNT",
+            "alt": "Page 3192 of the Congressional Record compares 1914 election totals with three 1912 presidential columns.",
+            "caption": "Indiana appears in the lower table. The letter S marks the Senate contest used for the 1914 comparison.",
+            "credit": "U.S. Congress, Congressional Record, volume 52, p. 3192. U.S. Government Publishing Office.",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IN_CIVIC_STATE",
+        "LOCAL_IN_CIVIC_LEADER",
+        "LOCAL_IN_CIVIC_PHOTO",
+        "LOCAL_IN_CIVIC_HALL",
+        "LOCAL_IN_CIVIC_RIVAL",
+        "LOCAL_IN_CIVIC_COUNT",
+        "LOCAL_IN_CIVIC_PRIMARY",
+        "LOCAL_IN_CIVIC_PAINTER"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-progressive-party-of-new-york",
+        "aph-progressive-party-of-illinois",
+        "aph-progressive-party-of-louisiana"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1916
+      },
+      "coverage": {
+        "stateCodes": [
+          "IN"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-washington",
+      "title": "Progressive Party of Washington",
+      "aliases": [
+        "Washington State Bull Moose Party",
+        "Washington State Progressives of 1912",
+        "Washington State Progressive Party of 1912"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1915",
+      "scopeLabel": "Washington · Olympia, Tacoma and Congress",
+      "summary": "Washington elected two Progressives to Congress statewide and thirty to the state House. In Olympia, a Tacoma physician put a specific daily wage before her colleagues in the first House bill of 1913.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-washington-at-large",
+          "heading": "Five House seats, two ways to win",
+          "paragraphs": [
+            "Washington gave Theodore Roosevelt its electoral votes in 1912. Farther down the ballot, Progressive sheriff Robert T. Hodge took 77,792 votes for governor and finished third. Democrat Ernest Lister won by just 622 votes over Republican governor Marion Hay. [LOCAL_WA_CIVIC_POLL]",
+            "Every voter in the state could help choose two at-large members of Congress as well as a representative from a district. Progressives James Wesley Bryan and Jacob Alexander Falconer won both statewide seats. Republicans carried all three districts. The two Washington victors appear together in the party’s 1914 congressional program. [LOCAL_WA_CIVIC_POLL; LOCAL_WA_CIVIC_ROSTER; LOCAL_WA_CIVIC_BRYAN; LOCAL_WA_CIVIC_FALCONER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-progressive-members-congress-1914.jpg",
+            "width": 1051,
+            "height": 1710,
+            "sourceId": "LOCAL_WA_CIVIC_ROSTER",
+            "alt": "A list headed Progressive Members of Congress pairs J. W. Bryan and J. A. Falconer with Washington.",
+            "caption": "The party’s own roster places Washington beside both at-large members in the 63rd Congress.",
+            "credit": "Progressive National Service, Progressive Congressional Program. Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-washington-olympia",
+          "heading": "A doctor from Tacoma introduces the first bill",
+          "paragraphs": [
+            "Nena Jolidon Croake, an osteopathic physician, held afternoon meetings in parlors and followed up by telephone and at the door. She placed second in a six-person race for two House seats in Tacoma’s 37th District. Croake and Republican Frances Axtell became Washington’s first women legislators. [LOCAL_WA_CIVIC_CROAKE; LOCAL_WA_CIVIC_POLL; LOCAL_WA_CIVIC_BIO; LOCAL_WA_CIVIC_CLASS]",
+            "With 30 Progressives, 48 Republicans, 18 Democrats and one Socialist, the state House had no single-party majority. Progressives hoped to elect a speaker with Democratic and Socialist votes. Democrats instead helped Republican Howard Taylor win. [LOCAL_WA_CIVIC_CHAMBER; LOCAL_WA_CIVIC_CLASS]",
+            "Croake introduced the session’s first House bill. It would have set a minimum daily wage of $1.25 for women and girls. Legislators chose a different approach, creating a commission to set wages and conditions for women and children. The distinction mattered to anyone wanting to know who would decide the next pay rate. [LOCAL_WA_CIVIC_CROAKE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-house-croake-1913.jpg",
+            "width": 888,
+            "height": 731,
+            "sourceId": "LOCAL_WA_CIVIC_CLASS",
+            "alt": "Oval portraits of Washington representatives, including Croake and Axtell, surround Speaker Howard Taylor.",
+            "caption": "Washington’s 1913 House. The legislature’s accompanying key lists Croake as N. Jolidon Croake.",
+            "credit": "Jeffers, Olympia. Washington State Legislature, House class photographs.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-washington-poindexter",
+          "heading": "A senator changed parties without an election",
+          "paragraphs": [
+            "Washington also had a Progressive senator, by a different route. Miles Poindexter won the Republican Senate primary in 1910 and the state legislature elected him. He wanted Roosevelt to remain a Republican but campaigned for him after the split. [LOCAL_WA_CIVIC_SENATE; LOCAL_WA_CIVIC_PORTRAIT]",
+            "Poindexter joined the new organization when its supporters in western Washington called a convention. The Senate identifies him as the only sitting senator to register with the Progressive Party. In 1915 he went back to the Republicans. Counting only election winners would miss both changes. [LOCAL_WA_CIVIC_SENATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/washington-poindexter-senate-1912.jpg",
+            "width": 440,
+            "height": 640,
+            "sourceId": "LOCAL_WA_CIVIC_PORTRAIT",
+            "alt": "Seated studio portrait of Miles Poindexter in a dark three-piece suit.",
+            "caption": "Poindexter was already serving Washington in the Senate when he became a Progressive.",
+            "credit": "Harris & Ewing, Washington, D.C. Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_WA_CIVIC_POLL",
+        "LOCAL_WA_CIVIC_ROSTER",
+        "LOCAL_WA_CIVIC_BRYAN",
+        "LOCAL_WA_CIVIC_FALCONER",
+        "LOCAL_WA_CIVIC_CHAMBER",
+        "LOCAL_WA_CIVIC_CLASS",
+        "LOCAL_WA_CIVIC_CROAKE",
+        "LOCAL_WA_CIVIC_BIO",
+        "LOCAL_WA_CIVIC_SENATE",
+        "LOCAL_WA_CIVIC_PORTRAIT"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-progressive-party-of-new-york",
+        "aph-progressive-party-of-louisiana",
+        "aph-socialist-party-of-washington"
+      ],
+      "timelineYear": 1912,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1915
+      },
+      "coverage": {
+        "stateCodes": [
+          "WA"
+        ]
+      }
+    },
+    {
+      "id": "aph-progressive-party-of-louisiana",
+      "title": "Progressive Party of Louisiana",
+      "aliases": [
+        "Louisiana Bull Moose Party",
+        "Louisiana Progressive Party of 1912",
+        "Louisiana Progressive-Protectionists"
+      ],
+      "sectionId": "aph-section-state-and-regional-parties",
+      "dateLabel": "1912–1918",
+      "scopeLabel": "Louisiana · Third Congressional District and statewide campaigns",
+      "summary": "Sugar tariffs helped send a Louisiana Progressive to Congress twice. John M. Parker took the party into a race for governor while helping bar Black citizens from its Southern organizations.",
+      "sections": [
+        {
+          "id": "aph-progressive-party-of-louisiana-cane",
+          "heading": "What a sugar tariff meant in the Third District",
+          "paragraphs": [
+            "John M. Parker had hosted Theodore Roosevelt on hunting trips in Louisiana. What drew planters to Roosevelt in 1912 had more to do with water and sugar. Federal responsibility for flood control and a tariff on imported sugar spoke directly to the risks of raising cane in southern Louisiana. [LOCAL_LA_CIVIC_PARKER; LOCAL_LA_CIVIC_FIELD]",
+            "Whitmell Pugh Martin, a judge in Thibodaux, had supported Woodrow Wilson in 1912. His entry in the Congressional Directory says the Underwood tariff’s plan to put sugar on the duty-free list drove him out of the Democratic Party. The directory calls him a Progressive-Protectionist, a label that tells voters where he stood on imports. [LOCAL_LA_CIVIC_DISTRICT; LOCAL_LA_CIVIC_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-cane-fields-detroit-1890.jpg",
+            "width": 1024,
+            "height": 829,
+            "sourceId": "LOCAL_LA_CIVIC_FIELD",
+            "alt": "Rail tracks curve through tall Louisiana sugar cane toward a small rail vehicle.",
+            "caption": "A cane field photographed more than two decades before the tariff fight. The photograph illustrates the industry across southern Louisiana.",
+            "credit": "Detroit Publishing Company Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-louisiana-house-vote",
+          "heading": "A Progressive votes for a Democratic Speaker",
+          "paragraphs": [
+            "Martin’s Third District stretched across eight parishes, including Lafourche, Terrebonne and St. Mary. His congressional biography in the 1918 directory reports that he won the 1914 election by 1,426 votes. He won again as a Progressive in 1916. [LOCAL_LA_CIVIC_DISTRICT; LOCAL_LA_CIVIC_HOUSE; LOCAL_LA_CIVIC_PORTRAIT]",
+            "The two major parties were so closely matched when the new House assembled in 1917 that reporters followed the plans of a handful of members outside both parties. Martin voted for Democrat Champ Clark, who defeated Republican James Mann by 217 votes to 205. Martin still held his seat as a Progressive. He won his next term as a Democrat in 1918. [LOCAL_LA_CIVIC_SPEAKER; LOCAL_LA_CIVIC_HOUSE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-whitmell-martin-harris-ewing.jpg",
+            "width": 824,
+            "height": 1024,
+            "sourceId": "LOCAL_LA_CIVIC_PORTRAIT",
+            "alt": "Whitmell Pugh Martin in a dark suit and light striped tie against a plain studio background.",
+            "caption": "The studio labeled this portrait W. P. Martin. The catalog gives no precise sitting date.",
+            "credit": "Harris & Ewing Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-louisiana-governor",
+          "heading": "Who could join the reform campaign?",
+          "paragraphs": [
+            "In New Orleans, Parker had led the Good Government League against machine politics. He supported woman suffrage and ending child labor while helping exclude Black citizens from Southern Progressive organizations. His campaign for a wider electorate drew a sharp racial line. [LOCAL_LA_CIVIC_POLITICS; LOCAL_LA_CIVIC_PARKER]",
+            "Prohibition divided the 1916 candidates for governor. Parker opposed it and Democrat Ruffin Pleasant supported it. Parker took about 38 percent of the vote. That same year the national Progressives nominated Parker for vice president, but Roosevelt turned down the presidential nomination. [LOCAL_LA_CIVIC_STATE; LOCAL_LA_CIVIC_PARKER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-parker-campaign-trip-1916.jpg",
+            "width": 1910,
+            "height": 2479,
+            "sourceId": "LOCAL_LA_CIVIC_TOUR",
+            "alt": "The Pine Bluff Daily Graphic places a brief report of Parker’s speaking tour on a front page dominated by a political cartoon.",
+            "caption": "An Arkansas newspaper followed the Louisiana candidate’s autumn trip to the Midwest.",
+            "credit": "Pine Bluff Daily Graphic. Chronicling America, Library of Congress.",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-progressive-party-of-louisiana-return",
+          "heading": "Two routes back to the Democrats",
+          "paragraphs": [
+            "In October the Pine Bluff Daily Graphic reported that Parker had left New Orleans with stops planned in Indianapolis, Chicago and Detroit. The Louisiana Historical Association describes his autumn campaigning as support for Wilson’s reelection. The national ticket had come apart even as Martin ran again in Louisiana. [LOCAL_LA_CIVIC_TOUR; LOCAL_LA_CIVIC_PARKER; LOCAL_LA_CIVIC_DISTRICT]",
+            "Parker rejoined the Democrats in 1918. He won the governorship on their ticket in 1920, four years after his defeat as a Progressive. A later photograph shows him with Attorney General Coco during that Democratic administration. [LOCAL_LA_CIVIC_PARKER; LOCAL_LA_CIVIC_LATER; LOCAL_LA_CIVIC_GOV]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-parker-coco-1922.jpg",
+            "width": 1024,
+            "height": 745,
+            "sourceId": "LOCAL_LA_CIVIC_GOV",
+            "alt": "Louisiana governor John M. Parker and Attorney General Coco stand with a group of men in hats and overcoats.",
+            "caption": "Parker as governor in 1922, after his return to the Democratic Party.",
+            "credit": "National Photo Company Collection, Library of Congress.",
+            "rights": "No known restrictions on publication, according to the Library of Congress."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_LA_CIVIC_PARKER",
+        "LOCAL_LA_CIVIC_FIELD",
+        "LOCAL_LA_CIVIC_DISTRICT",
+        "LOCAL_LA_CIVIC_HOUSE",
+        "LOCAL_LA_CIVIC_PORTRAIT",
+        "LOCAL_LA_CIVIC_SPEAKER",
+        "LOCAL_LA_CIVIC_POLITICS",
+        "LOCAL_LA_CIVIC_STATE",
+        "LOCAL_LA_CIVIC_TOUR",
+        "LOCAL_LA_CIVIC_LATER",
+        "LOCAL_LA_CIVIC_GOV"
+      ],
+      "relatedIds": [
+        "aph-progressive-party-of-1912-or-bull-moose-party",
+        "aph-progressive-party-of-indiana",
+        "aph-progressive-party-of-washington",
+        "aph-progressive-party-of-california"
+      ],
+      "timelineYear": 1914,
+      "indexedPeriod": {
+        "from": 1912,
+        "to": 1918
       },
       "coverage": {
         "stateCodes": [

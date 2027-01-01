@@ -85,6 +85,13 @@ test('public plugin tools and transport', async t => {
     });
     await t.test('local tickets, archival credits and connections across directory pages', async () => {
       const records = [
+        ['aph-socialist-party-of-berkeley', 'socialist-party-of-chicago', 'John A. Wilson'],
+        ['aph-socialist-party-of-chicago', 'socialist-party-of-davenport', 'William E. Rodriguez'],
+        ['aph-socialist-party-of-davenport', 'socialist-party-of-berkeley', 'George J. Peck'],
+        ['aph-progressive-party-of-new-york', 'progressive-party-of-indiana', 'Oscar S. Straus'],
+        ['aph-progressive-party-of-indiana', 'progressive-party-of-louisiana', 'Albert J. Beveridge'],
+        ['aph-progressive-party-of-washington', 'progressive-party-of-new-york', 'James Wesley Bryan'],
+        ['aph-progressive-party-of-louisiana', 'progressive-party-of-washington', 'Whitmell Pugh Martin'],
         ['aph-peoples-party-of-minnesota', 'independent-party-of-north-dakota', 'Sidney M. Owen'],
         ['aph-independent-party-of-north-dakota', 'peoples-party-of-minnesota', 'Eli C. D. Shortridge'],
         ['aph-peoples-party-of-iowa', 'peoples-party-of-virginia', 'A. J. Westfall'],
