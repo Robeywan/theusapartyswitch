@@ -9491,6 +9491,600 @@
       "profiles": [
         "Anti-Masonic Party of Pennsylvania"
       ]
+    },
+    {
+      "id": "LOCAL_MN_POP_ORIGINS",
+      "title": "Populism in Minnesota, 1868–1896",
+      "publisher": "Thomas Backerud · Minnesota Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.mnhs.org/mnopedia/search/index/populism-minnesota-1868-1896",
+      "description": "Traces the reform movement from the Grange and the Farmers’ Alliance into electoral politics.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_DONNELLY",
+      "title": "Ignatius Donnelly of Minnesota, National Archives photograph 526051",
+      "publisher": "Mathew B. Brady · National Archives via Wikimedia Commons",
+      "kind": "Archival photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Hon._Ignatius_Donnelly,_Minn_-_NARA_-_526051.jpg",
+      "description": "A Civil War era portrait from the national collection of Brady photographs. It predates the party.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_PRESS",
+      "title": "The Representative, 1893–1901",
+      "publisher": "Minnesota Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.mnhs.org/newspapers/hub/the-representative",
+      "description": "Publication history and the weekly’s relationship with Donnelly, the Farmers’ Alliance and the People’s Party.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_PLATFORM",
+      "title": "Minnesota People’s Party platform adopted July 11, 1894 (PDF)",
+      "publisher": "Minnesota Legislative Reference Library",
+      "kind": "Party platform",
+      "url": "https://www.lrl.mn.gov/archive/sessions/electionresults/1894-11-06-g-man.pdf#page=4",
+      "description": "The convention’s first resolutions on currency, savings, public services and land appear on printed page 375.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_SLATE",
+      "title": "Party nominations for Minnesota state offices, 1894 (PDF)",
+      "publisher": "Minnesota Legislative Reference Library",
+      "kind": "Election record",
+      "url": "https://www.lrl.mn.gov/archive/sessions/electionresults/1894-11-06-g-man.pdf#page=8",
+      "description": "The footnote on the Democratic judicial ticket identifies the original nomination of John W. Willis.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_OWEN",
+      "title": "The Representative, October 31, 1894, front page",
+      "publisher": "The Representative · Minnesota Historical Society and Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn90059591/1894-10-31/ed-1/?sp=1",
+      "description": "Campaign forecasts, a grindstone cartoon and an appeal to supporters in the last week before the election.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_CANVASS",
+      "title": "Minnesota state canvass for governor and lieutenant governor, 1894 (PDF)",
+      "publisher": "Minnesota State Board of Canvassers · Legislative Reference Library",
+      "kind": "Official election returns",
+      "url": "https://www.lrl.mn.gov/archive/sessions/electionresults/1894-11-06-g-man.pdf#page=92",
+      "description": "Printed page 463 gives county figures from Pine through Yellow Medicine and the statewide totals for both offices.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_MN_POP_LIND",
+      "title": "John Lind, 1854–1930",
+      "publisher": "Minnesota Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.mnhs.org/mnopedia/search/index/person/lind-john-1854-1930",
+      "description": "Identifies the three parties behind Lind’s unsuccessful campaign of 1896 and dates his later term as governor.",
+      "profiles": [
+        "People’s Party of Minnesota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_ALLIANCE",
+      "title": "Statehood and the rise of the Independents",
+      "publisher": "State Historical Society of North Dakota",
+      "kind": "Party history research",
+      "url": "https://history.nd.gov/ndhistory/statehood.html",
+      "description": "The Farmers’ Alliance organized a political challenge in 1890 and made common cause with the Democrats two years later.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_MAP",
+      "title": "Sectional map of North Dakota, 1892",
+      "publisher": "E. F. Higbee · Library of Congress",
+      "kind": "Historical map",
+      "url": "https://www.loc.gov/item/98688535/",
+      "description": "Commissioned by North Dakota’s railroad commissioners. The sheet traces transportation lines across the new state.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_VOTE",
+      "title": "North Dakota vote for congressman and governor, 1892 (PDF)",
+      "publisher": "North Dakota Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1892-congressgovernor.pdf#page=1",
+      "description": "Page 219 places the three congressional columns alongside the two for governor, with separate totals and party labels.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_GOV",
+      "title": "Eli C. D. Shortridge, governor of North Dakota",
+      "publisher": "State Historical Society of North Dakota",
+      "kind": "Party history research",
+      "url": "https://history.nd.gov/exhibits/governors/governors3.html",
+      "description": "Describes the fusion ticket, the executive residence and the jurisdiction clause in the terminal elevator measure.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_HOUSE",
+      "title": "North Dakota Executive Mansion, historical report (PDF)",
+      "publisher": "Historic American Buildings Survey · Library of Congress",
+      "kind": "Historic building survey",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/nd/nd0100/nd0135/data/nd0135data.pdf#page=3",
+      "description": "The section on the original owners and the first resident governor describes the state purchase in Bismarck.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_RETURN",
+      "title": "North Dakota vote for congressman and governor, 1894 (PDF)",
+      "publisher": "North Dakota Secretary of State",
+      "kind": "Official election returns",
+      "url": "https://www.sos.nd.gov/sites/www/files/documents/elections/election-results-pdfs/1894-congressgovernor.pdf#page=1",
+      "description": "Page 220 distinguishes the Populist, Democratic, Republican and Independent columns in the governor’s race.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_ND_POP_ALLIN",
+      "title": "Roger Allin, governor of North Dakota",
+      "publisher": "State Historical Society of North Dakota",
+      "kind": "Party history research",
+      "url": "https://history.nd.gov/exhibits/governors/governors4.html",
+      "description": "Identifies Shortridge’s successor and gives the date of his inauguration.",
+      "profiles": [
+        "Independent Party of North Dakota"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_TICKET",
+      "title": "People’s Party candidates for Iowa state offices, 1891 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Party ticket",
+      "url": "https://www.legis.iowa.gov/docs/shelves/redbooks/Redbook-1892%20%2824GA%29.pdf#page=175",
+      "description": "Page 170 introduces the slate below a rule separating it from the preceding party’s resolutions.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_MEET",
+      "title": "First state convention and central committee, 1891 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Party platform",
+      "url": "https://www.legis.iowa.gov/docs/shelves/redbooks/Redbook-1892%20%2824GA%29.pdf#page=176",
+      "description": "Page 171 lists representatives of eleven districts and records the June 3 convention in Des Moines.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_WEAVER",
+      "title": "James Baird Weaver of Iowa, 1833–1912",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/people/detail/23488",
+      "description": "Portrait and congressional biography tracing Weaver’s service and his two campaigns for president.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_PANIC",
+      "title": "Iowa Populist convention in Des Moines, September 5, 1893 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Convention proceedings",
+      "url": "https://www.legis.iowa.gov/docs/publications/REDBK/860867.pdf#page=119",
+      "description": "Page 106 names Westfall and Joseph as convention officers and introduces the monetary argument.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_TAX",
+      "title": "Mortgages, pensions and the franchise, Iowa platform of 1893 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Party platform",
+      "url": "https://www.legis.iowa.gov/docs/publications/REDBK/860867.pdf#page=120",
+      "description": "Page 107 records the proposed tax treatment of mortgages and the resolution on equal political rights.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_INITIATIVE",
+      "title": "Iowa People’s Party state convention, August 19, 1897 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Party platform",
+      "url": "https://www.legis.iowa.gov/docs/publications/REDBK/860871.pdf#page=174",
+      "description": "Page 141 explains the demands for direct legislation and road construction.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_IA_POP_VOTES",
+      "title": "Iowa gubernatorial returns, 1846–1918, page 496 (PDF)",
+      "publisher": "Iowa Official Register · Iowa Legislature",
+      "kind": "Election returns",
+      "url": "https://www.legis.iowa.gov/docs/publications/REDBK/860886.pdf#page=571",
+      "description": "The retrospective table labels Westfall a Greenback. Read the 1897 and 1899 rows for separate fusion and middle-of-the-road entries.",
+      "profiles": [
+        "People’s Party of Iowa"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_FIELD",
+      "title": "James Gaven Field, 1826–1902",
+      "publisher": "Encyclopedia Virginia · Virginia Humanities",
+      "kind": "Party history research",
+      "url": "https://encyclopediavirginia.org/entries/field-james-gaven-1826-1902/",
+      "description": "Documents the former attorney general’s role in the Richmond meeting and his nomination at Omaha.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_POSTER",
+      "title": "People’s Party candidates for president and vice president, 1892",
+      "publisher": "Goes Lithographing Company · Library of Congress",
+      "kind": "Campaign print",
+      "url": "https://www.loc.gov/resource/pga.01400/",
+      "description": "Campaign lithograph with portraits of Weaver and Field and the platform printed alongside them.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_PRINT",
+      "title": "People’s Party candidates, 1892, publishing history",
+      "publisher": "Encyclopedia Virginia · Virginia Humanities",
+      "kind": "Image catalog",
+      "url": "https://encyclopediavirginia.org/12677hpr-76917a1a8a2fce6/",
+      "description": "Identifies the Chicago printer, publisher and the approximate date of the campaign sheet.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_ALLIANCE",
+      "title": "The Colored Farmers’ Alliance and Cooperative Union of Virginia",
+      "publisher": "Encyclopedia Virginia · Virginia Humanities",
+      "kind": "Party history research",
+      "url": "https://encyclopediavirginia.org/entries/colored-farmers-alliance-and-cooperative-union-of-virginia-the/",
+      "description": "Traces William H. Warwick’s leadership and his account of the interests of Black farmers in 1892.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_COCKE",
+      "title": "Edmund R. Cocke, 1841–1922",
+      "publisher": "Encyclopedia Virginia · Virginia Humanities",
+      "kind": "Party history research",
+      "url": "https://encyclopediavirginia.org/entries/cocke-edmund-r-1841-1922/",
+      "description": "Reconstructs the nominations, Republican strategy and election outcomes in 1893, 1894 and 1897.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_SLATE",
+      "title": "Candidates for the People’s Party of Virginia, 1893",
+      "publisher": "Library of Virginia via Encyclopedia Virginia",
+      "kind": "Campaign handbill",
+      "url": "https://encyclopediavirginia.org/4124hpr-861e46f94e0a565/",
+      "description": "This printed ticket includes statewide and district offices for the November 7 election.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_VA_POP_ADDRESS",
+      "title": "Hear Ye Him, August 21, 1893",
+      "publisher": "Edmund R. Cocke · University of Virginia Special Collections via Encyclopedia Virginia",
+      "kind": "Campaign address",
+      "url": "https://encyclopediavirginia.org/7364hpr-4447940edc2e7ef/",
+      "description": "Broadside 1893 .C63 gives the candidate’s argument for silver and against electoral fraud in his own words.",
+      "profiles": [
+        "People’s Party of Virginia"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_PARTY",
+      "title": "Populist (People’s) Party in Oklahoma",
+      "publisher": "Oklahoma Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=PO013",
+      "description": "Explains the background of the organizers, the territorial seat counts, the bargain over Stillwater and the rise and decline of fusion.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_MAP",
+      "title": "Map of the Indian and Oklahoma territories, 1894",
+      "publisher": "Rand McNally and Company · Library of Congress",
+      "kind": "Historical map",
+      "url": "https://www.loc.gov/resource/g4020.rr002880/",
+      "description": "The federal land records used by the mapmaker and the separate territorial labels help place the jurisdiction of the legislature.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_PAPER",
+      "title": "The Oklahoma Representative, Guthrie",
+      "publisher": "Oklahoma Historical Society · Gateway to Oklahoma History",
+      "kind": "Newspaper archive",
+      "url": "https://gateway.okhistory.org/explore/titles/t00757/",
+      "description": "Newspaper directory with the publisher, editor, frequency and surviving issues of Leo Vincent’s weekly.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_BIO",
+      "title": "James Yancy Callahan",
+      "publisher": "Matthew Rex Cox · Oklahoma Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=CA013",
+      "description": "Explains Callahan’s change of party, his homestead near Kingfisher and his legislative aims.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_PRINT",
+      "title": "James Yancy Callahan in A History of Oklahoma, page 193",
+      "publisher": "Joseph B. Thoburn and Isaac M. Holcomb · Wikimedia Commons",
+      "kind": "Book illustration",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Yancy_Callahan.jpg",
+      "description": "A line drawing published in 1908, after the territory had become part of a state.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_COUNT",
+      "title": "Oklahoma delegate, Congressional Directory, February 21, 1898 (PDF)",
+      "publisher": "Fifty-fifth Congress · U.S. Government Publishing Office",
+      "kind": "Congressional directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-1898-02-21/pdf/CDIR-1898-02-21.pdf#page=144",
+      "description": "Printed pages 140–141 identify the parties that backed Callahan and give the votes for him and Flynn.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_TERM",
+      "title": "James Yancy Callahan, delegate from Oklahoma Territory",
+      "publisher": "Office of the Historian · U.S. House of Representatives",
+      "kind": "Congressional biography",
+      "url": "https://history.house.gov/people/detail/10508",
+      "description": "Records the Free Silver designation and the term from March 1897 through March 1899.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_HOMES",
+      "title": "Free Homes Act",
+      "publisher": "Oklahoma Historical Society",
+      "kind": "Party history research",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=FR013",
+      "description": "Follows the campaign for relief from land payments, including the work of both territorial delegates.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_OK_POP_ACT",
+      "title": "Free homesteads for actual settlers, chapter 479 (PDF)",
+      "publisher": "U.S. Statutes at Large, volume 31, page 179 · Government Publishing Office",
+      "kind": "Federal statute",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-31/pdf/STATUTE-31-Pg179.pdf",
+      "description": "The law approved May 17, 1900, appears between two other acts on this page. Its first section specifies eligible land and conditions.",
+      "profiles": [
+        "People’s Party of Oklahoma Territory"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_COTTON",
+      "title": "Sectional map of Mississippi with county cotton tables, 1894",
+      "publisher": "Rand McNally and Company · Library of Congress",
+      "kind": "Historical map",
+      "url": "https://www.loc.gov/resource/g3980.ct010755/",
+      "description": "The map places population and cotton production tables beside the counties, railroads and stations.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_FARM",
+      "title": "Farmers’ Alliance and Colored Farmers’ Alliance",
+      "publisher": "Mississippi Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://mississippiencyclopedia.org/entries/farmers-alliance-and-colored-farmers-alliance/",
+      "description": "Places the separate farmers’ organizations in the context of credit, cooperative purchasing and political action.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_MOVEMENT",
+      "title": "Populist Movement in Mississippi",
+      "publisher": "Mississippi Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://mississippiencyclopedia.org/entries/populist-movement/",
+      "description": "A district-by-district account of organizing, congressional challenges and the division over fusion.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_EDITOR",
+      "title": "Farmers, the Populist Party, and Mississippi, 1870–1900",
+      "publisher": "Mississippi Department of Archives and History · Mississippi History Now",
+      "kind": "Historical essay and portrait",
+      "url": "https://www.mshistorynow.mdah.ms.gov/issue/farmers-the-populist-party-and-mississippi-1870-1900",
+      "description": "Includes a portrait of Chickasaw Messenger editor Frank Burkitt and explains the decline of state Populism.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_PARTY",
+      "title": "Populist Party in Mississippi",
+      "publisher": "Mississippi Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://mississippiencyclopedia.org/entries/populist-party/",
+      "description": "Identifies regional strongholds, the legislative caucus, the kinds of offices Populists won and Burkitt’s statewide share.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_VOTE",
+      "title": "Mississippi Constitution of 1890",
+      "publisher": "Mississippi Encyclopedia",
+      "kind": "Party history research",
+      "url": "https://mississippiencyclopedia.org/entries/constitution-of-1890/",
+      "description": "Explains the cumulative poll tax and the discretion that registrars exercised in testing would-be voters.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_MS_POP_STAR",
+      "title": "The Kosciusko Star, September 20, 1895, front page",
+      "publisher": "The Kosciusko Star · Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn87065300/1895-09-20/ed-1/?sp=1",
+      "description": "A report from Forest presents McLaurin’s attack on Burkitt’s comparison of state accounts. It records the argument from the Democratic side.",
+      "profiles": [
+        "People’s Party of Mississippi"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_PAPER",
+      "title": "The Louisiana Populist, Natchitoches, 1894–1898",
+      "publisher": "Library of Congress · Chronicling America",
+      "kind": "Newspaper history",
+      "url": "https://www.loc.gov/item/sn88071004/",
+      "description": "The newspaper history traces Hardy Brian’s move from Winnfield to Natchitoches, the political line of the weekly and its successor.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_FIRST",
+      "title": "The Louisiana Populist, first issue, August 24, 1894",
+      "publisher": "Hardy L. Brian · Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn88071004/1894-08-24/ed-1/?sp=1",
+      "description": "The opening page introduces the paper to its readers and gives political news and party positions.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_STATE",
+      "title": "Populism in Louisiana",
+      "publisher": "Samuel C. Hyde · 64 Parishes, Louisiana Endowment for the Humanities",
+      "kind": "Party history research",
+      "url": "https://64parishes.org/entry/populism",
+      "description": "Describes the regional bases of the party, the 1894 congressional campaigns and the violence surrounding the gubernatorial contest.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_CANE",
+      "title": "Cutting sugar cane in Louisiana",
+      "publisher": "Detroit Publishing Company · Library of Congress",
+      "kind": "Archival photograph",
+      "url": "https://www.loc.gov/item/2016817573/",
+      "description": "The catalog attributes the image to William Henry Jackson from the 1898 catalog of his views. The record does not identify a particular plantation.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_PHARR",
+      "title": "John Newton Pharr",
+      "publisher": "The Historic New Orleans Collection via 64 Parishes",
+      "kind": "Portrait catalog",
+      "url": "https://64parishes.org/entry-image/john-newton-pharr",
+      "description": "Catalog record for the Louisiana Historical and Biographical Association’s portrait of the sugar planter.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_BANNER",
+      "title": "St. Mary Banner supplement, March 1896",
+      "publisher": "The St. Mary Banner · Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn88064384/1896-03-18/ed-1/?sp=1",
+      "description": "Among the public notices is a short item from the Shreveport Judge disputing the choice of Pharr. The issue date follows the library catalog.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_APRIL",
+      "title": "The Louisiana Populist, April 17, 1896, front page",
+      "publisher": "The Louisiana Populist · Library of Congress",
+      "kind": "Contemporary newspaper",
+      "url": "https://www.loc.gov/resource/sn88071004/1896-04-17/ed-1/?sp=1",
+      "description": "The front page combines a political cartoon, a forecast of victory, state news and commercial advertisements.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_FOSTER",
+      "title": "Murphy James Foster, governor of Louisiana",
+      "publisher": "National Governors Association",
+      "kind": "Governor biography",
+      "url": "https://www.nga.org/governor/murphy-james-foster/",
+      "description": "Records the incumbent’s reelection and the end of his second term in 1900.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
+    },
+    {
+      "id": "LOCAL_LA_POP_LAW",
+      "title": "Louisiana Constitution of 1898",
+      "publisher": "64 Parishes · Louisiana Endowment for the Humanities",
+      "kind": "Constitutional history",
+      "url": "https://64parishes.org/entry/louisiana-constitution-of-1898",
+      "description": "Explains re-registration, the poll tax, literacy and property rules and the temporary grandfather clause.",
+      "profiles": [
+        "People’s Party of Louisiana"
+      ]
     }
   ];
   const additions = [
@@ -19061,6 +19655,779 @@
       "coverage": {
         "stateCodes": [
           "PA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-minnesota",
+      "title": "People’s Party of Minnesota",
+      "aliases": [
+        "Minnesota Populists",
+        "Minnesota People’s Party",
+        "Populist Party of Minnesota",
+        "Sidney M. Owen",
+        "Ignatius Donnelly",
+        "The Representative",
+        "John W. Willis"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The campaigns of 1892–1896",
+      "scopeLabel": "Minnesota · Farm politics, newspapers and statewide elections",
+      "summary": "Six days before the 1894 election, a Minneapolis newspaper put Sidney Owen 20,000 votes ahead. The official count tells a different story. Minnesota’s Populists had overtaken the Democrats for governor, but the Republicans were a long way ahead.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-minnesota-the-editor-and-the-alliance",
+          "heading": "A congressman takes up the farm press",
+          "paragraphs": [
+            "Years before the People’s Party existed, Ignatius Donnelly represented Minnesota in Congress. He came back to politics as a critic of the power that railroads exercised over farmers who needed to move their grain. In 1892 he helped organize the national Populist party. [LOCAL_MN_POP_DONNELLY; LOCAL_MN_POP_ORIGINS]",
+            "In April 1893 Donnelly began publishing The Representative in St. Paul. The first issue promised readers a column or two a week from the busy Farmers’ Alliance president. Editor A. L. Stoughton would run the rest of the paper. The weekly moved to Minneapolis the following spring. [LOCAL_MN_POP_PRESS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minnesota-donnelly-brady.jpg",
+            "width": 2488,
+            "height": 3000,
+            "sourceId": "LOCAL_MN_POP_DONNELLY",
+            "alt": "Ignatius Donnelly sits in a dark coat and waistcoat. Pale streaks cross the lower part of the glass plate image.",
+            "caption": "Donnelly as a young man, decades before his weekly began reporting on the Populist campaign.",
+            "credit": "Mathew B. Brady · National Archives, 526051 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-minnesota-the-state-ticket",
+          "heading": "One judge on two tickets",
+          "paragraphs": [
+            "Minnesota delegates met in July 1894 and called for government savings banks and public ownership of railroads, telephones and telegraphs. A farmer could use all three networks to check a price, place an order and ship a crop. The platform put control of those services on the ballot alongside the question of who should issue money. [LOCAL_MN_POP_PLATFORM]",
+            "The People’s Party put Sidney M. Owen at the head of its ticket. Democrats chose George L. Becker. Farther down the ballot, both backed John W. Willis for associate justice. A footnote explains the order in which that happened. The Populists nominated Willis and the Democrats endorsed him. [LOCAL_MN_POP_SLATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minnesota-party-nominations-1894.jpg",
+            "width": 1099,
+            "height": 1740,
+            "sourceId": "LOCAL_MN_POP_SLATE",
+            "alt": "Four lists of Minnesota candidates with a footnote identifying the People’s Party nomination of John W. Willis.",
+            "caption": "Read down to the last name on the Democratic slate, then look for it again on the People’s Party list.",
+            "credit": "Minnesota Legislative Manual · Minnesota Legislative Reference Library",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-minnesota-a-confident-forecast",
+          "heading": "A confident forecast in Minneapolis",
+          "paragraphs": [
+            "On October 31 the front page of The Representative announced “Owen a Winner.” The editors attributed a 20,000-vote lead to a canvass by the rival Republican organization. Elsewhere on the same page they urged every Populist to vote on November 6. [LOCAL_MN_POP_OWEN]",
+            "Above the appeal, a farmer turns a grindstone for two men labeled Trusts and Monopolies. The cartoon asks readers to think about whose interests their own labor serves. The prediction beside it gave uncertain voters a reason to believe that Owen could win. [LOCAL_MN_POP_OWEN; LOCAL_MN_POP_PRESS]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minneapolis-owen-forecast-1894.jpg",
+            "width": 2180,
+            "height": 2809,
+            "sourceId": "LOCAL_MN_POP_OWEN",
+            "alt": "Front page with a forecast of victory for Owen and a cartoon of a farmer working a grindstone for two men in top hats.",
+            "caption": "The Minneapolis weekly presented the race as a choice between Owen and Republican Knute Nelson.",
+            "credit": "The Representative · Minnesota Historical Society · Chronicling America, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-minnesota-what-the-count-showed",
+          "heading": "What the county totals show",
+          "paragraphs": [
+            "The canvass gave Nelson 147,943 votes, Owen 87,890 and Becker 53,584. In Polk County, Owen took 4,097 votes to Nelson’s 2,062. In Ramsey County, where the newspaper began, Nelson led Owen by 13,277 to 7,673. Owen’s strong counties helped him finish second statewide. [LOCAL_MN_POP_CANVASS]",
+            "In 1896 Populists, Democrats and Silver Republicans tried a shared candidate for governor, John Lind. He lost that race. His victory came on a later attempt in 1898. [LOCAL_MN_POP_LIND]"
+          ],
+          "image": {
+            "src": "/assets/party-history/minnesota-governor-canvass-1894.jpg",
+            "width": 941,
+            "height": 1490,
+            "sourceId": "LOCAL_MN_POP_CANVASS",
+            "alt": "County returns for governor and lieutenant governor with Nelson, Becker and Owen in adjacent columns above statewide totals.",
+            "caption": "The key distinguishes the People’s Party abbreviation “Peo.” from the single “P.” used for Prohibition.",
+            "credit": "Minnesota State Board of Canvassers · Minnesota Legislative Reference Library",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MN_POP_ORIGINS",
+        "LOCAL_MN_POP_DONNELLY",
+        "LOCAL_MN_POP_PRESS",
+        "LOCAL_MN_POP_PLATFORM",
+        "LOCAL_MN_POP_SLATE",
+        "LOCAL_MN_POP_OWEN",
+        "LOCAL_MN_POP_CANVASS",
+        "LOCAL_MN_POP_LIND"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-minnesota-farmer-labor-party",
+        "aph-peoples-independent-party-of-nebraska"
+      ],
+      "timelineYear": 1894,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1896
+      },
+      "coverage": {
+        "stateCodes": [
+          "MN"
+        ]
+      }
+    },
+    {
+      "id": "aph-independent-party-of-north-dakota",
+      "title": "Independent Party of North Dakota",
+      "aliases": [
+        "North Dakota Independents",
+        "North Dakota Populists",
+        "People’s Party of North Dakota",
+        "North Dakota Fusion Party",
+        "Eli C. D. Shortridge",
+        "North Dakota Farmers’ Alliance"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "From the Alliance ticket in 1890 to the election of 1894",
+      "scopeLabel": "North Dakota · Grain storage and electoral fusion",
+      "summary": "North Dakota farmers helped elect a governor on a shared ticket in 1892. One of his most ambitious proposals depended on persuading another state to surrender jurisdiction over a patch of lakeshore.",
+      "sections": [
+        {
+          "id": "aph-independent-party-of-north-dakota-along-the-railroad",
+          "heading": "Who controlled the trip to market?",
+          "paragraphs": [
+            "North Dakota had only just become a state when the Farmers’ Alliance organized its Independent Party in 1890. Its immediate target was the Republican organization of Alexander McKenzie, whose influence extended from state politics into the railroad business. [LOCAL_ND_POP_ALLIANCE; LOCAL_ND_POP_GOV]",
+            "The state railroad commissioners’ map shows the lines converging on the eastern border. For grain growers the trip continued beyond that edge. At a Great Lakes terminal an elevator could hold grain for shipment by water. Control of that distant building became a question for the North Dakota legislature. [LOCAL_ND_POP_MAP; LOCAL_ND_POP_GOV]"
+          ],
+          "image": {
+            "src": "/assets/party-history/north-dakota-higbee-railroads-1892.jpg",
+            "width": 2048,
+            "height": 1292,
+            "sourceId": "LOCAL_ND_POP_MAP",
+            "alt": "Railroad routes cross a North Dakota map divided into counties and a fine survey grid, with many lines meeting on the eastern side.",
+            "caption": "E. F. Higbee compiled this map in the election year. The proposed public terminal at Duluth was beyond the state line.",
+            "credit": "E. F. Higbee · North Dakota Commissioners of Railroads · Library of Congress, Geography and Map Division",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-independent-party-of-north-dakota-different-coalitions",
+          "heading": "Two races on one sheet",
+          "paragraphs": [
+            "In 1892 the Independents joined with Democrats behind Eli C. D. Shortridge, a farmer from Larimore. The state table gives him 18,995 votes to Republican Andrew Burke’s 17,236. Walsh County alone gave Shortridge 2,226 votes and Burke 893. [LOCAL_ND_POP_GOV; LOCAL_ND_POP_VOTE; LOCAL_ND_POP_HOUSE]",
+            "Read across the same sheet to the contest for Congress. There the canvass lists a Democrat and a fusion candidate separately. O’Brien received 11,040 votes, Foss 7,468 and Republican Johnson 17,727. One statewide contest had two candidates and the other had three. The returns cannot tell us how any single elector divided a ballot. [LOCAL_ND_POP_VOTE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/north-dakota-fusion-canvass-1892.jpg",
+            "width": 1366,
+            "height": 1740,
+            "sourceId": "LOCAL_ND_POP_VOTE",
+            "alt": "County table with three columns for Congress and two for governor. Shortridge’s column ends with a majority of 1,759.",
+            "caption": "The printer abbreviated fusion as “Fus” above Foss and Shortridge. Only Shortridge won.",
+            "credit": "North Dakota Legislative Manual · North Dakota Secretary of State",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-independent-party-of-north-dakota-an-elevator-in-minnesota",
+          "heading": "An elevator in Minnesota",
+          "paragraphs": [
+            "In Bismarck the state paid Asa Fisher $5,000 for a house. Shortridge became the first governor to live there. A second proposed purchase had a much harder legal condition attached. [LOCAL_ND_POP_HOUSE; LOCAL_ND_POP_GOV]",
+            "Shortridge backed an appropriation for a state terminal grain elevator at Duluth. The measure required North Dakota sovereignty over the site. Minnesota or Wisconsin would have had to give up jurisdiction, and neither would agree. Legislators could vote money for a building without securing the ground on which to put it. [LOCAL_ND_POP_GOV]"
+          ]
+        },
+        {
+          "id": "aph-independent-party-of-north-dakota-four-columns",
+          "heading": "Four columns in 1894",
+          "paragraphs": [
+            "Shortridge retired after one term. The 1894 state table lists Wallace as Populist with 9,354 votes and Kinter as Democrat with 8,188. It also has a separate Independent column for Reeve. The word “Independent” alone is an unreliable guide to following the earlier coalition from one election to the next. [LOCAL_ND_POP_RETURN; LOCAL_ND_POP_ALLIANCE]",
+            "Republican Roger Allin took office in January 1895. Readers comparing sources will find his surname printed “Allen” in the table. The state’s governor record supplies the spelling Allin. [LOCAL_ND_POP_RETURN; LOCAL_ND_POP_ALLIN]"
+          ],
+          "image": {
+            "src": "/assets/party-history/north-dakota-separate-tickets-1894.jpg",
+            "width": 1214,
+            "height": 1740,
+            "sourceId": "LOCAL_ND_POP_RETURN",
+            "alt": "Four headings for governor identify Reeve, Allen, Kinter and Wallace, each with a different party abbreviation.",
+            "caption": "The single fusion column of 1892 has disappeared. The Populist and Democratic totals now stand side by side.",
+            "credit": "North Dakota Legislative Manual · North Dakota Secretary of State",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_ND_POP_ALLIANCE",
+        "LOCAL_ND_POP_MAP",
+        "LOCAL_ND_POP_VOTE",
+        "LOCAL_ND_POP_GOV",
+        "LOCAL_ND_POP_HOUSE",
+        "LOCAL_ND_POP_RETURN",
+        "LOCAL_ND_POP_ALLIN"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-independent-party-of-south-dakota",
+        "aph-nonpartisan-league-and-north-dakota-democratic-npl"
+      ],
+      "timelineYear": 1892,
+      "indexedPeriod": {
+        "from": 1890,
+        "to": 1895
+      },
+      "coverage": {
+        "stateCodes": [
+          "ND"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-iowa",
+      "title": "People’s Party of Iowa",
+      "aliases": [
+        "Iowa Populists",
+        "Iowa People’s Party",
+        "Populist Party of Iowa",
+        "A. J. Westfall",
+        "J. M. Joseph",
+        "Charles A. Lloyd",
+        "Iowa Middle of the Road Populists",
+        "James Baird Weaver"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "State conventions and divided tickets, 1891–1899",
+      "scopeLabel": "Iowa · Des Moines conventions and the fight over fusion",
+      "summary": "Who ran for governor on Iowa’s first People’s Party ticket? A later state table calls A. J. Westfall a Greenback. The ticket printed soon after the 1891 convention puts him under a different heading. The two records open a window on how farm parties changed names and allies.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-iowa-the-heading-over-westfall",
+          "heading": "The heading over Westfall’s name",
+          "paragraphs": [
+            "On June 3, 1891, delegates in Des Moines put A. J. Westfall of Woodbury County forward for governor. Walter S. Scott of Appanoose County took the second spot. The slate ran all the way down to railroad commissioner, an office the party wanted T. F. Willis of Page County to hold. [LOCAL_IA_POP_TICKET; LOCAL_IA_POP_MEET]",
+            "A later compilation of gubernatorial votes identifies Westfall as a Greenback. The earlier register prints “People’s Party, 1891” directly over his name, then lists the committee and the proceedings of its first state convention. Those adjoining pages give the clearest evidence of who nominated him. [LOCAL_IA_POP_TICKET; LOCAL_IA_POP_MEET; LOCAL_IA_POP_VOTES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-westfall-ticket-1891.jpg",
+            "width": 1224,
+            "height": 1740,
+            "sourceId": "LOCAL_IA_POP_TICKET",
+            "alt": "A horizontal rule separates the heading People’s Party, 1891 from earlier resolutions. Westfall heads the five-name ticket.",
+            "caption": "The placement of the heading matters. The resolutions above the rule belong to the preceding entry.",
+            "credit": "Iowa Official Register · Iowa Legislature",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-iowa-weavers-two-campaigns",
+          "heading": "Weaver’s two presidential campaigns",
+          "paragraphs": [
+            "James Baird Weaver gives a reason to look beyond the party column. The Iowa congressman ran for president as a Greenback in 1880 and as a Populist in 1892. The candidate supplied continuity across the two campaigns. Iowa’s 1891 delegates had built a state committee of their own with a member from each of eleven congressional districts. [LOCAL_IA_POP_WEAVER; LOCAL_IA_POP_MEET]",
+            "Westfall returned in September 1893 as permanent chair of the Populist convention. J. M. Joseph opened the meeting as temporary chair and went on to face Republican Frank Jackson and Democrat Horace Boies in the governor’s race. [LOCAL_IA_POP_PANIC; LOCAL_IA_POP_VOTES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-weaver-house-portrait.jpg",
+            "width": 567,
+            "height": 750,
+            "sourceId": "LOCAL_IA_POP_WEAVER",
+            "alt": "Oval portrait of James B. Weaver with a full beard and his name in script underneath.",
+            "caption": "The House biography follows Weaver from his Iowa congressional district to two national tickets.",
+            "credit": "Photographer unidentified · Library of Congress via U.S. House of Representatives",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-iowa-who-pays-on-a-mortgage",
+          "heading": "Who pays tax on a mortgaged farm?",
+          "paragraphs": [
+            "The 1893 platform began with the national dispute over silver. Further down, delegates asked a question that a local assessor could answer. When a farmer owed part of a property’s value to a lender, why did the tax bill on its full value fall on the farmer? The convention wanted lenders to bear a share. [LOCAL_IA_POP_PANIC; LOCAL_IA_POP_TAX]",
+            "On the same page delegates called for direct popular election of U.S. senators and for equal political rights for adults regardless of sex. These were convention demands. Their appearance in a state handbook tells us what the party proposed, without establishing that Iowa enacted them. [LOCAL_IA_POP_TAX]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-populist-mortgage-plank-1893.jpg",
+            "width": 1194,
+            "height": 1740,
+            "sourceId": "LOCAL_IA_POP_TAX",
+            "alt": "Page 107 of the Iowa Official Register prints numbered resolutions on direct elections, tax assessment and equal political rights.",
+            "caption": "Read items six and eight for the proposals on mortgaged property and political equality.",
+            "credit": "Iowa Official Register · Iowa Legislature",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-iowa-two-ways-to-run",
+          "heading": "Two ways to run in 1897",
+          "paragraphs": [
+            "At Des Moines in August 1897 delegates called for the initiative and referendum so citizens could propose laws and vote on them directly. They also urged a road-building program that could put unemployed people to work. [LOCAL_IA_POP_INITIATIVE]",
+            "That fall the official table pairs F. E. White with both the Democrats and the People’s Party. Charles A. Lloyd appears separately under the People’s “Middle of Road” label, the option for voters who wanted an independent ticket. Both names and the distinction reappear in 1899. Treating White’s entire vote as Populist would count his Democratic supporters too. [LOCAL_IA_POP_VOTES]"
+          ],
+          "image": {
+            "src": "/assets/party-history/iowa-fusion-governor-returns.jpg",
+            "width": 1164,
+            "height": 1740,
+            "sourceId": "LOCAL_IA_POP_VOTES",
+            "alt": "A historical table lists candidates, party descriptions and votes. White and Lloyd appear on separate lines for 1897 and 1899.",
+            "caption": "The 1897 entries put one candidate under two party names and a second under the middle-of-the-road label.",
+            "credit": "Iowa Official Register · Iowa Legislature",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_IA_POP_TICKET",
+        "LOCAL_IA_POP_MEET",
+        "LOCAL_IA_POP_WEAVER",
+        "LOCAL_IA_POP_PANIC",
+        "LOCAL_IA_POP_TAX",
+        "LOCAL_IA_POP_INITIATIVE",
+        "LOCAL_IA_POP_VOTES"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-greenback-party-of-iowa",
+        "aph-peoples-independent-party-of-nebraska"
+      ],
+      "timelineYear": 1893,
+      "indexedPeriod": {
+        "from": 1891,
+        "to": 1899
+      },
+      "coverage": {
+        "stateCodes": [
+          "IA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-virginia",
+      "title": "People’s Party of Virginia",
+      "aliases": [
+        "Virginia Populists",
+        "Virginia People’s Party",
+        "Populist Party of Virginia",
+        "James Gaven Field",
+        "Edmund R. Cocke",
+        "J. Brad. Beverley",
+        "William H. Gravely"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "Richmond convention through the 1897 state election",
+      "scopeLabel": "Virginia · Farm alliances and state nominations",
+      "summary": "An 1893 Virginia handbill puts a candidate for governor on the same slip as a candidate for the House of Delegates. Four years later the Populists made a much smaller bid for power. They asked the Democrats to share a single nomination.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-virginia-from-richmond-to-omaha",
+          "heading": "From Richmond to Omaha",
+          "paragraphs": [
+            "James Gaven Field, a former Virginia attorney general, presided when farm reformers met in Richmond in June 1892. Within weeks the new state party’s chairman had a place on the national ticket. At Omaha, Populists chose Field for vice president alongside Iowa’s James B. Weaver. [LOCAL_VA_POP_FIELD; LOCAL_VA_POP_POSTER; LOCAL_VA_POP_PRINT]",
+            "Virginia’s farm organizations had their own priorities. That June, William H. Warwick, president of the Colored Farmers’ Alliance, wrote that Black farmers could work with white farmers while setting their own course. He named lynching and ballot fraud among the wrongs that cooperation must address. The national ticket alone tells us little about those negotiations. [LOCAL_VA_POP_ALLIANCE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/virginia-field-weaver-goes-1892.jpg",
+            "width": 761,
+            "height": 1024,
+            "sourceId": "LOCAL_VA_POP_POSTER",
+            "alt": "An illustrated campaign sheet places James Weaver above James Field in oval frames surrounded by farm and industrial scenes.",
+            "caption": "The Iowa presidential candidate and the Virginia vice-presidential candidate appear alongside the party’s platform.",
+            "credit": "Goes Lithographing Company · Chicago Sentinel Publishing Company · Library of Congress, PGA 01400",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-virginia-a-ticket-for-five-offices",
+          "heading": "A ticket for five offices",
+          "paragraphs": [
+            "At the August 1893 convention, Edmund R. Cocke helped draft a platform calling for free silver and election reform. Delegates nominated him for governor. The surviving ticket pairs him with J. Brad. Beverley for lieutenant governor and William H. Gravely for attorney general. [LOCAL_VA_POP_COCKE; LOCAL_VA_POP_SLATE]",
+            "Then the geography narrows. The last two names are A. Todd for the state Senate and F. W. Woodward for the House of Delegates. The wording beneath the House heading names New Kent, Charles City, James City, York, Warwick and Williamsburg. A voter elsewhere in Virginia could back Cocke without ever seeing that same list of local candidates. [LOCAL_VA_POP_SLATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/virginia-cocke-ticket-1893.jpg",
+            "width": 863,
+            "height": 1536,
+            "sourceId": "LOCAL_VA_POP_SLATE",
+            "alt": "A narrow People’s Party ticket names Cocke, Beverley and Gravely above two General Assembly candidates, Todd and Woodward.",
+            "caption": "The ornate party heading and election date introduce a ticket printed for a particular group of Virginia voters.",
+            "credit": "Printer unidentified · Library of Virginia via Encyclopedia Virginia",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-virginia-the-candidates-appeal",
+          "heading": "A former election official attacks fraud",
+          "paragraphs": [
+            "Cocke addressed Virginians in an August 21 broadside. His complaints about election practices came from a man who had chaired the Cumberland County electoral board as a Democrat. His opponents seized on that history. Cocke himself supported white supremacy, even as the party sought votes from Black Republicans. [LOCAL_VA_POP_ADDRESS; LOCAL_VA_POP_COCKE]",
+            "Republicans fielded no statewide ticket. With the field open, Cocke won 37.6 percent of the vote and lost to Democrat Charles T. O’Ferrall. The support he received from Republican voters did not amount to an agreement between the parties on a joint slate. [LOCAL_VA_POP_COCKE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/virginia-hear-ye-him-1893.jpg",
+            "width": 1193,
+            "height": 1536,
+            "sourceId": "LOCAL_VA_POP_ADDRESS",
+            "alt": "Two columns of text beneath the large heading Hear Ye Him end with the printed name Edmund R. Cocke.",
+            "caption": "Cocke speaks directly to prospective voters in this address about currency and the conduct of elections.",
+            "credit": "Edmund R. Cocke · University of Virginia Special Collections, Broadside 1893 .C63 · Encyclopedia Virginia",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-virginia-one-place-on-the-ticket",
+          "heading": "One place on the ticket",
+          "paragraphs": [
+            "In 1894 Cocke challenged his cousin Henry St. George Tucker for a congressional seat and lost. In 1897 the Populists tried to negotiate a place on a different ticket. They nominated only Cocke, this time for lieutenant governor, and invited Democrats to endorse him. [LOCAL_VA_POP_COCKE]",
+            "Democratic delegates chose Edward Echols instead. Cocke stayed in the contest and received 7,429 votes. The office and the field had changed since 1893, but the result showed how little strength the organization could muster by itself. [LOCAL_VA_POP_COCKE]"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_VA_POP_FIELD",
+        "LOCAL_VA_POP_POSTER",
+        "LOCAL_VA_POP_PRINT",
+        "LOCAL_VA_POP_ALLIANCE",
+        "LOCAL_VA_POP_COCKE",
+        "LOCAL_VA_POP_SLATE",
+        "LOCAL_VA_POP_ADDRESS"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-readjuster-party-of-virginia",
+        "aph-populist-republican-fusion-in-north-carolina"
+      ],
+      "timelineYear": 1893,
+      "indexedPeriod": {
+        "from": 1892,
+        "to": 1897
+      },
+      "coverage": {
+        "stateCodes": [
+          "VA"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-oklahoma-territory",
+      "title": "People’s Party of Oklahoma Territory",
+      "aliases": [
+        "Oklahoma Territory Populists",
+        "Oklahoma Territorial People’s Party",
+        "Oklahoma Populist Party",
+        "Samuel Crocker",
+        "Ralph Beaumont",
+        "Leo Vincent",
+        "James Yancy Callahan",
+        "Oklahoma Free Silver ticket"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "The territorial elections of 1890–1902",
+      "scopeLabel": "Oklahoma Territory · Legislative coalitions and a congressional delegate",
+      "summary": "Five Populists helped organize a legislature of thirty-nine. Six years later their coalition captured almost every seat. At both moments, turning an election bargain into laws proved harder than putting officers in the chair.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-oklahoma-territory-five-seats",
+          "heading": "How five seats helped Stillwater",
+          "paragraphs": [
+            "Settlers brought farm reform politics south from Kansas. In 1890 Samuel Crocker headed an Oklahoma ticket that elected five members of a thirty-nine-seat territorial legislature. Its backers wanted limits on interest charges, ways to settle labor disputes and relief from land payments. [LOCAL_OK_POP_PARTY]",
+            "Democrats and some Republicans needed allies to organize the two chambers. They wanted the capital moved from Guthrie to Oklahoma City. The Populists used their bargaining position to secure the agricultural college for Stillwater. George Gardenhire became president of the council and Arthur N. Daniels became speaker of the House. [LOCAL_OK_POP_PARTY]",
+            "The map draws a boundary essential to the story. These legislators represented Oklahoma Territory. Neighboring Indian Territory lay outside their jurisdiction. [LOCAL_OK_POP_MAP; LOCAL_OK_POP_BIO]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oklahoma-indian-territories-1894.jpg",
+            "width": 1900,
+            "height": 1446,
+            "sourceId": "LOCAL_OK_POP_MAP",
+            "alt": "A color map labels Oklahoma and Indian Territory separately, with rail lines, towns and land divisions.",
+            "caption": "Callahan later proposed bringing the two territories together for statehood.",
+            "credit": "Rand McNally and Company · Library of Congress, Geography and Map Division",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oklahoma-territory-the-guthrie-press",
+          "heading": "An editor argues for a separate ticket",
+          "paragraphs": [
+            "Editors Ralph Beaumont, Leo Vincent and John Allan pushed for a break with the Democrats. Vincent’s weekly, The Oklahoma Representative, came out in Guthrie, where legislators met. By 1894 Populists had become the main electoral alternative to the Republicans. Republicans still held both chambers in 1895. [LOCAL_OK_POP_PARTY; LOCAL_OK_POP_PAPER]",
+            "The next election changed the calculation. New district lines favored Republicans in a three-way contest. Democrats and Populists also had a presidential candidate in common, William Jennings Bryan. In the territory they ran together under the Free Silver name. [LOCAL_OK_POP_PARTY]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-oklahoma-territory-a-delegate-for-free-silver",
+          "heading": "A delegate for Free Silver",
+          "paragraphs": [
+            "James Yancy Callahan had held county office in Kansas as a Republican. He homesteaded near Kingfisher in 1892, became a Populist and secured the support of Oklahoma Democrats in 1896. The Congressional Directory records 27,435 votes for Callahan and 26,267 for incumbent Dennis T. Flynn. [LOCAL_OK_POP_BIO; LOCAL_OK_POP_COUNT; LOCAL_OK_POP_PRINT]",
+            "Free Silver candidates won 36 of 39 legislative seats, but just 18 of those winners were Populists. The coalition had an overwhelming majority. The party still fell short of half the legislature. [LOCAL_OK_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/oklahoma-callahan-1908.jpg",
+            "width": 273,
+            "height": 383,
+            "sourceId": "LOCAL_OK_POP_PRINT",
+            "alt": "A black-and-white drawing of James Yancy Callahan in a jacket and high collar, with the artist’s initials at lower right.",
+            "caption": "The 1908 history illustrates the delegate who served a single term for the Free Silver ticket.",
+            "credit": "Illustrator unidentified · J. B. Thoburn and I. M. Holcomb, A History of Oklahoma, p. 193 · Wikimedia Commons",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-oklahoma-territory-when-the-law-passed",
+          "heading": "Whose free homes bill became law?",
+          "paragraphs": [
+            "Settlers faced payment deadlines on lands formerly held by Native nations. The Territorial Free Home League pressed Congress for relief. Callahan and his Republican rival Flynn both helped extend payment schedules. Callahan left Congress in March 1899 without winning permanent relief. [LOCAL_OK_POP_HOMES; LOCAL_OK_POP_TERM; LOCAL_OK_POP_BIO]",
+            "Flynn returned to Washington. In May 1900 Congress passed a broader measure covering qualifying homestead entries on former Indian lands in several western jurisdictions. Settlers still had to meet the homestead requirements and pay the prescribed fees. The act came after Callahan’s term. [LOCAL_OK_POP_HOMES; LOCAL_OK_POP_ACT]",
+            "Republicans had regained the territorial legislature in 1898. The Free Silver coalition ran a Democrat for delegate that year and a Populist in 1900. Both lost. The few People’s Party candidates for the legislature in 1902 also went down to defeat. [LOCAL_OK_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/free-homes-act-may-1900.jpg",
+            "width": 1139,
+            "height": 1670,
+            "sourceId": "LOCAL_OK_POP_ACT",
+            "alt": "Page 179 of the Statutes at Large with the free homestead act, chapter 479, in the center of the page.",
+            "caption": "The approval date beneath chapter 479 places the law more than a year after Callahan left Congress.",
+            "credit": "U.S. Statutes at Large · U.S. Government Publishing Office",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_OK_POP_PARTY",
+        "LOCAL_OK_POP_MAP",
+        "LOCAL_OK_POP_PAPER",
+        "LOCAL_OK_POP_BIO",
+        "LOCAL_OK_POP_PRINT",
+        "LOCAL_OK_POP_COUNT",
+        "LOCAL_OK_POP_TERM",
+        "LOCAL_OK_POP_HOMES",
+        "LOCAL_OK_POP_ACT"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-socialist-party-of-oklahoma",
+        "aph-farmer-labor-reconstruction-league-of-oklahoma"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1890,
+        "to": 1902
+      },
+      "coverage": {
+        "stateCodes": [
+          "OK"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-mississippi",
+      "title": "People’s Party of Mississippi",
+      "aliases": [
+        "Mississippi Populists",
+        "Mississippi People’s Party",
+        "Populist Party of Mississippi",
+        "Frank Burkitt",
+        "Chickasaw Messenger",
+        "Mississippi Populist caucus"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "From the farm credit campaign of 1891 to the election of 1900",
+      "scopeLabel": "Mississippi · Hill counties, credit and voting rights",
+      "summary": "In 1894 twenty-two Mississippi legislators left the Democrats to form a Populist caucus. Electing a new slate proved harder. A few counties gave the party a foothold even as statewide office eluded it.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-mississippi-when-cotton-could-not-wait",
+          "heading": "When a farmer could not wait to sell",
+          "paragraphs": [
+            "By 1891 cotton prices were falling while many Mississippi growers faced bills they could no longer meet. The Farmers’ Alliance proposed federal loans against crops held in storage. A grower with a debt coming due could borrow against the crop and wait to sell rather than accept whatever price prevailed at harvest. [LOCAL_MS_POP_FARM; LOCAL_MS_POP_MOVEMENT]",
+            "The new party found particular support in northeastern hill counties such as Chickasaw, Choctaw and Webster, where farmers also planted considerable corn. Smaller pockets developed in southwestern Mississippi. The map’s tables show the agricultural setting. They cannot tell us which farmers voted for the party. [LOCAL_MS_POP_COTTON; LOCAL_MS_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/mississippi-cotton-counties-1894.jpg",
+            "width": 1550,
+            "height": 2216,
+            "sourceId": "LOCAL_MS_POP_COTTON",
+            "alt": "A sectional map with Mississippi counties shaded in different colors, railroad lines, and narrow statistical tables along the margins.",
+            "caption": "Read the cotton and population tables beside the county map to see how different the state’s farming districts were.",
+            "credit": "Rand McNally and Company · Library of Congress, Geography and Map Division",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-mississippi-the-editor-changes-sides",
+          "heading": "An editor changes sides",
+          "paragraphs": [
+            "Frank Burkitt edited the Chickasaw Messenger in Okolona. He had campaigned for the farm loan plan but initially resisted turning the Alliance into a party organization. In 1892 Democrats even chose him as a presidential elector. Congress’s failure to pass a silver bill helped change his mind. He resigned the electoral post and joined the Populists. [LOCAL_MS_POP_MOVEMENT; LOCAL_MS_POP_EDITOR]",
+            "Burkitt carried four counties in his Fourth District race against Democrat Hernando de Soto Money. He still lost by 2,318 votes. The distinction mattered for organizers. They had identified places to build county tickets even though they had won no seat in Congress. [LOCAL_MS_POP_MOVEMENT]"
+          ],
+          "image": {
+            "src": "/assets/party-history/mississippi-editor-frank-burkitt.jpg",
+            "width": 400,
+            "height": 554,
+            "sourceId": "LOCAL_MS_POP_EDITOR",
+            "alt": "Frank Burkitt in profile, his hair brushed back and his mustache extending beyond the corners of his mouth.",
+            "caption": "Burkitt went from campaigning inside the Democratic Party to running against one of its sitting congressmen.",
+            "credit": "Photographer unidentified · Mississippi Department of Archives and History",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-mississippi-a-caucus-and-three-challenges",
+          "heading": "A caucus and three challenges",
+          "paragraphs": [
+            "In January 1894 twenty-two sitting legislators broke with the Democrats. Their new Populist caucus owed its size to a change of allegiance during a term. [LOCAL_MS_POP_PARTY]",
+            "That fall the party contested every congressional district. Three losing candidates challenged the returns, arguing that voting restrictions had excluded people who could not read, most of them Black. The 1890 constitution had given registrars wide discretion and imposed a cumulative poll tax. The House elections committee rejected the challenges. [LOCAL_MS_POP_MOVEMENT; LOCAL_MS_POP_VOTE]"
+          ]
+        },
+        {
+          "id": "aph-peoples-party-of-mississippi-the-race-for-governor",
+          "heading": "The fight over the state’s books",
+          "paragraphs": [
+            "During the 1895 campaign, The Kosciusko Star printed a report from Forest in which Democrat Anselm McLaurin attacked Burkitt’s comparisons of spending under earlier governors. The report gives readers McLaurin’s argument. It supplies no independent audit of either man’s figures. [LOCAL_MS_POP_STAR]",
+            "McLaurin had supported silver coinage and an income tax in the Senate. Burkitt had to explain why voters needed a different party to get policies his opponent already backed. Burkitt took about 28 percent statewide. McLaurin won every county except Choctaw. [LOCAL_MS_POP_PARTY; LOCAL_MS_POP_MOVEMENT]",
+            "Mississippi delegates opposed sharing the Democratic presidential ticket in 1896. Congressional support continued to fall in 1898 even as cotton prices sank below production costs. The party’s more durable electoral successes had been in local offices such as justice of the peace and county supervisor. [LOCAL_MS_POP_MOVEMENT; LOCAL_MS_POP_EDITOR; LOCAL_MS_POP_PARTY]"
+          ],
+          "image": {
+            "src": "/assets/party-history/kosciusko-star-burkitt-debate-1895.jpg",
+            "width": 2100,
+            "height": 3622,
+            "sourceId": "LOCAL_MS_POP_STAR",
+            "alt": "The Kosciusko Star front page with a report on McLaurin’s reply to Burkitt among news columns and advertisements.",
+            "caption": "This campaign report came from Forest and reached readers in Kosciusko through a newspaper sympathetic to McLaurin’s argument.",
+            "credit": "The Kosciusko Star · Chronicling America, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_MS_POP_COTTON",
+        "LOCAL_MS_POP_FARM",
+        "LOCAL_MS_POP_MOVEMENT",
+        "LOCAL_MS_POP_EDITOR",
+        "LOCAL_MS_POP_PARTY",
+        "LOCAL_MS_POP_VOTE",
+        "LOCAL_MS_POP_STAR"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-jeffersonian-democrats-of-alabama",
+        "aph-peoples-party-of-georgia"
+      ],
+      "timelineYear": 1895,
+      "indexedPeriod": {
+        "from": 1891,
+        "to": 1900
+      },
+      "coverage": {
+        "stateCodes": [
+          "MS"
+        ]
+      }
+    },
+    {
+      "id": "aph-peoples-party-of-louisiana",
+      "title": "People’s Party of Louisiana",
+      "aliases": [
+        "Louisiana Populists",
+        "Louisiana People’s Party",
+        "Populist Party of Louisiana",
+        "The Louisiana Populist",
+        "Hardy L. Brian",
+        "John Newton Pharr",
+        "Louisiana Fusion ticket of 1896"
+      ],
+      "sectionId": "aph-section-farm-labor-and-reform-parties",
+      "dateLabel": "Organization in 1891 through the last Natchitoches issue in 1899",
+      "scopeLabel": "Louisiana · Cotton country, sugar parishes and the fight over the vote",
+      "summary": "A newspaper editor in cotton country and a wealthy sugar planter in St. Mary Parish wanted the same governor out of office. The unlikely alliance they built in 1896 drew support from Black and white voters, provoked dissent among Populists and faced violence at the polls.",
+      "sections": [
+        {
+          "id": "aph-peoples-party-of-louisiana-a-weekly-in-cotton-country",
+          "heading": "A weekly in cotton country",
+          "paragraphs": [
+            "Louisiana farmers and laborers organized the People’s Party in October 1891. Hardy L. Brian was already publishing a reform paper in Winnfield. In August 1894 he began a second weekly at Natchitoches, where cotton trading and nearby timber work put two groups of prospective readers within reach. [LOCAL_LA_POP_PAPER; LOCAL_LA_POP_FIRST]",
+            "The Louisiana Populist became the state party’s official newspaper. It argued against the gold standard and covered labor organizing. Brian also tried to draw white Democrats away from their party by appealing to fears of racial equality. A common economic program left deep disagreements about who should exercise political power. [LOCAL_LA_POP_PAPER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-populist-first-issue-1894.jpg",
+            "width": 1880,
+            "height": 2815,
+            "sourceId": "LOCAL_LA_POP_FIRST",
+            "alt": "Number one of The Louisiana Populist with its masthead, subscription price, columns of small type and party material at the left.",
+            "caption": "The first Natchitoches issue offered a year of the new political weekly for one dollar.",
+            "credit": "The Louisiana Populist · Louisiana State University · Chronicling America, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-louisiana-a-sugar-planter-for-governor",
+          "heading": "A sugar planter for governor",
+          "paragraphs": [
+            "In 1894 Louisiana Populists challenged Democrats in the Fourth and Fifth congressional districts. They lost both contests amid accusations of fraud. For the next statewide campaign, organizers looked beyond their base in northern Louisiana and the Florida Parishes east of the Mississippi River. [LOCAL_LA_POP_STATE]",
+            "Sugar planters in southern Louisiana often supported Republicans. They shared the Populists’ desire to unseat Democratic governor Murphy J. Foster. The allies backed a planter from St. Mary Parish, John Newton Pharr, a striking choice for a movement that had recruited small farmers in debt. [LOCAL_LA_POP_STATE; LOCAL_LA_POP_PHARR; LOCAL_LA_POP_CANE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-cutting-sugar-cane-jackson.jpg",
+            "width": 1024,
+            "height": 769,
+            "sourceId": "LOCAL_LA_POP_CANE",
+            "alt": "Three people work beside tall stalks of sugar cane, with a pile of cut cane lying in front of them.",
+            "caption": "This Louisiana harvest photograph shows the labor behind the sugar economy. The collection does not identify the field as Pharr’s.",
+            "credit": "Attributed to William Henry Jackson · Detroit Publishing Company · Library of Congress",
+            "rights": "Library of Congress lists no known restrictions on publication."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-louisiana-whose-nominee",
+          "heading": "Who could speak for the party?",
+          "paragraphs": [
+            "In Pharr’s home parish, a reader of the St. Mary Banner could find a dissenting opinion among the public notices. An item credited to the Shreveport Judge insisted that Booth was the rightful Populist nominee and predicted that he would campaign against Pharr. The writer singled out Brian for criticism. [LOCAL_LA_POP_BANNER]",
+            "The item helps explain what a fusion ticket cost its organizers. Making a common choice with Republicans meant persuading their own supporters to accept the bargain. The supplement preserves an objection to that bargain, without telling us how many voters agreed. [LOCAL_LA_POP_BANNER; LOCAL_LA_POP_STATE]"
+          ],
+          "image": {
+            "src": "/assets/party-history/st-mary-banner-fusion-dispute-1896.jpg",
+            "width": 2000,
+            "height": 2795,
+            "sourceId": "LOCAL_LA_POP_BANNER",
+            "alt": "A Banner Supplement with narrow columns of tax notices and a short political item among the notices.",
+            "caption": "Look for the brief defense of Booth. The choice of Pharr was contested even in print in his home parish.",
+            "credit": "The St. Mary Banner · Louisiana State University · Chronicling America, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        },
+        {
+          "id": "aph-peoples-party-of-louisiana-after-the-polls",
+          "heading": "After the polls closed",
+          "paragraphs": [
+            "The April 17 Louisiana Populist ran the headline “We Will Win Yet.” The election brought widespread violence. The Democratic-controlled commission reported a narrow victory for Foster. Some predominantly Black parishes recorded no Populist votes at all. Intimidation and disputed counting make those returns poor evidence of what residents freely preferred. [LOCAL_LA_POP_APRIL; LOCAL_LA_POP_STATE; LOCAL_LA_POP_FOSTER]",
+            "In 1898 a new constitution required voters to register again. Literacy tests, a poll tax and a property qualification restricted access, while a temporary ancestry exception helped many white men qualify. Brian’s renamed Natchitoches Populist printed its last issue in March 1899. [LOCAL_LA_POP_LAW; LOCAL_LA_POP_PAPER]"
+          ],
+          "image": {
+            "src": "/assets/party-history/louisiana-populist-april-1896.jpg",
+            "width": 2048,
+            "height": 3097,
+            "sourceId": "LOCAL_LA_POP_APRIL",
+            "alt": "A top-hatted cartoon figure examines a woodpile on the front page of the Louisiana Populist. The headline We Will Win Yet appears below.",
+            "caption": "Four days before the election, the weekly mixed political argument, a cartoon using a racial stereotype, parish news and advertising.",
+            "credit": "The Louisiana Populist · Louisiana State University · Chronicling America, Library of Congress",
+            "rights": "Public domain in the United States."
+          }
+        }
+      ],
+      "sourceIds": [
+        "LOCAL_LA_POP_PAPER",
+        "LOCAL_LA_POP_FIRST",
+        "LOCAL_LA_POP_STATE",
+        "LOCAL_LA_POP_CANE",
+        "LOCAL_LA_POP_PHARR",
+        "LOCAL_LA_POP_BANNER",
+        "LOCAL_LA_POP_APRIL",
+        "LOCAL_LA_POP_FOSTER",
+        "LOCAL_LA_POP_LAW"
+      ],
+      "relatedIds": [
+        "aph-peoples-party-or-populist-party",
+        "aph-union-labor-party-of-arkansas",
+        "aph-peoples-party-of-texas"
+      ],
+      "timelineYear": 1896,
+      "indexedPeriod": {
+        "from": 1891,
+        "to": 1899
+      },
+      "coverage": {
+        "stateCodes": [
+          "LA"
         ]
       }
     }

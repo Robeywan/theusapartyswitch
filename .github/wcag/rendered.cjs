@@ -53,6 +53,13 @@ function serve(request, response) {
 }
 
 const archiveViews = new Map([
+  ['Owen campaign front page', ['aph-peoples-party-of-minnesota', 'LOCAL_MN_POP_OWEN']],
+  ['North Dakota fusion returns', ['aph-independent-party-of-north-dakota', 'LOCAL_ND_POP_VOTE']],
+  ['Westfall ticket', ['aph-peoples-party-of-iowa', 'LOCAL_IA_POP_TICKET']],
+  ['Cocke campaign address', ['aph-peoples-party-of-virginia', 'LOCAL_VA_POP_ADDRESS']],
+  ['Oklahoma delegate engraving', ['aph-peoples-party-of-oklahoma-territory', 'LOCAL_OK_POP_PRINT']],
+  ['Burkitt portrait', ['aph-peoples-party-of-mississippi', 'LOCAL_MS_POP_EDITOR']],
+  ['Louisiana Populist first issue', ['aph-peoples-party-of-louisiana', 'LOCAL_LA_POP_FIRST']],
   ['archive', ['aph-hawaiian-independent-home-rule-party', 'DIR_102C']],
   ['Lockwood archive', ['aph-equal-rights-and-national-equal-rights-presidential-tickets', 'HIST_LOCKWOOD_PORTRAIT']],
   ['Utah suffrage act', ['aph-people-s-party-of-utah-territory', 'HIST_UT_FIRST_BALLOTS']],
@@ -130,6 +137,13 @@ const interactive = [
   ['profile', '/#view=parties&party=aph-federalist-party', '#party-profile-title']
 ];
 const historySections = [
+  ['aph-peoples-party-of-minnesota', 'the-editor-and-the-alliance'],
+  ['aph-independent-party-of-north-dakota', 'along-the-railroad'],
+  ['aph-peoples-party-of-iowa', 'the-heading-over-westfall'],
+  ['aph-peoples-party-of-virginia', 'from-richmond-to-omaha'],
+  ['aph-peoples-party-of-oklahoma-territory', 'five-seats'],
+  ['aph-peoples-party-of-mississippi', 'when-cotton-could-not-wait'],
+  ['aph-peoples-party-of-louisiana', 'a-weekly-in-cotton-country'],
   ['aph-rhode-island-peoples-party-and-the-dorr-movement', 'who-counted-as-a-voter'],
   ['aph-free-soil-party', 'the-plow-on-the-campaign-banner'],
   ['aph-free-state-party-of-kansas-territory', 'two-questions-at-topeka'],

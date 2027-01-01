@@ -1374,6 +1374,101 @@
       heading: "Two labels in one year and one in the next",
       text: "The Vermont returns list Jenison under a joint Whig and Anti-Masonic label in 1836 and under the Whig name alone in 1837. William Slade crossed the same divide during an uninterrupted run in the U.S. House.",
       sourceIds: ["LOCAL_VT_ANTI_LATE","LOCAL_VT_ANTI_UNION","LOCAL_VT_ANTI_FEDERAL"]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-minnesota",
+        "aph-independent-party-of-north-dakota"
+      ],
+      "kind": "Alliances by office",
+      "heading": "How far did the alliance extend?",
+      "text": "North Dakota Democrats backed the fusion candidate for governor in 1892 while fielding their own candidate for Congress. In Minnesota two years later, Democrats endorsed a Populist for the court and ran against one for governor. In each case the office tells us where the agreement ended.",
+      "sourceIds": [
+        "LOCAL_MN_POP_SLATE",
+        "LOCAL_ND_POP_VOTE"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-minnesota",
+        "aph-peoples-party-of-iowa"
+      ],
+      "kind": "Regional comparison",
+      "heading": "A shared candidate and a separate line",
+      "text": "John Lind drew three parties together in Minnesota in 1896. Iowa’s returns for 1897 show two responses to cooperation with the Democrats. One candidate carried a combined designation and another appealed to Populists who wanted an independent choice.",
+      "sourceIds": [
+        "LOCAL_MN_POP_LIND",
+        "LOCAL_IA_POP_VOTES"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-iowa",
+        "aph-peoples-party-of-virginia"
+      ],
+      "kind": "Shared national ticket",
+      "heading": "One ticket across two political careers",
+      "text": "Iowa’s James Weaver and Virginia’s James Field met on the national People’s Party ticket in 1892. Weaver had already run for president as a Greenback. Field came to Omaha after presiding over the Virginia state convention. The lithograph places the two men together at the point where their separate paths crossed.",
+      "sourceIds": [
+        "LOCAL_IA_POP_WEAVER",
+        "LOCAL_VA_POP_FIELD",
+        "LOCAL_VA_POP_POSTER"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-virginia",
+        "aph-peoples-party-of-mississippi"
+      ],
+      "kind": "Regional comparison",
+      "heading": "Who administered the vote?",
+      "text": "Edmund Cocke challenged Virginia’s election practices after serving as a local election official. Mississippi Populists took their complaints about the state constitution to congressional election contests. In both places voting rules became part of the party’s case against Democratic control.",
+      "sourceIds": [
+        "LOCAL_VA_POP_COCKE",
+        "LOCAL_VA_POP_ADDRESS",
+        "LOCAL_MS_POP_MOVEMENT",
+        "LOCAL_MS_POP_VOTE"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-mississippi",
+        "aph-peoples-party-of-louisiana"
+      ],
+      "kind": "Different coalition strategies",
+      "heading": "Two decisions about fusion in 1896",
+      "text": "Louisiana Populists cooperated with Republicans to challenge a Democratic governor. Mississippi’s delegates resisted cooperation with Democrats at the national presidential convention. The two decisions concerned different offices and different prospective allies.",
+      "sourceIds": [
+        "LOCAL_MS_POP_MOVEMENT",
+        "LOCAL_LA_POP_STATE"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-louisiana",
+        "aph-peoples-party-of-oklahoma-territory"
+      ],
+      "kind": "The 1896 elections",
+      "heading": "Opposite partners in the same year",
+      "text": "Louisiana Populists joined Republicans behind a sugar planter for governor. Oklahoma Populists joined Democrats behind a farmer for territorial delegate. John Pharr lost a disputed election in Louisiana. James Callahan took his seat in Washington.",
+      "sourceIds": [
+        "LOCAL_LA_POP_STATE",
+        "LOCAL_OK_POP_BIO",
+        "LOCAL_OK_POP_COUNT"
+      ]
+    },
+    {
+      "profiles": [
+        "aph-peoples-party-of-oklahoma-territory",
+        "aph-independent-party-of-north-dakota"
+      ],
+      "kind": "Legislative comparison",
+      "heading": "What a winning coalition could deliver",
+      "text": "Oklahoma Populists used a handful of legislative votes to help secure a college for Stillwater. In North Dakota a governor and an appropriation still could not secure an out-of-state grain elevator. A bargain within one legislature could only go so far when a project needed another state’s consent.",
+      "sourceIds": [
+        "LOCAL_OK_POP_PARTY",
+        "LOCAL_ND_POP_GOV"
+      ]
     }
   ];
   const profiles = new Map(window.ATLAS_COMPANION.profiles.map(profile => [profile.id, profile]));
